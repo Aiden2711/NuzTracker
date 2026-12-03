@@ -1,0 +1,16 @@
+{
+  "id": "firered",
+  "sort": 8,
+  "kind": "official",
+  "generation": 3,
+  "dexLimit": 386,
+  "spriteSet": "emerald",
+  "versionGroup": "firered-leafgreen",
+  "names": {
+    "de": "Feuerrot / Blattgrün",
+    "en": "FireRed / LeafGreen",
+    "fr": "Rouge Feu / Vert Feuille",
+    "es": "Rojo Fuego / Verde Hoja",
+    "it": "Rosso Fuoco / Verde Foglia"
+  }
+}

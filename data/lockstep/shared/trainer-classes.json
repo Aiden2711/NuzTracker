@@ -1,0 +1,1547 @@
+{
+ "source": "trainer class names in French, Spanish and Italian (Generation 4, keyed by the English class) and in all five languages (Generations 1-3, keyed \"<generation>|<in-game English class>\"), from WikiDex, Poképédia and Pokémon Central; German for Generation 4 and for Ruby/Sapphire comes from the games themselves; further classes (generations 2-5, keyed by the English class) from the same wikis",
+ "generatedAt": "2026-11-28T20:23:07.000Z",
+ "classes": {
+  "Ace Trainer": {
+   "fr": "Topdresseur",
+   "es": "Entrenador guay",
+   "it": "Fantallenatore"
+  },
+  "Aroma Lady": {
+   "fr": "Aroma",
+   "es": "Señorita aroma",
+   "it": "Profumina"
+  },
+  "Artist": {
+   "fr": "Peintre",
+   "es": "Artista",
+   "it": "Artista"
+  },
+  "Battle Girl": {
+   "fr": "Combattante",
+   "es": "Luchadora",
+   "it": "Combat Girl"
+  },
+  "Beauty": {
+   "fr": "Canon",
+   "es": "Bella",
+   "it": "Bellezza"
+  },
+  "Belle & Pa": {
+   "fr": "Fille & Père",
+   "es": "Padre e hija",
+   "it": "Ranch Family"
+  },
+  "Bird Keeper": {
+   "fr": "Ornithologue",
+   "es": "Ornitóloga",
+   "it": "Avicoltrice"
+  },
+  "Black Belt": {
+   "fr": "Karatéka",
+   "es": "Karateka",
+   "it": "Cinturanera"
+  },
+  "Bug Catcher": {
+   "fr": "Scout",
+   "es": "Cazabichos",
+   "it": "Pigliamosche"
+  },
+  "Cameraman": {
+   "fr": "Caméraman",
+   "es": "Cámara",
+   "it": "Cameraman"
+  },
+  "Camper": {
+   "fr": "Campeur",
+   "es": "Campista",
+   "it": "Campeggista"
+  },
+  "Champion": {
+   "fr": "Maître",
+   "es": "Campeón",
+   "it": "Campione",
+   "de": "Champ"
+  },
+  "Clown": {
+   "fr": "Bouffon",
+   "es": "Payaso",
+   "it": "Clown"
+  },
+  "Collector": {
+   "fr": "Collec",
+   "es": "Pokécolector",
+   "it": "Cerca PKMN"
+  },
+  "Commander": {
+   "fr": "Commandant",
+   "es": "Comandante",
+   "it": "Comandante"
+  },
+  "Cowgirl": {
+   "fr": "Cowgirl",
+   "es": "Vaquera",
+   "it": "Cow Girl"
+  },
+  "Cyclist": {
+   "fr": "Cycliste",
+   "es": "Ciclista",
+   "it": "Ciclista"
+  },
+  "Double Team": {
+   "fr": "Duo",
+   "es": "Dúo",
+   "it": "Doppioteam"
+  },
+  "Dragon Tamer": {
+   "fr": "Dracologue",
+   "es": "Domadragón",
+   "it": "Domadraghi"
+  },
+  "Elite Four": {
+   "fr": "Conseil 4",
+   "es": "Alto Mando",
+   "it": "Superquattro",
+   "de": "Top Vier"
+  },
+  "Fisherman": {
+   "fr": "Pêcheur",
+   "es": "Pescador",
+   "it": "Pescatore"
+  },
+  "Galactic": {
+   "fr": "Sbire Galaxie",
+   "es": "Recluta del Equipo Galaxia",
+   "it": "Recluta Galassia"
+  },
+  "Galactic Boss": {
+   "fr": "Chef Galaxie",
+   "es": "Líder del Equipo Galaxia",
+   "it": "Capogalassia"
+  },
+  "Gentleman": {
+   "fr": "Gentleman",
+   "es": "Duque",
+   "it": "Gentiluomo"
+  },
+  "Guitarist": {
+   "fr": "Guitariste",
+   "es": "Guitarrista",
+   "it": "Chitarrista"
+  },
+  "Hiker": {
+   "fr": "Montagnard",
+   "es": "Montañero",
+   "it": "Avventuriero"
+  },
+  "Idol": {
+   "fr": "Star",
+   "es": "Famosa",
+   "it": "Pop star"
+  },
+  "Jogger": {
+   "fr": "Joggeur",
+   "es": "Corredor",
+   "it": "Podista"
+  },
+  "Lady": {
+   "fr": "Mademoiselle",
+   "es": "Damisela",
+   "it": "Lady"
+  },
+  "Lass": {
+   "fr": "Fillette",
+   "es": "Chica",
+   "it": "Pupa"
+  },
+  "Leader": {
+   "fr": "Champion d'Arène",
+   "es": "Líder de Gimnasio",
+   "it": "Capopalestra",
+   "de": "Arenaleiter"
+  },
+  "Ninja Boy": {
+   "fr": "Ninja Fan",
+   "es": "Chico ninja",
+   "it": "Ninja Boy"
+  },
+  "Parasol Lady": {
+   "fr": "Sœur Parasol",
+   "es": "Dama parasol",
+   "it": "Ombrellina"
+  },
+  "Picnicker": {
+   "fr": "Pique-Nique",
+   "es": "Dominguera",
+   "it": "Picnic Girl"
+  },
+  "Poké Kid": {
+   "fr": "Poké Enfant",
+   "es": "Pokéchica",
+   "it": "Poké Bimba"
+  },
+  "Pokéfan": {
+   "fr": "Pokéfan",
+   "es": "Pokéfan",
+   "it": "Pokéfan",
+   "de": "Pokéfan"
+  },
+  "Pokémon Breeder": {
+   "fr": "Éleveur",
+   "es": "Criapokémon",
+   "it": "Alleva PKMN"
+  },
+  "Pokémon Ranger": {
+   "fr": "PKMN Ranger",
+   "es": "Pokémon Ranger",
+   "it": "PKMN Scout"
+  },
+  "Pokémon Trainer": {
+   "fr": "Dresseur de Pokémon",
+   "es": "Entrenador Pokémon",
+   "it": "Allenatore",
+   "de": "Pokémon-Trainer"
+  },
+  "Policeman": {
+   "fr": "Agent",
+   "es": "Policía",
+   "it": "Guardia"
+  },
+  "Psychic": {
+   "fr": "Kinésiste",
+   "es": "Médium",
+   "it": "Psiche"
+  },
+  "Rancher": {
+   "fr": "Fermier",
+   "es": "Ranchero",
+   "it": "Fattore"
+  },
+  "Rich Boy": {
+   "fr": "Richard",
+   "es": "Niño bien",
+   "it": "Elegantone"
+  },
+  "Roughneck": {
+   "fr": "Loubard",
+   "es": "Calvo",
+   "it": "Zuccapelata"
+  },
+  "Ruin Maniac": {
+   "fr": "Ruinemaniac",
+   "es": "Ruinamaníaco",
+   "it": "Scoprirovine"
+  },
+  "Sailor": {
+   "fr": "Marin",
+   "es": "Marinero",
+   "it": "Marinaio"
+  },
+  "School Kid": {
+   "fr": "Élève",
+   "es": "Escolar",
+   "it": "Scolaro"
+  },
+  "Scientist": {
+   "fr": "Scientifique",
+   "es": "Científico",
+   "it": "Scienziato"
+  },
+  "Sis and Bro": {
+   "fr": "Frère et Sœur",
+   "es": "Hermanos",
+   "it": "Fratellini"
+  },
+  "Skier": {
+   "fr": "Skieur",
+   "es": "Esquiador",
+   "it": "Sciatore"
+  },
+  "Swimmer♀": {
+   "fr": "Nageuse",
+   "es": "Nadadora",
+   "it": "Nuotatrice"
+  },
+  "Swimmer♂": {
+   "fr": "Nageur",
+   "es": "Nadador",
+   "it": "Nuotatore"
+  },
+  "Tower Tycoon": {
+   "fr": "Aigle Tour",
+   "es": "As del Frente Batalla",
+   "it": "Boss Torre"
+  },
+  "Tuber": {
+   "fr": "Flotteur",
+   "es": "Playero",
+   "it": "Ciambellino"
+  },
+  "Twins": {
+   "fr": "Jumelles",
+   "es": "Gemelas",
+   "it": "Gemelle"
+  },
+  "Veteran": {
+   "fr": "Vénérable",
+   "es": "Veterano",
+   "it": "Veterano"
+  },
+  "Waiter": {
+   "fr": "Serveur",
+   "es": "Camarero",
+   "it": "Cameriere"
+  },
+  "Waitress": {
+   "fr": "Serveuse",
+   "es": "Camarera",
+   "it": "Cameriera"
+  },
+  "Worker": {
+   "fr": "Ouvrier",
+   "es": "Obrero",
+   "it": "Lavoratore"
+  },
+  "Young Couple": {
+   "fr": "Jeune Couple",
+   "es": "Pareja joven",
+   "it": "Coppietta"
+  },
+  "Youngster": {
+   "fr": "Gamin",
+   "es": "Joven",
+   "it": "Bullo"
+  },
+  "1|YOUNGSTER": {
+   "en": "Youngster",
+   "de": "Knirps",
+   "fr": "Gamin",
+   "es": "Joven",
+   "it": "Marmocchio"
+  },
+  "1|BUG CATCHER": {
+   "en": "Bug Catcher",
+   "de": "Käfersammler",
+   "fr": "Scout",
+   "es": "Cazabichos",
+   "it": "Pigliamosche"
+  },
+  "1|LASS": {
+   "en": "Lass",
+   "de": "Göre",
+   "fr": "Fillette",
+   "es": "Chica",
+   "it": "Teenager"
+  },
+  "1|SAILOR": {
+   "en": "Sailor",
+   "de": "Matrose",
+   "fr": "Marin",
+   "es": "Marinero",
+   "it": "Marinaio"
+  },
+  "1|JR.TRAINER♂": {
+   "en": "Jr. Trainer♂",
+   "de": "Camper",
+   "fr": "Dresseur Jr♂",
+   "es": "Entrenador Jr. (Campista)",
+   "it": "Campeggiatore"
+  },
+  "1|JR.TRAINER♀": {
+   "en": "Jr. Trainer♀",
+   "de": "Picknickerin",
+   "fr": "Dresseur Jr♀",
+   "es": "Entrenador Jr. (Dominguera)",
+   "it": "Picnic Girl"
+  },
+  "1|POKéMANIAC": {
+   "en": "PokéManiac",
+   "de": "Pokémaniac",
+   "fr": "Pokémaniac",
+   "es": "Pokémaníaco",
+   "it": "Pokéfanatico"
+  },
+  "1|SUPER NERD": {
+   "en": "Super Nerd",
+   "de": "Tüftler",
+   "fr": "Intello",
+   "es": "Súper necio",
+   "it": "Cervellone"
+  },
+  "1|HIKER": {
+   "en": "Hiker",
+   "de": "Wanderer",
+   "fr": "Montagnard",
+   "es": "Montañero",
+   "it": "Montanaro"
+  },
+  "1|BIKER": {
+   "en": "Biker",
+   "de": "Rowdy",
+   "fr": "Motard",
+   "es": "Motorista",
+   "it": "Centauro"
+  },
+  "1|BURGLAR": {
+   "en": "Burglar",
+   "de": "Dieb",
+   "fr": "Pillard",
+   "es": "Ladrón",
+   "it": "Scassinatore"
+  },
+  "1|ENGINEER": {
+   "en": "Engineer",
+   "de": "Elektriker",
+   "fr": "Mécano",
+   "es": "Mecánico",
+   "it": "Meccanico"
+  },
+  "1|JUGGLER": {
+   "en": "Juggler",
+   "de": "Jongleur",
+   "fr": "Jongleur",
+   "es": "Malabarista",
+   "it": "Giocoliere"
+  },
+  "1|FISHERMAN": {
+   "en": "Fisherman",
+   "de": "Angler",
+   "fr": "Pêcheur",
+   "es": "Pescador",
+   "it": "Pescatore"
+  },
+  "1|SWIMMER": {
+   "en": "Swimmer",
+   "de": "Schwimmer",
+   "fr": "Nageur",
+   "es": "Nadador",
+   "it": "Nuotatore"
+  },
+  "1|CUE BALL": {
+   "en": "Cue Ball",
+   "de": "Raufbold",
+   "fr": "Loubard",
+   "es": "Calvo",
+   "it": "Zuccapelata"
+  },
+  "1|GAMBLER": {
+   "en": "Gambler",
+   "de": "Rollenspieler",
+   "fr": "Croupier",
+   "es": "Jugador",
+   "it": "Rischiatutto"
+  },
+  "1|BEAUTY": {
+   "en": "Beauty",
+   "de": "Schönheit",
+   "fr": "Canon",
+   "es": "Bella",
+   "it": "Bellezza"
+  },
+  "1|PSYCHIC": {
+   "en": "Psychic",
+   "de": "Seher",
+   "fr": "Kinésiste",
+   "es": "Médium",
+   "it": "Sensitivo"
+  },
+  "1|ROCKER": {
+   "en": "Rocker",
+   "de": "Elektro-Musiker",
+   "fr": "Rocker",
+   "es": "Rockero",
+   "it": "Tecnico del suono"
+  },
+  "1|TAMER": {
+   "en": "Tamer",
+   "de": "Dompteur",
+   "fr": "Dompteur",
+   "es": "Domador",
+   "it": "Domatore"
+  },
+  "1|BIRD KEEPER": {
+   "en": "Bird Keeper",
+   "de": "Vogel-Profi",
+   "fr": "Ornithologue",
+   "es": "Ornitólogo",
+   "it": "Avicoltore"
+  },
+  "1|BLACKBELT": {
+   "en": "Blackbelt",
+   "de": "Schwarzgurt",
+   "fr": "Karatéka",
+   "es": "Karateka",
+   "it": "Cinturanera"
+  },
+  "1|SCIENTIST": {
+   "en": "Scientist",
+   "de": "Forscher",
+   "fr": "Scientifique",
+   "es": "Científico",
+   "it": "Scienziato"
+  },
+  "1|ROCKET": {
+   "en": "Rocket",
+   "de": "Rüpel von Team Rocket",
+   "fr": "Rocket",
+   "es": "Recluta del Team Rocket",
+   "it": "Recluta Team Rocket"
+  },
+  "1|COOLTRAINER♂": {
+   "en": "Cooltrainer",
+   "de": "Ass-Trainer",
+   "fr": "Topdresseur",
+   "es": "Entrenador guay",
+   "it": "Fantallenatore"
+  },
+  "1|GENTLEMAN": {
+   "en": "Gentleman",
+   "de": "Gentleman",
+   "fr": "Gentleman",
+   "es": "Caballero",
+   "it": "Gentiluomo"
+  },
+  "1|CHANNELER": {
+   "en": "Channeler",
+   "de": "Exorzistin",
+   "fr": "Exorciste",
+   "es": "Exorcista",
+   "it": "Medium"
+  },
+  "1|COOLTRAINER♀": {
+   "en": "Cooltrainer",
+   "de": "Ass-Trainer",
+   "fr": "Topdresseur",
+   "es": "Entrenadora guay",
+   "it": "Fantallenatrice"
+  },
+  "2|SCIENTIST": {
+   "en": "Scientist",
+   "de": "Forscher",
+   "fr": "Scientifique",
+   "es": "Científico",
+   "it": "Scienziato"
+  },
+  "2|YOUNGSTER": {
+   "en": "Youngster",
+   "de": "Knirps",
+   "fr": "Gamin",
+   "es": "Joven",
+   "it": "Marmocchio"
+  },
+  "2|LASS": {
+   "en": "Lass",
+   "de": "Göre",
+   "fr": "Fillette",
+   "es": "Chica",
+   "it": "Teenager"
+  },
+  "2|COOLTRAINER": {
+   "en": "Cooltrainer",
+   "de": "Ass-Trainer",
+   "fr": "Topdresseur",
+   "es": "Entrenador guay",
+   "it": "Fantallenatore"
+  },
+  "2|BEAUTY": {
+   "en": "Beauty",
+   "de": "Schönheit",
+   "fr": "Canon",
+   "es": "Bella",
+   "it": "Bellezza"
+  },
+  "2|POKéMANIAC": {
+   "en": "PokéManiac",
+   "de": "Pokémaniac",
+   "fr": "Pokémaniac",
+   "es": "Pokémaníaco",
+   "it": "Pokéfanatico"
+  },
+  "2|ROCKET": {
+   "en": "Rocket",
+   "de": "Rüpel von Team Rocket",
+   "fr": "Sbire Rocket",
+   "es": "Recluta del Team Rocket",
+   "it": "Recluta Team Rocket"
+  },
+  "2|BUG CATCHER": {
+   "en": "Bug Catcher",
+   "de": "Käfersammler",
+   "fr": "Scout",
+   "es": "Cazabichos",
+   "it": "Pigliamosche"
+  },
+  "2|SWIMMER♂": {
+   "en": "Swimmer♂",
+   "de": "Schwimmer",
+   "fr": "Nageur",
+   "es": "Nadador",
+   "it": "Nuotatore"
+  },
+  "2|SWIMMER♀": {
+   "en": "Swimmer♀",
+   "de": "Schwimmerin",
+   "fr": "Nageuse",
+   "es": "Nadadora",
+   "it": "Nuotatrice"
+  },
+  "2|SAILOR": {
+   "en": "Sailor",
+   "de": "Matrose",
+   "fr": "Marin",
+   "es": "Marinero",
+   "it": "Marinaio"
+  },
+  "2|SUPER NERD": {
+   "en": "Super Nerd",
+   "de": "Tüftler",
+   "fr": "Intello",
+   "es": "Súper necio",
+   "it": "Cervellone"
+  },
+  "2|HIKER": {
+   "en": "Hiker",
+   "de": "Wanderer",
+   "fr": "Montagnard",
+   "es": "Montañero",
+   "it": "Montanaro"
+  },
+  "2|BIKER": {
+   "en": "Biker",
+   "de": "Rowdy",
+   "fr": "Motard",
+   "es": "Motorista",
+   "it": "Centauro"
+  },
+  "2|BURGLAR": {
+   "en": "Burglar",
+   "de": "Dieb",
+   "fr": "Pillard",
+   "es": "Ladrón",
+   "it": "Scassinatore"
+  },
+  "2|JUGGLER": {
+   "en": "Juggler",
+   "de": "Jongleur",
+   "fr": "Jongleur",
+   "es": "Malabarista",
+   "it": "Giocoliere"
+  },
+  "2|BLACKBELT": {
+   "en": "Blackbelt",
+   "de": "Schwarzgurt",
+   "fr": "Karatéka",
+   "es": "Karateka",
+   "it": "Cinturanera"
+  },
+  "2|PSYCHIC": {
+   "en": "Psychic",
+   "de": "Seher",
+   "fr": "Kinésiste",
+   "es": "Médium",
+   "it": "Sensitivo"
+  },
+  "2|BIRD KEEPER": {
+   "en": "Bird Keeper",
+   "de": "Vogel-Profi",
+   "fr": "Ornithologue",
+   "es": "Ornitólogo",
+   "it": "Avicoltore"
+  },
+  "2|GENTLEMAN": {
+   "en": "Gentleman",
+   "de": "Gentleman",
+   "fr": "Gentleman",
+   "es": "Caballero",
+   "it": "Gentiluomo"
+  },
+  "2|LEADER": {
+   "en": "Leader",
+   "de": "Arenaleiter",
+   "fr": "Champion",
+   "it": "Capopalestra"
+  },
+  "2|ELITE FOUR": {
+   "en": "Elite Four",
+   "de": "Top Vier",
+   "fr": "Conseil 4",
+   "it": "Superquattro"
+  },
+  "2|CHAMPION": {
+   "en": "Champion",
+   "de": "Champ",
+   "fr": "Maître",
+   "it": "Campione"
+  },
+  "2|SCHOOLBOY": {
+   "en": "Schoolboy",
+   "de": "Schüler",
+   "fr": "Écolier",
+   "es": "Colegial",
+   "it": "Studente"
+  },
+  "2|EXECUTIVE": {
+   "en": "Executive",
+   "de": "Rocket-Vorstand",
+   "fr": "Caïd Rocket",
+   "it": "Generale Team Rocket"
+  },
+  "2|FISHER": {
+   "en": "Fisher",
+   "de": "Angler",
+   "fr": "Pêcheur",
+   "es": "Pescador",
+   "it": "Pescatore"
+  },
+  "2|GUITARIST": {
+   "en": "Guitarist",
+   "de": "Gitarrist",
+   "fr": "Guitariste",
+   "es": "Guitarrista",
+   "it": "Chitarrista"
+  },
+  "2|FIREBREATHER": {
+   "en": "Firebreather",
+   "de": "Feuerspucker",
+   "fr": "Crache-Feu",
+   "es": "Comefuego",
+   "it": "Mangiafuoco"
+  },
+  "2|PICNICKER": {
+   "en": "Picnicker",
+   "de": "Picknickerin",
+   "fr": "Pique-Nique",
+   "es": "Dominguera",
+   "it": "Picnic Girl"
+  },
+  "2|CAMPER": {
+   "en": "Camper",
+   "de": "Camper",
+   "fr": "Campeur",
+   "es": "Campista",
+   "it": "Campeggiatore"
+  },
+  "2|SAGE": {
+   "en": "Sage",
+   "de": "Weiser",
+   "fr": "Sage",
+   "es": "Pensador",
+   "it": "Saggio"
+  },
+  "2|MEDIUM": {
+   "en": "Medium",
+   "fr": "Médium",
+   "es": "Mentalista"
+  },
+  "2|BOARDER": {
+   "en": "Boarder",
+   "de": "Snowboarder",
+   "es": "Snow-boarder",
+   "it": "Snowboarder"
+  },
+  "2|POKéFAN": {
+   "en": "Pokéfan",
+   "de": "Pokéfan",
+   "fr": "Pokéfan",
+   "es": "Pokéfan",
+   "it": "Pokéfan"
+  },
+  "2|KIMONO GIRL": {
+   "en": "Kimono Girl",
+   "de": "Kimono-Girl",
+   "fr": "Kimono",
+   "es": "Chica Kimono",
+   "it": "Kimono Girl"
+  },
+  "2|TWINS": {
+   "en": "Twins",
+   "de": "Zwillinge",
+   "fr": "Jumelles",
+   "es": "Gemelas",
+   "it": "Gemelle"
+  },
+  "2|OFFICER": {
+   "en": "Officer",
+   "de": "Polizist",
+   "fr": "Officier",
+   "es": "Policía",
+   "it": "Guardia"
+  },
+  "2|TEACHER": {
+   "en": "Teacher",
+   "de": "Lehrerin",
+   "fr": "Prof",
+   "es": "Profesora",
+   "it": "Insegnante"
+  },
+  "2|SKIER": {
+   "en": "Skier",
+   "de": "Skifahrer",
+   "fr": "Skieuse",
+   "es": "Esquiadora",
+   "it": "Sciatrice"
+  },
+  "2|MYSTICALMAN": {
+   "en": "Mysticalman",
+   "fr": "Mystique"
+  },
+  "3|HIKER": {
+   "en": "Hiker",
+   "de": "Wanderer",
+   "fr": "Montagnard",
+   "es": "Montañero",
+   "it": "Montanaro"
+  },
+  "3|TEAM AQUA": {
+   "en": "Team Aqua Grunt",
+   "de": "Team Aqua Rüpel",
+   "fr": "Sbire Team Aqua",
+   "es": "Recluta del Equipo Aqua",
+   "it": "Recluta Team Idro"
+  },
+  "3|TEAM MAGMA": {
+   "en": "Team Magma Grunt",
+   "de": "Team Magma Rüpel",
+   "fr": "Sbire Team Magma",
+   "es": "Recluta del Equipo Magma",
+   "it": "Recluta Team Magma"
+  },
+  "3|AQUA ADMIN": {
+   "en": "Aqua Admin",
+   "de": "Aqua-Vorstand",
+   "fr": "Admin Aqua",
+   "it": "Idrotenente"
+  },
+  "3|MAGMA ADMIN": {
+   "en": "Magma Admin",
+   "de": "Magma-Vorstand",
+   "fr": "Admin Magma",
+   "it": "Magmatenente"
+  },
+  "3|AQUA LEADER": {
+   "en": "Aqua Leader",
+   "fr": "Leader Aqua"
+  },
+  "3|MAGMA LEADER": {
+   "en": "Magma Leader",
+   "fr": "Leader Magma"
+  },
+  "3|AROMA LADY": {
+   "en": "Aroma Lady",
+   "de": "Aromalady",
+   "fr": "Aroma",
+   "es": "Señorita aroma",
+   "it": "Profumina"
+  },
+  "3|RUIN MANIAC": {
+   "en": "Ruin Maniac",
+   "de": "Ruinenmaniac",
+   "fr": "Ruinemaniac",
+   "es": "Ruinamaníaco",
+   "it": "Scoprirovine"
+  },
+  "3|INTERVIEWER": {
+   "en": "Interviewers",
+   "de": "Interviewer",
+   "fr": "Journalistes",
+   "es": "Periodistas",
+   "it": "Reporter"
+  },
+  "3|TUBER": {
+   "en": "Tuber",
+   "de": "Planscher",
+   "fr": "Flotteur",
+   "es": "Playero",
+   "it": "Ciambellino e Ciambellina"
+  },
+  "3|COOLTRAINER": {
+   "en": "Cooltrainer",
+   "de": "Ass-Trainer",
+   "fr": "Topdresseur",
+   "es": "Entrenador guay",
+   "it": "Fantallenatore"
+  },
+  "3|HEX MANIAC": {
+   "en": "Hex Maniac",
+   "de": "Hexe",
+   "fr": "Mystimaniac",
+   "es": "Brujita",
+   "it": "Streghetta"
+  },
+  "3|LADY": {
+   "en": "Lady",
+   "de": "Lady",
+   "fr": "Mademoiselle",
+   "es": "Damisela",
+   "it": "Lady"
+  },
+  "3|BEAUTY": {
+   "en": "Beauty",
+   "de": "Schönheit",
+   "fr": "Canon",
+   "es": "Bella",
+   "it": "Bellezza"
+  },
+  "3|RICH BOY": {
+   "en": "Rich Boy",
+   "de": "Schnösel",
+   "fr": "Richard",
+   "es": "Niño bien",
+   "it": "Elegantone"
+  },
+  "3|POKéMANIAC": {
+   "en": "PokéManiac",
+   "de": "Pokémaniac",
+   "fr": "Pokémaniac",
+   "es": "Pokémaníaco",
+   "it": "Pokéfanatico"
+  },
+  "3|SWIMMER♂": {
+   "en": "Swimmer♂",
+   "de": "Schwimmer",
+   "fr": "Nageur",
+   "es": "Nadador",
+   "it": "Nuotatore"
+  },
+  "3|SWIMMER♀": {
+   "en": "Swimmer♀",
+   "de": "Schwimmerin",
+   "fr": "Nageuse",
+   "es": "Nadadora",
+   "it": "Nuotatrice"
+  },
+  "3|BLACK BELT": {
+   "en": "Black Belt",
+   "de": "Schwarzgurt",
+   "fr": "Karatéka",
+   "es": "Karateka",
+   "it": "Cinturanera"
+  },
+  "3|GUITARIST": {
+   "en": "Guitarist",
+   "de": "Gitarrist",
+   "fr": "Guitariste",
+   "es": "Guitarrista",
+   "it": "Chitarrista"
+  },
+  "3|KINDLER": {
+   "en": "Kindler",
+   "de": "Hitzkopf",
+   "fr": "Saltimbanque",
+   "es": "Fogonero",
+   "it": "Brandifuoco"
+  },
+  "3|CAMPER": {
+   "en": "Camper",
+   "de": "Camper",
+   "fr": "Campeur",
+   "es": "Campista",
+   "it": "Campeggiatore"
+  },
+  "3|BUG MANIAC": {
+   "en": "Bug Maniac",
+   "de": "Käfermaniac",
+   "fr": "Entomomaniac",
+   "es": "Bichomaníaco",
+   "it": "Insettologo"
+  },
+  "3|PSYCHIC": {
+   "en": "Psychic",
+   "de": "Seher",
+   "fr": "Kinésiste",
+   "es": "Médium",
+   "it": "Sensitivo"
+  },
+  "3|GENTLEMAN": {
+   "en": "Gentleman",
+   "de": "Gentleman",
+   "fr": "Gentleman",
+   "es": "Caballero",
+   "it": "Gentiluomo"
+  },
+  "3|ELITE FOUR": {
+   "en": "Elite Four",
+   "de": "Top Vier",
+   "fr": "Conseil 4",
+   "it": "Superquattro"
+  },
+  "3|LEADER": {
+   "en": "Leader",
+   "de": "Arenaleiter",
+   "fr": "Champion",
+   "it": "Capopalestra"
+  },
+  "3|SCHOOL KID": {
+   "en": "School Kid",
+   "de": "Schüler",
+   "fr": "Élève",
+   "es": "Escolar",
+   "it": "Studente"
+  },
+  "3|SR. AND JR.": {
+   "en": "Sr. and Jr.",
+   "de": "Senior&Junior",
+   "fr": "Sr. et Jr.",
+   "es": "Estudiantes",
+   "it": "Senior & Junior"
+  },
+  "3|POKéFAN": {
+   "en": "Pokéfan",
+   "de": "Pokéfan",
+   "fr": "Pokéfan",
+   "es": "Pokéfan",
+   "it": "Pokéfan"
+  },
+  "3|EXPERT": {
+   "en": "Expert",
+   "de": "Experte",
+   "fr": "Expert",
+   "es": "Pokéabu",
+   "it": "Specialista"
+  },
+  "3|YOUNGSTER": {
+   "en": "Youngster",
+   "de": "Knirps",
+   "fr": "Gamin",
+   "es": "Joven",
+   "it": "Marmocchio"
+  },
+  "3|CHAMPION": {
+   "en": "Champion",
+   "de": "Champ",
+   "fr": "Maître",
+   "it": "Campione"
+  },
+  "3|FISHERMAN": {
+   "en": "Fisherman",
+   "de": "Angler",
+   "fr": "Pêcheur",
+   "es": "Pescador",
+   "it": "Pescatore"
+  },
+  "3|TRIATHLETE": {
+   "en": "Triathlete",
+   "de": "Triathlet",
+   "fr": "Triathlète",
+   "es": "Triatleta",
+   "it": "Triatleta"
+  },
+  "3|DRAGON TAMER": {
+   "en": "Dragon Tamer",
+   "de": "Drachenprofi",
+   "fr": "Dracologue",
+   "es": "Domadragón",
+   "it": "Domadraghi"
+  },
+  "3|BIRD KEEPER": {
+   "en": "Bird Keeper",
+   "de": "Vogel-Profi",
+   "fr": "Ornithologue",
+   "es": "Ornitólogo",
+   "it": "Avicoltore"
+  },
+  "3|NINJA BOY": {
+   "en": "Ninja Boy",
+   "de": "Ninjajunge",
+   "fr": "Ninja Fan",
+   "es": "Chico ninja",
+   "it": "Ninja Boy"
+  },
+  "3|BATTLE GIRL": {
+   "en": "Battle Girl",
+   "de": "Kämpferin",
+   "fr": "Combattante",
+   "es": "Luchadora",
+   "it": "Lottatrice"
+  },
+  "3|PARASOL LADY": {
+   "en": "Parasol Lady",
+   "de": "Schirmdame",
+   "fr": "Sœur Parasol",
+   "es": "Dama parasol",
+   "it": "Ombrellina"
+  },
+  "3|PICNICKER": {
+   "en": "Picnicker",
+   "de": "Picknickerin",
+   "fr": "Pique-Nique",
+   "es": "Dominguera",
+   "it": "Picnic Girl"
+  },
+  "3|TWINS": {
+   "en": "Twins",
+   "de": "Zwillinge",
+   "fr": "Jumelles",
+   "es": "Gemelas",
+   "it": "Gemelle"
+  },
+  "3|SAILOR": {
+   "en": "Sailor",
+   "de": "Matrose",
+   "fr": "Marin",
+   "es": "Marinero",
+   "it": "Marinaio"
+  },
+  "3|COLLECTOR": {
+   "en": "Collector",
+   "de": "Pokémon-Sammler",
+   "fr": "Collec",
+   "es": "Pokécolector",
+   "it": "Cercapokémon"
+  },
+  "3|PKMN BREEDER": {
+   "en": "Pokémon Breeder",
+   "de": "Pokémon-Züchter",
+   "fr": "Éleveur",
+   "es": "Criapokémon",
+   "it": "Allevapokémon"
+  },
+  "3|PKMN RANGER": {
+   "en": "Pokémon Ranger",
+   "de": "Pokémon-Ranger",
+   "fr": "PKMN Ranger",
+   "es": "Pokéguarda",
+   "it": "Pokémon Ranger"
+  },
+  "3|BUG CATCHER": {
+   "en": "Bug Catcher",
+   "de": "Käfersammler",
+   "fr": "Scout",
+   "es": "Cazabichos",
+   "it": "Pigliamosche"
+  },
+  "3|YOUNG COUPLE": {
+   "en": "Young Couple",
+   "de": "Junges Glück",
+   "fr": "Jeune Couple",
+   "es": "Pareja joven",
+   "it": "Coppietta"
+  },
+  "3|OLD COUPLE": {
+   "en": "Old Couple",
+   "de": "Altes Paar",
+   "fr": "Vieux Couple",
+   "es": "Pareja mayor",
+   "it": "Coppiarzilla"
+  },
+  "3|SIS AND BRO": {
+   "en": "Sis and Bro",
+   "de": "Geschwister",
+   "fr": "Frère et Sœur",
+   "es": "Hermanos",
+   "it": "Fratellini"
+  },
+  "3|TEAM ROCKET": {
+   "en": "Team Rocket",
+   "de": "Rüpel von Team Rocket",
+   "fr": "Sbire Team Rocket",
+   "es": "Recluta del Team Rocket",
+   "it": "Recluta Team Rocket"
+  },
+  "3|CUE BALL": {
+   "en": "Cue Ball",
+   "de": "Raufbold",
+   "fr": "Loubard",
+   "es": "Calvo",
+   "it": "Zuccapelata"
+  },
+  "3|GAMBLER": {
+   "en": "Gambler",
+   "de": "Rollenspieler",
+   "fr": "Croupier",
+   "es": "Jugón",
+   "it": "Rischiatutto"
+  },
+  "3|ENGINEER": {
+   "en": "Engineer",
+   "de": "Elektriker",
+   "fr": "Mécano",
+   "es": "Mecánico",
+   "it": "Meccanico"
+  },
+  "3|BIKER": {
+   "en": "Biker",
+   "de": "Rowdy",
+   "fr": "Motard",
+   "es": "Motorista",
+   "it": "Centauro"
+  },
+  "3|BURGLAR": {
+   "en": "Burglar",
+   "de": "Dieb",
+   "fr": "Pillard",
+   "es": "Ladrón",
+   "it": "Scassinatore"
+  },
+  "3|JUGGLER": {
+   "en": "Juggler",
+   "de": "Jongleur",
+   "fr": "Jongleur",
+   "es": "Malabarista",
+   "it": "Giocoliere"
+  },
+  "3|CHANNELER": {
+   "en": "Channeler",
+   "de": "Exorzistin",
+   "fr": "Exorciste",
+   "es": "Exorcista",
+   "it": "Medium"
+  },
+  "3|TAMER": {
+   "en": "Tamer",
+   "de": "Dompteur",
+   "fr": "Dompteur",
+   "es": "Domador",
+   "it": "Domatore"
+  },
+  "3|PAINTER": {
+   "en": "Painter",
+   "fr": "Peintre",
+   "es": "Pintora"
+  },
+  "3|CRUSH GIRL": {
+   "en": "Crush Girl",
+   "de": "Mühlenmädel",
+   "fr": "Fille Baston",
+   "es": "Chica fuerte",
+   "it": "Fight Girl"
+  },
+  "3|CRUSH KIN": {
+   "en": "Crush Kin",
+   "de": "Mühlensippe",
+   "fr": "Duo Baston",
+   "es": "Dúo fuerte",
+   "it": "Duo Lotta"
+  },
+  "3|SWIMMER": {
+   "en": "Swimmer",
+   "de": "Schwimmer",
+   "fr": "Nageur",
+   "es": "Nadador",
+   "it": "Nuotatore"
+  },
+  "3|LASS": {
+   "en": "Lass",
+   "de": "Göre",
+   "fr": "Fillette",
+   "es": "Chica",
+   "it": "Teenager"
+  },
+  "3|SCIENTIST": {
+   "en": "Scientist",
+   "de": "Forscher",
+   "fr": "Scientifique",
+   "es": "Científico",
+   "it": "Scienziato"
+  },
+  "3|SUPER NERD": {
+   "en": "Super Nerd",
+   "de": "Tüftler",
+   "fr": "Intello",
+   "es": "Supernecio",
+   "it": "Cervellone"
+  },
+  "3|ROCKER": {
+   "en": "Rocker",
+   "de": "Elektro-Musiker",
+   "fr": "Rocker",
+   "es": "Rockero",
+   "it": "Tecnico del suono"
+  },
+  "3|BOSS": {
+   "en": "Boss",
+   "fr": "Boss",
+   "it": "Boss"
+  },
+  "3|BOARDER": {
+   "en": "Boarder",
+   "de": "Snowboarder",
+   "es": "Snow-boarder",
+   "it": "Snowboarder"
+  },
+  "3|SALON MAIDEN": {
+   "en": "Salon Maiden",
+   "fr": "As du Salon"
+  },
+  "3|DOME ACE": {
+   "en": "Dome Ace",
+   "fr": "Star du Dôme"
+  },
+  "3|PALACE MAVEN": {
+   "en": "Palace Maven",
+   "fr": "Capt. Palace"
+  },
+  "3|FACTORY HEAD": {
+   "en": "Factory Head",
+   "fr": "Chef d'Usine"
+  },
+  "3|PIKE QUEEN": {
+   "en": "Pike Queen",
+   "fr": "Reine Venin"
+  },
+  "3|PYRAMID KING": {
+   "en": "Pyramid King",
+   "fr": "Roi Pyramide"
+  },
+  "3|ARENA TYCOON": {
+   "en": "Arena Tycoon",
+   "fr": "Pro du Dojo"
+  },
+  "3|WINSTRATE": {
+   "en": "Winstrate",
+   "de": "Familie Sihgers",
+   "fr": "Stratège",
+   "es": "Familia Estratega",
+   "it": "Famiglia Vinci"
+  },
+  "Aqua Admin": {
+   "de": "Aqua-Vorstand",
+   "fr": "Admin Aqua",
+   "es": "Admin. Aqua",
+   "it": "Idrotenente"
+  },
+  "Aqua Leader": {
+   "de": "Aqua Boss",
+   "fr": "Leader Aqua",
+   "es": "Líder Aqua",
+   "it": "Capo Idro"
+  },
+  "Magma Admin": {
+   "de": "Magma-Vorstand",
+   "fr": "Admin Magma",
+   "es": "Admin. Magma",
+   "it": "Magmatenente"
+  },
+  "Magma Leader": {
+   "de": "Magma Boss",
+   "fr": "Leader Magma",
+   "es": "Líder Magma",
+   "it": "Capo Magma"
+  },
+  "Boss": {
+   "de": "Boss",
+   "fr": "Boss",
+   "it": "Capo"
+  },
+  "Cool Couple": {
+   "de": "Primapaar",
+   "fr": "Couple Cool",
+   "es": "Pareja guay",
+   "it": "Coppiagiusta"
+  },
+  "Gamer": {
+   "de": "Spieler",
+   "fr": "Croupier",
+   "es": "Jugón",
+   "it": "Rischiatutto"
+  },
+  "Painter": {
+   "de": "Malerin",
+   "fr": "Peintre",
+   "es": "Pintora"
+  },
+  "Rival": {
+   "de": "Rivale",
+   "fr": "Rival",
+   "es": "Rival",
+   "it": "Rivale"
+  },
+  "Pokémaniac": {
+   "de": "Pokémaniac",
+   "fr": "Pokémaniac",
+   "es": "Poké Maníaco",
+   "it": "Pokéfanatico"
+  },
+  "Boarder": {
+   "de": "Snowboarder",
+   "fr": "Surfeur",
+   "es": "Snow-boarder",
+   "it": "Snowboarder"
+  },
+  "Medium": {
+   "de": "Medium",
+   "fr": "Médium",
+   "es": "Mentalista",
+   "it": "Sensitiva"
+  },
+  "Mysticalman": {
+   "de": "Mystiker",
+   "fr": "Mystique",
+   "it": "Uomomito"
+  },
+  "Executive": {
+   "de": "Rocket-Vorstand",
+   "fr": "Commandant",
+   "it": "Generale Team Rocket"
+  },
+  "Elder": {
+   "de": "Weisester",
+   "fr": "Ancien",
+   "es": "Anciano",
+   "it": "Anziano"
+  },
+  "Mystery Man": {
+   "de": "Unbekannter",
+   "fr": "Mec Mystère",
+   "it": "Fantallenatore"
+  },
+  "Backers": {
+   "de": "Anhänger",
+   "fr": "Supporters",
+   "es": "Hinchas",
+   "it": "Fan"
+  },
+  "Backpacker": {
+   "de": "Backpacker",
+   "fr": "Randonneur",
+   "es": "Mochilero",
+   "it": "Giramondo"
+  },
+  "Baker": {
+   "de": "Bäckerin",
+   "fr": "Boulangère",
+   "es": "Pastelera",
+   "it": "Panettiera"
+  },
+  "Clerk ♂": {
+   "de": "Angestellter",
+   "fr": "Employé",
+   "es": "Empresario",
+   "it": "Affarista"
+  },
+  "Clerk ♀": {
+   "de": "Angestellte",
+   "fr": "Employée",
+   "es": "Oficinista",
+   "it": "Donna in carriera"
+  },
+  "Dancer": {
+   "de": "Tänzer",
+   "fr": "Danseur",
+   "es": "Breakdancer",
+   "it": "Ballerino"
+  },
+  "Depot Agent": {
+   "de": "Eisenbahner",
+   "fr": "Cheminot",
+   "es": "Ferroviario",
+   "it": "Ferroviario"
+  },
+  "Doctor": {
+   "de": "Doktor",
+   "fr": "Docteur",
+   "es": "Doctor",
+   "it": "Medico"
+  },
+  "GAME FREAK": {
+   "de": "GAME FREAK",
+   "fr": "GAME FREAK",
+   "it": "GAME FREAK"
+  },
+  "Harlequin": {
+   "de": "Kasper",
+   "fr": "Arlequin",
+   "es": "Arlequín",
+   "it": "Buffone"
+  },
+  "Hooligans": {
+   "de": "Rabauken",
+   "fr": "Loubards",
+   "es": "Pandilleros",
+   "it": "Teppisti"
+  },
+  "Hoopster": {
+   "de": "Basketballer",
+   "fr": "Basketteur",
+   "es": "Pívot",
+   "it": "Cestista"
+  },
+  "Infielder": {
+   "de": "Baseballer",
+   "fr": "Baseballeur",
+   "es": "Pitcher",
+   "it": "Battitore"
+  },
+  "Janitor": {
+   "de": "Hausmeister",
+   "fr": "Nettoyeur",
+   "es": "Limpiador",
+   "it": "Netturbino"
+  },
+  "Linebacker": {
+   "de": "Footballer",
+   "fr": "Quarterback",
+   "es": "Quarterback",
+   "it": "Quarterback"
+  },
+  "Motorcyclist": {
+   "de": "Bleifuß",
+   "fr": "Fan de Moto"
+  },
+  "Musician": {
+   "de": "Musiker",
+   "fr": "Musicien",
+   "es": "Cantautor",
+   "it": "Musicista"
+  },
+  "Nurse": {
+   "de": "Pflegerin",
+   "fr": "Infirmière",
+   "es": "Enfermera",
+   "it": "Infermiera"
+  },
+  "Nursery Aide": {
+   "de": "Erzieherin",
+   "fr": "Maîtresse",
+   "es": "Seño",
+   "it": "Maestrina"
+  },
+  "Pilot": {
+   "de": "Pilot",
+   "fr": "Pilote",
+   "es": "Piloto",
+   "it": "Pilota"
+  },
+  "Preschooler": {
+   "de": "Vorschüler",
+   "fr": "Petit",
+   "es": "Preescolar",
+   "it": "Bimbo"
+  },
+  "Smasher": {
+   "de": "Tennis-Ass",
+   "fr": "Tenniswoman",
+   "es": "Tenista",
+   "it": "Tennista"
+  },
+  "Socialite": {
+   "de": "Dame",
+   "fr": "Mondaine",
+   "es": "Marquesa",
+   "it": "Madame"
+  },
+  "Striker": {
+   "de": "Fußballer",
+   "fr": "Footballeur",
+   "es": "Delantero",
+   "it": "Calciatore"
+  },
+  "Subway Boss": {
+   "de": "Metromeister",
+   "fr": "Chef Métro",
+   "es": "Jefe Metro",
+   "it": "Capometrò"
+  },
+  "Team Plasma": {
+   "de": "Team Plasma Rüpel",
+   "fr": "Sbire de la Team Plasma",
+   "es": "Recluta del Equipo Plasma",
+   "it": "Seguace Plasma"
+  },
+  "The Riches": {
+   "de": "von Zaster",
+   "fr": "Colay-Monthé",
+   "it": "Borghese"
+  }
+ }
+}

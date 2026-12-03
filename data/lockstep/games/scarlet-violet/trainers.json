@@ -1,0 +1,2460 @@
+{
+ "2": [
+  {
+   "name": {
+    "de": "Nemila",
+    "en": "Nemona",
+    "fr": "Menzi",
+    "es": "Mencía",
+    "it": "Nemi"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainerin"
+   },
+   "levelCapId": 1,
+   "team": [
+    {
+     "pokemonId": 912,
+     "level": 5,
+     "moves": [
+      "pound",
+      "growl",
+      "water-gun"
+     ],
+     "ability": "torrent"
+    }
+   ],
+   "variant": "starter-grass"
+  },
+  {
+   "name": {
+    "de": "Nemila",
+    "en": "Nemona",
+    "fr": "Menzi",
+    "es": "Mencía",
+    "it": "Nemi"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainerin"
+   },
+   "levelCapId": 1,
+   "team": [
+    {
+     "pokemonId": 906,
+     "level": 5,
+     "moves": [
+      "scratch",
+      "tail-whip",
+      "leafage"
+     ],
+     "ability": "overgrow"
+    }
+   ],
+   "variant": "starter-fire"
+  },
+  {
+   "name": {
+    "de": "Nemila",
+    "en": "Nemona",
+    "fr": "Menzi",
+    "es": "Mencía",
+    "it": "Nemi"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainerin"
+   },
+   "levelCapId": 1,
+   "team": [
+    {
+     "pokemonId": 909,
+     "level": 5,
+     "moves": [
+      "tackle",
+      "leer",
+      "ember"
+     ],
+     "ability": "blaze"
+    }
+   ],
+   "variant": "starter-water"
+  },
+  {
+   "name": {
+    "de": "Pepper",
+    "en": "Arven",
+    "fr": "Pepper",
+    "es": "Damián",
+    "it": "Pepe"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 29,
+   "team": [
+    {
+     "pokemonId": 820,
+     "level": 58,
+     "moves": [
+      "bullet-seed",
+      "body-slam",
+      "psychic-fangs",
+      "earthquake"
+     ],
+     "ability": "cheek-pouch"
+    },
+    {
+     "pokemonId": 91,
+     "level": 59,
+     "moves": [
+      "rock-blast",
+      "icicle-spear",
+      "liquidation",
+      "light-screen"
+     ],
+     "ability": "skill-link"
+    },
+    {
+     "pokemonId": 952,
+     "level": 60,
+     "moves": [
+      "fire-blast",
+      "energy-ball",
+      "zen-headbutt",
+      "crunch"
+     ],
+     "ability": "chlorophyll"
+    },
+    {
+     "pokemonId": 949,
+     "level": 61,
+     "moves": [
+      "power-whip",
+      "earth-power",
+      "spore",
+      "sludge-bomb"
+     ],
+     "ability": "mycelium-might"
+    },
+    {
+     "pokemonId": 934,
+     "level": 62,
+     "moves": [
+      "stone-edge",
+      "earthquake",
+      "body-press",
+      "stealth-rock"
+     ],
+     "ability": "purifying-salt"
+    },
+    {
+     "pokemonId": 943,
+     "level": 63,
+     "moves": [
+      "crunch",
+      "psychic-fangs",
+      "fire-fang",
+      "play-rough"
+     ],
+     "ability": "intimidate"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Pepper",
+    "en": "Arven",
+    "fr": "Pepper",
+    "es": "Damián",
+    "it": "Pepe"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 29,
+   "team": [
+    {
+     "pokemonId": 820,
+     "level": 62,
+     "moves": [
+      "bullet-seed",
+      "body-slam",
+      "psychic-fangs",
+      "earthquake"
+     ],
+     "ability": "cheek-pouch"
+    },
+    {
+     "pokemonId": 91,
+     "level": 62,
+     "moves": [
+      "rock-blast",
+      "icicle-spear",
+      "liquidation",
+      "light-screen"
+     ],
+     "ability": "skill-link"
+    },
+    {
+     "pokemonId": 952,
+     "level": 62,
+     "moves": [
+      "fire-blast",
+      "energy-ball",
+      "zen-headbutt",
+      "crunch"
+     ],
+     "ability": "chlorophyll"
+    },
+    {
+     "pokemonId": 949,
+     "level": 62,
+     "moves": [
+      "power-whip",
+      "earth-power",
+      "spore",
+      "sludge-bomb"
+     ],
+     "ability": "mycelium-might"
+    },
+    {
+     "pokemonId": 934,
+     "level": 62,
+     "moves": [
+      "stone-edge",
+      "earthquake",
+      "body-press",
+      "stealth-rock"
+     ],
+     "ability": "purifying-salt"
+    },
+    {
+     "pokemonId": 943,
+     "level": 63,
+     "moves": [
+      "crunch",
+      "psychic-fangs",
+      "fire-fang",
+      "play-rough"
+     ],
+     "ability": "intimidate"
+    }
+   ]
+  }
+ ],
+ "3": [
+  {
+   "name": {
+    "de": "Nemila",
+    "en": "Nemona",
+    "fr": "Menzi",
+    "es": "Mencía",
+    "it": "Nemi"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainerin"
+   },
+   "levelCapId": 2,
+   "team": [
+    {
+     "pokemonId": 912,
+     "level": 8,
+     "moves": [
+      "pound",
+      "growl",
+      "water-gun",
+      "work-up"
+     ],
+     "ability": "torrent"
+    },
+    {
+     "pokemonId": 921,
+     "level": 9,
+     "moves": [
+      "thunder-shock"
+     ],
+     "ability": "static"
+    }
+   ],
+   "variant": "starter-grass"
+  },
+  {
+   "name": {
+    "de": "Nemila",
+    "en": "Nemona",
+    "fr": "Menzi",
+    "es": "Mencía",
+    "it": "Nemi"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainerin"
+   },
+   "levelCapId": 2,
+   "team": [
+    {
+     "pokemonId": 906,
+     "level": 8,
+     "moves": [
+      "scratch",
+      "tail-whip",
+      "leafage",
+      "bite"
+     ],
+     "ability": "overgrow"
+    },
+    {
+     "pokemonId": 921,
+     "level": 9,
+     "moves": [
+      "thunder-shock"
+     ],
+     "ability": "static"
+    }
+   ],
+   "variant": "starter-fire"
+  },
+  {
+   "name": {
+    "de": "Nemila",
+    "en": "Nemona",
+    "fr": "Menzi",
+    "es": "Mencía",
+    "it": "Nemi"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainerin"
+   },
+   "levelCapId": 2,
+   "team": [
+    {
+     "pokemonId": 909,
+     "level": 8,
+     "moves": [
+      "tackle",
+      "leer",
+      "ember",
+      "round"
+     ],
+     "ability": "blaze"
+    },
+    {
+     "pokemonId": 921,
+     "level": 9,
+     "moves": [
+      "thunder-shock"
+     ],
+     "ability": "static"
+    }
+   ],
+   "variant": "starter-water"
+  },
+  {
+   "name": {
+    "de": "Clavel",
+    "en": "Clive",
+    "fr": "Clavel",
+    "es": "Clavel",
+    "it": "Clavel"
+   },
+   "class": {
+    "en": "Direktor",
+    "de": "Direktor"
+   },
+   "levelCapId": 30,
+   "team": [
+    {
+     "pokemonId": 765,
+     "level": 60,
+     "moves": [
+      "yawn",
+      "dream-eater",
+      "reflect",
+      "foul-play"
+     ],
+     "ability": "inner-focus"
+    },
+    {
+     "pokemonId": 460,
+     "level": 60,
+     "moves": [
+      "aurora-veil",
+      "blizzard",
+      "wood-hammer",
+      "ice-shard"
+     ],
+     "ability": "snow-warning"
+    },
+    {
+     "pokemonId": 855,
+     "level": 60,
+     "moves": [
+      "shell-smash",
+      "shadow-ball",
+      "sucker-punch",
+      "will-o-wisp"
+     ],
+     "ability": "weak-armor"
+    },
+    {
+     "pokemonId": 591,
+     "level": 60,
+     "moves": [
+      "spore",
+      "toxic",
+      "giga-drain",
+      "hex"
+     ],
+     "ability": "effect-spore"
+    },
+    {
+     "pokemonId": 130,
+     "level": 60,
+     "moves": [
+      "aqua-tail",
+      "crunch",
+      "stone-edge",
+      "earthquake"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 911,
+     "level": 61,
+     "moves": [
+      "shadow-ball",
+      "torch-song",
+      "earth-power",
+      "snarl"
+     ],
+     "ability": "blaze"
+    }
+   ],
+   "variant": "starter-grass"
+  },
+  {
+   "name": {
+    "de": "Clavel",
+    "en": "Clive",
+    "fr": "Clavel",
+    "es": "Clavel",
+    "it": "Clavel"
+   },
+   "class": {
+    "en": "Direktor",
+    "de": "Direktor"
+   },
+   "levelCapId": 30,
+   "team": [
+    {
+     "pokemonId": 765,
+     "level": 60,
+     "moves": [
+      "yawn",
+      "dream-eater",
+      "reflect",
+      "foul-play"
+     ],
+     "ability": "inner-focus"
+    },
+    {
+     "pokemonId": 460,
+     "level": 60,
+     "moves": [
+      "aurora-veil",
+      "blizzard",
+      "wood-hammer",
+      "ice-shard"
+     ],
+     "ability": "snow-warning"
+    },
+    {
+     "pokemonId": 855,
+     "level": 60,
+     "moves": [
+      "shell-smash",
+      "shadow-ball",
+      "sucker-punch",
+      "will-o-wisp"
+     ],
+     "ability": "weak-armor"
+    },
+    {
+     "pokemonId": 229,
+     "level": 60,
+     "moves": [
+      "dark-pulse",
+      "fire-blast",
+      "sludge-bomb",
+      "thunder-fang"
+     ],
+     "ability": "flash-fire"
+    },
+    {
+     "pokemonId": 591,
+     "level": 60,
+     "moves": [
+      "spore",
+      "toxic",
+      "giga-drain",
+      "hex"
+     ],
+     "ability": "effect-spore"
+    },
+    {
+     "pokemonId": 914,
+     "level": 61,
+     "moves": [
+      "brick-break",
+      "aqua-step",
+      "aerial-ace",
+      "ice-spinner"
+     ],
+     "ability": "torrent"
+    }
+   ],
+   "variant": "starter-fire"
+  },
+  {
+   "name": {
+    "de": "Clavel",
+    "en": "Clive",
+    "fr": "Clavel",
+    "es": "Clavel",
+    "it": "Clavel"
+   },
+   "class": {
+    "en": "Direktor",
+    "de": "Direktor"
+   },
+   "levelCapId": 30,
+   "team": [
+    {
+     "pokemonId": 765,
+     "level": 60,
+     "moves": [
+      "yawn",
+      "dream-eater",
+      "reflect",
+      "foul-play"
+     ],
+     "ability": "inner-focus"
+    },
+    {
+     "pokemonId": 460,
+     "level": 60,
+     "moves": [
+      "aurora-veil",
+      "blizzard",
+      "wood-hammer",
+      "ice-shard"
+     ],
+     "ability": "snow-warning"
+    },
+    {
+     "pokemonId": 855,
+     "level": 60,
+     "moves": [
+      "shell-smash",
+      "shadow-ball",
+      "sucker-punch",
+      "will-o-wisp"
+     ],
+     "ability": "weak-armor"
+    },
+    {
+     "pokemonId": 130,
+     "level": 60,
+     "moves": [
+      "aqua-tail",
+      "crunch",
+      "stone-edge",
+      "earthquake"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 229,
+     "level": 60,
+     "moves": [
+      "dark-pulse",
+      "fire-blast",
+      "sludge-bomb",
+      "thunder-fang"
+     ],
+     "ability": "flash-fire"
+    },
+    {
+     "pokemonId": 908,
+     "level": 61,
+     "moves": [
+      "shadow-claw",
+      "flower-trick",
+      "thunder-punch",
+      "play-rough"
+     ],
+     "ability": "overgrow"
+    }
+   ],
+   "variant": "starter-water"
+  },
+  {
+   "name": {
+    "de": "Cosima",
+    "en": "Penny",
+    "fr": "Pania",
+    "es": "Noa",
+    "it": "Penny"
+   },
+   "class": {
+    "en": "Team Star",
+    "de": "Team Star"
+   },
+   "levelCapId": 31,
+   "team": [
+    {
+     "pokemonId": 197,
+     "level": 62,
+     "moves": [
+      "dark-pulse",
+      "quick-attack",
+      "baby-doll-eyes",
+      "psychic"
+     ],
+     "ability": "synchronize"
+    },
+    {
+     "pokemonId": 134,
+     "level": 62,
+     "moves": [
+      "hydro-pump",
+      "quick-attack",
+      "baby-doll-eyes",
+      "aurora-beam"
+     ],
+     "ability": "water-absorb"
+    },
+    {
+     "pokemonId": 135,
+     "level": 62,
+     "moves": [
+      "thunder",
+      "quick-attack",
+      "baby-doll-eyes",
+      "pin-missile"
+     ],
+     "ability": "quick-feet"
+    },
+    {
+     "pokemonId": 136,
+     "level": 62,
+     "moves": [
+      "flare-blitz",
+      "quick-attack",
+      "baby-doll-eyes",
+      "fire-spin"
+     ],
+     "ability": "flash-fire"
+    },
+    {
+     "pokemonId": 470,
+     "level": 62,
+     "moves": [
+      "leaf-blade",
+      "quick-attack",
+      "baby-doll-eyes",
+      "x-scissor"
+     ],
+     "ability": "leaf-guard"
+    },
+    {
+     "pokemonId": 700,
+     "level": 63,
+     "moves": [
+      "moonblast",
+      "quick-attack",
+      "baby-doll-eyes",
+      "shadow-ball"
+     ],
+     "ability": "cute-charm"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Nemila",
+    "en": "Nemona",
+    "fr": "Menzi",
+    "es": "Mencía",
+    "it": "Nemi"
+   },
+   "class": {
+    "en": "Champion",
+    "de": "Champ"
+   },
+   "levelCapId": 32,
+   "team": [
+    {
+     "pokemonId": 745,
+     "level": 65,
+     "moves": [
+      "accelerock",
+      "drill-run",
+      "stone-edge",
+      "stealth-rock"
+     ],
+     "ability": "sand-rush"
+    },
+    {
+     "pokemonId": 706,
+     "level": 65,
+     "moves": [
+      "dragon-pulse",
+      "muddy-water",
+      "ice-beam",
+      "sludge-bomb"
+     ],
+     "ability": "sap-sipper"
+    },
+    {
+     "pokemonId": 982,
+     "level": 65,
+     "moves": [
+      "hyper-drill",
+      "drill-run",
+      "dragon-rush",
+      "coil"
+     ],
+     "ability": "serene-grace"
+    },
+    {
+     "pokemonId": 968,
+     "level": 65,
+     "moves": [
+      "iron-tail",
+      "body-press",
+      "earthquake",
+      "rock-blast"
+     ],
+     "ability": "earth-eater"
+    },
+    {
+     "pokemonId": 923,
+     "level": 65,
+     "moves": [
+      "double-shock",
+      "close-combat",
+      "ice-punch",
+      "quick-attack"
+     ],
+     "ability": "volt-absorb"
+    },
+    {
+     "pokemonId": 914,
+     "level": 66,
+     "moves": [
+      "aqua-step",
+      "brick-break",
+      "aerial-ace",
+      "ice-spinner"
+     ],
+     "ability": "torrent"
+    }
+   ],
+   "variant": "starter-grass"
+  },
+  {
+   "name": {
+    "de": "Nemila",
+    "en": "Nemona",
+    "fr": "Menzi",
+    "es": "Mencía",
+    "it": "Nemi"
+   },
+   "class": {
+    "en": "Champion",
+    "de": "Champ"
+   },
+   "levelCapId": 32,
+   "team": [
+    {
+     "pokemonId": 745,
+     "level": 65,
+     "moves": [
+      "accelerock",
+      "drill-run",
+      "stone-edge",
+      "stealth-rock"
+     ],
+     "ability": "sand-rush"
+    },
+    {
+     "pokemonId": 706,
+     "level": 65,
+     "moves": [
+      "dragon-pulse",
+      "muddy-water",
+      "ice-beam",
+      "sludge-bomb"
+     ],
+     "ability": "sap-sipper"
+    },
+    {
+     "pokemonId": 982,
+     "level": 65,
+     "moves": [
+      "hyper-drill",
+      "drill-run",
+      "dragon-rush",
+      "coil"
+     ],
+     "ability": "serene-grace"
+    },
+    {
+     "pokemonId": 968,
+     "level": 65,
+     "moves": [
+      "iron-tail",
+      "body-press",
+      "earthquake",
+      "rock-blast"
+     ],
+     "ability": "earth-eater"
+    },
+    {
+     "pokemonId": 923,
+     "level": 65,
+     "moves": [
+      "double-shock",
+      "close-combat",
+      "ice-punch",
+      "quick-attack"
+     ],
+     "ability": "volt-absorb"
+    },
+    {
+     "pokemonId": 908,
+     "level": 66,
+     "moves": [
+      "flower-trick",
+      "thunder-punch",
+      "shadow-claw",
+      "play-rough"
+     ],
+     "ability": "overgrow"
+    }
+   ],
+   "variant": "starter-fire"
+  },
+  {
+   "name": {
+    "de": "Nemila",
+    "en": "Nemona",
+    "fr": "Menzi",
+    "es": "Mencía",
+    "it": "Nemi"
+   },
+   "class": {
+    "en": "Champion",
+    "de": "Champ"
+   },
+   "levelCapId": 32,
+   "team": [
+    {
+     "pokemonId": 745,
+     "level": 65,
+     "moves": [
+      "accelerock",
+      "drill-run",
+      "stone-edge",
+      "stealth-rock"
+     ],
+     "ability": "sand-rush"
+    },
+    {
+     "pokemonId": 706,
+     "level": 65,
+     "moves": [
+      "dragon-pulse",
+      "muddy-water",
+      "ice-beam",
+      "sludge-bomb"
+     ],
+     "ability": "sap-sipper"
+    },
+    {
+     "pokemonId": 982,
+     "level": 65,
+     "moves": [
+      "hyper-drill",
+      "drill-run",
+      "dragon-rush",
+      "coil"
+     ],
+     "ability": "serene-grace"
+    },
+    {
+     "pokemonId": 968,
+     "level": 65,
+     "moves": [
+      "iron-tail",
+      "body-press",
+      "earthquake",
+      "rock-blast"
+     ],
+     "ability": "earth-eater"
+    },
+    {
+     "pokemonId": 923,
+     "level": 65,
+     "moves": [
+      "double-shock",
+      "close-combat",
+      "ice-punch",
+      "quick-attack"
+     ],
+     "ability": "volt-absorb"
+    },
+    {
+     "pokemonId": 911,
+     "level": 66,
+     "moves": [
+      "torch-song",
+      "earth-power",
+      "shadow-ball",
+      "snarl"
+     ],
+     "ability": "blaze"
+    }
+   ],
+   "variant": "starter-water"
+  }
+ ],
+ "6": [
+  {
+   "name": {
+    "de": "Ronah",
+    "en": "Katy",
+    "fr": "Éra",
+    "es": "Araceli",
+    "it": "Aceria"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiterin"
+   },
+   "levelCapId": 3,
+   "team": [
+    {
+     "pokemonId": 919,
+     "level": 14,
+     "moves": [
+      "struggle-bug",
+      "double-kick"
+     ],
+     "ability": "swarm"
+    },
+    {
+     "pokemonId": 917,
+     "level": 14,
+     "moves": [
+      "bug-bite",
+      "assurance"
+     ],
+     "ability": "insomnia"
+    },
+    {
+     "pokemonId": 216,
+     "level": 15,
+     "moves": [
+      "fury-cutter",
+      "fury-swipes"
+     ],
+     "ability": "pickup"
+    }
+   ]
+  }
+ ],
+ "7": [
+  {
+   "name": {
+    "de": "Colzo",
+    "en": "Brassius",
+    "fr": "Colza",
+    "es": "Brais",
+    "it": "Brassius"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiter"
+   },
+   "levelCapId": 5,
+   "team": [
+    {
+     "pokemonId": 548,
+     "level": 16,
+     "moves": [
+      "sleep-powder",
+      "mega-drain"
+     ],
+     "ability": "own-tempo"
+    },
+    {
+     "pokemonId": 928,
+     "level": 16,
+     "moves": [
+      "tackle",
+      "razor-leaf"
+     ],
+     "ability": "early-bird"
+    },
+    {
+     "pokemonId": 185,
+     "level": 17,
+     "moves": [
+      "trailblaze",
+      "rock-throw"
+     ],
+     "ability": "sturdy"
+    }
+   ]
+  }
+ ],
+ "8": [
+  {
+   "name": {
+    "de": "Irsa",
+    "en": "Mela",
+    "fr": "Meloco",
+    "es": "Melo",
+    "it": "Pruna"
+   },
+   "class": {
+    "en": "Team Star",
+    "de": "Team Star"
+   },
+   "levelCapId": 10,
+   "team": [
+    {
+     "pokemonId": 324,
+     "level": 27,
+     "moves": [
+      "flame-wheel",
+      "clear-smog"
+     ],
+     "ability": "drought"
+    }
+   ]
+  }
+ ],
+ "10": [
+  {
+   "name": {
+    "de": "Pinio",
+    "en": "Giacomo",
+    "fr": "Brome",
+    "es": "Anán",
+    "it": "Romelio"
+   },
+   "class": {
+    "en": "Team Star",
+    "de": "Team Star"
+   },
+   "levelCapId": 7,
+   "team": [
+    {
+     "pokemonId": 624,
+     "level": 21,
+     "moves": [
+      "metal-claw",
+      "fury-cutter",
+      "aerial-ace"
+     ],
+     "ability": "defiant"
+    }
+   ]
+  }
+ ],
+ "11": [
+  {
+   "name": {
+    "de": "Nemila",
+    "en": "Nemona",
+    "fr": "Menzi",
+    "es": "Mencía",
+    "it": "Nemi"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainerin"
+   },
+   "levelCapId": 8,
+   "team": [
+    {
+     "pokemonId": 744,
+     "level": 21,
+     "moves": [
+      "double-team",
+      "rock-throw",
+      "howl",
+      "bite"
+     ],
+     "ability": "vital-spirit"
+    },
+    {
+     "pokemonId": 921,
+     "level": 21,
+     "moves": [
+      "charge",
+      "nuzzle",
+      "dig",
+      "bite"
+     ],
+     "ability": "static"
+    },
+    {
+     "pokemonId": 913,
+     "level": 22,
+     "moves": [
+      "double-hit",
+      "water-pulse",
+      "wing-attack",
+      "work-up"
+     ],
+     "ability": "torrent"
+    }
+   ],
+   "variant": "starter-grass"
+  },
+  {
+   "name": {
+    "de": "Nemila",
+    "en": "Nemona",
+    "fr": "Menzi",
+    "es": "Mencía",
+    "it": "Nemi"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainerin"
+   },
+   "levelCapId": 8,
+   "team": [
+    {
+     "pokemonId": 744,
+     "level": 21,
+     "moves": [
+      "double-team",
+      "rock-throw",
+      "howl",
+      "bite"
+     ],
+     "ability": "vital-spirit"
+    },
+    {
+     "pokemonId": 921,
+     "level": 21,
+     "moves": [
+      "charge",
+      "nuzzle",
+      "dig",
+      "bite"
+     ],
+     "ability": "static"
+    },
+    {
+     "pokemonId": 907,
+     "level": 22,
+     "moves": [
+      "quick-attack",
+      "magical-leaf",
+      "hone-claws",
+      "bite"
+     ],
+     "ability": "overgrow"
+    }
+   ],
+   "variant": "starter-fire"
+  },
+  {
+   "name": {
+    "de": "Nemila",
+    "en": "Nemona",
+    "fr": "Menzi",
+    "es": "Mencía",
+    "it": "Nemi"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainerin"
+   },
+   "levelCapId": 8,
+   "team": [
+    {
+     "pokemonId": 744,
+     "level": 21,
+     "moves": [
+      "double-team",
+      "rock-throw",
+      "howl",
+      "bite"
+     ],
+     "ability": "vital-spirit"
+    },
+    {
+     "pokemonId": 921,
+     "level": 21,
+     "moves": [
+      "charge",
+      "nuzzle",
+      "dig",
+      "bite"
+     ],
+     "ability": "static"
+    },
+    {
+     "pokemonId": 910,
+     "level": 22,
+     "moves": [
+      "incinerate",
+      "yawn",
+      "bite",
+      "round"
+     ],
+     "ability": "blaze"
+    }
+   ],
+   "variant": "starter-water"
+  },
+  {
+   "name": {
+    "de": "Enigmara",
+    "en": "Iono",
+    "fr": "Mashynn",
+    "es": "e-Nigma",
+    "it": "Kissara"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiterin"
+   },
+   "levelCapId": 9,
+   "team": [
+    {
+     "pokemonId": 940,
+     "level": 23,
+     "moves": [
+      "pluck",
+      "quick-attack",
+      "spark"
+     ],
+     "ability": "wind-power"
+    },
+    {
+     "pokemonId": 939,
+     "level": 23,
+     "moves": [
+      "water-gun",
+      "spark"
+     ],
+     "ability": "electromorphosis"
+    },
+    {
+     "pokemonId": 404,
+     "level": 23,
+     "moves": [
+      "spark",
+      "bite"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 429,
+     "level": 24,
+     "moves": [
+      "charge-beam",
+      "hex",
+      "confuse-ray"
+     ],
+     "ability": "levitate"
+    }
+   ]
+  }
+ ],
+ "14": [
+  {
+   "name": {
+    "de": "Nemila",
+    "en": "Nemona",
+    "fr": "Menzi",
+    "es": "Mencía",
+    "it": "Nemi"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainerin"
+   },
+   "levelCapId": 14,
+   "team": [
+    {
+     "pokemonId": 745,
+     "level": 36,
+     "moves": [
+      "quick-attack",
+      "accelerock",
+      "bite"
+     ],
+     "ability": "sand-rush"
+    },
+    {
+     "pokemonId": 704,
+     "level": 36,
+     "moves": [
+      "dragon-pulse",
+      "water-pulse",
+      "flail"
+     ],
+     "ability": "sap-sipper"
+    },
+    {
+     "pokemonId": 922,
+     "level": 36,
+     "moves": [
+      "spark",
+      "arm-thrust",
+      "thunder-wave",
+      "quick-attack"
+     ],
+     "ability": "volt-absorb"
+    },
+    {
+     "pokemonId": 914,
+     "level": 37,
+     "moves": [
+      "air-slash",
+      "aqua-step",
+      "aqua-jet"
+     ],
+     "ability": "torrent"
+    }
+   ],
+   "variant": "starter-grass"
+  },
+  {
+   "name": {
+    "de": "Nemila",
+    "en": "Nemona",
+    "fr": "Menzi",
+    "es": "Mencía",
+    "it": "Nemi"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainerin"
+   },
+   "levelCapId": 14,
+   "team": [
+    {
+     "pokemonId": 745,
+     "level": 36,
+     "moves": [
+      "quick-attack",
+      "accelerock",
+      "bite"
+     ],
+     "ability": "sand-rush"
+    },
+    {
+     "pokemonId": 704,
+     "level": 36,
+     "moves": [
+      "dragon-pulse",
+      "water-pulse",
+      "flail"
+     ],
+     "ability": "sap-sipper"
+    },
+    {
+     "pokemonId": 922,
+     "level": 36,
+     "moves": [
+      "spark",
+      "arm-thrust",
+      "thunder-wave",
+      "quick-attack"
+     ],
+     "ability": "volt-absorb"
+    },
+    {
+     "pokemonId": 908,
+     "level": 37,
+     "moves": [
+      "slash",
+      "flower-trick",
+      "quick-attack"
+     ],
+     "ability": "overgrow"
+    }
+   ],
+   "variant": "starter-fire"
+  },
+  {
+   "name": {
+    "de": "Nemila",
+    "en": "Nemona",
+    "fr": "Menzi",
+    "es": "Mencía",
+    "it": "Nemi"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainerin"
+   },
+   "levelCapId": 14,
+   "team": [
+    {
+     "pokemonId": 745,
+     "level": 36,
+     "moves": [
+      "quick-attack",
+      "accelerock",
+      "bite"
+     ],
+     "ability": "sand-rush"
+    },
+    {
+     "pokemonId": 704,
+     "level": 36,
+     "moves": [
+      "dragon-pulse",
+      "water-pulse",
+      "flail"
+     ],
+     "ability": "sap-sipper"
+    },
+    {
+     "pokemonId": 922,
+     "level": 36,
+     "moves": [
+      "spark",
+      "arm-thrust",
+      "thunder-wave",
+      "quick-attack"
+     ],
+     "ability": "volt-absorb"
+    },
+    {
+     "pokemonId": 911,
+     "level": 37,
+     "moves": [
+      "snarl",
+      "torch-song",
+      "lick"
+     ],
+     "ability": "blaze"
+    }
+   ],
+   "variant": "starter-water"
+  },
+  {
+   "name": {
+    "de": "Aoki",
+    "en": "Larry",
+    "fr": "Okuba",
+    "es": "Laureano",
+    "it": "Ubaldo"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiter"
+   },
+   "levelCapId": 15,
+   "team": [
+    {
+     "pokemonId": 775,
+     "level": 35,
+     "moves": [
+      "yawn",
+      "sucker-punch",
+      "slam"
+     ],
+     "ability": "comatose"
+    },
+    {
+     "pokemonId": 982,
+     "level": 35,
+     "moves": [
+      "hyper-drill",
+      "drill-run",
+      "glare"
+     ],
+     "ability": "serene-grace"
+    },
+    {
+     "pokemonId": 398,
+     "level": 36,
+     "moves": [
+      "facade",
+      "aerial-ace"
+     ],
+     "ability": "intimidate"
+    }
+   ]
+  }
+ ],
+ "15": [
+  {
+   "name": {
+    "de": "Etta",
+    "en": "Ryme",
+    "fr": "Laïm",
+    "es": "Lima",
+    "it": "Lima"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiterin"
+   },
+   "levelCapId": 16,
+   "team": [
+    {
+     "pokemonId": 354,
+     "level": 41,
+     "moves": [
+      "icy-wind",
+      "sucker-punch",
+      "shadow-sneak"
+     ],
+     "ability": "insomnia"
+    },
+    {
+     "pokemonId": 778,
+     "level": 41,
+     "moves": [
+      "light-screen",
+      "shadow-sneak",
+      "slash"
+     ],
+     "ability": "disguise"
+    },
+    {
+     "pokemonId": 972,
+     "level": 41,
+     "moves": [
+      "play-rough",
+      "crunch",
+      "phantom-force"
+     ],
+     "ability": "sand-rush"
+    },
+    {
+     "pokemonId": 849,
+     "level": 42,
+     "moves": [
+      "discharge",
+      "hex",
+      "hyper-voice"
+     ],
+     "ability": "punk-rock"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Grusha",
+    "en": "Grusha",
+    "fr": "Grusha",
+    "es": "Grusha",
+    "it": "Grusha"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiter"
+   },
+   "levelCapId": 20,
+   "team": [
+    {
+     "pokemonId": 873,
+     "level": 47,
+     "moves": [
+      "blizzard",
+      "bug-buzz",
+      "tailwind"
+     ],
+     "ability": "shield-dust"
+    },
+    {
+     "pokemonId": 614,
+     "level": 47,
+     "moves": [
+      "aqua-jet",
+      "icicle-crash",
+      "earthquake"
+     ],
+     "ability": "snow-cloak"
+    },
+    {
+     "pokemonId": 975,
+     "level": 47,
+     "moves": [
+      "ice-spinner",
+      "liquidation",
+      "ice-shard"
+     ],
+     "ability": "thick-fat"
+    },
+    {
+     "pokemonId": 334,
+     "level": 48,
+     "moves": [
+      "ice-beam",
+      "dragon-pulse",
+      "moonblast",
+      "hurricane"
+     ],
+     "ability": "natural-cure"
+    }
+   ]
+  }
+ ],
+ "17": [
+  {
+   "name": {
+    "de": "Shugi",
+    "en": "Atticus",
+    "fr": "Erio",
+    "es": "Henzo",
+    "it": "Henzo"
+   },
+   "class": {
+    "en": "Team Star",
+    "de": "Team Star"
+   },
+   "levelCapId": 13,
+   "team": [
+    {
+     "pokemonId": 435,
+     "level": 32,
+     "moves": [
+      "sucker-punch",
+      "toxic",
+      "venoshock"
+     ],
+     "ability": "stench"
+    },
+    {
+     "pokemonId": 89,
+     "level": 32,
+     "moves": [
+      "sludge-wave",
+      "mud-slap"
+     ],
+     "ability": "stench"
+    },
+    {
+     "pokemonId": 966,
+     "level": 33,
+     "moves": [
+      "iron-head",
+      "sludge",
+      "assurance",
+      "bulldoze"
+     ],
+     "ability": "overcoat"
+    }
+   ]
+  }
+ ],
+ "20": [
+  {
+   "name": {
+    "de": "Kombu",
+    "en": "Kofu",
+    "fr": "Kombu",
+    "es": "Fuco",
+    "it": "Algaro"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiter"
+   },
+   "levelCapId": 12,
+   "team": [
+    {
+     "pokemonId": 976,
+     "level": 29,
+     "moves": [
+      "slash",
+      "pluck",
+      "aqua-cutter"
+     ],
+     "ability": "mold-breaker"
+    },
+    {
+     "pokemonId": 961,
+     "level": 29,
+     "moves": [
+      "mud-slap",
+      "water-pulse",
+      "headbutt"
+     ],
+     "ability": "gooey"
+    },
+    {
+     "pokemonId": 740,
+     "level": 30,
+     "moves": [
+      "crabhammer",
+      "rock-smash",
+      "slam"
+     ],
+     "ability": "iron-fist"
+    }
+   ]
+  }
+ ],
+ "21": [
+  {
+   "name": {
+    "de": "Nemila",
+    "en": "Nemona",
+    "fr": "Menzi",
+    "es": "Mencía",
+    "it": "Nemi"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainerin"
+   },
+   "levelCapId": 18,
+   "team": [
+    {
+     "pokemonId": 745,
+     "level": 42,
+     "moves": [
+      "accelerock",
+      "crunch",
+      "rock-slide",
+      "sand-attack"
+     ],
+     "ability": "sand-rush"
+    },
+    {
+     "pokemonId": 705,
+     "level": 42,
+     "moves": [
+      "dragon-pulse",
+      "water-pulse",
+      "flail"
+     ],
+     "ability": "sap-sipper"
+    },
+    {
+     "pokemonId": 923,
+     "level": 42,
+     "moves": [
+      "spark",
+      "arm-thrust",
+      "thunder-wave",
+      "quick-attack"
+     ],
+     "ability": "volt-absorb"
+    },
+    {
+     "pokemonId": 914,
+     "level": 43,
+     "moves": [
+      "air-slash",
+      "aqua-step",
+      "aqua-jet"
+     ],
+     "ability": "torrent"
+    }
+   ],
+   "variant": "starter-grass"
+  },
+  {
+   "name": {
+    "de": "Nemila",
+    "en": "Nemona",
+    "fr": "Menzi",
+    "es": "Mencía",
+    "it": "Nemi"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainerin"
+   },
+   "levelCapId": 18,
+   "team": [
+    {
+     "pokemonId": 745,
+     "level": 42,
+     "moves": [
+      "accelerock",
+      "crunch",
+      "rock-slide",
+      "sand-attack"
+     ],
+     "ability": "sand-rush"
+    },
+    {
+     "pokemonId": 705,
+     "level": 42,
+     "moves": [
+      "dragon-pulse",
+      "water-pulse",
+      "flail"
+     ],
+     "ability": "sap-sipper"
+    },
+    {
+     "pokemonId": 923,
+     "level": 42,
+     "moves": [
+      "spark",
+      "arm-thrust",
+      "thunder-wave",
+      "quick-attack"
+     ],
+     "ability": "volt-absorb"
+    },
+    {
+     "pokemonId": 908,
+     "level": 43,
+     "moves": [
+      "slash",
+      "flower-trick",
+      "quick-attack"
+     ],
+     "ability": "overgrow"
+    }
+   ],
+   "variant": "starter-fire"
+  },
+  {
+   "name": {
+    "de": "Nemila",
+    "en": "Nemona",
+    "fr": "Menzi",
+    "es": "Mencía",
+    "it": "Nemi"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainerin"
+   },
+   "levelCapId": 18,
+   "team": [
+    {
+     "pokemonId": 745,
+     "level": 42,
+     "moves": [
+      "accelerock",
+      "crunch",
+      "rock-slide",
+      "sand-attack"
+     ],
+     "ability": "sand-rush"
+    },
+    {
+     "pokemonId": 705,
+     "level": 42,
+     "moves": [
+      "dragon-pulse",
+      "water-pulse",
+      "flail"
+     ],
+     "ability": "sap-sipper"
+    },
+    {
+     "pokemonId": 923,
+     "level": 42,
+     "moves": [
+      "spark",
+      "arm-thrust",
+      "thunder-wave",
+      "quick-attack"
+     ],
+     "ability": "volt-absorb"
+    },
+    {
+     "pokemonId": 911,
+     "level": 43,
+     "moves": [
+      "snarl",
+      "torch-song",
+      "lick"
+     ],
+     "ability": "blaze"
+    }
+   ],
+   "variant": "starter-water"
+  },
+  {
+   "name": {
+    "de": "Tulia",
+    "en": "Tulip",
+    "fr": "Tully",
+    "es": "Tuli",
+    "it": "Tulipa"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiterin"
+   },
+   "levelCapId": 19,
+   "team": [
+    {
+     "pokemonId": 981,
+     "level": 44,
+     "moves": [
+      "crunch",
+      "zen-headbutt",
+      "reflect"
+     ],
+     "ability": "armor-tail"
+    },
+    {
+     "pokemonId": 282,
+     "level": 44,
+     "moves": [
+      "psychic",
+      "dazzling-gleam",
+      "energy-ball"
+     ],
+     "ability": "synchronize"
+    },
+    {
+     "pokemonId": 956,
+     "level": 44,
+     "moves": [
+      "psychic",
+      "quick-attack",
+      "shadow-ball"
+     ],
+     "ability": "opportunist"
+    },
+    {
+     "pokemonId": 671,
+     "level": 45,
+     "moves": [
+      "psychic",
+      "moonblast",
+      "petal-blizzard"
+     ],
+     "ability": "flower-veil"
+    }
+   ]
+  }
+ ],
+ "22": [
+  {
+   "name": {
+    "de": "Otis",
+    "en": "Ortega",
+    "fr": "Ortiga",
+    "es": "Gus",
+    "it": "Ortiz"
+   },
+   "class": {
+    "en": "Team Star",
+    "de": "Team Star"
+   },
+   "levelCapId": 21,
+   "team": [
+    {
+     "pokemonId": 184,
+     "level": 50,
+     "moves": [
+      "aqua-tail",
+      "play-rough",
+      "bounce",
+      "charm"
+     ],
+     "ability": "huge-power"
+    },
+    {
+     "pokemonId": 40,
+     "level": 50,
+     "moves": [
+      "body-slam",
+      "play-rough",
+      "gyro-ball",
+      "charm"
+     ],
+     "ability": "cute-charm"
+    },
+    {
+     "pokemonId": 927,
+     "level": 51,
+     "moves": [
+      "crunch",
+      "play-rough",
+      "baby-doll-eyes",
+      "mud-slap"
+     ],
+     "ability": "well-baked-body"
+    }
+   ]
+  }
+ ],
+ "25": [
+  {
+   "name": {
+    "de": "Rioba",
+    "en": "Eri",
+    "fr": "Nèflie",
+    "es": "Erin",
+    "it": "Nespera"
+   },
+   "class": {
+    "en": "Team Star",
+    "de": "Team Star"
+   },
+   "levelCapId": 23,
+   "team": [
+    {
+     "pokemonId": 454,
+     "level": 55,
+     "moves": [
+      "poison-jab",
+      "brick-break",
+      "sucker-punch"
+     ],
+     "ability": "anticipation"
+    },
+    {
+     "pokemonId": 766,
+     "level": 55,
+     "moves": [
+      "close-combat",
+      "rock-tomb",
+      "seed-bomb"
+     ],
+     "ability": "receiver"
+    },
+    {
+     "pokemonId": 448,
+     "level": 55,
+     "moves": [
+      "dragon-pulse",
+      "aura-sphere",
+      "dark-pulse"
+     ],
+     "ability": "steadfast"
+    },
+    {
+     "pokemonId": 979,
+     "level": 56,
+     "moves": [
+      "rage-fist",
+      "close-combat",
+      "ice-punch",
+      "fire-punch"
+     ],
+     "ability": "vital-spirit"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Rioba",
+    "en": "Eri",
+    "fr": "Nèflie",
+    "es": "Erin",
+    "it": "Nespera"
+   },
+   "class": {
+    "en": "KnattatoxCaph-Starmobil",
+    "de": "KnattatoxCaph-Starmobil"
+   },
+   "levelCapId": 23,
+   "team": [
+    {
+     "pokemonId": 966,
+     "level": 56,
+     "moves": [
+      "high-horsepower",
+      "shift-gear",
+      "spin-out"
+     ],
+     "ability": "stamina"
+    }
+   ]
+  }
+ ],
+ "32": [
+  {
+   "name": {
+    "de": "Cay",
+    "en": "Rika",
+    "fr": "Cayenn",
+    "es": "Cayena",
+    "it": "Capsi"
+   },
+   "class": {
+    "en": "Elite Four",
+    "de": "Top Vier"
+   },
+   "levelCapId": 24,
+   "team": [
+    {
+     "pokemonId": 340,
+     "level": 57,
+     "moves": [
+      "muddy-water",
+      "earth-power",
+      "blizzard",
+      "future-sight"
+     ],
+     "ability": "oblivious"
+    },
+    {
+     "pokemonId": 323,
+     "level": 57,
+     "moves": [
+      "earth-power",
+      "fire-blast",
+      "flash-cannon",
+      "yawn"
+     ],
+     "ability": "magma-armor"
+    },
+    {
+     "pokemonId": 232,
+     "level": 57,
+     "moves": [
+      "earthquake",
+      "stone-edge",
+      "iron-head",
+      "poison-jab"
+     ],
+     "ability": "sturdy"
+    },
+    {
+     "pokemonId": 51,
+     "level": 57,
+     "moves": [
+      "earthquake",
+      "rock-slide",
+      "sucker-punch",
+      "sandstorm"
+     ],
+     "ability": "sand-veil"
+    },
+    {
+     "pokemonId": 980,
+     "level": 58,
+     "moves": [
+      "earthquake",
+      "liquidation",
+      "toxic",
+      "protect"
+     ],
+     "ability": "water-absorb"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Poppy",
+    "en": "Poppy",
+    "fr": "Popi",
+    "es": "Pola",
+    "it": "Verina"
+   },
+   "class": {
+    "en": "Elite Four",
+    "de": "Top Vier"
+   },
+   "levelCapId": 25,
+   "team": [
+    {
+     "pokemonId": 879,
+     "level": 58,
+     "moves": [
+      "high-horsepower",
+      "play-rough",
+      "heavy-slam",
+      "stealth-rock"
+     ],
+     "ability": "sheer-force"
+    },
+    {
+     "pokemonId": 462,
+     "level": 58,
+     "moves": [
+      "discharge",
+      "flash-cannon",
+      "light-screen",
+      "tri-attack"
+     ],
+     "ability": "sturdy"
+    },
+    {
+     "pokemonId": 437,
+     "level": 58,
+     "moves": [
+      "iron-head",
+      "zen-headbutt",
+      "rock-blast",
+      "earthquake"
+     ],
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 823,
+     "level": 58,
+     "moves": [
+      "brave-bird",
+      "iron-head",
+      "body-press",
+      "iron-defense"
+     ],
+     "ability": "pressure"
+    },
+    {
+     "pokemonId": 959,
+     "level": 59,
+     "moves": [
+      "play-rough",
+      "gigaton-hammer",
+      "brick-break",
+      "stone-edge"
+     ],
+     "ability": "mold-breaker"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Aoki",
+    "en": "Larry",
+    "fr": "Okuba",
+    "es": "Laureano",
+    "it": "Ubaldo"
+   },
+   "class": {
+    "en": "Elite Four",
+    "de": "Top Vier"
+   },
+   "levelCapId": 26,
+   "team": [
+    {
+     "pokemonId": 357,
+     "level": 59,
+     "moves": [
+      "air-slash",
+      "solar-beam",
+      "dragon-pulse",
+      "sunny-day"
+     ],
+     "ability": "chlorophyll"
+    },
+    {
+     "pokemonId": 741,
+     "level": 59,
+     "moves": [
+      "revelation-dance",
+      "air-slash",
+      "teeter-dance",
+      "icy-wind"
+     ],
+     "ability": "dancer"
+    },
+    {
+     "pokemonId": 334,
+     "level": 59,
+     "moves": [
+      "moonblast",
+      "flamethrower",
+      "ice-beam",
+      "dragon-pulse"
+     ],
+     "ability": "natural-cure"
+    },
+    {
+     "pokemonId": 398,
+     "level": 59,
+     "moves": [
+      "facade",
+      "brave-bird",
+      "close-combat",
+      "thief"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 973,
+     "level": 60,
+     "moves": [
+      "brave-bird",
+      "close-combat",
+      "throat-chop",
+      "liquidation"
+     ],
+     "ability": "scrappy"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Sinius",
+    "en": "Hassel",
+    "fr": "Hassa",
+    "es": "Hesperio",
+    "it": "Oranzio"
+   },
+   "class": {
+    "en": "Elite Four",
+    "de": "Top Vier"
+   },
+   "levelCapId": 27,
+   "team": [
+    {
+     "pokemonId": 715,
+     "level": 60,
+     "moves": [
+      "air-slash",
+      "dragon-pulse",
+      "super-fang",
+      "hyper-voice"
+     ],
+     "ability": "infiltrator"
+    },
+    {
+     "pokemonId": 612,
+     "level": 60,
+     "moves": [
+      "dragon-claw",
+      "crunch",
+      "iron-head",
+      "rock-tomb"
+     ],
+     "ability": "mold-breaker"
+    },
+    {
+     "pokemonId": 691,
+     "level": 60,
+     "moves": [
+      "sludge-bomb",
+      "dragon-pulse",
+      "hydro-pump",
+      "thunderbolt"
+     ],
+     "ability": "poison-point"
+    },
+    {
+     "pokemonId": 841,
+     "level": 60,
+     "moves": [
+      "dragon-rush",
+      "seed-bomb",
+      "aerial-ace",
+      "leech-seed"
+     ],
+     "ability": "ripen"
+    },
+    {
+     "pokemonId": 998,
+     "level": 61,
+     "moves": [
+      "icicle-crash",
+      "brick-break",
+      "glaive-rush"
+     ],
+     "ability": "thermal-exchange"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Sagaria",
+    "en": "Geeta",
+    "fr": "Alisma",
+    "es": "Ságita",
+    "it": "Alisma"
+   },
+   "class": {
+    "en": "Top-Champ",
+    "de": "Top-Champ"
+   },
+   "levelCapId": 28,
+   "team": [
+    {
+     "pokemonId": 956,
+     "level": 61,
+     "moves": [
+      "lumina-crash",
+      "dazzling-gleam",
+      "quick-attack",
+      "reflect"
+     ],
+     "ability": "opportunist"
+    },
+    {
+     "pokemonId": 673,
+     "level": 61,
+     "moves": [
+      "horn-leech",
+      "zen-headbutt",
+      "play-rough",
+      "bulk-up"
+     ],
+     "ability": "sap-sipper"
+    },
+    {
+     "pokemonId": 976,
+     "level": 61,
+     "moves": [
+      "aqua-jet",
+      "liquidation",
+      "psycho-cut",
+      "ice-fang"
+     ],
+     "ability": "mold-breaker"
+    },
+    {
+     "pokemonId": 713,
+     "level": 61,
+     "moves": [
+      "avalanche",
+      "crunch",
+      "earthquake",
+      "body-press"
+     ],
+     "ability": "own-tempo"
+    },
+    {
+     "pokemonId": 983,
+     "level": 61,
+     "moves": [
+      "iron-head",
+      "kowtow-cleave",
+      "zen-headbutt",
+      "stone-edge"
+     ],
+     "ability": "supreme-overlord"
+    },
+    {
+     "pokemonId": 970,
+     "level": 62,
+     "moves": [
+      "tera-blast",
+      "sludge-wave",
+      "earth-power",
+      "dazzling-gleam"
+     ],
+     "ability": "toxic-debris"
+    }
+   ]
+  }
+ ]
+}

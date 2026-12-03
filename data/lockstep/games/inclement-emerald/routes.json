@@ -1,0 +1,1007 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Starter",
+      "en": "Starter",
+      "fr": "Starter",
+      "es": "Starter",
+      "it": "Starter"
+    },
+    "type": "static"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Cosmog Littleroot Town",
+      "en": "Cosmog Littleroot Town",
+      "fr": "Cosmog Littleroot Town",
+      "es": "Cosmog Littleroot Town",
+      "it": "Cosmog Littleroot Town"
+    },
+    "type": "static"
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Route 101",
+      "en": "Route 101",
+      "fr": "Route 101",
+      "es": "Route 101",
+      "it": "Route 101"
+    },
+    "type": "route"
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Route 103",
+      "en": "Route 103",
+      "fr": "Route 103",
+      "es": "Route 103",
+      "it": "Route 103"
+    },
+    "type": "route"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Route 102",
+      "en": "Route 102",
+      "fr": "Route 102",
+      "es": "Route 102",
+      "it": "Route 102"
+    },
+    "type": "route"
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Petalburg City",
+      "en": "Petalburg City",
+      "fr": "Petalburg City",
+      "es": "Petalburg City",
+      "it": "Petalburg City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Route 104",
+      "en": "Route 104",
+      "fr": "Route 104",
+      "es": "Route 104",
+      "it": "Route 104"
+    },
+    "type": "route"
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Petalburg Woods",
+      "en": "Petalburg Woods",
+      "fr": "Petalburg Woods",
+      "es": "Petalburg Woods",
+      "it": "Petalburg Woods"
+    },
+    "type": "route"
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Seaspray Cave",
+      "en": "Seaspray Cave",
+      "fr": "Seaspray Cave",
+      "es": "Seaspray Cave",
+      "it": "Seaspray Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Rustboro City",
+      "en": "Rustboro City",
+      "fr": "Rustboro City",
+      "es": "Rustboro City",
+      "it": "Rustboro City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Route 105",
+      "en": "Route 105",
+      "fr": "Route 105",
+      "es": "Route 105",
+      "it": "Route 105"
+    },
+    "type": "route"
+  },
+  {
+    "id": 79,
+    "names": {
+      "de": "Regice Island Cave",
+      "en": "Regice Island Cave",
+      "fr": "Regice Island Cave",
+      "es": "Regice Island Cave",
+      "it": "Regice Island Cave"
+    },
+    "type": "static"
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Route 116",
+      "en": "Route 116",
+      "fr": "Route 116",
+      "es": "Route 116",
+      "it": "Route 116"
+    },
+    "type": "route"
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Rusturf Tunnel",
+      "en": "Rusturf Tunnel",
+      "fr": "Rusturf Tunnel",
+      "es": "Rusturf Tunnel",
+      "it": "Rusturf Tunnel"
+    },
+    "type": "route"
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Dewford Town",
+      "en": "Dewford Town",
+      "fr": "Dewford Town",
+      "es": "Dewford Town",
+      "it": "Dewford Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Dewford Meadow",
+      "en": "Dewford Meadow",
+      "fr": "Dewford Meadow",
+      "es": "Dewford Meadow",
+      "it": "Dewford Meadow"
+    },
+    "type": "route"
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Dewford Manor",
+      "en": "Dewford Manor",
+      "fr": "Dewford Manor",
+      "es": "Dewford Manor",
+      "it": "Dewford Manor"
+    },
+    "type": "route"
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Route 106",
+      "en": "Route 106",
+      "fr": "Route 106",
+      "es": "Route 106",
+      "it": "Route 106"
+    },
+    "type": "route"
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Granite Cave",
+      "en": "Granite Cave",
+      "fr": "Granite Cave",
+      "es": "Granite Cave",
+      "it": "Granite Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Route 107",
+      "en": "Route 107",
+      "fr": "Route 107",
+      "es": "Route 107",
+      "it": "Route 107"
+    },
+    "type": "route"
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Route 109",
+      "en": "Route 109",
+      "fr": "Route 109",
+      "es": "Route 109",
+      "it": "Route 109"
+    },
+    "type": "route"
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Slateport City",
+      "en": "Slateport City",
+      "fr": "Slateport City",
+      "es": "Slateport City",
+      "it": "Slateport City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Route 110",
+      "en": "Route 110",
+      "fr": "Route 110",
+      "es": "Route 110",
+      "it": "Route 110"
+    },
+    "type": "route"
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Verdant Glade",
+      "en": "Verdant Glade",
+      "fr": "Verdant Glade",
+      "es": "Verdant Glade",
+      "it": "Verdant Glade"
+    },
+    "type": "route"
+  },
+  {
+    "id": 80,
+    "names": {
+      "de": "Audino Verdant Glade",
+      "en": "Audino Verdant Glade",
+      "fr": "Audino Verdant Glade",
+      "es": "Audino Verdant Glade",
+      "it": "Audino Verdant Glade"
+    },
+    "type": "static"
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Route 117",
+      "en": "Route 117",
+      "fr": "Route 117",
+      "es": "Route 117",
+      "it": "Route 117"
+    },
+    "type": "route"
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "Route 112",
+      "en": "Route 112",
+      "fr": "Route 112",
+      "es": "Route 112",
+      "it": "Route 112"
+    },
+    "type": "route"
+  },
+  {
+    "id": 27,
+    "names": {
+      "de": "Route 113",
+      "en": "Route 113",
+      "fr": "Route 113",
+      "es": "Route 113",
+      "it": "Route 113"
+    },
+    "type": "route"
+  },
+  {
+    "id": 28,
+    "names": {
+      "de": "Route 114",
+      "en": "Route 114",
+      "fr": "Route 114",
+      "es": "Route 114",
+      "it": "Route 114"
+    },
+    "type": "route"
+  },
+  {
+    "id": 29,
+    "names": {
+      "de": "Desert Underpass",
+      "en": "Desert Underpass",
+      "fr": "Desert Underpass",
+      "es": "Desert Underpass",
+      "it": "Desert Underpass"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 30,
+    "names": {
+      "de": "Sandstrewn Ruins",
+      "en": "Sandstrewn Ruins",
+      "fr": "Sandstrewn Ruins",
+      "es": "Sandstrewn Ruins",
+      "it": "Sandstrewn Ruins"
+    },
+    "type": "route"
+  },
+  {
+    "id": 31,
+    "names": {
+      "de": "Meteor Falls",
+      "en": "Meteor Falls",
+      "fr": "Meteor Falls",
+      "es": "Meteor Falls",
+      "it": "Meteor Falls"
+    },
+    "type": "route"
+  },
+  {
+    "id": 81,
+    "names": {
+      "de": "Jirachi Meteor Falls",
+      "en": "Jirachi Meteor Falls",
+      "fr": "Jirachi Meteor Falls",
+      "es": "Jirachi Meteor Falls",
+      "it": "Jirachi Meteor Falls"
+    },
+    "type": "static"
+  },
+  {
+    "id": 32,
+    "names": {
+      "de": "Route 115",
+      "en": "Route 115",
+      "fr": "Route 115",
+      "es": "Route 115",
+      "it": "Route 115"
+    },
+    "type": "route"
+  },
+  {
+    "id": 33,
+    "names": {
+      "de": "Wynaut Lavaridge Town",
+      "en": "Wynaut Lavaridge Town",
+      "fr": "Wynaut Lavaridge Town",
+      "es": "Wynaut Lavaridge Town",
+      "it": "Wynaut Lavaridge Town"
+    },
+    "type": "static"
+  },
+  {
+    "id": 34,
+    "names": {
+      "de": "Fiery Path",
+      "en": "Fiery Path",
+      "fr": "Fiery Path",
+      "es": "Fiery Path",
+      "it": "Fiery Path"
+    },
+    "type": "route"
+  },
+  {
+    "id": 35,
+    "names": {
+      "de": "Route 111",
+      "en": "Route 111",
+      "fr": "Route 111",
+      "es": "Route 111",
+      "it": "Route 111"
+    },
+    "type": "route"
+  },
+  {
+    "id": 82,
+    "names": {
+      "de": "Regirock Desert Ruins",
+      "en": "Regirock Desert Ruins",
+      "fr": "Regirock Desert Ruins",
+      "es": "Regirock Desert Ruins",
+      "it": "Regirock Desert Ruins"
+    },
+    "type": "static"
+  },
+  {
+    "id": 36,
+    "names": {
+      "de": "Mirage Tower",
+      "en": "Mirage Tower",
+      "fr": "Mirage Tower",
+      "es": "Mirage Tower",
+      "it": "Mirage Tower"
+    },
+    "type": "route"
+  },
+  {
+    "id": 37,
+    "names": {
+      "de": "New Mauville",
+      "en": "New Mauville",
+      "fr": "New Mauville",
+      "es": "New Mauville",
+      "it": "New Mauville"
+    },
+    "type": "route"
+  },
+  {
+    "id": 83,
+    "names": {
+      "de": "Zapdos New Mauville",
+      "en": "Zapdos New Mauville",
+      "fr": "Zapdos New Mauville",
+      "es": "Zapdos New Mauville",
+      "it": "Zapdos New Mauville"
+    },
+    "type": "static"
+  },
+  {
+    "id": 38,
+    "names": {
+      "de": "Route 118",
+      "en": "Route 118",
+      "fr": "Route 118",
+      "es": "Route 118",
+      "it": "Route 118"
+    },
+    "type": "route"
+  },
+  {
+    "id": 39,
+    "names": {
+      "de": "Route 119",
+      "en": "Route 119",
+      "fr": "Route 119",
+      "es": "Route 119",
+      "it": "Route 119"
+    },
+    "type": "route"
+  },
+  {
+    "id": 84,
+    "names": {
+      "de": "Castform Route 119",
+      "en": "Castform Route 119",
+      "fr": "Castform Route 119",
+      "es": "Castform Route 119",
+      "it": "Castform Route 119"
+    },
+    "type": "static"
+  },
+  {
+    "id": 42,
+    "names": {
+      "de": "Route 120",
+      "en": "Route 120",
+      "fr": "Route 120",
+      "es": "Route 120",
+      "it": "Route 120"
+    },
+    "type": "route"
+  },
+  {
+    "id": 85,
+    "names": {
+      "de": "Registeel Ancient Tomb",
+      "en": "Registeel Ancient Tomb",
+      "fr": "Registeel Ancient Tomb",
+      "es": "Registeel Ancient Tomb",
+      "it": "Registeel Ancient Tomb"
+    },
+    "type": "static"
+  },
+  {
+    "id": 43,
+    "names": {
+      "de": "Scorched Slab",
+      "en": "Scorched Slab",
+      "fr": "Scorched Slab",
+      "es": "Scorched Slab",
+      "it": "Scorched Slab"
+    },
+    "type": "route"
+  },
+  {
+    "id": 86,
+    "names": {
+      "de": "Heatran Scorched Slab",
+      "en": "Heatran Scorched Slab",
+      "fr": "Heatran Scorched Slab",
+      "es": "Heatran Scorched Slab",
+      "it": "Heatran Scorched Slab"
+    },
+    "type": "static"
+  },
+  {
+    "id": 44,
+    "names": {
+      "de": "Route 121",
+      "en": "Route 121",
+      "fr": "Route 121",
+      "es": "Route 121",
+      "it": "Route 121"
+    },
+    "type": "route"
+  },
+  {
+    "id": 45,
+    "names": {
+      "de": "Safari Zone",
+      "en": "Safari Zone",
+      "fr": "Safari Zone",
+      "es": "Safari Zone",
+      "it": "Safari Zone"
+    },
+    "type": "route"
+  },
+  {
+    "id": 46,
+    "names": {
+      "de": "Route 122",
+      "en": "Route 122",
+      "fr": "Route 122",
+      "es": "Route 122",
+      "it": "Route 122"
+    },
+    "type": "route"
+  },
+  {
+    "id": 47,
+    "names": {
+      "de": "Mt. Pyre",
+      "en": "Mt. Pyre",
+      "fr": "Mt. Pyre",
+      "es": "Mt. Pyre",
+      "it": "Mt. Pyre"
+    },
+    "type": "route"
+  },
+  {
+    "id": 48,
+    "names": {
+      "de": "Route 123",
+      "en": "Route 123",
+      "fr": "Route 123",
+      "es": "Route 123",
+      "it": "Route 123"
+    },
+    "type": "route"
+  },
+  {
+    "id": 49,
+    "names": {
+      "de": "Jagged Pass",
+      "en": "Jagged Pass",
+      "fr": "Jagged Pass",
+      "es": "Jagged Pass",
+      "it": "Jagged Pass"
+    },
+    "type": "route"
+  },
+  {
+    "id": 50,
+    "names": {
+      "de": "Ember Path",
+      "en": "Ember Path",
+      "fr": "Ember Path",
+      "es": "Ember Path",
+      "it": "Ember Path"
+    },
+    "type": "route"
+  },
+  {
+    "id": 87,
+    "names": {
+      "de": "Moltres Ember Path",
+      "en": "Moltres Ember Path",
+      "fr": "Moltres Ember Path",
+      "es": "Moltres Ember Path",
+      "it": "Moltres Ember Path"
+    },
+    "type": "static"
+  },
+  {
+    "id": 51,
+    "names": {
+      "de": "Ashen Woods",
+      "en": "Ashen Woods",
+      "fr": "Ashen Woods",
+      "es": "Ashen Woods",
+      "it": "Ashen Woods"
+    },
+    "type": "route"
+  },
+  {
+    "id": 52,
+    "names": {
+      "de": "Magma Hideout",
+      "en": "Magma Hideout",
+      "fr": "Magma Hideout",
+      "es": "Magma Hideout",
+      "it": "Magma Hideout"
+    },
+    "type": "route"
+  },
+  {
+    "id": 53,
+    "names": {
+      "de": "Lilycove City",
+      "en": "Lilycove City",
+      "fr": "Lilycove City",
+      "es": "Lilycove City",
+      "it": "Lilycove City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 54,
+    "names": {
+      "de": "Team Aqua Hideout",
+      "en": "Team Aqua Hideout",
+      "fr": "Team Aqua Hideout",
+      "es": "Team Aqua Hideout",
+      "it": "Team Aqua Hideout"
+    },
+    "type": "route"
+  },
+  {
+    "id": 55,
+    "names": {
+      "de": "Route 124",
+      "en": "Route 124",
+      "fr": "Route 124",
+      "es": "Route 124",
+      "it": "Route 124"
+    },
+    "type": "route"
+  },
+  {
+    "id": 56,
+    "names": {
+      "de": "Mossdeep City",
+      "en": "Mossdeep City",
+      "fr": "Mossdeep City",
+      "es": "Mossdeep City",
+      "it": "Mossdeep City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 88,
+    "names": {
+      "de": "Meltan Mossdeep City",
+      "en": "Meltan Mossdeep City",
+      "fr": "Meltan Mossdeep City",
+      "es": "Meltan Mossdeep City",
+      "it": "Meltan Mossdeep City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 57,
+    "names": {
+      "de": "Route 125",
+      "en": "Route 125",
+      "fr": "Route 125",
+      "es": "Route 125",
+      "it": "Route 125"
+    },
+    "type": "route"
+  },
+  {
+    "id": 58,
+    "names": {
+      "de": "Shoal Cave",
+      "en": "Shoal Cave",
+      "fr": "Shoal Cave",
+      "es": "Shoal Cave",
+      "it": "Shoal Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 89,
+    "names": {
+      "de": "Articuno Shoal Cave",
+      "en": "Articuno Shoal Cave",
+      "fr": "Articuno Shoal Cave",
+      "es": "Articuno Shoal Cave",
+      "it": "Articuno Shoal Cave"
+    },
+    "type": "static"
+  },
+  {
+    "id": 59,
+    "names": {
+      "de": "Route 127",
+      "en": "Route 127",
+      "fr": "Route 127",
+      "es": "Route 127",
+      "it": "Route 127"
+    },
+    "type": "route"
+  },
+  {
+    "id": 60,
+    "names": {
+      "de": "Route 128",
+      "en": "Route 128",
+      "fr": "Route 128",
+      "es": "Route 128",
+      "it": "Route 128"
+    },
+    "type": "route"
+  },
+  {
+    "id": 61,
+    "names": {
+      "de": "Seafloor Cavern",
+      "en": "Seafloor Cavern",
+      "fr": "Seafloor Cavern",
+      "es": "Seafloor Cavern",
+      "it": "Seafloor Cavern"
+    },
+    "type": "route"
+  },
+  {
+    "id": 62,
+    "names": {
+      "de": "Route 126",
+      "en": "Route 126",
+      "fr": "Route 126",
+      "es": "Route 126",
+      "it": "Route 126"
+    },
+    "type": "route"
+  },
+  {
+    "id": 90,
+    "names": {
+      "de": "Underwater",
+      "en": "Underwater",
+      "fr": "Underwater",
+      "es": "Underwater",
+      "it": "Underwater"
+    },
+    "type": "route"
+  },
+  {
+    "id": 63,
+    "names": {
+      "de": "Sootopolis City",
+      "en": "Sootopolis City",
+      "fr": "Sootopolis City",
+      "es": "Sootopolis City",
+      "it": "Sootopolis City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 64,
+    "names": {
+      "de": "Cave of Origin",
+      "en": "Cave of Origin",
+      "fr": "Cave of Origin",
+      "es": "Cave of Origin",
+      "it": "Cave of Origin"
+    },
+    "type": "route"
+  },
+  {
+    "id": 91,
+    "names": {
+      "de": "Diancie Cave of Origin",
+      "en": "Diancie Cave of Origin",
+      "fr": "Diancie Cave of Origin",
+      "es": "Diancie Cave of Origin",
+      "it": "Diancie Cave of Origin"
+    },
+    "type": "static"
+  },
+  {
+    "id": 65,
+    "names": {
+      "de": "Route 129",
+      "en": "Route 129",
+      "fr": "Route 129",
+      "es": "Route 129",
+      "it": "Route 129"
+    },
+    "type": "route"
+  },
+  {
+    "id": 66,
+    "names": {
+      "de": "Route 130",
+      "en": "Route 130",
+      "fr": "Route 130",
+      "es": "Route 130",
+      "it": "Route 130"
+    },
+    "type": "route"
+  },
+  {
+    "id": 67,
+    "names": {
+      "de": "Route 131",
+      "en": "Route 131",
+      "fr": "Route 131",
+      "es": "Route 131",
+      "it": "Route 131"
+    },
+    "type": "route"
+  },
+  {
+    "id": 68,
+    "names": {
+      "de": "Sky Pillar",
+      "en": "Sky Pillar",
+      "fr": "Sky Pillar",
+      "es": "Sky Pillar",
+      "it": "Sky Pillar"
+    },
+    "type": "route"
+  },
+  {
+    "id": 92,
+    "names": {
+      "de": "Rayquaza Sky Pillar",
+      "en": "Rayquaza Sky Pillar",
+      "fr": "Rayquaza Sky Pillar",
+      "es": "Rayquaza Sky Pillar",
+      "it": "Rayquaza Sky Pillar"
+    },
+    "type": "static"
+  },
+  {
+    "id": 69,
+    "names": {
+      "de": "Pacifidlog Town",
+      "en": "Pacifidlog Town",
+      "fr": "Pacifidlog Town",
+      "es": "Pacifidlog Town",
+      "it": "Pacifidlog Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 70,
+    "names": {
+      "de": "Route 108",
+      "en": "Route 108",
+      "fr": "Route 108",
+      "es": "Route 108",
+      "it": "Route 108"
+    },
+    "type": "route"
+  },
+  {
+    "id": 71,
+    "names": {
+      "de": "Abandoned Ship",
+      "en": "Abandoned Ship",
+      "fr": "Abandoned Ship",
+      "es": "Abandoned Ship",
+      "it": "Abandoned Ship"
+    },
+    "type": "route"
+  },
+  {
+    "id": 72,
+    "names": {
+      "de": "Route 132",
+      "en": "Route 132",
+      "fr": "Route 132",
+      "es": "Route 132",
+      "it": "Route 132"
+    },
+    "type": "route"
+  },
+  {
+    "id": 73,
+    "names": {
+      "de": "Route 133",
+      "en": "Route 133",
+      "fr": "Route 133",
+      "es": "Route 133",
+      "it": "Route 133"
+    },
+    "type": "route"
+  },
+  {
+    "id": 74,
+    "names": {
+      "de": "Route 134",
+      "en": "Route 134",
+      "fr": "Route 134",
+      "es": "Route 134",
+      "it": "Route 134"
+    },
+    "type": "route"
+  },
+  {
+    "id": 93,
+    "names": {
+      "de": "Regigigas Sealed Chamber",
+      "en": "Regigigas Sealed Chamber",
+      "fr": "Regigigas Sealed Chamber",
+      "es": "Regigigas Sealed Chamber",
+      "it": "Regigigas Sealed Chamber"
+    },
+    "type": "static"
+  },
+  {
+    "id": 75,
+    "names": {
+      "de": "Ever Grande City",
+      "en": "Ever Grande City",
+      "fr": "Ever Grande City",
+      "es": "Ever Grande City",
+      "it": "Ever Grande City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 76,
+    "names": {
+      "de": "Victory Road",
+      "en": "Victory Road",
+      "fr": "Victory Road",
+      "es": "Victory Road",
+      "it": "Victory Road"
+    },
+    "type": "route"
+  },
+  {
+    "id": 77,
+    "names": {
+      "de": "Artisan Cave",
+      "en": "Artisan Cave",
+      "fr": "Artisan Cave",
+      "es": "Artisan Cave",
+      "it": "Artisan Cave"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 78,
+    "names": {
+      "de": "Altering Cave",
+      "en": "Altering Cave",
+      "fr": "Altering Cave",
+      "es": "Altering Cave",
+      "it": "Altering Cave"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 94,
+    "names": {
+      "de": "Mewtwo Altering Cave",
+      "en": "Mewtwo Altering Cave",
+      "fr": "Mewtwo Altering Cave",
+      "es": "Mewtwo Altering Cave",
+      "it": "Mewtwo Altering Cave"
+    },
+    "type": "static",
+    "postgame": true
+  }
+]

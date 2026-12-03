@@ -1,0 +1,739 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Hop",
+      "en": "Hop",
+      "fr": "Nabil",
+      "es": "Paul",
+      "it": "Hop"
+    },
+    "location": {
+      "de": "Hops Haus",
+      "en": "Hop's House",
+      "fr": "Maison de Nabil",
+      "es": "Casa de Paul",
+      "it": "Casa di Hop"
+    },
+    "badge": null,
+    "max_level": 5
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Hop",
+      "en": "Hop",
+      "fr": "Nabil",
+      "es": "Paul",
+      "it": "Hop"
+    },
+    "location": {
+      "de": "Route 2",
+      "en": "Route 2",
+      "fr": "Route 2",
+      "es": "Ruta 2",
+      "it": "Percorso 2"
+    },
+    "badge": null,
+    "max_level": 8
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Hop",
+      "en": "Hop",
+      "fr": "Nabil",
+      "es": "Paul",
+      "it": "Hop"
+    },
+    "location": {
+      "de": "Engine City",
+      "en": "Motostoke",
+      "fr": "Motorby",
+      "es": "Ciudad Pistón",
+      "it": "Steamington"
+    },
+    "badge": null,
+    "max_level": 14
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Betys",
+      "en": "Bede",
+      "fr": "Travis",
+      "es": "Berto",
+      "it": "Beet"
+    },
+    "location": {
+      "de": "Ausgang der Galar-Mine 1",
+      "en": "Galar Mine Exit",
+      "fr": "Sortie de la Mine de Galar",
+      "es": "Salida de la Mina de Galar",
+      "it": "Uscita della Miniera di Galar"
+    },
+    "badge": null,
+    "max_level": 16
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Yarro",
+      "en": "Milo",
+      "fr": "Percy",
+      "es": "Percy",
+      "it": "Yarrow"
+    },
+    "location": {
+      "de": "Turffield",
+      "en": "Turffield",
+      "fr": "Greenbury",
+      "es": "Pueblo Hoyuelo",
+      "it": "Turffield"
+    },
+    "badge": {
+      "de": "Pflanzen-Orden",
+      "en": "Grass Badge",
+      "fr": "Badge Plante",
+      "es": "Medalla Planta",
+      "it": "Medaglia Erba"
+    },
+    "max_level": 20
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Hop",
+      "en": "Hop",
+      "fr": "Nabil",
+      "es": "Paul",
+      "it": "Hop"
+    },
+    "location": {
+      "de": "Route 5",
+      "en": "Route 5",
+      "fr": "Route 5",
+      "es": "Ruta 5",
+      "it": "Percorso 5"
+    },
+    "badge": null,
+    "max_level": 21
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Kate",
+      "en": "Nessa",
+      "fr": "Donna",
+      "es": "Cathy",
+      "it": "Azzurra"
+    },
+    "location": {
+      "de": "Keelton",
+      "en": "Hulbury",
+      "fr": "Skifford",
+      "es": "Pueblo Amura",
+      "it": "Keelford"
+    },
+    "badge": {
+      "de": "Wasser-Orden",
+      "en": "Water Badge",
+      "fr": "Badge Eau",
+      "es": "Medalla Agua",
+      "it": "Medaglia Acqua"
+    },
+    "max_level": 24
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Betys",
+      "en": "Bede",
+      "fr": "Travis",
+      "es": "Berto",
+      "it": "Beet"
+    },
+    "location": {
+      "de": "Ausgang der Galar-Mine 2",
+      "en": "Galar Mine No.2 Exit",
+      "fr": "Sortie de la Mine de Galar n° 2",
+      "es": "Salida de la Mina de Galar n.º 2",
+      "it": "Uscita della Miniera 2"
+    },
+    "badge": null,
+    "max_level": 23
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Mary",
+      "en": "Marnie",
+      "fr": "Rosemary",
+      "es": "Roxy",
+      "it": "Mary"
+    },
+    "location": {
+      "de": "Knospi Inn",
+      "en": "Budew Drop Inn",
+      "fr": "Rozbouton d'Or",
+      "es": "Hotel Budew",
+      "it": "Budew Inn"
+    },
+    "badge": null,
+    "max_level": 26
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Kabu",
+      "en": "Kabu",
+      "fr": "Kabu",
+      "es": "Naboru",
+      "it": "Kabu"
+    },
+    "location": {
+      "de": "Engine City",
+      "en": "Motostoke",
+      "fr": "Motorby",
+      "es": "Ciudad Pistón",
+      "it": "Steamington"
+    },
+    "badge": {
+      "de": "Feuer-Orden",
+      "en": "Fire Badge",
+      "fr": "Badge Feu",
+      "es": "Medalla Fuego",
+      "it": "Medaglia Fuoco"
+    },
+    "max_level": 27
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Hop",
+      "en": "Hop",
+      "fr": "Nabil",
+      "es": "Paul",
+      "it": "Hop"
+    },
+    "location": {
+      "de": "Route 6",
+      "en": "Route 6",
+      "fr": "Route 6",
+      "es": "Ruta 6",
+      "it": "Percorso 6"
+    },
+    "badge": null,
+    "max_level": 33
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Nio",
+      "en": "Allister",
+      "fr": "Alistair",
+      "es": "Alistair",
+      "it": "Onion"
+    },
+    "location": {
+      "de": "Passbeck",
+      "en": "Stow-on-Side",
+      "fr": "Old Chister",
+      "es": "Pueblo Ladera",
+      "it": "Latermore"
+    },
+    "badge": {
+      "de": "Geister-Orden",
+      "en": "Ghost Badge",
+      "fr": "Badge Spectre",
+      "es": "Medalla Fantasma",
+      "it": "Medaglia Spettro"
+    },
+    "max_level": 36
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Betys",
+      "en": "Bede",
+      "fr": "Travis",
+      "es": "Berto",
+      "it": "Beet"
+    },
+    "location": {
+      "de": "Denkmal von Passbeck",
+      "en": "Stow-on-Side Monument",
+      "fr": "Monument d'Old Chister",
+      "es": "Monumento de Pueblo Ladera",
+      "it": "Monumento di Latermore"
+    },
+    "badge": null,
+    "max_level": 35
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Papella",
+      "en": "Opal",
+      "fr": "Sally",
+      "es": "Sally",
+      "it": "Poppy"
+    },
+    "location": {
+      "de": "Fairballey",
+      "en": "Ballonlea",
+      "fr": "Corrifey",
+      "es": "Pueblo Plié",
+      "it": "Piquedilly"
+    },
+    "badge": {
+      "de": "Feen-Orden",
+      "en": "Fairy Badge",
+      "fr": "Badge Fée",
+      "es": "Medalla Hada",
+      "it": "Medaglia Folletto"
+    },
+    "max_level": 38
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Hop",
+      "en": "Hop",
+      "fr": "Nabil",
+      "es": "Paul",
+      "it": "Hop"
+    },
+    "location": {
+      "de": "Route 7",
+      "en": "Route 7",
+      "fr": "Route 7",
+      "es": "Ruta 7",
+      "it": "Percorso 7"
+    },
+    "badge": null,
+    "max_level": 37
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Hop",
+      "en": "Hop",
+      "fr": "Nabil",
+      "es": "Paul",
+      "it": "Hop"
+    },
+    "location": {
+      "de": "Route 8",
+      "en": "Route 8",
+      "fr": "Route 8",
+      "es": "Ruta 8",
+      "it": "Percorso 8"
+    },
+    "badge": null,
+    "max_level": 41
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Mel",
+      "en": "Melony",
+      "fr": "Lona",
+      "es": "Mel",
+      "it": "Melania"
+    },
+    "location": {
+      "de": "Circhester",
+      "en": "Circhester",
+      "fr": "Ludester",
+      "es": "Pueblo Auriga",
+      "it": "Circhester"
+    },
+    "badge": {
+      "de": "Eis-Orden",
+      "en": "Ice Badge",
+      "fr": "Badge Glace",
+      "es": "Medalla Hielo",
+      "it": "Medaglia Ghiaccio"
+    },
+    "max_level": 42
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Mary",
+      "en": "Marnie",
+      "fr": "Rosemary",
+      "es": "Roxy",
+      "it": "Mary"
+    },
+    "location": {
+      "de": "Spikeford-Ortsrand",
+      "en": "Outer Spikemouth",
+      "fr": "Abords de Smashings",
+      "es": "Afueras de Crampón",
+      "it": "Periferia di Spikeville"
+    },
+    "badge": null,
+    "max_level": 44
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Nezz",
+      "en": "Piers",
+      "fr": "Peterson",
+      "es": "Nerio",
+      "it": "Ginepro"
+    },
+    "location": {
+      "de": "Spikeford-Arena",
+      "en": "Spikemouth Gym",
+      "fr": "Arène de Smashings",
+      "es": "Gimnasio de Pueblo Crampón",
+      "it": "Palestra di Spikeville"
+    },
+    "badge": {
+      "de": "Unlicht-Orden",
+      "en": "Dark Badge",
+      "fr": "Badge Ténèbres",
+      "es": "Medalla Siniestro",
+      "it": "Medaglia Buio"
+    },
+    "max_level": 46
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Roy",
+      "en": "Raihan",
+      "fr": "Roy",
+      "es": "Roy",
+      "it": "Laburno"
+    },
+    "location": {
+      "de": "Claw-Stadion",
+      "en": "Hammerlock Gym",
+      "fr": "Stade de Kickenham",
+      "es": "Estadio de Artejo",
+      "it": "Stadio di Knuckleburgh"
+    },
+    "badge": {
+      "de": "Drachen-Orden",
+      "en": "Dragon Badge",
+      "fr": "Badge Dragon",
+      "es": "Medalla Dragón",
+      "it": "Medaglia Drago"
+    },
+    "max_level": 48
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Mary",
+      "en": "Marnie",
+      "fr": "Rosemary",
+      "es": "Roxy",
+      "it": "Mary"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Conseil 4",
+      "es": "Alto Mando",
+      "it": "Superquattro"
+    },
+    "badge": null,
+    "max_level": 49
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Hop",
+      "en": "Hop",
+      "fr": "Nabil",
+      "es": "Paul",
+      "it": "Hop"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Conseil 4",
+      "es": "Alto Mando",
+      "it": "Superquattro"
+    },
+    "badge": null,
+    "max_level": 49
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Olivia",
+      "en": "Oleana",
+      "fr": "Liv",
+      "es": "Olivia",
+      "it": "Olive"
+    },
+    "location": {
+      "de": "Rose Tower",
+      "en": "Rose Tower",
+      "fr": "Shehroz Tower",
+      "es": "Torre Rose",
+      "it": "Rose Tower"
+    },
+    "badge": null,
+    "max_level": 52
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Betys",
+      "en": "Bede",
+      "fr": "Travis",
+      "es": "Berto",
+      "it": "Beet"
+    },
+    "location": {
+      "de": "Score City, Meisterschaftskampf",
+      "en": "Wyndon Championship Match",
+      "fr": "Winscor, match de championnat",
+      "es": "Ciudad Puntera, combate de campeonato",
+      "it": "Goalwick, incontro di campionato"
+    },
+    "badge": null,
+    "max_level": 53,
+    "kind": "league"
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Kate",
+      "en": "Nessa",
+      "fr": "Donna",
+      "es": "Cathy",
+      "it": "Azzurra"
+    },
+    "location": {
+      "de": "Score City, Meisterschaftskampf",
+      "en": "Wyndon Championship Match",
+      "fr": "Winscor, match de championnat",
+      "es": "Ciudad Puntera, combate de campeonato",
+      "it": "Goalwick, incontro di campionato"
+    },
+    "badge": null,
+    "max_level": 53,
+    "kind": "league"
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "Nio",
+      "en": "Allister",
+      "fr": "Alistair",
+      "es": "Alistair",
+      "it": "Onion"
+    },
+    "location": {
+      "de": "Score City, Meisterschaftskampf",
+      "en": "Wyndon Championship Match",
+      "fr": "Winscor, match de championnat",
+      "es": "Ciudad Puntera, combate de campeonato",
+      "it": "Goalwick, incontro di campionato"
+    },
+    "badge": null,
+    "max_level": 54,
+    "kind": "league"
+  },
+  {
+    "id": 27,
+    "names": {
+      "de": "Roy",
+      "en": "Raihan",
+      "fr": "Roy",
+      "es": "Roy",
+      "it": "Laburno"
+    },
+    "location": {
+      "de": "Score City, Meisterschaftskampf",
+      "en": "Wyndon Championship Match",
+      "fr": "Winscor, match de championnat",
+      "es": "Ciudad Puntera, combate de campeonato",
+      "it": "Goalwick, incontro di campionato"
+    },
+    "badge": null,
+    "max_level": 55,
+    "kind": "league"
+  },
+  {
+    "id": 28,
+    "names": {
+      "de": "Rose",
+      "en": "Rose",
+      "fr": "Shehroz",
+      "es": "Rose",
+      "it": "Rose"
+    },
+    "location": {
+      "de": "Energiewerk",
+      "en": "Energy Plant",
+      "fr": "Salle du réacteur",
+      "es": "Planta Eléctrica",
+      "it": "Centrale Energetica"
+    },
+    "badge": null,
+    "max_level": 57
+  },
+  {
+    "id": 29,
+    "names": {
+      "de": "Delion",
+      "en": "Champion Leon",
+      "fr": "Tarak",
+      "es": "Lionel",
+      "it": "Dandel"
+    },
+    "location": {
+      "de": "Score City, Meisterschaftsfinale",
+      "en": "Wyndon Championship Final",
+      "fr": "Winscor, finale du championnat",
+      "es": "Ciudad Puntera, final del campeonato",
+      "it": "Goalwick, finale del campionato"
+    },
+    "badge": null,
+    "max_level": 65,
+    "kind": "league"
+  },
+  {
+    "id": 30,
+    "names": {
+      "de": "Saverio",
+      "en": "Avery",
+      "fr": "Saturnin",
+      "es": "Dreo",
+      "it": "Savory"
+    },
+    "location": {
+      "de": "Grußgefilde",
+      "en": "Fields of Honor",
+      "fr": "Plaine Salutation",
+      "es": "Prado Reverencia",
+      "it": "Pianura Inchino"
+    },
+    "badge": null,
+    "max_level": 60
+  },
+  {
+    "id": 31,
+    "names": {
+      "de": "Mastrich",
+      "en": "Mustard",
+      "fr": "Mustar",
+      "es": "Mostaz",
+      "it": "Mustard"
+    },
+    "location": {
+      "de": "Master-Dojo",
+      "en": "Master Dojo",
+      "fr": "Dojo de la Maîtrise",
+      "es": "Dojo Maestro",
+      "it": "Dojo Master"
+    },
+    "badge": null,
+    "max_level": 61
+  },
+  {
+    "id": 32,
+    "names": {
+      "de": "Saverio",
+      "en": "Avery",
+      "fr": "Saturnin",
+      "es": "Dreo",
+      "it": "Savory"
+    },
+    "location": {
+      "de": "Aufwärmtunnel",
+      "en": "Warm-Up Tunnel",
+      "fr": "Voie des Étirements",
+      "es": "Gruta Calentamiento",
+      "it": "Tunnel Riscaldamento"
+    },
+    "badge": null,
+    "max_level": 62
+  },
+  {
+    "id": 33,
+    "names": {
+      "de": "Saverio",
+      "en": "Avery",
+      "fr": "Saturnin",
+      "es": "Dreo",
+      "it": "Savory"
+    },
+    "location": {
+      "de": "Kampffeld",
+      "en": "Battle Court",
+      "fr": "Terrain de combat",
+      "es": "Pista de combate",
+      "it": "Campo di battaglia"
+    },
+    "badge": null,
+    "max_level": 67
+  },
+  {
+    "id": 34,
+    "names": {
+      "de": "Mastrich",
+      "en": "Master Mustard",
+      "fr": "Mustar",
+      "es": "Mostaz",
+      "it": "Mustard"
+    },
+    "location": {
+      "de": "Kampffeld",
+      "en": "Battle Court",
+      "fr": "Terrain de combat",
+      "es": "Pista de combate",
+      "it": "Campo di battaglia"
+    },
+    "badge": null,
+    "max_level": 80
+  },
+  {
+    "id": 35,
+    "names": {
+      "de": "Peony",
+      "en": "Peony",
+      "fr": "Dhilan",
+      "es": "Peony",
+      "it": "Peony"
+    },
+    "location": {
+      "de": "Schlitterfeld, Hinterhalt",
+      "en": "Slippery Slope Ambush",
+      "fr": "Plateau Beau-Gant, embuscade",
+      "es": "Campo Deslizante, emboscada",
+      "it": "Nevi Primoscivolo, imboscata"
+    },
+    "badge": null,
+    "max_level": 70
+  },
+  {
+    "id": 36,
+    "names": {
+      "de": "Peony",
+      "en": "Peony",
+      "fr": "Dhilan",
+      "es": "Peony",
+      "it": "Peony"
+    },
+    "location": {
+      "de": "Dyna-Riesennest",
+      "en": "Max Lair",
+      "fr": "Grand Antre Dynamax",
+      "es": "Supernido Dinamax",
+      "it": "Dynatana max"
+    },
+    "badge": null,
+    "max_level": 74
+  }
+]

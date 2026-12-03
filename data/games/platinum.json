@@ -1,0 +1,116 @@
+{
+  "key": "platinum",
+  "title": "Pokémon Platinum",
+  "generation": 4,
+  "versions": ["Pt"],
+  "guides": [
+    { "category": "HM / MO", "name": "HM01 Cut", "location": "Eterna City", "notes": "Given by Cynthia outside the Galactic Eterna Building." },
+    { "category": "HM / MO", "name": "HM02 Fly", "location": "Veilstone City", "notes": "Inside the Team Galactic Warehouse after defeating the grunts with Dawn/Lucas." },
+    { "category": "HM / MO", "name": "HM03 Surf", "location": "Celestic Town", "notes": "Given by Cynthia's grandmother inside the Celestic Ruins after defeating Cyrus." },
+    { "category": "HM / MO", "name": "HM04 Strength", "location": "Lost Tower (Route 209)", "notes": "Top floor of Lost Tower from the two old ladies (or Iron Island from Riley in DP; Lost Tower in Pt)." },
+    { "category": "HM / MO", "name": "HM05 Defog", "location": "Solaceon Ruins", "notes": "Found in the bottom chamber of Solaceon Ruins (not Pastoria Great Marsh in Platinum)." },
+    { "category": "HM / MO", "name": "HM06 Rock Smash", "location": "Oreburgh Gate (1F)", "notes": "Given by the Hiker near the entrance." },
+    { "category": "HM / MO", "name": "HM07 Waterfall", "location": "Sunyshore City", "notes": "Given by Jasmine on the north beach after defeating Volkner." },
+    { "category": "HM / MO", "name": "HM08 Rock Climb", "location": "Route 217", "notes": "Lying in the snow behind the Hiker's house on Route 217." },
+    { "category": "Held Item", "name": "Exp. Share", "location": "Eterna Gate (Route 206)", "notes": "Given by Prof. Rowan's aide if you have seen 35+ Pokémon." },
+    { "category": "Held Item", "name": "Amulet Coin", "location": "Amity Square (Hearthome)", "notes": "Found inside one of the stone ruins in Amity Square." },
+    { "category": "Held Item", "name": "Choice Specs / Scarf", "location": "Celestic Town / Route 220", "notes": "Choice Specs in Celestic Town shop (morning); Leftovers on Munchlax or Victory Road." },
+    { "category": "Evolution", "name": "Razor Claw / Fang", "location": "Galactic HQ / Route 225", "notes": "Razor Claw in Galactic HQ (also Victory Road) for Weavile; Razor Fang on Route 214 (hidden) for Gliscor." },
+    { "category": "Evolution", "name": "Shiny / Dusk / Dawn Stone", "location": "Iron Island / Galactic Warehouse / Route 212", "notes": "Shiny Stone on Iron Island; Dusk Stone in Galactic Warehouse; Dawn Stone on Route 212." }
+  ],
+  "bosses": [
+    { "id": "roark", "name": "Roark", "title": "Oreburgh Gym Leader", "category": "Gym", "badgeIndex": 1, "levelCap": 14, "team": [
+      { "species": "Geodude", "level": 12, "ability": "Rock Head", "item": null, "moves": ["Rock Polish", "Stealth Rock", "Rock Throw"] },
+      { "species": "Onix", "level": 12, "ability": "Rock Head", "item": null, "moves": ["Screech", "Stealth Rock", "Rock Throw"] },
+      { "species": "Cranidos", "level": 14, "ability": "Mold Breaker", "item": null, "moves": ["Headbutt", "Pursuit", "Leer"] }
+    ]},
+    { "id": "mars-valley", "name": "Commander Mars", "title": "Valley Windworks (Team Galactic)", "category": "Evil Team", "badgeIndex": 1, "levelCap": 17, "team": [
+      { "species": "Zubat", "level": 15, "ability": "Inner Focus", "item": null, "moves": ["Bite", "Leech Life", "Supersonic", "Toxic"] },
+      { "species": "Purugly", "level": 17, "ability": "Thick Fat", "item": "Oran Berry", "moves": ["Fake Out", "Scratch", "Feint Attack"] }
+    ]},
+    { "id": "gardenia", "name": "Gardenia", "title": "Eterna Gym Leader", "category": "Gym", "badgeIndex": 2, "levelCap": 22, "team": [
+      { "species": "Turtwig", "level": 20, "ability": "Overgrow", "item": null, "moves": ["Grass Knot", "Razor Leaf", "Sunny Day", "Reflect"] },
+      { "species": "Cherrim", "level": 20, "ability": "Flower Gift", "item": null, "moves": ["Grass Knot", "Magical Leaf", "Leech Seed", "Safeguard"] },
+      { "species": "Roserade", "level": 22, "ability": "Natural Cure", "item": "Sitrus Berry", "moves": ["Grass Knot", "Magical Leaf", "Poison Sting", "Stun Spore"] }
+    ]},
+    { "id": "jupiter-eterna", "name": "Commander Jupiter", "title": "Galactic Eterna Building", "category": "Evil Team", "badgeIndex": 2, "levelCap": 23, "team": [
+      { "species": "Zubat", "level": 21, "ability": "Inner Focus", "item": null, "moves": ["Bite", "Wing Attack", "Giga Drain"] },
+      { "species": "Skuntank", "level": 23, "ability": "Stench", "item": "Sitrus Berry", "moves": ["Night Slash", "Poison Gas", "Screech", "Smokescreen"] }
+    ]},
+    { "id": "fantina", "name": "Fantina", "title": "Hearthome Gym Leader", "category": "Gym", "badgeIndex": 3, "levelCap": 26, "team": [
+      { "species": "Duskull", "level": 24, "ability": "Levitate", "item": null, "moves": ["Shadow Sneak", "Will-O-Wisp", "Pursuit", "Future Sight"] },
+      { "species": "Haunter", "level": 24, "ability": "Levitate", "item": null, "moves": ["Shadow Claw", "Sucker Punch", "Confuse Ray", "Hypnosis"] },
+      { "species": "Mismagius", "level": 26, "ability": "Levitate", "item": "Sitrus Berry", "moves": ["Shadow Ball", "Psybeam", "Magical Leaf", "Confuse Ray"] }
+    ]},
+    { "id": "maylene", "name": "Maylene", "title": "Veilstone Gym Leader", "category": "Gym", "badgeIndex": 4, "levelCap": 32, "team": [
+      { "species": "Meditite", "level": 28, "ability": "Pure Power", "item": null, "moves": ["Drain Punch", "Confusion", "Fake Out", "Rock Tomb"] },
+      { "species": "Machoke", "level": 29, "ability": "Guts", "item": null, "moves": ["Karate Chop", "Strength", "Focus Energy", "Rock Tomb"] },
+      { "species": "Lucario", "level": 32, "ability": "Steadfast", "item": "Sitrus Berry", "moves": ["Drain Punch", "Force Palm", "Bone Rush", "Metal Claw"] }
+    ]},
+    { "id": "wake", "name": "Crasher Wake", "title": "Pastoria Gym Leader", "category": "Gym", "badgeIndex": 5, "levelCap": 37, "team": [
+      { "species": "Gyarados", "level": 33, "ability": "Intimidate", "item": null, "moves": ["Waterfall", "Brine", "Bite", "Twister"] },
+      { "species": "Quagsire", "level": 34, "ability": "Water Absorb", "item": null, "moves": ["Mud Shot", "Water Pulse", "Rock Tomb", "Yawn"] },
+      { "species": "Floatzel", "level": 37, "ability": "Swift Swim", "item": "Sitrus Berry", "moves": ["Brine", "Ice Fang", "Crunch", "Aqua Jet"] }
+    ]},
+    { "id": "byron", "name": "Byron", "title": "Canalave Gym Leader", "category": "Gym", "badgeIndex": 6, "levelCap": 41, "team": [
+      { "species": "Magneton", "level": 37, "ability": "Magnet Pull", "item": null, "moves": ["Flash Cannon", "Thunderbolt", "Tri Attack", "Magnet Rise"] },
+      { "species": "Steelix", "level": 38, "ability": "Rock Head", "item": null, "moves": ["Flash Cannon", "Earthquake", "Ice Fang", "Sandstorm"] },
+      { "species": "Bastiodon", "level": 41, "ability": "Sturdy", "item": "Sitrus Berry", "moves": ["Metal Burst", "Stone Edge", "Iron Defense", "Taunt"] }
+    ]},
+    { "id": "candice", "name": "Candice", "title": "Snowpoint Gym Leader", "category": "Gym", "badgeIndex": 7, "levelCap": 44, "team": [
+      { "species": "Sneasel", "level": 40, "ability": "Keen Eye", "item": null, "moves": ["Ice Shard", "Faint Attack", "Slash", "Aerial Ace"] },
+      { "species": "Piloswine", "level": 40, "ability": "Snow Cloak", "item": null, "moves": ["Avalanche", "Earthquake", "Stone Edge", "Hail"] },
+      { "species": "Abomasnow", "level": 42, "ability": "Snow Warning", "item": null, "moves": ["Avalanche", "Wood Hammer", "Water Pulse", "Focus Blast"] },
+      { "species": "Froslass", "level": 44, "ability": "Snow Cloak", "item": "Sitrus Berry", "moves": ["Blizzard", "Shadow Ball", "Psychic", "Double Team"] }
+    ]},
+    { "id": "cyrus-distortion", "name": "Cyrus", "title": "Distortion World (Team Galactic Boss)", "category": "Evil Team", "badgeIndex": 7, "levelCap": 48, "team": [
+      { "species": "Houndoom", "level": 45, "ability": "Flash Fire", "item": null, "moves": ["Flamethrower", "Dark Pulse", "Will-O-Wisp", "Thunder Fang"] },
+      { "species": "Honchkrow", "level": 47, "ability": "Super Luck", "item": null, "moves": ["Drill Peck", "Night Slash", "Psychic", "Heat Wave"] },
+      { "species": "Crobat", "level": 46, "ability": "Inner Focus", "item": null, "moves": ["Cross Poison", "Air Slash", "Bite", "Confuse Ray"] },
+      { "species": "Gyarados", "level": 46, "ability": "Intimidate", "item": null, "moves": ["Waterfall", "Earthquake", "Ice Fang", "Giga Impact"] },
+      { "species": "Weavile", "level": 48, "ability": "Pressure", "item": "Sitrus Berry", "moves": ["Night Slash", "Ice Punch", "Brick Break", "Fake Out"] }
+    ]},
+    { "id": "volkner", "name": "Volkner", "title": "Sunyshore Gym Leader", "category": "Gym", "badgeIndex": 8, "levelCap": 50, "team": [
+      { "species": "Jolteon", "level": 46, "ability": "Volt Absorb", "item": null, "moves": ["Charge Beam", "Iron Tail", "Quick Attack", "Thunder Wave"] },
+      { "species": "Raichu", "level": 46, "ability": "Static", "item": null, "moves": ["Charge Beam", "Focus Blast", "Signal Beam", "Quick Attack"] },
+      { "species": "Luxray", "level": 48, "ability": "Intimidate", "item": null, "moves": ["Thunder Fang", "Ice Fang", "Fire Fang", "Crunch"] },
+      { "species": "Electivire", "level": 50, "ability": "Motor Drive", "item": "Sitrus Berry", "moves": ["ThunderPunch", "Fire Punch", "Giga Impact", "Quick Attack"] }
+    ]},
+    { "id": "aaron-e4", "name": "Aaron", "title": "Elite Four #1 (Bug)", "category": "Elite Four", "badgeIndex": 9, "levelCap": 53, "team": [
+      { "species": "Yanmega", "level": 49, "ability": "Speed Boost", "item": null, "moves": ["Air Slash", "Bug Buzz", "U-turn", "Double Team"] },
+      { "species": "Scizor", "level": 49, "ability": "Technician", "item": null, "moves": ["Iron Head", "X-Scissor", "Night Slash", "Quick Attack"] },
+      { "species": "Vespiquen", "level": 50, "ability": "Pressure", "item": null, "moves": ["Attack Order", "Defend Order", "Heal Order", "Power Gem"] },
+      { "species": "Heracross", "level": 51, "ability": "Guts", "item": null, "moves": ["Megahorn", "Close Combat", "Night Slash", "Stone Edge"] },
+      { "species": "Drapion", "level": 53, "ability": "Sniper", "item": "Sitrus Berry", "moves": ["X-Scissor", "Cross Poison", "Ice Fang", "Aerial Ace"] }
+    ]},
+    { "id": "bertha-e4", "name": "Bertha", "title": "Elite Four #2 (Ground)", "category": "Elite Four", "badgeIndex": 9, "levelCap": 55, "team": [
+      { "species": "Whiscash", "level": 50, "ability": "Oblivious", "item": null, "moves": ["Earth Power", "Aqua Tail", "Zen Headbutt", "Sandstorm"] },
+      { "species": "Gliscor", "level": 53, "ability": "Hyper Cutter", "item": null, "moves": ["Earthquake", "Ice Fang", "Fire Fang", "Thunder Fang"] },
+      { "species": "Golem", "level": 52, "ability": "Rock Head", "item": null, "moves": ["Earthquake", "Fire Punch", "ThunderPunch", "Sandstorm"] },
+      { "species": "Hippowdon", "level": 52, "ability": "Sand Stream", "item": null, "moves": ["Earthquake", "Crunch", "Stone Edge", "Yawn"] },
+      { "species": "Rhyperior", "level": 55, "ability": "Solid Rock", "item": "Sitrus Berry", "moves": ["Earthquake", "Rock Wrecker", "Megahorn", "Avalanche"] }
+    ]},
+    { "id": "flint-e4", "name": "Flint", "title": "Elite Four #3 (Fire)", "category": "Elite Four", "badgeIndex": 9, "levelCap": 57, "team": [
+      { "species": "Houndoom", "level": 52, "ability": "Flash Fire", "item": null, "moves": ["Flamethrower", "Sludge Bomb", "Dark Pulse", "Sunny Day"] },
+      { "species": "Flareon", "level": 55, "ability": "Flash Fire", "item": null, "moves": ["Overheat", "Giga Impact", "Quick Attack", "Will-O-Wisp"] },
+      { "species": "Rapidash", "level": 53, "ability": "Flash Fire", "item": null, "moves": ["Flare Blitz", "SolarBeam", "Bounce", "Sunny Day"] },
+      { "species": "Infernape", "level": 55, "ability": "Blaze", "item": null, "moves": ["Flare Blitz", "ThunderPunch", "Mach Punch", "Earthquake"] },
+      { "species": "Magmortar", "level": 57, "ability": "Flame Body", "item": "Sitrus Berry", "moves": ["Flamethrower", "Thunderbolt", "SolarBeam", "Hyper Beam"] }
+    ]},
+    { "id": "lucian-e4", "name": "Lucian", "title": "Elite Four #4 (Psychic)", "category": "Elite Four", "badgeIndex": 9, "levelCap": 59, "team": [
+      { "species": "Mr. Mime", "level": 53, "ability": "Filter", "item": null, "moves": ["Psychic", "Thunderbolt", "Reflect", "Light Screen"] },
+      { "species": "Espeon", "level": 55, "ability": "Synchronize", "item": null, "moves": ["Psychic", "Shadow Ball", "Signal Beam", "Quick Attack"] },
+      { "species": "Bronzong", "level": 54, "ability": "Levitate", "item": null, "moves": ["Psychic", "Gyro Ball", "Earthquake", "Calm Mind"] },
+      { "species": "Alakazam", "level": 56, "ability": "Synchronize", "item": null, "moves": ["Psychic", "Energy Ball", "Focus Blast", "Recover"] },
+      { "species": "Gallade", "level": 59, "ability": "Steadfast", "item": "Sitrus Berry", "moves": ["Drain Punch", "Psycho Cut", "Leaf Blade", "Stone Edge"] }
+    ]},
+    { "id": "cynthia", "name": "Cynthia", "title": "Pokémon League Champion", "category": "Champion", "badgeIndex": 9, "levelCap": 62, "team": [
+      { "species": "Spiritomb", "level": 58, "ability": "Pressure", "item": null, "moves": ["Dark Pulse", "Psychic", "Silver Wind", "Shadow Ball"] },
+      { "species": "Roserade", "level": 58, "ability": "Natural Cure", "item": null, "moves": ["Energy Ball", "Sludge Bomb", "Extrasensory", "Toxic"] },
+      { "species": "Togekiss", "level": 60, "ability": "Hustle", "item": null, "moves": ["Air Slash", "Aura Sphere", "Water Pulse", "Shock Wave"] },
+      { "species": "Lucario", "level": 60, "ability": "Steadfast", "item": null, "moves": ["Aura Sphere", "ExtremeSpeed", "Shadow Ball", "Stone Edge"] },
+      { "species": "Milotic", "level": 58, "ability": "Marvel Scale", "item": null, "moves": ["Surf", "Ice Beam", "Mirror Coat", "Dragon Pulse"] },
+      { "species": "Garchomp", "level": 62, "ability": "Sand Veil", "item": "Sitrus Berry", "moves": ["Dragon Rush", "Earthquake", "Flamethrower", "Giga Impact"] }
+    ]}
+  ]
+}

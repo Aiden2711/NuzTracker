@@ -1,0 +1,19 @@
+{
+  "id": "rising-ruby",
+  "sort": 46,
+  "kind": "romhack",
+  "generation": 6,
+  "dexLimit": 721,
+  "spriteSet": "modern",
+  "versionGroup": "omega-ruby-alpha-sapphire",
+  "trainerSet": "omega-ruby-alpha-sapphire",
+  "speciesData": "rising-ruby",
+  "names": {
+    "de": "Rising Ruby",
+    "en": "Rising Ruby",
+    "fr": "Rising Ruby",
+    "es": "Rising Ruby",
+    "it": "Rising Ruby"
+  },
+  "source": "Bassel-T/nuzlocke.app@2b4f2ec (rrss)"
+}

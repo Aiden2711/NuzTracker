@@ -1,0 +1,21 @@
+{
+  "id": "inclement-emerald",
+  "sort": 31,
+  "kind": "romhack",
+  "generation": 3,
+  "dataGeneration": 7,
+  "dexLimit": 809,
+  "spriteSet": "emerald",
+  "versionGroup": "emerald",
+  "catchEngine": "expansion",
+  "trainerSet": "emerald",
+  "speciesData": "inclement-emerald",
+  "names": {
+    "de": "Inclement Emerald",
+    "en": "Inclement Emerald",
+    "fr": "Inclement Emerald",
+    "es": "Inclement Emerald",
+    "it": "Inclement Emerald"
+  },
+  "source": "Bassel-T/nuzlocke.app@2b4f2ec (incem)"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "emerald-kaizo",
+  "sort": 30,
+  "kind": "romhack",
+  "generation": 3,
+  "dexLimit": 386,
+  "spriteSet": "emerald",
+  "versionGroup": "emerald",
+  "trainerSet": "emerald",
+  "speciesData": "emerald-kaizo",
+  "names": {
+    "de": "Emerald Kaizo",
+    "en": "Emerald Kaizo",
+    "fr": "Emerald Kaizo",
+    "es": "Emerald Kaizo",
+    "it": "Emerald Kaizo"
+  },
+  "source": "Bassel-T/nuzlocke.app@2b4f2ec (emkaizo)"
+}

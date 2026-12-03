@@ -1,0 +1,1288 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Starter",
+      "en": "Starter",
+      "fr": "Starter",
+      "es": "Starter",
+      "it": "Starter"
+    },
+    "type": "static"
+  },
+  {
+    "id": 60,
+    "names": {
+      "de": "Eevee Twinleaf Town",
+      "en": "Eevee Twinleaf Town",
+      "fr": "Eevee Twinleaf Town",
+      "es": "Eevee Twinleaf Town",
+      "it": "Eevee Twinleaf Town"
+    },
+    "type": "static"
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Route 201",
+      "en": "Route 201",
+      "fr": "Route 201",
+      "es": "Route 201",
+      "it": "Route 201"
+    },
+    "type": "route"
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Lake Verity",
+      "en": "Lake Verity",
+      "fr": "Lake Verity",
+      "es": "Lake Verity",
+      "it": "Lake Verity"
+    },
+    "type": "route"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Route 202",
+      "en": "Route 202",
+      "fr": "Route 202",
+      "es": "Route 202",
+      "it": "Route 202"
+    },
+    "type": "route"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Twinleaf Town",
+      "en": "Twinleaf Town",
+      "fr": "Twinleaf Town",
+      "es": "Twinleaf Town",
+      "it": "Twinleaf Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Kanto Starter Jubilife City",
+      "en": "Kanto Starter Jubilife City",
+      "fr": "Kanto Starter Jubilife City",
+      "es": "Kanto Starter Jubilife City",
+      "it": "Kanto Starter Jubilife City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Route 203",
+      "en": "Route 203",
+      "fr": "Route 203",
+      "es": "Route 203",
+      "it": "Route 203"
+    },
+    "type": "route"
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Oreburgh Gate",
+      "en": "Oreburgh Gate",
+      "fr": "Oreburgh Gate",
+      "es": "Oreburgh Gate",
+      "it": "Oreburgh Gate"
+    },
+    "type": "route"
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Oreburgh Mine",
+      "en": "Oreburgh Mine",
+      "fr": "Oreburgh Mine",
+      "es": "Oreburgh Mine",
+      "it": "Oreburgh Mine"
+    },
+    "type": "route"
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Hoenn Starter Oreburgh City",
+      "en": "Hoenn Starter Oreburgh City",
+      "fr": "Hoenn Starter Oreburgh City",
+      "es": "Hoenn Starter Oreburgh City",
+      "it": "Hoenn Starter Oreburgh City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 61,
+    "names": {
+      "de": "Beldum Oreburgh City",
+      "en": "Beldum Oreburgh City",
+      "fr": "Beldum Oreburgh City",
+      "es": "Beldum Oreburgh City",
+      "it": "Beldum Oreburgh City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Route 207",
+      "en": "Route 207",
+      "fr": "Route 207",
+      "es": "Route 207",
+      "it": "Route 207"
+    },
+    "type": "route"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Route 204",
+      "en": "Route 204",
+      "fr": "Route 204",
+      "es": "Route 204",
+      "it": "Route 204"
+    },
+    "type": "route"
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Ravaged Path",
+      "en": "Ravaged Path",
+      "fr": "Ravaged Path",
+      "es": "Ravaged Path",
+      "it": "Ravaged Path"
+    },
+    "type": "route"
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Johto Starter Floaroma Town",
+      "en": "Johto Starter Floaroma Town",
+      "fr": "Johto Starter Floaroma Town",
+      "es": "Johto Starter Floaroma Town",
+      "it": "Johto Starter Floaroma Town"
+    },
+    "type": "static"
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Floaroma Meadow",
+      "en": "Floaroma Meadow",
+      "fr": "Floaroma Meadow",
+      "es": "Floaroma Meadow",
+      "it": "Floaroma Meadow"
+    },
+    "type": "route"
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Route 205",
+      "en": "Route 205",
+      "fr": "Route 205",
+      "es": "Route 205",
+      "it": "Route 205"
+    },
+    "type": "route"
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Valley Windworks",
+      "en": "Valley Windworks",
+      "fr": "Valley Windworks",
+      "es": "Valley Windworks",
+      "it": "Valley Windworks"
+    },
+    "type": "route"
+  },
+  {
+    "id": 62,
+    "names": {
+      "de": "Drifloon Valley Windworks",
+      "en": "Drifloon Valley Windworks",
+      "fr": "Drifloon Valley Windworks",
+      "es": "Drifloon Valley Windworks",
+      "it": "Drifloon Valley Windworks"
+    },
+    "type": "static"
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Eterna Forest",
+      "en": "Eterna Forest",
+      "fr": "Eterna Forest",
+      "es": "Eterna Forest",
+      "it": "Eterna Forest"
+    },
+    "type": "route"
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Old Chateau",
+      "en": "Old Chateau",
+      "fr": "Old Chateau",
+      "es": "Old Chateau",
+      "it": "Old Chateau"
+    },
+    "type": "route"
+  },
+  {
+    "id": 63,
+    "names": {
+      "de": "Rotom Old Chateau",
+      "en": "Rotom Old Chateau",
+      "fr": "Rotom Old Chateau",
+      "es": "Rotom Old Chateau",
+      "it": "Rotom Old Chateau"
+    },
+    "type": "static"
+  },
+  {
+    "id": 107,
+    "names": {
+      "de": "Gengar Old Chateau",
+      "en": "Gengar Old Chateau",
+      "fr": "Gengar Old Chateau",
+      "es": "Gengar Old Chateau",
+      "it": "Gengar Old Chateau"
+    },
+    "type": "static"
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Eterna City",
+      "en": "Eterna City",
+      "fr": "Eterna City",
+      "es": "Eterna City",
+      "it": "Eterna City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 64,
+    "names": {
+      "de": "Togepi Egg Eterna City",
+      "en": "Togepi Egg Eterna City",
+      "fr": "Togepi Egg Eterna City",
+      "es": "Togepi Egg Eterna City",
+      "it": "Togepi Egg Eterna City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Porygon Eterna Building",
+      "en": "Porygon Eterna Building",
+      "fr": "Porygon Eterna Building",
+      "es": "Porygon Eterna Building",
+      "it": "Porygon Eterna Building"
+    },
+    "type": "static"
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Route 206",
+      "en": "Route 206",
+      "fr": "Route 206",
+      "es": "Route 206",
+      "it": "Route 206"
+    },
+    "type": "route"
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Wayward Cave",
+      "en": "Wayward Cave",
+      "fr": "Wayward Cave",
+      "es": "Wayward Cave",
+      "it": "Wayward Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 106,
+    "names": {
+      "de": "Gabite Wayward Cave",
+      "en": "Gabite Wayward Cave",
+      "fr": "Gabite Wayward Cave",
+      "es": "Gabite Wayward Cave",
+      "it": "Gabite Wayward Cave"
+    },
+    "type": "static"
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Mt. Coronet",
+      "en": "Mt. Coronet",
+      "fr": "Mt. Coronet",
+      "es": "Mt. Coronet",
+      "it": "Mt. Coronet"
+    },
+    "type": "route"
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Route 208",
+      "en": "Route 208",
+      "fr": "Route 208",
+      "es": "Route 208",
+      "it": "Route 208"
+    },
+    "type": "route"
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "Route 209",
+      "en": "Route 209",
+      "fr": "Route 209",
+      "es": "Route 209",
+      "it": "Route 209"
+    },
+    "type": "route"
+  },
+  {
+    "id": 65,
+    "names": {
+      "de": "Spiritomb Route 209",
+      "en": "Spiritomb Route 209",
+      "fr": "Spiritomb Route 209",
+      "es": "Spiritomb Route 209",
+      "it": "Spiritomb Route 209"
+    },
+    "type": "static"
+  },
+  {
+    "id": 27,
+    "names": {
+      "de": "Lost Tower",
+      "en": "Lost Tower",
+      "fr": "Lost Tower",
+      "es": "Lost Tower",
+      "it": "Lost Tower"
+    },
+    "type": "route"
+  },
+  {
+    "id": 28,
+    "names": {
+      "de": "Solaceon Ruins",
+      "en": "Solaceon Ruins",
+      "fr": "Solaceon Ruins",
+      "es": "Solaceon Ruins",
+      "it": "Solaceon Ruins"
+    },
+    "type": "route"
+  },
+  {
+    "id": 29,
+    "names": {
+      "de": "Route 210",
+      "en": "Route 210",
+      "fr": "Route 210",
+      "es": "Route 210",
+      "it": "Route 210"
+    },
+    "type": "route"
+  },
+  {
+    "id": 30,
+    "names": {
+      "de": "Route 215",
+      "en": "Route 215",
+      "fr": "Route 215",
+      "es": "Route 215",
+      "it": "Route 215"
+    },
+    "type": "route"
+  },
+  {
+    "id": 32,
+    "names": {
+      "de": "Route 214",
+      "en": "Route 214",
+      "fr": "Route 214",
+      "es": "Route 214",
+      "it": "Route 214"
+    },
+    "type": "route"
+  },
+  {
+    "id": 33,
+    "names": {
+      "de": "Ruin Maniac Cave",
+      "en": "Ruin Maniac Cave",
+      "fr": "Ruin Maniac Cave",
+      "es": "Ruin Maniac Cave",
+      "it": "Ruin Maniac Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 34,
+    "names": {
+      "de": "Maniac Tunnel",
+      "en": "Maniac Tunnel",
+      "fr": "Maniac Tunnel",
+      "es": "Maniac Tunnel",
+      "it": "Maniac Tunnel"
+    },
+    "type": "route"
+  },
+  {
+    "id": 35,
+    "names": {
+      "de": "Valor Lakefront",
+      "en": "Valor Lakefront",
+      "fr": "Valor Lakefront",
+      "es": "Valor Lakefront",
+      "it": "Valor Lakefront"
+    },
+    "type": "route"
+  },
+  {
+    "id": 66,
+    "names": {
+      "de": "Lake Valor",
+      "en": "Lake Valor",
+      "fr": "Lake Valor",
+      "es": "Lake Valor",
+      "it": "Lake Valor"
+    },
+    "type": "route"
+  },
+  {
+    "id": 36,
+    "names": {
+      "de": "Pastoria City",
+      "en": "Pastoria City",
+      "fr": "Pastoria City",
+      "es": "Pastoria City",
+      "it": "Pastoria City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 67,
+    "names": {
+      "de": "Lapras Pastoria City",
+      "en": "Lapras Pastoria City",
+      "fr": "Lapras Pastoria City",
+      "es": "Lapras Pastoria City",
+      "it": "Lapras Pastoria City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 37,
+    "names": {
+      "de": "Great Marsh",
+      "en": "Great Marsh",
+      "fr": "Great Marsh",
+      "es": "Great Marsh",
+      "it": "Great Marsh"
+    },
+    "type": "route"
+  },
+  {
+    "id": 38,
+    "names": {
+      "de": "Route 212",
+      "en": "Route 212",
+      "fr": "Route 212",
+      "es": "Route 212",
+      "it": "Route 212"
+    },
+    "type": "route"
+  },
+  {
+    "id": 39,
+    "names": {
+      "de": "Route 213",
+      "en": "Route 213",
+      "fr": "Route 213",
+      "es": "Route 213",
+      "it": "Route 213"
+    },
+    "type": "route"
+  },
+  {
+    "id": 40,
+    "names": {
+      "de": "Celestic Town",
+      "en": "Celestic Town",
+      "fr": "Celestic Town",
+      "es": "Celestic Town",
+      "it": "Celestic Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 41,
+    "names": {
+      "de": "Fuego Ironworks",
+      "en": "Fuego Ironworks",
+      "fr": "Fuego Ironworks",
+      "es": "Fuego Ironworks",
+      "it": "Fuego Ironworks"
+    },
+    "type": "route"
+  },
+  {
+    "id": 42,
+    "names": {
+      "de": "Route 219",
+      "en": "Route 219",
+      "fr": "Route 219",
+      "es": "Route 219",
+      "it": "Route 219"
+    },
+    "type": "route"
+  },
+  {
+    "id": 43,
+    "names": {
+      "de": "Route 220",
+      "en": "Route 220",
+      "fr": "Route 220",
+      "es": "Route 220",
+      "it": "Route 220"
+    },
+    "type": "route"
+  },
+  {
+    "id": 44,
+    "names": {
+      "de": "Route 221",
+      "en": "Route 221",
+      "fr": "Route 221",
+      "es": "Route 221",
+      "it": "Route 221"
+    },
+    "type": "route"
+  },
+  {
+    "id": 45,
+    "names": {
+      "de": "Route 218",
+      "en": "Route 218",
+      "fr": "Route 218",
+      "es": "Route 218",
+      "it": "Route 218"
+    },
+    "type": "route"
+  },
+  {
+    "id": 46,
+    "names": {
+      "de": "Canalave City",
+      "en": "Canalave City",
+      "fr": "Canalave City",
+      "es": "Canalave City",
+      "it": "Canalave City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 47,
+    "names": {
+      "de": "Iron Island",
+      "en": "Iron Island",
+      "fr": "Iron Island",
+      "es": "Iron Island",
+      "it": "Iron Island"
+    },
+    "type": "route"
+  },
+  {
+    "id": 68,
+    "names": {
+      "de": "Riolu Egg Iron Island",
+      "en": "Riolu Egg Iron Island",
+      "fr": "Riolu Egg Iron Island",
+      "es": "Riolu Egg Iron Island",
+      "it": "Riolu Egg Iron Island"
+    },
+    "type": "static"
+  },
+  {
+    "id": 48,
+    "names": {
+      "de": "Route 211",
+      "en": "Route 211",
+      "fr": "Route 211",
+      "es": "Route 211",
+      "it": "Route 211"
+    },
+    "type": "route"
+  },
+  {
+    "id": 49,
+    "names": {
+      "de": "Route 216",
+      "en": "Route 216",
+      "fr": "Route 216",
+      "es": "Route 216",
+      "it": "Route 216"
+    },
+    "type": "route"
+  },
+  {
+    "id": 50,
+    "names": {
+      "de": "Route 217",
+      "en": "Route 217",
+      "fr": "Route 217",
+      "es": "Route 217",
+      "it": "Route 217"
+    },
+    "type": "route"
+  },
+  {
+    "id": 51,
+    "names": {
+      "de": "Acuity Lakefront",
+      "en": "Acuity Lakefront",
+      "fr": "Acuity Lakefront",
+      "es": "Acuity Lakefront",
+      "it": "Acuity Lakefront"
+    },
+    "type": "route"
+  },
+  {
+    "id": 52,
+    "names": {
+      "de": "Lake Acuity",
+      "en": "Lake Acuity",
+      "fr": "Lake Acuity",
+      "es": "Lake Acuity",
+      "it": "Lake Acuity"
+    },
+    "type": "route"
+  },
+  {
+    "id": 69,
+    "names": {
+      "de": "Uxie Acuity Cavern",
+      "en": "Uxie Acuity Cavern",
+      "fr": "Uxie Acuity Cavern",
+      "es": "Uxie Acuity Cavern",
+      "it": "Uxie Acuity Cavern"
+    },
+    "type": "static"
+  },
+  {
+    "id": 70,
+    "names": {
+      "de": "Azelf Valor Cavern",
+      "en": "Azelf Valor Cavern",
+      "fr": "Azelf Valor Cavern",
+      "es": "Azelf Valor Cavern",
+      "it": "Azelf Valor Cavern"
+    },
+    "type": "static"
+  },
+  {
+    "id": 71,
+    "names": {
+      "de": "Mesprit Verity Cavern",
+      "en": "Mesprit Verity Cavern",
+      "fr": "Mesprit Verity Cavern",
+      "es": "Mesprit Verity Cavern",
+      "it": "Mesprit Verity Cavern"
+    },
+    "type": "static"
+  },
+  {
+    "id": 54,
+    "names": {
+      "de": "Route 222",
+      "en": "Route 222",
+      "fr": "Route 222",
+      "es": "Route 222",
+      "it": "Route 222"
+    },
+    "type": "route"
+  },
+  {
+    "id": 55,
+    "names": {
+      "de": "Sunyshore City",
+      "en": "Sunyshore City",
+      "fr": "Sunyshore City",
+      "es": "Sunyshore City",
+      "it": "Sunyshore City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 56,
+    "names": {
+      "de": "Route 223",
+      "en": "Route 223",
+      "fr": "Route 223",
+      "es": "Route 223",
+      "it": "Route 223"
+    },
+    "type": "route"
+  },
+  {
+    "id": 59,
+    "names": {
+      "de": "Victory Road",
+      "en": "Victory Road",
+      "fr": "Victory Road",
+      "es": "Victory Road",
+      "it": "Victory Road"
+    },
+    "type": "route"
+  },
+  {
+    "id": 57,
+    "names": {
+      "de": "Pokémon League",
+      "en": "Pokémon League",
+      "fr": "Pokémon League",
+      "es": "Pokémon League",
+      "it": "Pokémon League"
+    },
+    "type": "route"
+  },
+  {
+    "id": 58,
+    "names": {
+      "de": "Route 224",
+      "en": "Route 224",
+      "fr": "Route 224",
+      "es": "Route 224",
+      "it": "Route 224"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 72,
+    "names": {
+      "de": "Route 225",
+      "en": "Route 225",
+      "fr": "Route 225",
+      "es": "Route 225",
+      "it": "Route 225"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 73,
+    "names": {
+      "de": "Route 226",
+      "en": "Route 226",
+      "fr": "Route 226",
+      "es": "Route 226",
+      "it": "Route 226"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 74,
+    "names": {
+      "de": "Route 227",
+      "en": "Route 227",
+      "fr": "Route 227",
+      "es": "Route 227",
+      "it": "Route 227"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 75,
+    "names": {
+      "de": "Route 228",
+      "en": "Route 228",
+      "fr": "Route 228",
+      "es": "Route 228",
+      "it": "Route 228"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 76,
+    "names": {
+      "de": "Route 229",
+      "en": "Route 229",
+      "fr": "Route 229",
+      "es": "Route 229",
+      "it": "Route 229"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 77,
+    "names": {
+      "de": "Route 230",
+      "en": "Route 230",
+      "fr": "Route 230",
+      "es": "Route 230",
+      "it": "Route 230"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 78,
+    "names": {
+      "de": "Trophy Garden",
+      "en": "Trophy Garden",
+      "fr": "Trophy Garden",
+      "es": "Trophy Garden",
+      "it": "Trophy Garden"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 79,
+    "names": {
+      "de": "Resort Area",
+      "en": "Resort Area",
+      "fr": "Resort Area",
+      "es": "Resort Area",
+      "it": "Resort Area"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 80,
+    "names": {
+      "de": "Sendoff Spring",
+      "en": "Sendoff Spring",
+      "fr": "Sendoff Spring",
+      "es": "Sendoff Spring",
+      "it": "Sendoff Spring"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 53,
+    "names": {
+      "de": "Snowpoint Temple",
+      "en": "Snowpoint Temple",
+      "fr": "Snowpoint Temple",
+      "es": "Snowpoint Temple",
+      "it": "Snowpoint Temple"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 81,
+    "names": {
+      "de": "Regigigas Snowpoint Temple",
+      "en": "Regigigas Snowpoint Temple",
+      "fr": "Regigigas Snowpoint Temple",
+      "es": "Regigigas Snowpoint Temple",
+      "it": "Regigigas Snowpoint Temple"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 82,
+    "names": {
+      "de": "Stark Mountain",
+      "en": "Stark Mountain",
+      "fr": "Stark Mountain",
+      "es": "Stark Mountain",
+      "it": "Stark Mountain"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 83,
+    "names": {
+      "de": "Heatran Stark Mountain",
+      "en": "Heatran Stark Mountain",
+      "fr": "Heatran Stark Mountain",
+      "es": "Heatran Stark Mountain",
+      "it": "Heatran Stark Mountain"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 84,
+    "names": {
+      "de": "Groudon Stark Mountain",
+      "en": "Groudon Stark Mountain",
+      "fr": "Groudon Stark Mountain",
+      "es": "Groudon Stark Mountain",
+      "it": "Groudon Stark Mountain"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 111,
+    "names": {
+      "de": "Kyogre Mt. Coronet",
+      "en": "Kyogre Mt. Coronet",
+      "fr": "Kyogre Mt. Coronet",
+      "es": "Kyogre Mt. Coronet",
+      "it": "Kyogre Mt. Coronet"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 112,
+    "names": {
+      "de": "Rayquaza Pokémon League",
+      "en": "Rayquaza Pokémon League",
+      "fr": "Rayquaza Pokémon League",
+      "es": "Rayquaza Pokémon League",
+      "it": "Rayquaza Pokémon League"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 85,
+    "names": {
+      "de": "Turnback Cave",
+      "en": "Turnback Cave",
+      "fr": "Turnback Cave",
+      "es": "Turnback Cave",
+      "it": "Turnback Cave"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 86,
+    "names": {
+      "de": "Giratina Turnback Cave",
+      "en": "Giratina Turnback Cave",
+      "fr": "Giratina Turnback Cave",
+      "es": "Giratina Turnback Cave",
+      "it": "Giratina Turnback Cave"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 87,
+    "names": {
+      "de": "Dialga Spear Pillar",
+      "en": "Dialga Spear Pillar",
+      "fr": "Dialga Spear Pillar",
+      "es": "Dialga Spear Pillar",
+      "it": "Dialga Spear Pillar"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 88,
+    "names": {
+      "de": "Palkia Spear Pillar",
+      "en": "Palkia Spear Pillar",
+      "fr": "Palkia Spear Pillar",
+      "es": "Palkia Spear Pillar",
+      "it": "Palkia Spear Pillar"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 89,
+    "names": {
+      "de": "Regirock Rock Peak Ruins",
+      "en": "Regirock Rock Peak Ruins",
+      "fr": "Regirock Rock Peak Ruins",
+      "es": "Regirock Rock Peak Ruins",
+      "it": "Regirock Rock Peak Ruins"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 90,
+    "names": {
+      "de": "Regice Iceberg Ruins",
+      "en": "Regice Iceberg Ruins",
+      "fr": "Regice Iceberg Ruins",
+      "es": "Regice Iceberg Ruins",
+      "it": "Regice Iceberg Ruins"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 91,
+    "names": {
+      "de": "Registeel Iron Ruins",
+      "en": "Registeel Iron Ruins",
+      "fr": "Registeel Iron Ruins",
+      "es": "Registeel Iron Ruins",
+      "it": "Registeel Iron Ruins"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 92,
+    "names": {
+      "de": "Cresselia Fullmoon Island",
+      "en": "Cresselia Fullmoon Island",
+      "fr": "Cresselia Fullmoon Island",
+      "es": "Cresselia Fullmoon Island",
+      "it": "Cresselia Fullmoon Island"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 93,
+    "names": {
+      "de": "Latias Fullmoon Island",
+      "en": "Latias Fullmoon Island",
+      "fr": "Latias Fullmoon Island",
+      "es": "Latias Fullmoon Island",
+      "it": "Latias Fullmoon Island"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 94,
+    "names": {
+      "de": "Latios Fullmoon Island",
+      "en": "Latios Fullmoon Island",
+      "fr": "Latios Fullmoon Island",
+      "es": "Latios Fullmoon Island",
+      "it": "Latios Fullmoon Island"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 95,
+    "names": {
+      "de": "Darkrai Newmoon Island",
+      "en": "Darkrai Newmoon Island",
+      "fr": "Darkrai Newmoon Island",
+      "es": "Darkrai Newmoon Island",
+      "it": "Darkrai Newmoon Island"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 96,
+    "names": {
+      "de": "Shaymin Flower Paradise",
+      "en": "Shaymin Flower Paradise",
+      "fr": "Shaymin Flower Paradise",
+      "es": "Shaymin Flower Paradise",
+      "it": "Shaymin Flower Paradise"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 97,
+    "names": {
+      "de": "Arceus Hall of Origin",
+      "en": "Arceus Hall of Origin",
+      "fr": "Arceus Hall of Origin",
+      "es": "Arceus Hall of Origin",
+      "it": "Arceus Hall of Origin"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 31,
+    "names": {
+      "de": "Deoxys Veilstone City",
+      "en": "Deoxys Veilstone City",
+      "fr": "Deoxys Veilstone City",
+      "es": "Deoxys Veilstone City",
+      "it": "Deoxys Veilstone City"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 98,
+    "names": {
+      "de": "Zapdos Valley Windworks",
+      "en": "Zapdos Valley Windworks",
+      "fr": "Zapdos Valley Windworks",
+      "es": "Zapdos Valley Windworks",
+      "it": "Zapdos Valley Windworks"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 108,
+    "names": {
+      "de": "Articuno Mt. Coronet",
+      "en": "Articuno Mt. Coronet",
+      "fr": "Articuno Mt. Coronet",
+      "es": "Articuno Mt. Coronet",
+      "it": "Articuno Mt. Coronet"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 109,
+    "names": {
+      "de": "Moltres Victory Road",
+      "en": "Moltres Victory Road",
+      "fr": "Moltres Victory Road",
+      "es": "Moltres Victory Road",
+      "it": "Moltres Victory Road"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 99,
+    "names": {
+      "de": "Celebi Eterna Forest",
+      "en": "Celebi Eterna Forest",
+      "fr": "Celebi Eterna Forest",
+      "es": "Celebi Eterna Forest",
+      "it": "Celebi Eterna Forest"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 100,
+    "names": {
+      "de": "Jirachi Solaceon Ruins",
+      "en": "Jirachi Solaceon Ruins",
+      "fr": "Jirachi Solaceon Ruins",
+      "es": "Jirachi Solaceon Ruins",
+      "it": "Jirachi Solaceon Ruins"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 113,
+    "names": {
+      "de": "Mew Route 201",
+      "en": "Mew Route 201",
+      "fr": "Mew Route 201",
+      "es": "Mew Route 201",
+      "it": "Mew Route 201"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 101,
+    "names": {
+      "de": "Mewtwo Oreburgh Gate",
+      "en": "Mewtwo Oreburgh Gate",
+      "fr": "Mewtwo Oreburgh Gate",
+      "es": "Mewtwo Oreburgh Gate",
+      "it": "Mewtwo Oreburgh Gate"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 102,
+    "names": {
+      "de": "Raikou Route 208",
+      "en": "Raikou Route 208",
+      "fr": "Raikou Route 208",
+      "es": "Raikou Route 208",
+      "it": "Raikou Route 208"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 103,
+    "names": {
+      "de": "Entei Route 211",
+      "en": "Entei Route 211",
+      "fr": "Entei Route 211",
+      "es": "Entei Route 211",
+      "it": "Entei Route 211"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 104,
+    "names": {
+      "de": "Suicune Route 213",
+      "en": "Suicune Route 213",
+      "fr": "Suicune Route 213",
+      "es": "Suicune Route 213",
+      "it": "Suicune Route 213"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 110,
+    "names": {
+      "de": "Lugia Route 220",
+      "en": "Lugia Route 220",
+      "fr": "Lugia Route 220",
+      "es": "Lugia Route 220",
+      "it": "Lugia Route 220"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 105,
+    "names": {
+      "de": "Ho-Oh Route 209",
+      "en": "Ho-Oh Route 209",
+      "fr": "Ho-Oh Route 209",
+      "es": "Ho-Oh Route 209",
+      "it": "Ho-Oh Route 209"
+    },
+    "type": "static",
+    "postgame": true
+  }
+]

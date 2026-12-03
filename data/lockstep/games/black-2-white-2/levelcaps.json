@@ -1,0 +1,601 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Matisse",
+      "en": "Hugh",
+      "fr": "Matis",
+      "es": "Matís",
+      "it": "Toni"
+    },
+    "location": {
+      "de": "Eventura City",
+      "en": "Aspertia City",
+      "fr": "Pavonnay",
+      "es": "Ciudad Engobe",
+      "it": "Alisopoli"
+    },
+    "badge": null,
+    "max_level": 5
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Matisse",
+      "en": "Hugh",
+      "fr": "Matis",
+      "es": "Matís",
+      "it": "Toni"
+    },
+    "location": {
+      "de": "Dausing-Hof",
+      "en": "Floccesy Ranch",
+      "fr": "Ranch d'Amaillide",
+      "es": "Rancho Ocre",
+      "it": "Fattoria di Venturia"
+    },
+    "badge": null,
+    "max_level": 8
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Cheren",
+      "en": "Cheren",
+      "fr": "Cheren",
+      "es": "Cheren",
+      "it": "Cheren"
+    },
+    "location": {
+      "de": "Route 2",
+      "en": "Route 2",
+      "fr": "Route 2",
+      "es": "Ruta 2",
+      "it": "Percorso 2"
+    },
+    "badge": {
+      "de": "Grundorden",
+      "en": "Basic Badge",
+      "fr": "Badge Basique",
+      "es": "Medalla Base",
+      "it": "Medaglia Base"
+    },
+    "max_level": 13
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Mica",
+      "en": "Roxie",
+      "fr": "Strykna",
+      "es": "Hiedra",
+      "it": "Velia"
+    },
+    "location": {
+      "de": "Vapydro City",
+      "en": "Virbank City",
+      "fr": "Ondes-sur-Mer",
+      "es": "Ciudad Hormigón",
+      "it": "Zondopoli"
+    },
+    "badge": {
+      "de": "Giftorden",
+      "en": "Toxic Badge",
+      "fr": "Badge Toxique",
+      "es": "Medalla Ponzoña",
+      "it": "Medaglia Arsenico"
+    },
+    "max_level": 18
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Artie",
+      "en": "Burgh",
+      "fr": "Burgh",
+      "es": "Burgh",
+      "it": "Burgh"
+    },
+    "location": {
+      "de": "Stratos City",
+      "en": "Castelia City",
+      "fr": "Volucité",
+      "es": "Ciudad Porcelana",
+      "it": "Austropoli"
+    },
+    "badge": {
+      "de": "Käferorden",
+      "en": "Insect Badge",
+      "fr": "Badge Élytre",
+      "es": "Medalla Élitro",
+      "it": "Medaglia Scarabeo"
+    },
+    "max_level": 24
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Achromas",
+      "en": "Colress",
+      "fr": "Nikolaï",
+      "es": "Acromo",
+      "it": "Acromio"
+    },
+    "location": {
+      "de": "Route 4",
+      "en": "Route 4",
+      "fr": "Route 4",
+      "es": "Ruta 4",
+      "it": "Percorso 4"
+    },
+    "badge": null,
+    "max_level": 23
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Hin & Her",
+      "en": "Ingo & Emmet",
+      "fr": "Chammal & Chamsin",
+      "es": "Fero & Caril",
+      "it": "Andy & Torn"
+    },
+    "location": {
+      "de": "Rayono City, Kampfmetro",
+      "en": "Nimbasa Subway",
+      "fr": "Méanville, Métro de Combat",
+      "es": "Ciudad Mayólica, Metro Batalla",
+      "it": "Sciroccopoli, Metrò Lotta"
+    },
+    "badge": null,
+    "max_level": 26
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Kamilla",
+      "en": "Elesa",
+      "fr": "Elesa",
+      "es": "Elesa",
+      "it": "Elesa"
+    },
+    "location": {
+      "de": "Rayono City",
+      "en": "Nimbasa City",
+      "fr": "Méanville",
+      "es": "Ciudad Mayólica",
+      "it": "Sciroccopoli"
+    },
+    "badge": {
+      "de": "Voltorden",
+      "en": "Bolt Badge",
+      "fr": "Badge Volt",
+      "es": "Medalla Voltio",
+      "it": "Medaglia Volt"
+    },
+    "max_level": 30
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Turner",
+      "en": "Clay",
+      "fr": "Clay",
+      "es": "Clay",
+      "it": "Clay"
+    },
+    "location": {
+      "de": "Marea City",
+      "en": "Driftveil City",
+      "fr": "Port Yoneuve",
+      "es": "Ciudad Fayenza",
+      "it": "Libecciopoli"
+    },
+    "badge": {
+      "de": "Seismo-Orden",
+      "en": "Quake Badge",
+      "fr": "Badge Sismique",
+      "es": "Medalla Temblor",
+      "it": "Medaglia Sisma"
+    },
+    "max_level": 33
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Matisse",
+      "en": "Hugh",
+      "fr": "Matis",
+      "es": "Matís",
+      "it": "Toni"
+    },
+    "location": {
+      "de": "Marea-Turnier, Runde 1",
+      "en": "Driftveil Tournament Round 1",
+      "fr": "Tournoi de Port Yoneuve, manche 1",
+      "es": "Torneo de Ciudad Fayenza, ronda 1",
+      "it": "Torneo di Libecciopoli, turno 1"
+    },
+    "badge": null,
+    "max_level": 25
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Cheren",
+      "en": "Cheren",
+      "fr": "Cheren",
+      "es": "Cheren",
+      "it": "Cheren"
+    },
+    "location": {
+      "de": "Marea-Turnier, Runde 2",
+      "en": "Driftveil Tournament Round 2",
+      "fr": "Tournoi de Port Yoneuve, manche 2",
+      "es": "Torneo de Ciudad Fayenza, ronda 2",
+      "it": "Torneo di Libecciopoli, turno 2"
+    },
+    "badge": null,
+    "max_level": 25
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Achromas",
+      "en": "Colress",
+      "fr": "Nikolaï",
+      "es": "Acromo",
+      "it": "Acromio"
+    },
+    "location": {
+      "de": "Marea-Turnier, Runde 3",
+      "en": "Driftveil Tournament Round 3",
+      "fr": "Tournoi de Port Yoneuve, manche 3",
+      "es": "Torneo de Ciudad Fayenza, ronda 3",
+      "it": "Torneo di Libecciopoli, turno 3"
+    },
+    "badge": null,
+    "max_level": 25
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Géraldine",
+      "en": "Skyla",
+      "fr": "Skyla",
+      "es": "Skyla",
+      "it": "Skyla"
+    },
+    "location": {
+      "de": "Panaero City",
+      "en": "Mistralton City",
+      "fr": "Parsemille",
+      "es": "Ciudad Loza",
+      "it": "Ponentopoli"
+    },
+    "badge": {
+      "de": "Jetorden",
+      "en": "Jet Badge",
+      "fr": "Badge Jet",
+      "es": "Medalla Jet",
+      "it": "Medaglia Jet"
+    },
+    "max_level": 39
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Matisse",
+      "en": "Hugh",
+      "fr": "Matis",
+      "es": "Matís",
+      "it": "Toni"
+    },
+    "location": {
+      "de": "Ondula",
+      "en": "Undella Town",
+      "fr": "Vaguelone",
+      "es": "Pueblo Arenisca",
+      "it": "Spiraria"
+    },
+    "badge": null,
+    "max_level": 41
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Violaceus & Rüpel",
+      "en": "Zinzolin & Grunt",
+      "fr": "Lilien & Sbire",
+      "es": "Menek & Recluta",
+      "it": "Violante & Recluta"
+    },
+    "location": {
+      "de": "Tessera",
+      "en": "Lacunosa Town",
+      "fr": "Entrelasque",
+      "es": "Pueblo Ladrillo",
+      "it": "Fortebrezza"
+    },
+    "badge": null,
+    "max_level": 44
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Lysander",
+      "en": "Drayden",
+      "fr": "Drayden",
+      "es": "Drayden",
+      "it": "Drayden"
+    },
+    "location": {
+      "de": "Twindrake City",
+      "en": "Opelucid City",
+      "fr": "Janusia",
+      "es": "Ciudad Caolín",
+      "it": "Boreduopoli"
+    },
+    "badge": {
+      "de": "Legendenorden",
+      "en": "Legend Badge",
+      "fr": "Badge Mythe",
+      "es": "Medalla Leyenda",
+      "it": "Medaglia Leggenda"
+    },
+    "max_level": 48
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Violaceus",
+      "en": "Zinzolin",
+      "fr": "Lilien",
+      "es": "Menek",
+      "it": "Violante"
+    },
+    "location": {
+      "de": "Twindrake City",
+      "en": "Opelucid City",
+      "fr": "Janusia",
+      "es": "Ciudad Caolín",
+      "it": "Boreduopoli"
+    },
+    "badge": null,
+    "max_level": 48
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Shadow",
+      "en": "Shadow",
+      "fr": "Shadow",
+      "es": "Shadow",
+      "it": "Shadow"
+    },
+    "location": {
+      "de": "Twindrake City",
+      "en": "Opelucid City",
+      "fr": "Janusia",
+      "es": "Ciudad Caolín",
+      "it": "Boreduopoli"
+    },
+    "badge": null,
+    "max_level": 48
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Benson",
+      "en": "Marlon",
+      "fr": "Amana",
+      "es": "Ciprián",
+      "it": "Ciprian"
+    },
+    "location": {
+      "de": "Abidaya City",
+      "en": "Humilau City",
+      "fr": "Papeloa",
+      "es": "Ciudad Marga",
+      "it": "Grecalopoli"
+    },
+    "badge": {
+      "de": "Wellenorden",
+      "en": "Wave Badge",
+      "fr": "Badge Vague",
+      "es": "Medalla Ola",
+      "it": "Medaglia Onda"
+    },
+    "max_level": 51
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Violaceus & Rüpel",
+      "en": "Zinzolin & grunt",
+      "fr": "Lilien & Sbire",
+      "es": "Menek & Recluta",
+      "it": "Violante & Recluta"
+    },
+    "location": {
+      "de": "Kommandozentrale",
+      "en": "Command Center",
+      "fr": "Centre de commandement",
+      "es": "Centro de mando",
+      "it": "Centro di comando"
+    },
+    "badge": null,
+    "max_level": 50
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Violaceus",
+      "en": "Zinzolin",
+      "fr": "Lilien",
+      "es": "Menek",
+      "it": "Violante"
+    },
+    "location": {
+      "de": "Kyurems Aufenthaltsort",
+      "en": "Kyurem's Location",
+      "fr": "Emplacement de Kyurem",
+      "es": "Ubicación de Kyurem",
+      "it": "Posizione di Kyurem"
+    },
+    "badge": null,
+    "max_level": 51
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Achromas",
+      "en": "Colress",
+      "fr": "Nikolaï",
+      "es": "Acromo",
+      "it": "Acromio"
+    },
+    "location": {
+      "de": "Kontrollraum",
+      "en": "Control Room",
+      "fr": "Salle de contrôle",
+      "es": "Sala de control",
+      "it": "Sala di controllo"
+    },
+    "badge": null,
+    "max_level": 52
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "G-Cis",
+      "en": "Ghetsis",
+      "fr": "Ghetsis",
+      "es": "Ghetsis",
+      "it": "Ghetsis"
+    },
+    "location": {
+      "de": "Riesengrotte",
+      "en": "Giant Chasm",
+      "fr": "Grotte Cyclopéenne",
+      "es": "Boquete Gigante",
+      "it": "Fossa Gigante"
+    },
+    "badge": null,
+    "max_level": 52
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Matisse",
+      "en": "Hugh",
+      "fr": "Matis",
+      "es": "Matís",
+      "it": "Toni"
+    },
+    "location": {
+      "de": "Siegesstraße",
+      "en": "Victory Road",
+      "fr": "Route Victoire",
+      "es": "Calle Victoria",
+      "it": "Via Vittoria"
+    },
+    "badge": null,
+    "max_level": 57
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Anissa",
+      "en": "Shauntal",
+      "fr": "Shauntal",
+      "es": "Shauntal",
+      "it": "Shauntal"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Conseil 4",
+      "es": "Alto Mando",
+      "it": "Superquattro"
+    },
+    "badge": null,
+    "max_level": 58
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "Astor",
+      "en": "Grimsley",
+      "fr": "Grimsley",
+      "es": "Grimsley",
+      "it": "Grimsley"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Conseil 4",
+      "es": "Alto Mando",
+      "it": "Superquattro"
+    },
+    "badge": null,
+    "max_level": 58
+  },
+  {
+    "id": 27,
+    "names": {
+      "de": "Kattlea",
+      "en": "Caitlin",
+      "fr": "Caitlin",
+      "es": "Caitlin",
+      "it": "Caitlin"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Conseil 4",
+      "es": "Alto Mando",
+      "it": "Superquattro"
+    },
+    "badge": null,
+    "max_level": 58
+  },
+  {
+    "id": 28,
+    "names": {
+      "de": "Eugen",
+      "en": "Marshal",
+      "fr": "Marshal",
+      "es": "Marshal",
+      "it": "Marshal"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Conseil 4",
+      "es": "Alto Mando",
+      "it": "Superquattro"
+    },
+    "badge": null,
+    "max_level": 58
+  },
+  {
+    "id": 29,
+    "names": {
+      "de": "Lilia",
+      "en": "Iris",
+      "fr": "Iris",
+      "es": "Iris",
+      "it": "Iris"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Conseil 4",
+      "es": "Alto Mando",
+      "it": "Superquattro"
+    },
+    "badge": null,
+    "max_level": 59
+  }
+]

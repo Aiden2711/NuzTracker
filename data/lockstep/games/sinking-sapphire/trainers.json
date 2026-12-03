@@ -1,0 +1,3082 @@
+{
+ "5": [
+  {
+   "name": {
+    "de": "Norman",
+    "en": "Norman",
+    "fr": "Norman",
+    "es": "Norman",
+    "it": "Norman"
+   },
+   "class": {
+    "en": "Leader"
+   },
+   "levelCapId": 11,
+   "team": [
+    {
+     "pokemonId": 424,
+     "level": 40,
+     "moves": [
+      "fake-out",
+      "double-hit",
+      "acrobatics",
+      "knock-off"
+     ],
+     "item": "normal-gem",
+     "ability": "technician"
+    },
+    {
+     "pokemonId": 295,
+     "level": 40,
+     "moves": [
+      "boomburst",
+      "flamethrower",
+      "ice-beam",
+      "thunderbolt"
+     ],
+     "item": "wise-glasses",
+     "ability": "scrappy"
+    },
+    {
+     "pokemonId": 398,
+     "level": 40,
+     "moves": [
+      "retaliate",
+      "close-combat",
+      "u-turn",
+      "sky-attack"
+     ],
+     "item": "power-herb",
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 586,
+     "level": 40,
+     "moves": [
+      "retaliate",
+      "horn-leech",
+      "jump-kick",
+      "megahorn"
+     ],
+     "item": "assault-vest",
+     "ability": "sap-sipper"
+    },
+    {
+     "pokemonId": 626,
+     "level": 40,
+     "moves": [
+      "head-charge",
+      "zen-headbutt",
+      "megahorn",
+      "revenge"
+     ],
+     "item": "silk-scarf",
+     "ability": "reckless"
+    },
+    {
+     "pokemonId": 289,
+     "level": 42,
+     "moves": [
+      "retaliate",
+      "rock-slide",
+      "play-rough",
+      "slack-off"
+     ],
+     "item": "sitrus-berry",
+     "ability": "truant"
+    }
+   ]
+  }
+ ],
+ "8": [
+  {
+   "name": {
+    "de": "Roxanne",
+    "en": "Roxanne",
+    "fr": "Roxanne",
+    "es": "Roxanne",
+    "it": "Roxanne"
+   },
+   "class": {
+    "en": "Leader"
+   },
+   "levelCapId": 2,
+   "team": [
+    {
+     "pokemonId": 566,
+     "level": 14,
+     "moves": [
+      "rock-tomb",
+      "wing-attack",
+      "double-team",
+      "quick-attack"
+     ],
+     "item": "sharp-beak",
+     "ability": "defeatist"
+    },
+    {
+     "pokemonId": 138,
+     "level": 14,
+     "moves": [
+      "ancient-power",
+      "bubble-beam",
+      "icy-wind",
+      "tickle"
+     ],
+     "item": "mystic-water",
+     "ability": "weak-armor"
+    },
+    {
+     "pokemonId": 696,
+     "level": 14,
+     "moves": [
+      "rock-tomb",
+      "dragon-pulse",
+      "bite",
+      "stealth-rock"
+     ],
+     "item": "dragon-fang",
+     "ability": "strong-jaw"
+    },
+    {
+     "pokemonId": 347,
+     "level": 14,
+     "moves": [
+      "rock-tomb",
+      "bug-bite",
+      "aqua-jet",
+      "sandstorm"
+     ],
+     "item": "silver-powder",
+     "ability": "battle-armor"
+    },
+    {
+     "pokemonId": 345,
+     "level": 14,
+     "moves": [
+      "rock-tomb",
+      "bullet-seed",
+      "acid",
+      "sandstorm"
+     ],
+     "item": "miracle-seed",
+     "ability": "storm-drain"
+    },
+    {
+     "pokemonId": 299,
+     "level": 16,
+     "moves": [
+      "rock-tomb",
+      "magnitude",
+      "zap-cannon",
+      "lock-on"
+     ],
+     "item": "sitrus-berry",
+     "ability": "sand-force"
+    }
+   ]
+  }
+ ],
+ "12": [
+  {
+   "name": {
+    "de": "Brawly",
+    "en": "Brawly",
+    "fr": "Brawly",
+    "es": "Brawly",
+    "it": "Brawly"
+   },
+   "class": {
+    "en": "Leader"
+   },
+   "levelCapId": 3,
+   "team": [
+    {
+     "pokemonId": 66,
+     "level": 17,
+     "moves": [
+      "bulk-up",
+      "low-sweep",
+      "bullet-punch",
+      "rock-tomb"
+     ],
+     "item": "berry-juice",
+     "ability": "no-guard"
+    },
+    {
+     "pokemonId": 307,
+     "level": 17,
+     "moves": [
+      "substitute",
+      "focus-punch",
+      "psyshock",
+      "shadow-ball"
+     ],
+     "item": "black-belt",
+     "ability": "pure-power"
+    },
+    {
+     "pokemonId": 674,
+     "level": 17,
+     "moves": [
+      "bulk-up",
+      "power-up-punch",
+      "shadow-claw",
+      "aerial-ace"
+     ],
+     "item": "muscle-band",
+     "ability": "iron-fist"
+    },
+    {
+     "pokemonId": 559,
+     "level": 17,
+     "moves": [
+      "headbutt",
+      "drain-punch",
+      "feint-attack",
+      "fake-out"
+     ],
+     "item": "assault-vest",
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 619,
+     "level": 17,
+     "moves": [
+      "calm-mind",
+      "fake-out",
+      "aura-sphere",
+      "hidden-power"
+     ],
+     "item": "wise-glasses",
+     "ability": "inner-focus"
+    },
+    {
+     "pokemonId": 297,
+     "level": 19,
+     "moves": [
+      "bulk-up",
+      "arm-thrust",
+      "bullet-punch",
+      "smack-down"
+     ],
+     "item": "sitrus-berry",
+     "ability": "sheer-force"
+    }
+   ]
+  }
+ ],
+ "17": [
+  {
+   "name": {
+    "en": "Brendan"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 4,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 22,
+     "moves": [
+      "brave-bird",
+      "quick-attack",
+      "focus-energy",
+      "double-team"
+     ],
+     "item": "silk-scarf",
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 77,
+     "level": 22,
+     "moves": [
+      "flame-charge",
+      "double-kick",
+      "stomp",
+      "hypnosis"
+     ],
+     "item": "charcoal",
+     "ability": "flame-body"
+    },
+    {
+     "pokemonId": 320,
+     "level": 22,
+     "moves": [
+      "water-pulse",
+      "rollout",
+      "fissure",
+      "body-slam"
+     ],
+     "item": "mystic-water",
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 253,
+     "level": 24,
+     "moves": [
+      "grass-pledge",
+      "aerial-ace",
+      "dragon-breath",
+      "grass-whistle"
+     ],
+     "item": "sitrus-berry",
+     "ability": "overgrow"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Brendan"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 4,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 22,
+     "moves": [
+      "brave-bird",
+      "quick-attack",
+      "focus-energy",
+      "double-team"
+     ],
+     "item": "silk-scarf",
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 320,
+     "level": 22,
+     "moves": [
+      "water-pulse",
+      "rollout",
+      "body-slam",
+      "fissure"
+     ],
+     "item": "mystic-water",
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 285,
+     "level": 22,
+     "moves": [
+      "bullet-seed",
+      "toxic",
+      "headbutt",
+      "leech-seed"
+     ],
+     "item": "miracle-seed",
+     "ability": "quick-feet"
+    },
+    {
+     "pokemonId": 256,
+     "level": 24,
+     "moves": [
+      "fire-pledge",
+      "double-kick",
+      "aerial-ace",
+      "feather-dance"
+     ],
+     "item": "sitrus-berry",
+     "ability": "blaze"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Brendan"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 4,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 22,
+     "moves": [
+      "brave-bird",
+      "quick-attack",
+      "focus-energy",
+      "double-team"
+     ],
+     "item": "silk-scarf",
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 285,
+     "level": 22,
+     "moves": [
+      "bullet-seed",
+      "headbutt",
+      "toxic",
+      "leech-seed"
+     ],
+     "item": "miracle-seed",
+     "ability": "quick-feet"
+    },
+    {
+     "pokemonId": 77,
+     "level": 22,
+     "moves": [
+      "flame-charge",
+      "double-kick",
+      "hypnosis",
+      "stomp"
+     ],
+     "item": "charcoal",
+     "ability": "flame-body"
+    },
+    {
+     "pokemonId": 259,
+     "level": 24,
+     "moves": [
+      "water-pledge",
+      "dig",
+      "rock-tomb",
+      "curse"
+     ],
+     "item": "sitrus-berry",
+     "ability": "torrent"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 4,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 22,
+     "moves": [
+      "brave-bird",
+      "quick-attack",
+      "focus-energy",
+      "double-team"
+     ],
+     "item": "silk-scarf",
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 77,
+     "level": 22,
+     "moves": [
+      "flame-charge",
+      "double-kick",
+      "stomp",
+      "hypnosis"
+     ],
+     "item": "charcoal",
+     "ability": "flame-body"
+    },
+    {
+     "pokemonId": 320,
+     "level": 22,
+     "moves": [
+      "water-pulse",
+      "rollout",
+      "fissure",
+      "body-slam"
+     ],
+     "item": "mystic-water",
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 253,
+     "level": 24,
+     "moves": [
+      "grass-pledge",
+      "aerial-ace",
+      "dragon-breath",
+      "grass-whistle"
+     ],
+     "item": "sitrus-berry",
+     "ability": "overgrow"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 4,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 22,
+     "moves": [
+      "brave-bird",
+      "quick-attack",
+      "focus-energy",
+      "double-team"
+     ],
+     "item": "silk-scarf",
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 320,
+     "level": 22,
+     "moves": [
+      "water-pulse",
+      "rollout",
+      "body-slam",
+      "fissure"
+     ],
+     "item": "mystic-water",
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 285,
+     "level": 22,
+     "moves": [
+      "bullet-seed",
+      "toxic",
+      "headbutt",
+      "leech-seed"
+     ],
+     "item": "miracle-seed",
+     "ability": "quick-feet"
+    },
+    {
+     "pokemonId": 256,
+     "level": 24,
+     "moves": [
+      "fire-pledge",
+      "double-kick",
+      "aerial-ace",
+      "feather-dance"
+     ],
+     "item": "sitrus-berry",
+     "ability": "blaze"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 4,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 22,
+     "moves": [
+      "brave-bird",
+      "quick-attack",
+      "focus-energy",
+      "double-team"
+     ],
+     "item": "silk-scarf",
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 285,
+     "level": 22,
+     "moves": [
+      "bullet-seed",
+      "headbutt",
+      "toxic",
+      "leech-seed"
+     ],
+     "item": "miracle-seed",
+     "ability": "quick-feet"
+    },
+    {
+     "pokemonId": 77,
+     "level": 22,
+     "moves": [
+      "flame-charge",
+      "double-kick",
+      "hypnosis",
+      "stomp"
+     ],
+     "item": "charcoal",
+     "ability": "flame-body"
+    },
+    {
+     "pokemonId": 259,
+     "level": 24,
+     "moves": [
+      "water-pledge",
+      "dig",
+      "rock-tomb",
+      "curse"
+     ],
+     "item": "sitrus-berry",
+     "ability": "torrent"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Wally",
+    "en": "Wally",
+    "fr": "Wally",
+    "es": "Wally",
+    "it": "Wally"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 5,
+   "team": [
+    {
+     "pokemonId": 662,
+     "level": 23,
+     "moves": [
+      "flame-charge",
+      "acrobatics",
+      "roost",
+      "return"
+     ],
+     "item": "flying-gem",
+     "ability": "gale-wings"
+    },
+    {
+     "pokemonId": 443,
+     "level": 23,
+     "moves": [
+      "dragon-rage",
+      "slash",
+      "dig",
+      "shadow-claw"
+     ],
+     "item": "rocky-helmet",
+     "ability": "rough-skin"
+    },
+    {
+     "pokemonId": 183,
+     "level": 23,
+     "moves": [
+      "aqua-tail",
+      "play-rough",
+      "aqua-ring",
+      "sing"
+     ],
+     "item": "leftovers",
+     "ability": "huge-power"
+    },
+    {
+     "pokemonId": 281,
+     "level": 25,
+     "moves": [
+      "psychic",
+      "draining-kiss",
+      "magical-leaf",
+      "shadow-sneak"
+     ],
+     "item": "sitrus-berry",
+     "ability": "trace"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Wattson",
+    "en": "Wattson",
+    "fr": "Wattson",
+    "es": "Wattson",
+    "it": "Wattson"
+   },
+   "class": {
+    "en": "Leader"
+   },
+   "levelCapId": 6,
+   "team": [
+    {
+     "pokemonId": 101,
+     "level": 26,
+     "moves": [
+      "volt-switch",
+      "electro-ball",
+      "thunder-wave",
+      "light-screen"
+     ],
+     "item": "magnet",
+     "ability": "aftermath"
+    },
+    {
+     "pokemonId": 82,
+     "level": 26,
+     "moves": [
+      "volt-switch",
+      "mirror-shot",
+      "electric-terrain",
+      "supersonic"
+     ],
+     "item": "air-balloon",
+     "ability": "sturdy"
+    },
+    {
+     "pokemonId": 180,
+     "level": 26,
+     "moves": [
+      "volt-switch",
+      "thunder-wave",
+      "fire-punch",
+      "electric-terrain"
+     ],
+     "item": "leftovers",
+     "ability": "static"
+    },
+    {
+     "pokemonId": 479,
+     "level": 26,
+     "moves": [
+      "volt-switch",
+      "ominous-wind",
+      "thunder-wave",
+      "confuse-ray"
+     ],
+     "item": "spell-tag",
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 404,
+     "level": 26,
+     "moves": [
+      "volt-switch",
+      "night-slash",
+      "ice-fang",
+      "baby-doll-eyes"
+     ],
+     "item": "muscle-band",
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 310,
+     "level": 28,
+     "moves": [
+      "volt-switch",
+      "flame-burst",
+      "snarl",
+      "electric-terrain"
+     ],
+     "item": "sitrus-berry",
+     "ability": "static"
+    }
+   ]
+  }
+ ],
+ "27": [
+  {
+   "name": {
+    "en": "Shelly"
+   },
+   "class": {
+    "en": "Aqua Admin"
+   },
+   "levelCapId": 7,
+   "team": [
+    {
+     "pokemonId": 510,
+     "level": 33,
+     "moves": [
+      "night-slash",
+      "fake-out",
+      "play-rough",
+      "attract"
+     ],
+     "item": "muscle-band",
+     "ability": "prankster"
+    },
+    {
+     "pokemonId": 89,
+     "level": 33,
+     "moves": [
+      "poison-jab",
+      "rock-slide",
+      "payback",
+      "protect"
+     ],
+     "item": "black-sludge",
+     "ability": "poison-touch"
+    },
+    {
+     "pokemonId": 593,
+     "level": 35,
+     "moves": [
+      "scald",
+      "shadow-ball",
+      "psychic",
+      "recover"
+     ],
+     "item": "life-orb",
+     "ability": "cursed-body"
+    }
+   ]
+  }
+ ],
+ "29": [
+  {
+   "name": {
+    "de": "Archie",
+    "en": "Archie",
+    "fr": "Archie",
+    "es": "Archie",
+    "it": "Archie"
+   },
+   "class": {
+    "en": "Aqua Leader"
+   },
+   "levelCapId": 9,
+   "team": [
+    {
+     "pokemonId": 42,
+     "level": 34,
+     "moves": [
+      "acrobatics",
+      "sludge-bomb",
+      "confuse-ray",
+      "torment"
+     ],
+     "item": "flying-gem",
+     "ability": "infiltrator"
+    },
+    {
+     "pokemonId": 73,
+     "level": 34,
+     "moves": [
+      "poison-jab",
+      "scald",
+      "rain-dance",
+      "aurora-beam"
+     ],
+     "item": "black-sludge",
+     "ability": "rain-dish"
+    },
+    {
+     "pokemonId": 148,
+     "level": 34,
+     "moves": [
+      "dragon-rush",
+      "aqua-tail",
+      "thunder-wave",
+      "thunder"
+     ],
+     "item": "eviolite",
+     "ability": "marvel-scale"
+    },
+    {
+     "pokemonId": 603,
+     "level": 34,
+     "moves": [
+      "thunderbolt",
+      "aqua-tail",
+      "thunder-wave",
+      "protect"
+     ],
+     "item": "quick-claw",
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 319,
+     "level": 36,
+     "moves": [
+      "night-slash",
+      "ice-fang",
+      "waterfall",
+      "protect"
+     ],
+     "item": "focus-sash",
+     "ability": "speed-boost"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Shelly",
+    "en": "Shelly",
+    "fr": "Shelly",
+    "es": "Shelly",
+    "it": "Shelly"
+   },
+   "class": {
+    "en": "Aqua Admin"
+   },
+   "levelCapId": 8,
+   "team": [
+    {
+     "pokemonId": 510,
+     "level": 33,
+     "moves": [
+      "night-slash",
+      "fake-out",
+      "play-rough",
+      "attract"
+     ],
+     "item": "muscle-band",
+     "ability": "prankster"
+    },
+    {
+     "pokemonId": 89,
+     "level": 33,
+     "moves": [
+      "poison-jab",
+      "minimize",
+      "rock-slide",
+      "shadow-sneak"
+     ],
+     "item": "black-sludge",
+     "ability": "poison-touch"
+    },
+    {
+     "pokemonId": 131,
+     "level": 33,
+     "moves": [
+      "scald",
+      "ice-beam",
+      "rest",
+      "sleep-talk"
+     ],
+     "item": "sitrus-berry",
+     "ability": "water-absorb"
+    },
+    {
+     "pokemonId": 593,
+     "level": 35,
+     "moves": [
+      "scald",
+      "shadow-ball",
+      "energy-ball",
+      "recover"
+     ],
+     "item": "life-orb",
+     "ability": "cursed-body"
+    }
+   ]
+  }
+ ],
+ "30": [
+  {
+   "name": {
+    "de": "Flannery",
+    "en": "Flannery",
+    "fr": "Flannery",
+    "es": "Flannery",
+    "it": "Flannery"
+   },
+   "class": {
+    "en": "Leader"
+   },
+   "levelCapId": 10,
+   "team": [
+    {
+     "pokemonId": 38,
+     "level": 36,
+     "moves": [
+      "overheat",
+      "solar-beam",
+      "extrasensory",
+      "hypnosis"
+     ],
+     "item": "heat-rock",
+     "ability": "drought"
+    },
+    {
+     "pokemonId": 229,
+     "level": 36,
+     "moves": [
+      "overheat",
+      "dark-pulse",
+      "sludge-bomb",
+      "solar-beam"
+     ],
+     "item": "white-herb",
+     "ability": "flash-fire"
+    },
+    {
+     "pokemonId": 655,
+     "level": 36,
+     "moves": [
+      "overheat",
+      "psyshock",
+      "shadow-ball",
+      "dazzling-gleam"
+     ],
+     "item": "white-herb",
+     "ability": "blaze"
+    },
+    {
+     "pokemonId": 219,
+     "level": 36,
+     "moves": [
+      "overheat",
+      "earth-power",
+      "rock-slide",
+      "sunny-day"
+     ],
+     "item": "white-herb",
+     "ability": "flame-body"
+    },
+    {
+     "pokemonId": 323,
+     "level": 36,
+     "moves": [
+      "overheat",
+      "earth-power",
+      "flash-cannon",
+      "rock-slide"
+     ],
+     "item": "white-herb",
+     "ability": "solid-rock"
+    },
+    {
+     "pokemonId": 324,
+     "level": 38,
+     "moves": [
+      "shell-smash",
+      "overheat",
+      "earthquake",
+      "rock-slide"
+     ],
+     "item": "white-herb",
+     "ability": "white-smoke"
+    }
+   ]
+  }
+ ],
+ "32": [
+  {
+   "name": {
+    "en": "Matt"
+   },
+   "class": {
+    "en": "Aqua Admin"
+   },
+   "levelCapId": 12,
+   "team": [
+    {
+     "pokemonId": 55,
+     "level": 42,
+     "moves": [
+      "scald",
+      "hypnosis",
+      "psychic",
+      "icy-wind"
+     ],
+     "item": "wise-glasses",
+     "ability": "damp"
+    },
+    {
+     "pokemonId": 689,
+     "level": 42,
+     "moves": [
+      "razor-shell",
+      "stone-edge",
+      "low-kick",
+      "x-scissor"
+     ],
+     "item": "muscle-band",
+     "ability": "tough-claws"
+    },
+    {
+     "pokemonId": 9,
+     "level": 44,
+     "moves": [
+      "scald",
+      "flash-cannon",
+      "aura-sphere",
+      "dragon-pulse"
+     ],
+     "item": "sitrus-berry",
+     "ability": "torrent"
+    }
+   ]
+  }
+ ],
+ "33": [
+  {
+   "name": {
+    "en": "Brendan"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 14,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 47,
+     "moves": [
+      "protect",
+      "facade",
+      "brave-bird",
+      "steel-wing"
+     ],
+     "item": "flame-orb",
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 26,
+     "level": 47,
+     "moves": [
+      "thunderbolt",
+      "surf",
+      "focus-blast",
+      "nuzzle"
+     ],
+     "item": "expert-belt",
+     "ability": "static"
+    },
+    {
+     "pokemonId": 78,
+     "level": 47,
+     "moves": [
+      "flare-blitz",
+      "wild-charge",
+      "hypnosis",
+      "megahorn"
+     ],
+     "item": "wide-lens",
+     "ability": "flame-body"
+    },
+    {
+     "pokemonId": 321,
+     "level": 47,
+     "moves": [
+      "aqua-ring",
+      "scald",
+      "ice-beam",
+      "earthquake"
+     ],
+     "item": "leftovers",
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 254,
+     "level": 49,
+     "moves": [
+      "giga-drain",
+      "focus-blast",
+      "dragon-pulse",
+      "grass-whistle"
+     ],
+     "item": "sitrus-berry",
+     "ability": "overgrow"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Brendan"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 14,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 47,
+     "moves": [
+      "protect",
+      "facade",
+      "brave-bird",
+      "steel-wing"
+     ],
+     "item": "flame-orb",
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 26,
+     "level": 47,
+     "moves": [
+      "thunderbolt",
+      "surf",
+      "focus-blast",
+      "nuzzle"
+     ],
+     "item": "expert-belt",
+     "ability": "static"
+    },
+    {
+     "pokemonId": 321,
+     "level": 47,
+     "moves": [
+      "aqua-ring",
+      "scald",
+      "ice-beam",
+      "earthquake"
+     ],
+     "item": "leftovers",
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 286,
+     "level": 47,
+     "moves": [
+      "spore",
+      "bullet-seed",
+      "mach-punch",
+      "rock-tomb"
+     ],
+     "item": "bright-powder",
+     "ability": "technician"
+    },
+    {
+     "pokemonId": 257,
+     "level": 49,
+     "moves": [
+      "blaze-kick",
+      "focus-blast",
+      "thunder-punch",
+      "will-o-wisp"
+     ],
+     "item": "sitrus-berry",
+     "ability": "blaze"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Brendan"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 14,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 47,
+     "moves": [
+      "protect",
+      "facade",
+      "brave-bird",
+      "steel-wing"
+     ],
+     "item": "flame-orb",
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 26,
+     "level": 47,
+     "moves": [
+      "thunderbolt",
+      "surf",
+      "focus-blast",
+      "nuzzle"
+     ],
+     "item": "expert-belt",
+     "ability": "static"
+    },
+    {
+     "pokemonId": 286,
+     "level": 47,
+     "moves": [
+      "spore",
+      "bullet-seed",
+      "mach-punch",
+      "rock-tomb"
+     ],
+     "item": "bright-powder",
+     "ability": "technician"
+    },
+    {
+     "pokemonId": 78,
+     "level": 47,
+     "moves": [
+      "flare-blitz",
+      "wild-charge",
+      "hypnosis",
+      "megahorn"
+     ],
+     "item": "wide-lens",
+     "ability": "flame-body"
+    },
+    {
+     "pokemonId": 260,
+     "level": 49,
+     "moves": [
+      "aqua-tail",
+      "earthquake",
+      "sludge-wave",
+      "yawn"
+     ],
+     "item": "sitrus-berry",
+     "ability": "torrent"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 14,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 47,
+     "moves": [
+      "protect",
+      "facade",
+      "brave-bird",
+      "steel-wing"
+     ],
+     "item": "flame-orb",
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 26,
+     "level": 47,
+     "moves": [
+      "thunderbolt",
+      "surf",
+      "focus-blast",
+      "nuzzle"
+     ],
+     "item": "expert-belt",
+     "ability": "static"
+    },
+    {
+     "pokemonId": 78,
+     "level": 47,
+     "moves": [
+      "flare-blitz",
+      "wild-charge",
+      "hypnosis",
+      "megahorn"
+     ],
+     "item": "wide-lens",
+     "ability": "flame-body"
+    },
+    {
+     "pokemonId": 321,
+     "level": 47,
+     "moves": [
+      "aqua-ring",
+      "scald",
+      "ice-beam",
+      "earthquake"
+     ],
+     "item": "leftovers",
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 254,
+     "level": 49,
+     "moves": [
+      "giga-drain",
+      "focus-blast",
+      "dragon-pulse",
+      "grass-whistle"
+     ],
+     "item": "sitrus-berry",
+     "ability": "overgrow"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 14,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 47,
+     "moves": [
+      "protect",
+      "facade",
+      "brave-bird",
+      "steel-wing"
+     ],
+     "item": "flame-orb",
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 26,
+     "level": 47,
+     "moves": [
+      "thunderbolt",
+      "surf",
+      "focus-blast",
+      "nuzzle"
+     ],
+     "item": "expert-belt",
+     "ability": "static"
+    },
+    {
+     "pokemonId": 321,
+     "level": 47,
+     "moves": [
+      "aqua-ring",
+      "scald",
+      "ice-beam",
+      "earthquake"
+     ],
+     "item": "leftovers",
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 286,
+     "level": 47,
+     "moves": [
+      "spore",
+      "bullet-seed",
+      "mach-punch",
+      "rock-tomb"
+     ],
+     "item": "bright-powder",
+     "ability": "technician"
+    },
+    {
+     "pokemonId": 257,
+     "level": 49,
+     "moves": [
+      "blaze-kick",
+      "focus-blast",
+      "thunder-punch",
+      "will-o-wisp"
+     ],
+     "item": "sitrus-berry",
+     "ability": "blaze"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 14,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 47,
+     "moves": [
+      "protect",
+      "facade",
+      "brave-bird",
+      "steel-wing"
+     ],
+     "item": "flame-orb",
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 26,
+     "level": 47,
+     "moves": [
+      "thunderbolt",
+      "surf",
+      "focus-blast",
+      "nuzzle"
+     ],
+     "item": "expert-belt",
+     "ability": "static"
+    },
+    {
+     "pokemonId": 286,
+     "level": 47,
+     "moves": [
+      "spore",
+      "bullet-seed",
+      "mach-punch",
+      "rock-tomb"
+     ],
+     "item": "bright-powder",
+     "ability": "technician"
+    },
+    {
+     "pokemonId": 78,
+     "level": 47,
+     "moves": [
+      "flare-blitz",
+      "wild-charge",
+      "hypnosis",
+      "megahorn"
+     ],
+     "item": "wide-lens",
+     "ability": "flame-body"
+    },
+    {
+     "pokemonId": 260,
+     "level": 49,
+     "moves": [
+      "aqua-tail",
+      "earthquake",
+      "sludge-wave",
+      "yawn"
+     ],
+     "item": "sitrus-berry",
+     "ability": "torrent"
+    }
+   ]
+  }
+ ],
+ "34": [
+  {
+   "name": {
+    "de": "Shelly",
+    "en": "Shelly",
+    "fr": "Shelly",
+    "es": "Shelly",
+    "it": "Shelly"
+   },
+   "class": {
+    "en": "Aqua Admin"
+   },
+   "levelCapId": 13,
+   "team": [
+    {
+     "pokemonId": 510,
+     "level": 46,
+     "moves": [
+      "dark-pulse",
+      "play-rough",
+      "thunder-wave",
+      "swagger"
+     ],
+     "item": "black-glasses",
+     "ability": "prankster"
+    },
+    {
+     "pokemonId": 89,
+     "level": 46,
+     "moves": [
+      "gunk-shot",
+      "earthquake",
+      "infestation",
+      "toxic"
+     ],
+     "item": "black-sludge",
+     "ability": "poison-touch"
+    },
+    {
+     "pokemonId": 131,
+     "level": 46,
+     "moves": [
+      "blizzard",
+      "surf",
+      "thunderbolt",
+      "freeze-dry"
+     ],
+     "item": "leftovers",
+     "ability": "water-absorb"
+    },
+    {
+     "pokemonId": 407,
+     "level": 46,
+     "moves": [
+      "giga-drain",
+      "sludge-bomb",
+      "dazzling-gleam",
+      "shadow-ball"
+     ],
+     "item": "expert-belt",
+     "ability": "poison-point"
+    },
+    {
+     "pokemonId": 319,
+     "level": 46,
+     "moves": [
+      "hydro-pump",
+      "crunch",
+      "destiny-bond",
+      "earthquake"
+     ],
+     "item": "focus-sash",
+     "ability": "speed-boost"
+    },
+    {
+     "pokemonId": 593,
+     "level": 48,
+     "moves": [
+      "recover",
+      "toxic",
+      "surf",
+      "shadow-ball"
+     ],
+     "item": "sitrus-berry",
+     "ability": "cursed-body"
+    }
+   ]
+  }
+ ],
+ "35": [
+  {
+   "name": {
+    "de": "Winona",
+    "en": "Winona",
+    "fr": "Winona",
+    "es": "Winona",
+    "it": "Winona"
+   },
+   "class": {
+    "en": "Leader"
+   },
+   "levelCapId": 15,
+   "team": [
+    {
+     "pokemonId": 227,
+     "level": 48,
+     "moves": [
+      "iron-head",
+      "brave-bird",
+      "stealth-rock",
+      "roost"
+     ],
+     "item": "sitrus-berry",
+     "ability": "sturdy"
+    },
+    {
+     "pokemonId": 430,
+     "level": 48,
+     "moves": [
+      "night-slash",
+      "brave-bird",
+      "steel-wing",
+      "thunder-wave"
+     ],
+     "item": "scope-lens",
+     "ability": "super-luck"
+    },
+    {
+     "pokemonId": 561,
+     "level": 48,
+     "moves": [
+      "psychic",
+      "hurricane",
+      "dazzling-gleam",
+      "ice-beam"
+     ],
+     "item": "life-orb",
+     "ability": "magic-guard"
+    },
+    {
+     "pokemonId": 130,
+     "level": 48,
+     "moves": [
+      "dragon-dance",
+      "waterfall",
+      "bounce",
+      "earthquake"
+     ],
+     "item": "wacan-berry",
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 663,
+     "level": 48,
+     "moves": [
+      "brave-bird",
+      "flare-blitz",
+      "will-o-wisp",
+      "roost"
+     ],
+     "item": "sharp-beak",
+     "ability": "gale-wings"
+    },
+    {
+     "pokemonId": 334,
+     "level": 50,
+     "moves": [
+      "dragon-dance",
+      "body-slam",
+      "earthquake",
+      "roost"
+     ],
+     "item": "altarianite",
+     "ability": "natural-cure"
+    }
+   ]
+  }
+ ],
+ "39": [
+  {
+   "name": {
+    "de": "Matt",
+    "en": "Matt",
+    "fr": "Matt",
+    "es": "Matt",
+    "it": "Matt"
+   },
+   "class": {
+    "en": "Aqua Admin"
+   },
+   "levelCapId": 16,
+   "team": [
+    {
+     "pokemonId": 55,
+     "level": 53,
+     "moves": [
+      "hydro-pump",
+      "blizzard",
+      "focus-blast",
+      "hypnosis"
+     ],
+     "item": "wide-lens",
+     "ability": "damp"
+    },
+    {
+     "pokemonId": 689,
+     "level": 53,
+     "moves": [
+      "razor-shell",
+      "stone-edge",
+      "superpower",
+      "x-scissor"
+     ],
+     "item": "white-herb",
+     "ability": "tough-claws"
+    },
+    {
+     "pokemonId": 598,
+     "level": 53,
+     "moves": [
+      "power-whip",
+      "payback",
+      "iron-head",
+      "thunder-wave"
+     ],
+     "item": "rocky-helmet",
+     "ability": "iron-barbs"
+    },
+    {
+     "pokemonId": 9,
+     "level": 55,
+     "moves": [
+      "hydro-pump",
+      "ice-beam",
+      "dark-pulse",
+      "aura-sphere"
+     ],
+     "item": "sitrus-berry",
+     "ability": "torrent"
+    }
+   ]
+  }
+ ],
+ "42": [
+  {
+   "name": {
+    "en": "Brendan"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 17,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 53,
+     "moves": [
+      "protect",
+      "brave-bird",
+      "facade",
+      "steel-wing"
+     ],
+     "item": "toxic-orb",
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 26,
+     "level": 53,
+     "moves": [
+      "thunder",
+      "surf",
+      "focus-blast",
+      "nuzzle"
+     ],
+     "item": "expert-belt",
+     "ability": "static"
+    },
+    {
+     "pokemonId": 700,
+     "level": 53,
+     "moves": [
+      "hyper-voice",
+      "psyshock",
+      "shadow-ball",
+      "reflect"
+     ],
+     "item": "pixie-plate",
+     "ability": "pixilate"
+    },
+    {
+     "pokemonId": 78,
+     "level": 53,
+     "moves": [
+      "flare-blitz",
+      "drill-run",
+      "megahorn",
+      "wild-charge"
+     ],
+     "item": "shell-bell",
+     "ability": "flame-body"
+    },
+    {
+     "pokemonId": 321,
+     "level": 53,
+     "moves": [
+      "scald",
+      "protect",
+      "aqua-ring",
+      "blizzard"
+     ],
+     "item": "leftovers",
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 254,
+     "level": 55,
+     "moves": [
+      "energy-ball",
+      "dragon-pulse",
+      "focus-blast",
+      "grass-whistle"
+     ],
+     "item": "sceptilite",
+     "ability": "overgrow"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Brendan"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 17,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 53,
+     "moves": [
+      "protect",
+      "brave-bird",
+      "facade",
+      "steel-wing"
+     ],
+     "item": "toxic-orb",
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 26,
+     "level": 53,
+     "moves": [
+      "thunder",
+      "surf",
+      "focus-blast",
+      "nuzzle"
+     ],
+     "item": "expert-belt",
+     "ability": "static"
+    },
+    {
+     "pokemonId": 700,
+     "level": 53,
+     "moves": [
+      "hyper-voice",
+      "psyshock",
+      "shadow-ball",
+      "reflect"
+     ],
+     "item": "pixie-plate",
+     "ability": "pixilate"
+    },
+    {
+     "pokemonId": 321,
+     "level": 53,
+     "moves": [
+      "scald",
+      "protect",
+      "aqua-ring",
+      "blizzard"
+     ],
+     "item": "leftovers",
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 286,
+     "level": 53,
+     "moves": [
+      "spore",
+      "bullet-seed",
+      "mach-punch",
+      "rock-tomb"
+     ],
+     "item": "life-orb",
+     "ability": "technician"
+    },
+    {
+     "pokemonId": 257,
+     "level": 55,
+     "moves": [
+      "high-jump-kick",
+      "blaze-kick",
+      "thunder-punch",
+      "earthquake"
+     ],
+     "item": "blazikenite",
+     "ability": "blaze"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Brendan"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 17,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 53,
+     "moves": [
+      "protect",
+      "brave-bird",
+      "facade",
+      "steel-wing"
+     ],
+     "item": "toxic-orb",
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 26,
+     "level": 53,
+     "moves": [
+      "thunder",
+      "surf",
+      "focus-blast",
+      "nuzzle"
+     ],
+     "item": "expert-belt",
+     "ability": "static"
+    },
+    {
+     "pokemonId": 700,
+     "level": 53,
+     "moves": [
+      "hyper-voice",
+      "psyshock",
+      "shadow-ball",
+      "reflect"
+     ],
+     "item": "pixie-plate",
+     "ability": "pixilate"
+    },
+    {
+     "pokemonId": 286,
+     "level": 53,
+     "moves": [
+      "spore",
+      "bullet-seed",
+      "mach-punch",
+      "rock-tomb"
+     ],
+     "item": "life-orb",
+     "ability": "technician"
+    },
+    {
+     "pokemonId": 78,
+     "level": 53,
+     "moves": [
+      "flare-blitz",
+      "drill-run",
+      "megahorn",
+      "wild-charge"
+     ],
+     "item": "shell-bell",
+     "ability": "flame-body"
+    },
+    {
+     "pokemonId": 260,
+     "level": 55,
+     "moves": [
+      "earthquake",
+      "aqua-tail",
+      "rock-slide",
+      "yawn"
+     ],
+     "item": "swampertite",
+     "ability": "torrent"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 17,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 53,
+     "moves": [
+      "protect",
+      "brave-bird",
+      "facade",
+      "steel-wing"
+     ],
+     "item": "toxic-orb",
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 26,
+     "level": 53,
+     "moves": [
+      "thunder",
+      "surf",
+      "focus-blast",
+      "nuzzle"
+     ],
+     "item": "expert-belt",
+     "ability": "static"
+    },
+    {
+     "pokemonId": 700,
+     "level": 53,
+     "moves": [
+      "hyper-voice",
+      "psyshock",
+      "shadow-ball",
+      "reflect"
+     ],
+     "item": "pixie-plate",
+     "ability": "pixilate"
+    },
+    {
+     "pokemonId": 78,
+     "level": 53,
+     "moves": [
+      "flare-blitz",
+      "drill-run",
+      "megahorn",
+      "wild-charge"
+     ],
+     "item": "shell-bell",
+     "ability": "flame-body"
+    },
+    {
+     "pokemonId": 321,
+     "level": 53,
+     "moves": [
+      "scald",
+      "protect",
+      "aqua-ring",
+      "blizzard"
+     ],
+     "item": "leftovers",
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 254,
+     "level": 55,
+     "moves": [
+      "energy-ball",
+      "dragon-pulse",
+      "focus-blast",
+      "grass-whistle"
+     ],
+     "item": "sceptilite",
+     "ability": "overgrow"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 17,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 53,
+     "moves": [
+      "protect",
+      "brave-bird",
+      "facade",
+      "steel-wing"
+     ],
+     "item": "toxic-orb",
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 26,
+     "level": 53,
+     "moves": [
+      "thunder",
+      "surf",
+      "focus-blast",
+      "nuzzle"
+     ],
+     "item": "expert-belt",
+     "ability": "static"
+    },
+    {
+     "pokemonId": 700,
+     "level": 53,
+     "moves": [
+      "hyper-voice",
+      "psyshock",
+      "shadow-ball",
+      "reflect"
+     ],
+     "item": "pixie-plate",
+     "ability": "pixilate"
+    },
+    {
+     "pokemonId": 321,
+     "level": 53,
+     "moves": [
+      "scald",
+      "protect",
+      "aqua-ring",
+      "blizzard"
+     ],
+     "item": "leftovers",
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 286,
+     "level": 53,
+     "moves": [
+      "spore",
+      "bullet-seed",
+      "mach-punch",
+      "rock-tomb"
+     ],
+     "item": "life-orb",
+     "ability": "technician"
+    },
+    {
+     "pokemonId": 257,
+     "level": 55,
+     "moves": [
+      "high-jump-kick",
+      "blaze-kick",
+      "thunder-punch",
+      "earthquake"
+     ],
+     "item": "blazikenite",
+     "ability": "blaze"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 17,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 53,
+     "moves": [
+      "protect",
+      "brave-bird",
+      "facade",
+      "steel-wing"
+     ],
+     "item": "toxic-orb",
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 26,
+     "level": 53,
+     "moves": [
+      "thunder",
+      "surf",
+      "focus-blast",
+      "nuzzle"
+     ],
+     "item": "expert-belt",
+     "ability": "static"
+    },
+    {
+     "pokemonId": 700,
+     "level": 53,
+     "moves": [
+      "hyper-voice",
+      "psyshock",
+      "shadow-ball",
+      "reflect"
+     ],
+     "item": "pixie-plate",
+     "ability": "pixilate"
+    },
+    {
+     "pokemonId": 286,
+     "level": 53,
+     "moves": [
+      "spore",
+      "bullet-seed",
+      "mach-punch",
+      "rock-tomb"
+     ],
+     "item": "life-orb",
+     "ability": "technician"
+    },
+    {
+     "pokemonId": 78,
+     "level": 53,
+     "moves": [
+      "flare-blitz",
+      "drill-run",
+      "megahorn",
+      "wild-charge"
+     ],
+     "item": "shell-bell",
+     "ability": "flame-body"
+    },
+    {
+     "pokemonId": 260,
+     "level": 55,
+     "moves": [
+      "earthquake",
+      "aqua-tail",
+      "rock-slide",
+      "yawn"
+     ],
+     "item": "swampertite",
+     "ability": "torrent"
+    }
+   ]
+  }
+ ],
+ "43": [
+  {
+   "name": {
+    "de": "Matt",
+    "en": "Matt",
+    "fr": "Matt",
+    "es": "Matt",
+    "it": "Matt"
+   },
+   "class": {
+    "en": "Aqua Admin"
+   },
+   "levelCapId": 18,
+   "team": [
+    {
+     "pokemonId": 55,
+     "level": 55,
+     "moves": [
+      "hydro-pump",
+      "blizzard",
+      "focus-blast",
+      "hypnosis"
+     ],
+     "item": "wide-lens",
+     "ability": "damp"
+    },
+    {
+     "pokemonId": 689,
+     "level": 55,
+     "moves": [
+      "razor-shell",
+      "x-scissor",
+      "cross-chop",
+      "stone-edge"
+     ],
+     "item": "rindo-berry",
+     "ability": "tough-claws"
+    },
+    {
+     "pokemonId": 598,
+     "level": 55,
+     "moves": [
+      "thunder-wave",
+      "power-whip",
+      "poison-jab",
+      "gyro-ball"
+     ],
+     "item": "rocky-helmet",
+     "ability": "iron-barbs"
+    },
+    {
+     "pokemonId": 319,
+     "level": 55,
+     "moves": [
+      "hydro-pump",
+      "crunch",
+      "blizzard",
+      "earthquake"
+     ],
+     "item": "focus-sash",
+     "ability": "speed-boost"
+    },
+    {
+     "pokemonId": 31,
+     "level": 55,
+     "moves": [
+      "sludge-wave",
+      "thunder",
+      "blizzard",
+      "earth-power"
+     ],
+     "item": "life-orb",
+     "ability": "sheer-force"
+    },
+    {
+     "pokemonId": 9,
+     "level": 57,
+     "moves": [
+      "hydro-pump",
+      "dark-pulse",
+      "blizzard",
+      "aura-sphere"
+     ],
+     "item": "blastoisinite",
+     "ability": "torrent"
+    }
+   ]
+  }
+ ],
+ "50": [
+  {
+   "name": {
+    "de": "Archie",
+    "en": "Archie",
+    "fr": "Archie",
+    "es": "Archie",
+    "it": "Archie"
+   },
+   "class": {
+    "en": "Aqua Leader"
+   },
+   "levelCapId": 20,
+   "team": [
+    {
+     "pokemonId": 169,
+     "level": 63,
+     "moves": [
+      "brave-bird",
+      "u-turn",
+      "hypnosis",
+      "rain-dance"
+     ],
+     "item": "damp-rock",
+     "ability": "infiltrator"
+    },
+    {
+     "pokemonId": 73,
+     "level": 63,
+     "moves": [
+      "rain-dance",
+      "hydro-pump",
+      "sludge-wave",
+      "ice-beam"
+     ],
+     "item": "black-sludge",
+     "ability": "rain-dish"
+    },
+    {
+     "pokemonId": 365,
+     "level": 63,
+     "moves": [
+      "toxic",
+      "protect",
+      "surf",
+      "frost-breath"
+     ],
+     "item": "leftovers",
+     "ability": "thick-fat"
+    },
+    {
+     "pokemonId": 149,
+     "level": 63,
+     "moves": [
+      "outrage",
+      "extreme-speed",
+      "earthquake",
+      "fire-blast"
+     ],
+     "item": "assault-vest",
+     "ability": "multiscale"
+    },
+    {
+     "pokemonId": 604,
+     "level": 63,
+     "moves": [
+      "thunder",
+      "knock-off",
+      "aqua-tail",
+      "thunder-wave"
+     ],
+     "item": "quick-claw",
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 319,
+     "level": 65,
+     "moves": [
+      "protect",
+      "crunch",
+      "hydro-pump",
+      "ice-fang"
+     ],
+     "item": "sharpedonite",
+     "ability": "speed-boost"
+    }
+   ]
+  }
+ ],
+ "52": [
+  {
+   "name": {
+    "de": "Wallace",
+    "en": "Wallace",
+    "fr": "Wallace",
+    "es": "Wallace",
+    "it": "Wallace"
+   },
+   "class": {
+    "en": "Leader"
+   },
+   "levelCapId": 21,
+   "team": [
+    {
+     "pokemonId": 186,
+     "level": 65,
+     "moves": [
+      "hydro-pump",
+      "ice-beam",
+      "focus-blast",
+      "hypnosis"
+     ],
+     "item": "damp-rock",
+     "ability": "drizzle"
+    },
+    {
+     "pokemonId": 272,
+     "level": 65,
+     "moves": [
+      "hydro-pump",
+      "giga-drain",
+      "ice-beam",
+      "rain-dance"
+     ],
+     "item": "life-orb",
+     "ability": "swift-swim"
+    },
+    {
+     "pokemonId": 230,
+     "level": 65,
+     "moves": [
+      "hydro-pump",
+      "ice-beam",
+      "dragon-pulse",
+      "rain-dance"
+     ],
+     "item": "mystic-water",
+     "ability": "swift-swim"
+    },
+    {
+     "pokemonId": 121,
+     "level": 65,
+     "moves": [
+      "hydro-pump",
+      "ice-beam",
+      "thunder",
+      "psychic"
+     ],
+     "item": "expert-belt",
+     "ability": "analytic"
+    },
+    {
+     "pokemonId": 350,
+     "level": 67,
+     "moves": [
+      "hydro-pump",
+      "ice-beam",
+      "recover",
+      "protect"
+     ],
+     "item": "leftovers",
+     "ability": "cute-charm"
+    },
+    {
+     "pokemonId": 260,
+     "level": 67,
+     "moves": [
+      "waterfall",
+      "ice-punch",
+      "earthquake",
+      "stone-edge"
+     ],
+     "item": "swampertite",
+     "ability": "torrent"
+    }
+   ]
+  }
+ ],
+ "69": [
+  {
+   "name": {
+    "de": "Sidney",
+    "en": "Sidney",
+    "fr": "Sidney",
+    "es": "Sidney",
+    "it": "Sidney"
+   },
+   "class": {
+    "en": "Elite Four"
+   },
+   "levelCapId": 23,
+   "team": [
+    {
+     "pokemonId": 461,
+     "level": 70,
+     "moves": [
+      "icicle-crash",
+      "knock-off",
+      "low-kick",
+      "poison-jab"
+     ],
+     "item": "life-orb",
+     "ability": "pressure"
+    },
+    {
+     "pokemonId": 560,
+     "level": 70,
+     "moves": [
+      "high-jump-kick",
+      "knock-off",
+      "iron-head",
+      "head-smash"
+     ],
+     "item": "leftovers",
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 625,
+     "level": 70,
+     "moves": [
+      "sucker-punch",
+      "iron-head",
+      "stone-edge",
+      "thunder-wave"
+     ],
+     "item": "focus-sash",
+     "ability": "defiant"
+    },
+    {
+     "pokemonId": 248,
+     "level": 70,
+     "moves": [
+      "stone-edge",
+      "crunch",
+      "ice-punch",
+      "superpower"
+     ],
+     "item": "assault-vest",
+     "ability": "sand-stream"
+    },
+    {
+     "pokemonId": 658,
+     "level": 70,
+     "moves": [
+      "dark-pulse",
+      "hydro-pump",
+      "ice-beam",
+      "gunk-shot"
+     ],
+     "item": "expert-belt",
+     "ability": "protean"
+    },
+    {
+     "pokemonId": 359,
+     "level": 72,
+     "moves": [
+      "sucker-punch",
+      "play-rough",
+      "fire-blast",
+      "iron-tail"
+     ],
+     "item": "absolite",
+     "ability": "super-luck"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Phoebe",
+    "en": "Phoebe",
+    "fr": "Phoebe",
+    "es": "Phoebe",
+    "it": "Phoebe"
+   },
+   "class": {
+    "en": "Elite Four"
+   },
+   "levelCapId": 24,
+   "team": [
+    {
+     "pokemonId": 429,
+     "level": 71,
+     "moves": [
+      "shadow-ball",
+      "moonblast",
+      "thunderbolt",
+      "thunder-wave"
+     ],
+     "item": "wise-glasses",
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 94,
+     "level": 71,
+     "moves": [
+      "shadow-ball",
+      "sludge-wave",
+      "focus-blast",
+      "hypnosis"
+     ],
+     "item": "expert-belt",
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 10032,
+     "level": 71,
+     "moves": [
+      "petal-blizzard",
+      "phantom-force",
+      "rock-slide",
+      "fire-blast"
+     ],
+     "item": "assault-vest",
+     "ability": "insomnia"
+    },
+    {
+     "pokemonId": 609,
+     "level": 71,
+     "moves": [
+      "fire-blast",
+      "shadow-ball",
+      "energy-ball",
+      "trick"
+     ],
+     "item": "choice-scarf",
+     "ability": "flame-body"
+    },
+    {
+     "pokemonId": 477,
+     "level": 71,
+     "moves": [
+      "phantom-force",
+      "earthquake",
+      "rock-slide",
+      "ice-punch"
+     ],
+     "item": "choice-band",
+     "ability": "pressure"
+    },
+    {
+     "pokemonId": 302,
+     "level": 73,
+     "moves": [
+      "knock-off",
+      "recover",
+      "will-o-wisp",
+      "metal-burst"
+     ],
+     "item": "sablenite",
+     "ability": "prankster"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Glacia",
+    "en": "Glacia",
+    "fr": "Glacia",
+    "es": "Glacia",
+    "it": "Glacia"
+   },
+   "class": {
+    "en": "Elite Four"
+   },
+   "levelCapId": 25,
+   "team": [
+    {
+     "pokemonId": 699,
+     "level": 72,
+     "moves": [
+      "blizzard",
+      "earth-power",
+      "freeze-dry",
+      "thunderbolt"
+     ],
+     "item": "icy-rock",
+     "ability": "snow-warning"
+    },
+    {
+     "pokemonId": 478,
+     "level": 72,
+     "moves": [
+      "shadow-ball",
+      "thunderbolt",
+      "blizzard",
+      "destiny-bond"
+     ],
+     "item": "life-orb",
+     "ability": "snow-cloak"
+    },
+    {
+     "pokemonId": 124,
+     "level": 72,
+     "moves": [
+      "lovely-kiss",
+      "blizzard",
+      "psychic",
+      "focus-blast"
+     ],
+     "item": "focus-sash",
+     "ability": "dry-skin"
+    },
+    {
+     "pokemonId": 473,
+     "level": 72,
+     "moves": [
+      "icicle-crash",
+      "earthquake",
+      "stone-edge",
+      "superpower"
+     ],
+     "item": "choice-scarf",
+     "ability": "thick-fat"
+    },
+    {
+     "pokemonId": 365,
+     "level": 72,
+     "moves": [
+      "surf",
+      "blizzard",
+      "hail",
+      "earthquake"
+     ],
+     "item": "leftovers",
+     "ability": "ice-body"
+    },
+    {
+     "pokemonId": 362,
+     "level": 74,
+     "moves": [
+      "double-edge",
+      "freeze-dry",
+      "earthquake",
+      "head-smash"
+     ],
+     "item": "glalitite",
+     "ability": "moody"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Drake",
+    "en": "Drake",
+    "fr": "Drake",
+    "es": "Drake",
+    "it": "Drake"
+   },
+   "class": {
+    "en": "Elite Four"
+   },
+   "levelCapId": 26,
+   "team": [
+    {
+     "pokemonId": 635,
+     "level": 73,
+     "moves": [
+      "draco-meteor",
+      "dark-pulse",
+      "flash-cannon",
+      "focus-blast"
+     ],
+     "item": "life-orb",
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 330,
+     "level": 73,
+     "moves": [
+      "outrage",
+      "earthquake",
+      "u-turn",
+      "iron-tail"
+     ],
+     "item": "choice-scarf",
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 612,
+     "level": 73,
+     "moves": [
+      "dragon-dance",
+      "outrage",
+      "earthquake",
+      "poison-jab"
+     ],
+     "item": "roseli-berry",
+     "ability": "mold-breaker"
+    },
+    {
+     "pokemonId": 230,
+     "level": 73,
+     "moves": [
+      "hydro-pump",
+      "ice-beam",
+      "draco-meteor",
+      "flash-cannon"
+     ],
+     "item": "scope-lens",
+     "ability": "sniper"
+    },
+    {
+     "pokemonId": 691,
+     "level": 73,
+     "moves": [
+      "sludge-wave",
+      "draco-meteor",
+      "focus-blast",
+      "thunder"
+     ],
+     "item": "choice-specs",
+     "ability": "adaptability"
+    },
+    {
+     "pokemonId": 373,
+     "level": 75,
+     "moves": [
+      "dragon-rush",
+      "body-slam",
+      "fire-blast",
+      "earthquake"
+     ],
+     "item": "salamencite",
+     "ability": "intimidate"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Steven",
+    "en": "Steven",
+    "fr": "Steven",
+    "es": "Steven",
+    "it": "Steven"
+   },
+   "class": {
+    "en": "Champion"
+   },
+   "levelCapId": 27,
+   "team": [
+    {
+     "pokemonId": 227,
+     "level": 77,
+     "moves": [
+      "sandstorm",
+      "stealth-rock",
+      "roost",
+      "brave-bird"
+     ],
+     "item": "smooth-rock",
+     "ability": "sturdy"
+    },
+    {
+     "pokemonId": 306,
+     "level": 77,
+     "moves": [
+      "head-smash",
+      "heavy-slam",
+      "earthquake",
+      "thunder-wave"
+     ],
+     "item": "focus-sash",
+     "ability": "rock-head"
+    },
+    {
+     "pokemonId": 344,
+     "level": 77,
+     "moves": [
+      "reflect",
+      "light-screen",
+      "earthquake",
+      "psychic"
+     ],
+     "item": "light-clay",
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 142,
+     "level": 77,
+     "moves": [
+      "stone-edge",
+      "earthquake",
+      "aqua-tail",
+      "brave-bird"
+     ],
+     "item": "life-orb",
+     "ability": "rock-head"
+    },
+    {
+     "pokemonId": 719,
+     "level": 77,
+     "moves": [
+      "diamond-storm",
+      "moonblast",
+      "earth-power",
+      "reflect"
+     ],
+     "item": "assault-vest",
+     "ability": "clear-body"
+    },
+    {
+     "pokemonId": 376,
+     "level": 79,
+     "moves": [
+      "meteor-mash",
+      "earthquake",
+      "zen-headbutt",
+      "hammer-arm"
+     ],
+     "item": "metagrossite",
+     "ability": "clear-body"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Wally",
+    "en": "Wally",
+    "fr": "Wally",
+    "es": "Wally",
+    "it": "Wally"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 22,
+   "team": [
+    {
+     "pokemonId": 407,
+     "level": 70,
+     "moves": [
+      "sleep-powder",
+      "petal-dance",
+      "sludge-bomb",
+      "dazzling-gleam"
+     ],
+     "item": "focus-sash",
+     "ability": "poison-point"
+    },
+    {
+     "pokemonId": 663,
+     "level": 70,
+     "moves": [
+      "brave-bird",
+      "flare-blitz",
+      "swords-dance",
+      "roost"
+     ],
+     "item": "sharp-beak",
+     "ability": "gale-wings"
+    },
+    {
+     "pokemonId": 184,
+     "level": 70,
+     "moves": [
+      "aqua-tail",
+      "play-rough",
+      "superpower",
+      "knock-off"
+     ],
+     "item": "assault-vest",
+     "ability": "huge-power"
+    },
+    {
+     "pokemonId": 462,
+     "level": 70,
+     "moves": [
+      "thunderbolt",
+      "flash-cannon",
+      "signal-beam",
+      "thunder-wave"
+     ],
+     "item": "air-balloon",
+     "ability": "sturdy"
+    },
+    {
+     "pokemonId": 445,
+     "level": 70,
+     "moves": [
+      "outrage",
+      "earthquake",
+      "stone-edge",
+      "fire-blast"
+     ],
+     "item": "yache-berry",
+     "ability": "rough-skin"
+    },
+    {
+     "pokemonId": 475,
+     "level": 72,
+     "moves": [
+      "close-combat",
+      "zen-headbutt",
+      "knock-off",
+      "protect"
+     ],
+     "item": "galladite",
+     "ability": "justified"
+    }
+   ]
+  }
+ ]
+}

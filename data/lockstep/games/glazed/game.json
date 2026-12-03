@@ -1,0 +1,21 @@
+{
+  "id": "glazed",
+  "sort": 32,
+  "kind": "romhack",
+  "generation": 3,
+  "dataGeneration": 6,
+  "dexLimit": 721,
+  "species": true,
+  "spriteSet": "emerald",
+  "versionGroup": "emerald",
+  "speciesData": "glazed",
+  "trainerSet": "emerald",
+  "names": {
+    "de": "Glazed",
+    "en": "Glazed",
+    "fr": "Glazed",
+    "es": "Glazed",
+    "it": "Glazed"
+  },
+  "source": "Bassel-T/nuzlocke.app@2b4f2ec (glazed)"
+}

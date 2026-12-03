@@ -1,0 +1,806 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Starter",
+      "en": "Starter",
+      "fr": "Starter",
+      "es": "Inicial",
+      "it": "Starter"
+    },
+    "type": "static"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Zweiblattdorf",
+      "en": "Twinleaf Town",
+      "fr": "Bonaugure",
+      "es": "Pueblo Hojaverde",
+      "it": "Duefoglie"
+    },
+    "type": "route"
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Route 201",
+      "en": "Route 201",
+      "fr": "Route 201",
+      "es": "Ruta 201",
+      "it": "Percorso 201"
+    },
+    "type": "route"
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "See der Wahrheit",
+      "en": "Lake Verity",
+      "fr": "Lac Vérité",
+      "es": "Lago Veraz",
+      "it": "Lago Verità"
+    },
+    "type": "route"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Route 202",
+      "en": "Route 202",
+      "fr": "Route 202",
+      "es": "Ruta 202",
+      "it": "Percorso 202"
+    },
+    "type": "route"
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Route 203",
+      "en": "Route 203",
+      "fr": "Route 203",
+      "es": "Ruta 203",
+      "it": "Percorso 203"
+    },
+    "type": "route"
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Erzelingen-Tor",
+      "en": "Oreburgh Gate",
+      "fr": "Entrée de Charbourg",
+      "es": "Puerta Pirita",
+      "it": "Varco Mineropoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Erzelingen",
+      "en": "Oreburgh City",
+      "fr": "Charbourg",
+      "es": "Ciudad Pirita",
+      "it": "Mineropoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Erzelingen-Mine",
+      "en": "Oreburgh Mine",
+      "fr": "Mine Charbourg",
+      "es": "Mina Pirita",
+      "it": "Cava Mineropoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Route 207",
+      "en": "Route 207",
+      "fr": "Route 207",
+      "es": "Ruta 207",
+      "it": "Percorso 207"
+    },
+    "type": "route"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Route 204",
+      "en": "Route 204",
+      "fr": "Route 204",
+      "es": "Ruta 204",
+      "it": "Percorso 204"
+    },
+    "type": "route"
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Verwüsteter Pfad",
+      "en": "Ravaged Path",
+      "fr": "Chemin Rocheux",
+      "es": "Senda Desolada",
+      "it": "Cammino Roccioso"
+    },
+    "type": "route"
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Auen von Flori",
+      "en": "Floaroma Meadow",
+      "fr": "Pré de Floraville",
+      "es": "Prado Aromaflor",
+      "it": "Prato Fiorito"
+    },
+    "type": "route"
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Route 205",
+      "en": "Route 205",
+      "fr": "Route 205",
+      "es": "Ruta 205",
+      "it": "Percorso 205"
+    },
+    "type": "route"
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Windkraftwerk",
+      "en": "Valley Windworks",
+      "fr": "Parc Éolien",
+      "es": "Valle Eólico",
+      "it": "Impianto Turbine"
+    },
+    "type": "route"
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Ewigwald",
+      "en": "Eterna Forest",
+      "fr": "Forêt de Vestigion",
+      "es": "Bosque Vetusto",
+      "it": "Bosco Evopoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Alte Villa",
+      "en": "Old Chateau",
+      "fr": "Vieux Château",
+      "es": "Vieja Mansión",
+      "it": "Antico Château"
+    },
+    "type": "route"
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Ewigenau",
+      "en": "Eterna City",
+      "fr": "Vestigion",
+      "es": "Ciudad Vetusta",
+      "it": "Evopoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Untergrundhöhlen: Großgrotte",
+      "en": "Underground: Spacious Cave",
+      "fr": "Grands Souterrains: Grotte Spacieuse",
+      "es": "Grutas del Subsuelo: Cueva Espaciosa",
+      "it": "Grandi Sotterranei: Antro spazioso"
+    },
+    "type": "route"
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Untergrundhöhlen: Wiesengrotte",
+      "en": "Underground: Grassland Cave",
+      "fr": "Grands Souterrains: Grotte de la Prairie",
+      "es": "Grutas del Subsuelo: Cueva Pradera",
+      "it": "Grandi Sotterranei: Antro della prateria"
+    },
+    "type": "route"
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Untergrundhöhlen: Wasserlaufgrotte",
+      "en": "Underground: Fountainspring Cave",
+      "fr": "Grands Souterrains: Grotte des Eaux Souterraines",
+      "es": "Grutas del Subsuelo: Cueva Fluvial",
+      "it": "Grandi Sotterranei: Antro delle falde acquifere"
+    },
+    "type": "route"
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Untergrundhöhlen: Felsengrotte",
+      "en": "Underground: Rocky Cave",
+      "fr": "Grands Souterrains: Grotte des Rochers",
+      "es": "Grutas del Subsuelo: Cueva Rocosa",
+      "it": "Grandi Sotterranei: Antro delle rocce"
+    },
+    "type": "route"
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Untergrundhöhlen: Moorgrotte",
+      "en": "Underground: Swampy Cave",
+      "fr": "Grands Souterrains: Grotte du Marécage",
+      "es": "Grutas del Subsuelo: Cueva Pantanosa",
+      "it": "Grandi Sotterranei: Antro dell’acquitrino"
+    },
+    "type": "route"
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Untergrundhöhlen: Glitzergrotte",
+      "en": "Underground: Dazzling Cave",
+      "fr": "Grands Souterrains: Grotte Éblouissante",
+      "es": "Grutas del Subsuelo: Cueva Centelleo",
+      "it": "Grandi Sotterranei: Antro dei bagliori"
+    },
+    "type": "route"
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Untergrundhöhlen: Schneesturmgrotte",
+      "en": "Underground: Whiteout Cave",
+      "fr": "Grands Souterrains: Grotte du Blizzard",
+      "es": "Grutas del Subsuelo: Cueva Ventisca",
+      "it": "Grandi Sotterranei: Antro della tormenta"
+    },
+    "type": "route"
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "Untergrundhöhlen: Eiszapfengrotte",
+      "en": "Underground: Icy Cave",
+      "fr": "Grands Souterrains: Grotte des Stalactites",
+      "es": "Grutas del Subsuelo: Cueva Carámbano",
+      "it": "Grandi Sotterranei: Antro delle stalattiti"
+    },
+    "type": "route"
+  },
+  {
+    "id": 27,
+    "names": {
+      "de": "Untergrundhöhlen: Flussufergrotte",
+      "en": "Underground: Riverbank Cave",
+      "fr": "Grands Souterrains: Grotte de la Rivière",
+      "es": "Grutas del Subsuelo: Cueva Ribera",
+      "it": "Grandi Sotterranei: Antro della riva"
+    },
+    "type": "route"
+  },
+  {
+    "id": 28,
+    "names": {
+      "de": "Untergrundhöhlen: Glühsandgrotte",
+      "en": "Underground: Sandsear Cave",
+      "fr": "Grands Souterrains: Grotte des Sables Ardents",
+      "es": "Grutas del Subsuelo: Cueva Caldarena",
+      "it": "Grandi Sotterranei: Antro delle sabbie ardenti"
+    },
+    "type": "route"
+  },
+  {
+    "id": 29,
+    "names": {
+      "de": "Untergrundhöhlen: Spiegelseegrotte",
+      "en": "Underground: Still-Water Cave",
+      "fr": "Grands Souterrains: Caverne du Miroir d’Eau",
+      "es": "Grutas del Subsuelo: Caverna Reflelago",
+      "it": "Grandi Sotterranei: Caverna del lago"
+    },
+    "type": "route"
+  },
+  {
+    "id": 30,
+    "names": {
+      "de": "Untergrundhöhlen: Lichtstrahlgrotte",
+      "en": "Underground: Sunlit Cavern",
+      "fr": "Grands Souterrains: Caverne Ensoleillée",
+      "es": "Grutas del Subsuelo: Caverna Solana",
+      "it": "Grandi Sotterranei: Caverna del sole"
+    },
+    "type": "route"
+  },
+  {
+    "id": 31,
+    "names": {
+      "de": "Untergrundhöhlen: Klippengrotte",
+      "en": "Underground: Big Bluff Cavern",
+      "fr": "Grands Souterrains: Caverne du Piton",
+      "es": "Grutas del Subsuelo: Caverna Peñasco",
+      "it": "Grandi Sotterranei: Caverna della rupe"
+    },
+    "type": "route"
+  },
+  {
+    "id": 32,
+    "names": {
+      "de": "Untergrundhöhlen: Funkelsterngrotte",
+      "en": "Underground: Stargleam Cavern",
+      "fr": "Grands Souterrains: Caverne de la Nuit Étoilée",
+      "es": "Grutas del Subsuelo: Caverna Claroestela",
+      "it": "Grandi Sotterranei: Caverna delle stelle"
+    },
+    "type": "route"
+  },
+  {
+    "id": 33,
+    "names": {
+      "de": "Untergrundhöhlen: Magmagrotte",
+      "en": "Underground: Volcanic Cave",
+      "fr": "Grands Souterrains: Grotte du Magma",
+      "es": "Grutas del Subsuelo: Cueva Magma",
+      "it": "Grandi Sotterranei: Antro della lava"
+    },
+    "type": "route"
+  },
+  {
+    "id": 34,
+    "names": {
+      "de": "Untergrundhöhlen: Gletschergrotte",
+      "en": "Underground: Glacial Cavern",
+      "fr": "Grands Souterrains: Caverne du Glacier",
+      "es": "Grutas del Subsuelo: Caverna Glaciar",
+      "it": "Grandi Sotterranei: Caverna del ghiacciaio"
+    },
+    "type": "route"
+  },
+  {
+    "id": 35,
+    "names": {
+      "de": "Untergrundhöhlen: Sickersumpfgrotte",
+      "en": "Underground: Bogsunk Cavern",
+      "fr": "Grands Souterrains: Caverne du Marais Sans Fond",
+      "es": "Grutas del Subsuelo: Caverna Insondable",
+      "it": "Grandi Sotterranei: Caverna della palude"
+    },
+    "type": "route"
+  },
+  {
+    "id": 36,
+    "names": {
+      "de": "Route 206",
+      "en": "Route 206",
+      "fr": "Route 206",
+      "es": "Ruta 206",
+      "it": "Percorso 206"
+    },
+    "type": "route"
+  },
+  {
+    "id": 37,
+    "names": {
+      "de": "Bizarre Höhle",
+      "en": "Wayward Cave",
+      "fr": "Grotte des Égarés",
+      "es": "Cueva Extravío",
+      "it": "Grotta Labirinto"
+    },
+    "type": "route"
+  },
+  {
+    "id": 38,
+    "names": {
+      "de": "Kraterberg",
+      "en": "Mt. Coronet",
+      "fr": "Mont Couronné",
+      "es": "Monte Corona",
+      "it": "Monte Corona"
+    },
+    "type": "route"
+  },
+  {
+    "id": 39,
+    "names": {
+      "de": "Route 208",
+      "en": "Route 208",
+      "fr": "Route 208",
+      "es": "Ruta 208",
+      "it": "Percorso 208"
+    },
+    "type": "route"
+  },
+  {
+    "id": 40,
+    "names": {
+      "de": "Herzhofen",
+      "en": "Hearthome City",
+      "fr": "Unionpolis",
+      "es": "Ciudad Corazón",
+      "it": "Cuoripoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 41,
+    "names": {
+      "de": "Route 209",
+      "en": "Route 209",
+      "fr": "Route 209",
+      "es": "Ruta 209",
+      "it": "Percorso 209"
+    },
+    "type": "route"
+  },
+  {
+    "id": 42,
+    "names": {
+      "de": "Turm der Ruhenden",
+      "en": "Lost Tower",
+      "fr": "Tour Perdue",
+      "es": "Torre Perdida",
+      "it": "Torre Memoria"
+    },
+    "type": "route"
+  },
+  {
+    "id": 43,
+    "names": {
+      "de": "Trostu-Ruinen",
+      "en": "Solaceon Ruins",
+      "fr": "Ruines de Bonville",
+      "es": "Ruinas Sosiego",
+      "it": "Rovine Flemminia"
+    },
+    "type": "route"
+  },
+  {
+    "id": 44,
+    "names": {
+      "de": "Route 210",
+      "en": "Route 210",
+      "fr": "Route 210",
+      "es": "Ruta 210",
+      "it": "Percorso 210"
+    },
+    "type": "route"
+  },
+  {
+    "id": 45,
+    "names": {
+      "de": "Route 215",
+      "en": "Route 215",
+      "fr": "Route 215",
+      "es": "Ruta 215",
+      "it": "Percorso 215"
+    },
+    "type": "route"
+  },
+  {
+    "id": 46,
+    "names": {
+      "de": "Ziergarten",
+      "en": "Trophy Garden",
+      "fr": "Jardin Trophée",
+      "es": "Jardín Trofeo",
+      "it": "Giardino Trofeo"
+    },
+    "type": "route"
+  },
+  {
+    "id": 47,
+    "names": {
+      "de": "Weideburg",
+      "en": "Pastoria City",
+      "fr": "Verchamps",
+      "es": "Ciudad Pradera",
+      "it": "Pratopoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 48,
+    "names": {
+      "de": "Großmoor",
+      "en": "Great Marsh",
+      "fr": "Grand Marais",
+      "es": "Gran Pantano",
+      "it": "Gran Palude"
+    },
+    "type": "route"
+  },
+  {
+    "id": 49,
+    "names": {
+      "de": "Route 212",
+      "en": "Route 212",
+      "fr": "Route 212",
+      "es": "Ruta 212",
+      "it": "Percorso 212"
+    },
+    "type": "route"
+  },
+  {
+    "id": 50,
+    "names": {
+      "de": "Route 213",
+      "en": "Route 213",
+      "fr": "Route 213",
+      "es": "Ruta 213",
+      "it": "Percorso 213"
+    },
+    "type": "route"
+  },
+  {
+    "id": 51,
+    "names": {
+      "de": "Kühnheitsufer",
+      "en": "Valor Lakefront",
+      "fr": "Rive du Lac Courage",
+      "es": "Orilla Valor",
+      "it": "Riva Valore"
+    },
+    "type": "route"
+  },
+  {
+    "id": 52,
+    "names": {
+      "de": "See der Kühnheit",
+      "en": "Lake Valor",
+      "fr": "Lac Courage",
+      "es": "Lago Valor",
+      "it": "Lago Valore"
+    },
+    "type": "route"
+  },
+  {
+    "id": 53,
+    "names": {
+      "de": "Route 214",
+      "en": "Route 214",
+      "fr": "Route 214",
+      "es": "Ruta 214",
+      "it": "Percorso 214"
+    },
+    "type": "route"
+  },
+  {
+    "id": 54,
+    "names": {
+      "de": "Maniac-Höhle",
+      "en": "Ruin Maniac's Cave",
+      "fr": "Grotte du Ruinophile",
+      "es": "Mina Ruinamaníaco",
+      "it": "Grotta Rovine"
+    },
+    "type": "route"
+  },
+  {
+    "id": 55,
+    "names": {
+      "de": "Elyses",
+      "en": "Celestic Town",
+      "fr": "Célestia",
+      "es": "Pueblo Caelestis",
+      "it": "Memoride"
+    },
+    "type": "route"
+  },
+  {
+    "id": 56,
+    "names": {
+      "de": "Feurio-Hütte",
+      "en": "Fuego Ironworks",
+      "fr": "Forge Fuego",
+      "es": "Forja Fuego",
+      "it": "Fonderie Fuego"
+    },
+    "type": "route"
+  },
+  {
+    "id": 57,
+    "names": {
+      "de": "Route 219",
+      "en": "Routes 219",
+      "fr": "Route 219",
+      "es": "Ruta 219",
+      "it": "Percorso 219"
+    },
+    "type": "route"
+  },
+  {
+    "id": 58,
+    "names": {
+      "de": "Route 220",
+      "en": "Route 220",
+      "fr": "Chenal 220",
+      "es": "Ruta 220",
+      "it": "Percorso 220"
+    },
+    "type": "route"
+  },
+  {
+    "id": 59,
+    "names": {
+      "de": "Route 221",
+      "en": "Route 221",
+      "fr": "Route 221",
+      "es": "Ruta 221",
+      "it": "Percorso 221"
+    },
+    "type": "route"
+  },
+  {
+    "id": 60,
+    "names": {
+      "de": "Route 218",
+      "en": "Route 218",
+      "fr": "Route 218",
+      "es": "Ruta 218",
+      "it": "Percorso 218"
+    },
+    "type": "route"
+  },
+  {
+    "id": 61,
+    "names": {
+      "de": "Fleetburg",
+      "en": "Canalave City",
+      "fr": "Joliberges",
+      "es": "Ciudad Canal",
+      "it": "Canalipoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 62,
+    "names": {
+      "de": "Eiseninsel",
+      "en": "Iron Island",
+      "fr": "Île de Fer",
+      "es": "Isla Hierro",
+      "it": "Isola Ferrosa"
+    },
+    "type": "route"
+  },
+  {
+    "id": 63,
+    "names": {
+      "de": "Route 211",
+      "en": "Route 211",
+      "fr": "Route 211",
+      "es": "Ruta 211",
+      "it": "Percorso 211"
+    },
+    "type": "route"
+  },
+  {
+    "id": 64,
+    "names": {
+      "de": "Route 216",
+      "en": "Route 216",
+      "fr": "Route 216",
+      "es": "Ruta 216",
+      "it": "Percorso 216"
+    },
+    "type": "route"
+  },
+  {
+    "id": 65,
+    "names": {
+      "de": "Route 217",
+      "en": "Route 217",
+      "fr": "Route 217",
+      "es": "Ruta 217",
+      "it": "Percorso 217"
+    },
+    "type": "route"
+  },
+  {
+    "id": 66,
+    "names": {
+      "de": "Stärkeufer",
+      "en": "Acuity Lakefront",
+      "fr": "Rive du Lac Savoir",
+      "es": "Orilla Agudeza",
+      "it": "Riva Arguzia"
+    },
+    "type": "route"
+  },
+  {
+    "id": 67,
+    "names": {
+      "de": "See der Stärke",
+      "en": "Lake Acuity",
+      "fr": "Lac Savoir",
+      "es": "Lago Agudeza",
+      "it": "Lago Arguzia"
+    },
+    "type": "route"
+  },
+  {
+    "id": 68,
+    "names": {
+      "de": "Blizzach-Tempel",
+      "en": "Snowpoint Temple",
+      "fr": "Temple de Frimapic",
+      "es": "Templo Puntaneva",
+      "it": "Tempio Nevepoli"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 69,
+    "names": {
+      "de": "Route 222",
+      "en": "Route 222",
+      "fr": "Route 222",
+      "es": "Ruta 222",
+      "it": "Percorso 222"
+    },
+    "type": "route"
+  },
+  {
+    "id": 70,
+    "names": {
+      "de": "Sonnewik",
+      "en": "Sunyshore City",
+      "fr": "Rivamar",
+      "es": "Ciudad Marina",
+      "it": "Arenipoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 71,
+    "names": {
+      "de": "Route 223",
+      "en": "Route 223",
+      "fr": "Chenal 223",
+      "es": "Ruta 223",
+      "it": "Percorso 223"
+    },
+    "type": "route"
+  },
+  {
+    "id": 72,
+    "names": {
+      "de": "Siegesstraße",
+      "en": "Victory Road",
+      "fr": "Route Victoire",
+      "es": "Calle Victoria",
+      "it": "Via Vittoria"
+    },
+    "type": "route"
+  },
+  {
+    "id": 73,
+    "names": {
+      "de": "Pokémon-Liga",
+      "en": "Pokémon League",
+      "fr": "Ligue Pokémon",
+      "es": "Liga Pokémon",
+      "it": "Lega Pokémon"
+    },
+    "type": "route"
+  }
+]

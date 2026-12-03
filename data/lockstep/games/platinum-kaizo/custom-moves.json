@@ -1,0 +1,178 @@
+{
+  "fire-ball": {
+    "type": "fire",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 25,
+    "names": {
+      "en": "Fire Ball"
+    }
+  },
+  "hail-ball": {
+    "type": "ice",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "Hail Ball"
+    }
+  },
+  "hidden-power-dark": {
+    "type": "dark",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Hidden Power Dark"
+    }
+  },
+  "hidden-power-electric": {
+    "type": "electric",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Hidden Power Electric"
+    }
+  },
+  "hidden-power-fighting": {
+    "type": "fighting",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Hidden Power Fighting"
+    }
+  },
+  "hidden-power-fire": {
+    "type": "fire",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Hidden Power Fire"
+    }
+  },
+  "hidden-power-flying": {
+    "type": "flying",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Hidden Power Flying"
+    }
+  },
+  "hidden-power-ghost": {
+    "type": "ghost",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Hidden Power Ghost"
+    }
+  },
+  "hidden-power-grass": {
+    "type": "grass",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Hidden Power Grass"
+    }
+  },
+  "hidden-power-ground": {
+    "type": "ground",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Hidden Power Ground"
+    }
+  },
+  "hidden-power-ice": {
+    "type": "ice",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 30,
+    "names": {
+      "en": "Hidden Power Ice"
+    }
+  },
+  "hidden-power-psychic": {
+    "type": "psychic",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Hidden Power Psychic"
+    }
+  },
+  "hidden-power-rock": {
+    "type": "rock",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Hidden Power Rock"
+    }
+  },
+  "hidden-power-water": {
+    "type": "water",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 20,
+    "names": {
+      "en": "Hidden Power Water"
+    }
+  },
+  "rock-ball": {
+    "type": "rock",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Rock Ball"
+    }
+  },
+  "water-ball": {
+    "type": "water",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Water Ball"
+    }
+  }
+}

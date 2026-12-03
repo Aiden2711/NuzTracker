@@ -1,0 +1,370 @@
+{
+  "key": "usum",
+  "title": "Pokémon Ultra Sun / Ultra Moon",
+  "generation": 7,
+  "versions": [
+    "US",
+    "UM"
+  ],
+  "bosses": [
+    {
+      "id": "ilima-trial",
+      "name": "Totem Gumshoos / Raticate",
+      "title": "Verdant Cavern Trial",
+      "badgeIndex": 1,
+      "levelCap": 12,
+      "team": [
+        {
+          "species": "Gumshoos",
+          "level": 12,
+          "ability": "Adaptability",
+          "item": "Oran Berry",
+          "moves": [
+            "Bite",
+            "Leer",
+            "Pursuit",
+            "Sand Attack"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "hala",
+      "name": "Hala",
+      "title": "Melemele Grand Trial",
+      "badgeIndex": 2,
+      "levelCap": 16,
+      "team": [
+        {
+          "species": "Machop",
+          "level": 15,
+          "ability": "Guts",
+          "item": null,
+          "moves": [
+            "Karate Chop",
+            "Focus Energy",
+            "Revenge"
+          ]
+        },
+        {
+          "species": "Makuhita",
+          "level": 15,
+          "ability": "Thick Fat",
+          "item": null,
+          "moves": [
+            "Fake Out",
+            "Arm Thrust",
+            "Sand Attack"
+          ]
+        },
+        {
+          "species": "Crabrawler",
+          "level": 16,
+          "ability": "Hyper Cutter",
+          "item": "Fightinium Z",
+          "moves": [
+            "Power-Up Punch",
+            "Pursuit",
+            "Leer"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "olivia",
+      "name": "Olivia",
+      "title": "Akala Grand Trial",
+      "badgeIndex": 3,
+      "levelCap": 28,
+      "team": [
+        {
+          "species": "Anorith",
+          "level": 27,
+          "ability": "Battle Armor",
+          "item": null,
+          "moves": [
+            "Bug Bite",
+            "Smack Down",
+            "Metal Claw"
+          ]
+        },
+        {
+          "species": "Lileep",
+          "level": 27,
+          "ability": "Suction Cups",
+          "item": null,
+          "moves": [
+            "Ancient Power",
+            "Mega Drain",
+            "Confuse Ray"
+          ]
+        },
+        {
+          "species": "Lycanroc",
+          "level": 28,
+          "ability": "Keen Eye",
+          "item": "Rockium Z",
+          "moves": [
+            "Bite",
+            "Rock Throw",
+            "Rock Tomb"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "guzma-po",
+      "name": "Guzma",
+      "title": "Po Town (Team Skull Boss)",
+      "category": "Evil Team",
+      "badgeIndex": 4,
+      "levelCap": 41,
+      "team": [
+        {
+          "species": "Golisopod",
+          "level": 41,
+          "ability": "Emergency Exit",
+          "item": null,
+          "moves": [
+            "First Impression",
+            "Razor Shell",
+            "Swords Dance"
+          ]
+        },
+        {
+          "species": "Masquerain",
+          "level": 40,
+          "ability": "Intimidate",
+          "item": null,
+          "moves": [
+            "Bug Buzz",
+            "Air Slash",
+            "Scald"
+          ]
+        },
+        {
+          "species": "Pinsir",
+          "level": 40,
+          "ability": "Hyper Cutter",
+          "item": null,
+          "moves": [
+            "X-Scissor",
+            "Brick Break",
+            "Throat Chop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nanu",
+      "name": "Nanu",
+      "title": "Ula'ula Grand Trial",
+      "badgeIndex": 4,
+      "levelCap": 44,
+      "team": [
+        {
+          "species": "Sableye",
+          "level": 43,
+          "ability": "Keen Eye",
+          "item": null,
+          "moves": [
+            "Shadow Claw",
+            "Power Gem",
+            "Fake Out"
+          ]
+        },
+        {
+          "species": "Krokorok",
+          "level": 43,
+          "ability": "Intimidate",
+          "item": null,
+          "moves": [
+            "Crunch",
+            "Earthquake",
+            "Swagger"
+          ]
+        },
+        {
+          "species": "Persian",
+          "level": 44,
+          "ability": "Fur Coat",
+          "item": "Darkinium Z",
+          "moves": [
+            "Power Gem",
+            "Dark Pulse",
+            "Fake Out"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "ultra-necrozma",
+      "name": "Ultra Necrozma",
+      "title": "Megalopolis Boss",
+      "badgeIndex": 5,
+      "levelCap": 60,
+      "team": [
+        {
+          "species": "Necrozma",
+          "level": 60,
+          "ability": "Neuroforce",
+          "item": null,
+          "moves": [
+            "Photon Geyser",
+            "Smart Strike",
+            "Power Gem",
+            "Dragon Pulse"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "hapu",
+      "name": "Hapu",
+      "title": "Poni Grand Trial",
+      "badgeIndex": 6,
+      "levelCap": 54,
+      "team": [
+        {
+          "species": "Golurk",
+          "level": 53,
+          "ability": "Iron Fist",
+          "item": null,
+          "moves": [
+            "Earthquake",
+            "Shadow Punch",
+            "Heavy Slam"
+          ]
+        },
+        {
+          "species": "Gastrodon",
+          "level": 53,
+          "ability": "Storm Drain",
+          "item": null,
+          "moves": [
+            "Muddy Water",
+            "Earth Power",
+            "Recover"
+          ]
+        },
+        {
+          "species": "Flygon",
+          "level": 53,
+          "ability": "Levitate",
+          "item": null,
+          "moves": [
+            "Earth Power",
+            "Dragon Breath",
+            "Rock Slide"
+          ]
+        },
+        {
+          "species": "Mudsdale",
+          "level": 54,
+          "ability": "Stamina",
+          "item": "Groundium Z",
+          "moves": [
+            "High Horsepower",
+            "Heavy Slam",
+            "Counter"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "hau-champion",
+      "name": "Hau",
+      "title": "Title Defense Challenger",
+      "badgeIndex": 7,
+      "levelCap": 60,
+      "team": [
+        {
+          "species": "Raichu",
+          "level": 59,
+          "ability": "Surge Surfer",
+          "item": null,
+          "moves": [
+            "Thunderbolt",
+            "Psychic",
+            "Focus Blast",
+            "Quick Attack"
+          ]
+        },
+        {
+          "species": "Tauros",
+          "level": 58,
+          "ability": "Intimidate",
+          "item": null,
+          "moves": [
+            "Zen Headbutt",
+            "Earthquake",
+            "Iron Head",
+            "Take Down"
+          ]
+        },
+        {
+          "species": "Noivern",
+          "level": 58,
+          "ability": "Infiltrator",
+          "item": null,
+          "moves": [
+            "Air Slash",
+            "Dragon Pulse",
+            "Dark Pulse",
+            "Super Fang"
+          ]
+        },
+        {
+          "species": "Crabominable",
+          "level": 59,
+          "ability": "Iron Fist",
+          "item": null,
+          "moves": [
+            "Ice Hammer",
+            "Close Combat",
+            "Dizzy Punch"
+          ]
+        },
+        {
+          "species": "Primarina",
+          "level": 60,
+          "ability": "Torrent",
+          "item": "Primarium Z",
+          "moves": [
+            "Sparkling Aria",
+            "Moonblast",
+            "Ice Beam",
+            "Hyper Voice"
+          ]
+        }
+      ],
+      "category": "Champion"
+    }
+  ],
+  "guides": [
+    {
+      "category": "Key Item",
+      "name": "Exp. Share",
+      "location": "Trainers' School (Route 1)",
+      "notes": "Given by Prof. Kukui after visiting the Trainers' School."
+    },
+    {
+      "category": "Held Item",
+      "name": "Eviolite",
+      "location": "Konikoni City",
+      "notes": "Found near Pikachu Valley / Konikoni outskirts."
+    },
+    {
+      "category": "Evolution",
+      "name": "Evolution Stones",
+      "location": "Konikoni City",
+      "notes": "Olivia's jewelry shop sells Fire, Water, Thunder, and Leaf Stones."
+    }
+  ]
+}

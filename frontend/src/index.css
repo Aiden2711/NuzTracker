@@ -1,0 +1,294 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+  --page-canvas: #ebefea;
+  --page-panel: #ffffff;
+  --page-sunken: #e2e8e2;
+  --page-hover: #e4ebe5;
+  --page-line: #c9d6cd;
+  --page-line-strong: #8fa398;
+  --page-ink: #1a1f1c;
+  --page-ink-muted: #46524b;
+  --page-ink-subtle: #5a665f;
+  --page-focus: #13795b;
+
+  --accent: var(--shell);
+  --accent-ink: var(--shell-on);
+  --success: #1e6b42;
+  --success-bg: #e3f0e7;
+  --success-line: #8fc2a0;
+  --warning: #8a5300;
+  --warning-bg: #fbf1dc;
+  --warning-line: #e2b766;
+  --gold: #765a06;
+  --gold-bg: #fbf4dc;
+  --gold-line: #c9a13b;
+  --gold-solid: #d9ab2e;
+  --danger: #b3261e;
+  --danger-bg: #fbe9e7;
+  --danger-line: #e3b4b0;
+  --info: #1f5c7a;
+  --info-bg: #e4eff4;
+  --info-line: #9cc3d6;
+  --blindflug: #8b5cf6;
+
+  --shell: #0f3d30;
+  --shell-on: #ffffff;
+  --shell-panel: #16493a;
+  --shell-sunken: #0c3328;
+  --shell-hover: #1b5443;
+  --shell-line: #2f5e50;
+  --shell-line-strong: #4a7a6b;
+  --shell-ink: #ffffff;
+  --shell-ink-muted: #dcebe1;
+  --shell-ink-subtle: #a9c7b6;
+  --shell-accent: #dcebe1;
+  --shell-accent-ink: #0f3d30;
+  --shell-focus: #9be3c0;
+  --shell-blindflug: #c4b5fd;
+  --shell-pale: #cfe5d7;
+  --shell-pale-ink: #0f3d30;
+
+  --canvas: var(--page-canvas);
+  --panel: var(--page-panel);
+  --sunken: var(--page-sunken);
+  --hover: var(--page-hover);
+  --line: var(--page-line);
+  --line-strong: var(--page-line-strong);
+  --ink: var(--page-ink);
+  --ink-muted: var(--page-ink-muted);
+  --ink-subtle: var(--page-ink-subtle);
+  --focus: var(--page-focus);
+
+  /* Legacy NuzTracker variable aliases */
+  --nt-bg: var(--canvas);
+  --nt-surface: var(--panel);
+  --nt-elevated: var(--sunken);
+  --nt-border: var(--line);
+  --nt-accent: var(--accent);
+
+  --eff-good: #22c55e;
+  --eff-good-deep: #15803d;
+  --eff-bad: #dc2626;
+  --eff-bad-mild: #f97316;
+  --eff-on-light: #18181b;
+  --eff-none: #18181b;
+  --eff-none-ink: #e4e4e7;
+}
+
+.dark {
+  color-scheme: dark;
+  --page-canvas: #0b0e14;
+  --page-panel: #111622;
+  --page-sunken: #161c2c;
+  --page-hover: #1e273d;
+  --page-line: #232c40;
+  --page-line-strong: #394764;
+  --page-ink: #e8efea;
+  --page-ink-muted: #a9b8af;
+  --page-ink-subtle: #8b9c92;
+  --page-focus: #5fd3a5;
+
+  --accent: var(--shell-pale);
+  --accent-ink: var(--shell-pale-ink);
+  --success: #7fd1a0;
+  --success-bg: #10261b;
+  --success-line: #2e6b4a;
+  --warning: #f2c46d;
+  --warning-bg: #2a1f0b;
+  --warning-line: #7a5a1c;
+  --gold: #efcb63;
+  --gold-bg: #262010;
+  --gold-line: #8f7022;
+  --gold-solid: #d1a12a;
+  --danger: #f2a099;
+  --danger-bg: #2c1312;
+  --danger-line: #8a2d27;
+  --info: #8cc6e0;
+  --info-bg: #0f2330;
+  --info-line: #2b5d78;
+}
+
+:root[data-shell="red"] {
+  --shell: #b8101b;
+  --shell-on: #ffffff;
+  --shell-panel: #a30e18;
+  --shell-sunken: #8f0c15;
+  --shell-hover: #9a0d16;
+  --shell-line: #d0424a;
+  --shell-line-strong: #e0767b;
+  --shell-ink: #ffffff;
+  --shell-ink-muted: #ffe3e3;
+  --shell-ink-subtle: #ffd6d8;
+  --shell-accent: #ffe3e3;
+  --shell-accent-ink: #b8101b;
+  --shell-focus: #ffe08a;
+  --shell-blindflug: #e9e3ff;
+  --shell-pale: #ffe3e3;
+  --shell-pale-ink: #b8101b;
+  --page-canvas: #efeaea;
+  --page-sunken: #e8e2e2;
+  --page-line: #d6c9ca;
+  --page-focus: #79131a;
+}
+
+:root.dark[data-shell="red"] {
+  --page-canvas: #140b0c;
+  --page-panel: #1f1314;
+  --page-sunken: #2a181a;
+  --page-hover: #351e21;
+  --page-line: #47282b;
+  --page-line-strong: #6e3f43;
+  --page-ink: #f2e8e9;
+  --page-focus: #f28a91;
+}
+
+:root[data-shell="blue"] {
+  --shell: #1e3a8a;
+  --shell-on: #ffffff;
+  --shell-panel: #1a3378;
+  --shell-sunken: #162c69;
+  --shell-hover: #172f70;
+  --shell-line: #3d5aa6;
+  --shell-line-strong: #6680c2;
+  --shell-ink: #ffffff;
+  --shell-ink-muted: #dde6fb;
+  --shell-ink-subtle: #c3d1f2;
+  --shell-accent: #dde6fb;
+  --shell-accent-ink: #1e3a8a;
+  --shell-focus: #ffd75e;
+  --shell-blindflug: #d9ccff;
+  --shell-pale: #dde6fb;
+  --shell-pale-ink: #1e3a8a;
+  --page-canvas: #eaebef;
+  --page-sunken: #e2e4e8;
+  --page-line: #c9ccd6;
+  --page-focus: #132e79;
+}
+
+:root.dark[data-shell="blue"] {
+  --page-canvas: #0b0e17;
+  --page-panel: #121726;
+  --page-sunken: #192033;
+  --page-hover: #212a42;
+  --page-line: #28334f;
+  --page-line-strong: #415178;
+  --page-ink: #e8ecf5;
+  --page-focus: #7da0ff;
+}
+
+:root[data-shell="yellow"] {
+  --shell: #ffcb05;
+  --shell-on: #1a1a12;
+  --shell-panel: #ffd83d;
+  --shell-sunken: #f2bd00;
+  --shell-hover: #f2bd00;
+  --shell-line: #d9a900;
+  --shell-line-strong: #a88300;
+  --shell-ink: #1a1a12;
+  --shell-ink-muted: #3d3300;
+  --shell-ink-subtle: #5a4a00;
+  --shell-accent: #1a1a12;
+  --shell-accent-ink: #ffcb05;
+  --shell-focus: #1a1a12;
+  --shell-blindflug: #4c1d95;
+  --shell-pale: #fff0b3;
+  --shell-pale-ink: #1a1a12;
+  --page-canvas: #efeeea;
+  --page-sunken: #e8e6e2;
+  --page-line: #d6d3c9;
+  --page-focus: #795e13;
+}
+
+:root.dark[data-shell="yellow"] {
+  --page-canvas: #14120c;
+  --page-panel: #1f1c12;
+  --page-sunken: #292517;
+  --page-hover: #36301e;
+  --page-line: #453d24;
+  --page-line-strong: #6b5f38;
+  --page-ink: #f0ede2;
+  --page-focus: #ffd84d;
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-panel: var(--panel);
+  --color-sunken: var(--sunken);
+  --color-hover: var(--hover);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-subtle: var(--ink-subtle);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-blindflug: var(--blindflug);
+}
+
+.shell {
+  --canvas: var(--shell);
+  --panel: var(--shell-panel);
+  --sunken: var(--shell-sunken);
+  --hover: var(--shell-hover);
+  --line: var(--shell-line);
+  --line-strong: var(--shell-line-strong);
+  --ink: var(--shell-ink);
+  --ink-muted: var(--shell-ink-muted);
+  --ink-subtle: var(--shell-ink-subtle);
+  --accent: var(--shell-accent);
+  --accent-ink: var(--shell-accent-ink);
+  --focus: var(--shell-focus);
+  --blindflug: var(--shell-blindflug);
+  color: var(--ink);
+}
+
+body {
+  background-color: var(--canvas);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+html.overlay-transparent,
+html.overlay-transparent body {
+  background: transparent !important;
+  color: #ffffff;
+}
+
+::selection {
+  background-color: rgba(16, 185, 129, 0.28);
+  color: var(--ink);
+}
+
+input,
+textarea,
+select {
+  caret-color: var(--accent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--canvas);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--line-strong);
+  border-radius: 4px;
+}

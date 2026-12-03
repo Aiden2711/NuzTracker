@@ -1,0 +1,20 @@
+{
+  "id": "scarlet-violet",
+  "sort": 27,
+  "kind": "official",
+  "generation": 9,
+  "dexLimit": 1025,
+  "species": true,
+  "spriteSet": "modern",
+  "versionGroup": "scarlet-violet",
+  "trainerSet": "scarlet-violet",
+  "regionalForms": true,
+  "names": {
+    "de": "Karmesin / Purpur",
+    "en": "Scarlet / Violet",
+    "fr": "Écarlate / Violet",
+    "es": "Escarlata / Púrpura",
+    "it": "Scarlatto / Violetto"
+  },
+  "source": "Bassel-T/nuzlocke.app@2b4f2ec (sc)"
+}

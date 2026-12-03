@@ -1,0 +1,354 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Starter",
+      "en": "Starter",
+      "fr": "Starter",
+      "es": "Inicial",
+      "it": "Starter"
+    },
+    "type": "static"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Cucharico-Pfad",
+      "en": "Poco Path",
+      "fr": "Route de Cuchalaga",
+      "es": "Sendero de Cahíz",
+      "it": "Sentiero di Dosilla"
+    },
+    "type": "route"
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Südliche Zone 1",
+      "en": "South Province (Area One)",
+      "fr": "Zone Sud nº 1",
+      "es": "Área 1 (Sur)",
+      "it": "Area 1 Sud"
+    },
+    "type": "route"
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Meeresbuchthöhle",
+      "en": "Inlet Grotto",
+      "fr": "Caverne de la Crique",
+      "es": "Gruta Caleta",
+      "it": "Grotta della Baia"
+    },
+    "type": "route"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Südliche Zone 4",
+      "en": "South Province (Area Four)",
+      "fr": "Zone Sud nº 4",
+      "es": "Área 4 (Sur)",
+      "it": "Area 4 Sud"
+    },
+    "type": "route"
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Südliche Zone 2",
+      "en": "South Province (Area Two)",
+      "fr": "Zone Sud nº 2",
+      "es": "Área 2 (Sur)",
+      "it": "Area 2 Sud"
+    },
+    "type": "route"
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Südliche Zone 5",
+      "en": "South Province (Area Five)",
+      "fr": "Zone Sud nº 5",
+      "es": "Área 5 (Sur)",
+      "it": "Area 5 Sud"
+    },
+    "type": "route"
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Östliche Zone 1",
+      "en": "East Province (Area One)",
+      "fr": "Zone Est nº 1",
+      "es": "Área 1 (Este)",
+      "it": "Area 1 Est"
+    },
+    "type": "route"
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Südliche Zone 3",
+      "en": "South Province (Area Three)",
+      "fr": "Zone Sud nº 3",
+      "es": "Área 3 (Sur)",
+      "it": "Area 3 Sud"
+    },
+    "type": "route"
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Westliche Zone 1",
+      "en": "West Province (Area One)",
+      "fr": "Zone Ouest nº 1",
+      "es": "Área 1 (Oeste)",
+      "it": "Area 1 Ovest"
+    },
+    "type": "route"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Östliche Zone 2",
+      "en": "East Province (Area Two)",
+      "fr": "Zone Est nº 2",
+      "es": "Área 2 (Este)",
+      "it": "Area 2 Est"
+    },
+    "type": "route"
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Östliche Zone 3",
+      "en": "East Province (Area Three)",
+      "fr": "Zone Est nº 3",
+      "es": "Área 3 (Este)",
+      "it": "Area 3 Est"
+    },
+    "type": "route"
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Westliche Zone 2",
+      "en": "West Province (Area Two)",
+      "fr": "Zone Ouest nº 2",
+      "es": "Área 2 (Oeste)",
+      "it": "Area 2 Ovest"
+    },
+    "type": "route"
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Westliche Zone 3",
+      "en": "West Province (Area Three)",
+      "fr": "Zone Ouest nº 3",
+      "es": "Área 3 (Oeste)",
+      "it": "Area 3 Ovest"
+    },
+    "type": "route"
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Montanata",
+      "en": "Glaseado Mountain",
+      "fr": "Mont Nappé",
+      "es": "Sierra Napada",
+      "it": "Sierra Napada"
+    },
+    "type": "route"
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Mesclores-Passage",
+      "en": "Dalizapa Passage",
+      "fr": "Tunnel Mezcla-Pincho",
+      "es": "Gruta Vestura",
+      "it": "Passaggio Mescadia"
+    },
+    "type": "route"
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Schmierhain",
+      "en": "Tagtree Thicket",
+      "fr": "Bosquet Tagué",
+      "es": "Bosquejada",
+      "it": "Boschetto dei Segni"
+    },
+    "type": "route"
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Montanata",
+      "en": "Glaseado Mountain",
+      "fr": "Mont Nappé",
+      "es": "Sierra Napada",
+      "it": "Sierra Napada"
+    },
+    "type": "route"
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Südliche Zone 6",
+      "en": "South Province (Area Six)",
+      "fr": "Zone Sud nº 6",
+      "es": "Área 6 (Sur)",
+      "it": "Area 6 Sud"
+    },
+    "type": "route"
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Brutzelwüste",
+      "en": "Asado Desert",
+      "fr": "Désert Rôtissable",
+      "es": "Desierto Rostiz",
+      "it": "Deserto Alasar"
+    },
+    "type": "route"
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Asarilla-Grotte",
+      "en": "Alfornada Cavern",
+      "fr": "Grotte d’Alforneira",
+      "es": "Sima de Alforno",
+      "it": "Caverna di Las Brasas"
+    },
+    "type": "route"
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Nördliche Zone 3",
+      "en": "North Province (Area Three)",
+      "fr": "Zone Nord nº 3",
+      "es": "Área 3 (Norte)",
+      "it": "Area 3 Nord"
+    },
+    "type": "route"
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Caldero-See",
+      "en": "Casseroya Lake",
+      "fr": "Lac Asrol",
+      "es": "Lago Cazola",
+      "it": "Lago Gran Caldero"
+    },
+    "type": "route"
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Nördliche Zone 1",
+      "en": "North Province (Area One)",
+      "fr": "Zone Nord nº 1",
+      "es": "Área 1 (Norte)",
+      "it": "Area 1 Nord"
+    },
+    "type": "route"
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Nördliche Zone 2",
+      "en": "North Province (Area Two)",
+      "fr": "Zone Nord nº 2",
+      "es": "Área 2 (Norte)",
+      "it": "Area 2 Nord"
+    },
+    "type": "route"
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "Westliches Meer von Paldea",
+      "en": "West Paldean Sea",
+      "fr": "Mer de l’Ouest de Paldea",
+      "es": "Mar Occidental de Paldea",
+      "it": "Mare di Paldea (ovest)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 27,
+    "names": {
+      "de": "Südliches Meer von Paldea",
+      "en": "South Paldean Sea",
+      "fr": "Mer du Sud de Paldea",
+      "es": "Mar Meridional de Paldea",
+      "it": "Mare di Paldea (sud)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 28,
+    "names": {
+      "de": "Östliches Meer von Paldea",
+      "en": "East Paldean Sea",
+      "fr": "Mer de l’Est de Paldea",
+      "es": "Mar Oriental de Paldea",
+      "it": "Mare di Paldea (est)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 29,
+    "names": {
+      "de": "Nördliches Meer von Paldea",
+      "en": "North Paldean Sea",
+      "fr": "Mer du Nord de Paldea",
+      "es": "Mar Septentrional de Paldea",
+      "it": "Mare di Paldea (nord)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 30,
+    "names": {
+      "de": "Knusperwaldweg",
+      "en": "Socarrat Trail",
+      "fr": "Forêt Toastée",
+      "es": "Alameda Socarrada",
+      "it": "Bosco Torrado"
+    },
+    "type": "route"
+  },
+  {
+    "id": 31,
+    "names": {
+      "de": "Zone Null",
+      "en": "Area Zero",
+      "fr": "Zone Zéro",
+      "es": "Área Cero",
+      "it": "Area Zero"
+    },
+    "type": "route"
+  },
+  {
+    "id": 32,
+    "names": {
+      "de": "Pokémon-Liga",
+      "en": "Pokémon League",
+      "fr": "Ligue Pokémon",
+      "es": "Liga Pokémon",
+      "it": "Lega Pokémon"
+    },
+    "type": "route"
+  }
+]

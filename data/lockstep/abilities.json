@@ -1,0 +1,3132 @@
+{
+ "source": "PokeAPI (github.com/PokeAPI/pokeapi, data/v2/csv)",
+ "generatedAt": "2026-11-28T16:27:21.393Z",
+ "abilities": {
+  "adaptability": {
+   "names": {
+    "de": "Anpassung",
+    "en": "Adaptability",
+    "fr": "Adaptabilité",
+    "es": "Adaptable",
+    "it": "Adattabilità"
+   }
+  },
+  "aerilate": {
+   "names": {
+    "de": "Zenithaut",
+    "en": "Aerilate",
+    "fr": "Peau Céleste",
+    "es": "Piel Celeste",
+    "it": "Pellecielo"
+   }
+  },
+  "aftermath": {
+   "names": {
+    "de": "Finalschlag",
+    "en": "Aftermath",
+    "fr": "Boom Final",
+    "es": "Detonación",
+    "it": "Scoppio"
+   }
+  },
+  "air-lock": {
+   "names": {
+    "de": "Klimaschutz",
+    "en": "Air Lock",
+    "fr": "Air Lock",
+    "es": "Bucle Aire",
+    "it": "Riparo"
+   }
+  },
+  "analytic": {
+   "names": {
+    "de": "Analyse",
+    "en": "Analytic",
+    "fr": "Analyste",
+    "es": "Cálculo Final",
+    "it": "Ponderazione"
+   }
+  },
+  "anger-point": {
+   "names": {
+    "de": "Kurzschluss",
+    "en": "Anger Point",
+    "fr": "Colérique",
+    "es": "Irascible",
+    "it": "Grancollera"
+   }
+  },
+  "anger-shell": {
+   "names": {
+    "de": "Wutpanzer",
+    "en": "Anger Shell",
+    "fr": "Courroupace",
+    "es": "Coraza Ira",
+    "it": "Iraguscio"
+   }
+  },
+  "anticipation": {
+   "names": {
+    "de": "Vorahnung",
+    "en": "Anticipation",
+    "fr": "Anticipation",
+    "es": "Anticipación",
+    "it": "Presagio"
+   }
+  },
+  "aqua-boost": {
+   "names": {
+    "en": "Aqua Boost"
+   }
+  },
+  "arena-trap": {
+   "names": {
+    "de": "Ausweglos",
+    "en": "Arena Trap",
+    "fr": "Piège Sable",
+    "es": "Trampa Arena",
+    "it": "Trappoarena"
+   }
+  },
+  "armor-tail": {
+   "names": {
+    "de": "Schweifrüstung",
+    "en": "Armor Tail",
+    "fr": "Armure Caudale",
+    "es": "Cola Armadura",
+    "it": "Codarmatura"
+   }
+  },
+  "aroma-veil": {
+   "names": {
+    "de": "Dufthülle",
+    "en": "Aroma Veil",
+    "fr": "Aroma-Voile",
+    "es": "Velo Aroma",
+    "it": "Aromavelo"
+   }
+  },
+  "as-one-glastrier": {
+   "names": {
+    "de": "Reitgespann",
+    "en": "As One",
+    "fr": "Osmose Équine",
+    "es": "Unidad Ecuestre",
+    "it": "Sintonia Equina"
+   }
+  },
+  "as-one-spectrier": {
+   "names": {
+    "de": "Reitgespann",
+    "en": "As One",
+    "fr": "Osmose Équine",
+    "es": "Unidad Ecuestre",
+    "it": "Sintonia Equina"
+   }
+  },
+  "aura-break": {
+   "names": {
+    "de": "Aura-Umkehr",
+    "en": "Aura Break",
+    "fr": "Aura Inversée",
+    "es": "Rompeaura",
+    "it": "Frangiaura"
+   }
+  },
+  "aura-guard": {
+   "names": {
+    "de": "Aura-Abwehr",
+    "en": "Aura Guard",
+    "fr": "Aura Protectrice",
+    "es": "Aura Protectora",
+    "it": "Ondascudo"
+   }
+  },
+  "bad-dreams": {
+   "names": {
+    "de": "Alptraum",
+    "en": "Bad Dreams",
+    "fr": "Mauvais Rêve",
+    "es": "Mal Sueño",
+    "it": "Sogniamari"
+   }
+  },
+  "ball-fetch": {
+   "names": {
+    "de": "Apport",
+    "en": "Ball Fetch",
+    "fr": "Ramasse Ball",
+    "es": "Recogebolas",
+    "it": "Raccattapalle"
+   }
+  },
+  "battery": {
+   "names": {
+    "de": "Batterie",
+    "en": "Battery",
+    "fr": "Batterie",
+    "es": "Batería",
+    "it": "Batteria"
+   }
+  },
+  "battle-armor": {
+   "names": {
+    "de": "Kampfpanzer",
+    "en": "Battle Armor",
+    "fr": "Armurbaston",
+    "es": "Armadura Batalla",
+    "it": "Lottascudo"
+   }
+  },
+  "battle-bond": {
+   "names": {
+    "de": "Freundschaftsakt",
+    "en": "Battle Bond",
+    "fr": "Synergie",
+    "es": "Fuerte Afecto",
+    "it": "Morfosintonia"
+   }
+  },
+  "beads-of-ruin": {
+   "names": {
+    "de": "Unheilsjuwelen",
+    "en": "Beads of Ruin",
+    "fr": "Perles du Fléau",
+    "es": "Abalorio Debacle",
+    "it": "Monile Nefasto"
+   }
+  },
+  "beast-boost": {
+   "names": {
+    "de": "Bestien-Boost",
+    "en": "Beast Boost",
+    "fr": "Boost Chimère",
+    "es": "Ultraimpulso",
+    "it": "Ultraboost"
+   }
+  },
+  "berserk": {
+   "names": {
+    "de": "Wutausbruch",
+    "en": "Berserk",
+    "fr": "Folle Furie",
+    "es": "Cólera",
+    "it": "Furore"
+   }
+  },
+  "big-pecks": {
+   "names": {
+    "de": "Brustbieter",
+    "en": "Big Pecks",
+    "fr": "Cœur de Coq",
+    "es": "Sacapecho",
+    "it": "Pettinfuori"
+   }
+  },
+  "black-hole": {
+   "names": {
+    "en": "Black Hole"
+   }
+  },
+  "blaze": {
+   "names": {
+    "de": "Großbrand",
+    "en": "Blaze",
+    "fr": "Brasier",
+    "es": "Mar Llamas",
+    "it": "Aiutofuoco"
+   }
+  },
+  "bodyguard": {
+   "names": {
+    "en": "Bodyguard"
+   }
+  },
+  "bonanza": {
+   "names": {
+    "en": "Bonanza"
+   }
+  },
+  "bulletproof": {
+   "names": {
+    "de": "Kugelsicher",
+    "en": "Bulletproof",
+    "fr": "Pare-Balles",
+    "es": "Antibalas",
+    "it": "Antiproiettile"
+   }
+  },
+  "calming": {
+   "names": {
+    "en": "Calming"
+   }
+  },
+  "celebrate": {
+   "names": {
+    "en": "Celebrate"
+   }
+  },
+  "cheek-pouch": {
+   "names": {
+    "de": "Backentaschen",
+    "en": "Cheek Pouch",
+    "fr": "Bajoues",
+    "es": "Carrillo",
+    "it": "Guancegonfie"
+   }
+  },
+  "chilling-neigh": {
+   "names": {
+    "de": "Helles Wiehern",
+    "en": "Chilling Neigh",
+    "fr": "Blanche Ruade",
+    "es": "Relincho Blanco",
+    "it": "Nitrito Bianco"
+   }
+  },
+  "chlorophyll": {
+   "names": {
+    "de": "Chlorophyll",
+    "en": "Chlorophyll",
+    "fr": "Chlorophylle",
+    "es": "Clorofila",
+    "it": "Clorofilla"
+   }
+  },
+  "clear-body": {
+   "names": {
+    "de": "Neutraltorso",
+    "en": "Clear Body",
+    "fr": "Corps Sain",
+    "es": "Cuerpo Puro",
+    "it": "Corpochiaro"
+   }
+  },
+  "climber": {
+   "names": {
+    "en": "Climber"
+   }
+  },
+  "cloud-nine": {
+   "names": {
+    "de": "Wolke Sieben",
+    "en": "Cloud Nine",
+    "fr": "Ciel Gris",
+    "es": "Aclimatación",
+    "it": "Antimeteo"
+   }
+  },
+  "color-change": {
+   "names": {
+    "de": "Farbwechsel",
+    "en": "Color Change",
+    "fr": "Homochromie",
+    "es": "Cambio Color",
+    "it": "Cambiacolore"
+   }
+  },
+  "comatose": {
+   "names": {
+    "de": "Dauerschlaf",
+    "en": "Comatose",
+    "fr": "Hypersommeil",
+    "es": "Letargo Perenne",
+    "it": "Sonno Assoluto"
+   }
+  },
+  "commander": {
+   "names": {
+    "de": "Kommandant",
+    "en": "Commander",
+    "fr": "Commandant",
+    "es": "Comandar",
+    "it": "Torre di Comando"
+   }
+  },
+  "competitive": {
+   "names": {
+    "de": "Unbeugsamkeit",
+    "en": "Competitive",
+    "fr": "Battant",
+    "es": "Tenacidad",
+    "it": "Tenacia"
+   }
+  },
+  "compound-eyes": {
+   "names": {
+    "de": "Facettenauge",
+    "en": "Compound Eyes",
+    "fr": "Œil Composé",
+    "es": "Ojo Compuesto",
+    "it": "Insettocchi"
+   }
+  },
+  "confidence": {
+   "names": {
+    "en": "Confidence"
+   }
+  },
+  "conqueror": {
+   "names": {
+    "en": "Conqueror"
+   }
+  },
+  "contrary": {
+   "names": {
+    "de": "Umkehrung",
+    "en": "Contrary",
+    "fr": "Contestation",
+    "es": "Respondón",
+    "it": "Inversione"
+   }
+  },
+  "corrosion": {
+   "names": {
+    "de": "Korrosion",
+    "en": "Corrosion",
+    "fr": "Corrosion",
+    "es": "Corrosión",
+    "it": "Corrosione"
+   }
+  },
+  "costar": {
+   "names": {
+    "de": "Synchronauftritt",
+    "en": "Costar",
+    "fr": "Collab",
+    "es": "Unísono",
+    "it": "Coprotagonismo"
+   }
+  },
+  "cotton-down": {
+   "names": {
+    "de": "Wollflaum",
+    "en": "Cotton Down",
+    "fr": "Effilochage",
+    "es": "Pelusa",
+    "it": "Lanugine"
+   }
+  },
+  "cud-chew": {
+   "names": {
+    "de": "Wiederkäuer",
+    "en": "Cud Chew",
+    "fr": "Ruminant",
+    "es": "Rumia",
+    "it": "Ruminante"
+   }
+  },
+  "curious-medicine": {
+   "names": {
+    "de": "Kuriose Arznei",
+    "en": "Curious Medicine",
+    "fr": "Breuvage Suspect",
+    "es": "Medicina Extraña",
+    "it": "Stranofarmaco"
+   }
+  },
+  "cursed-body": {
+   "names": {
+    "de": "Tastfluch",
+    "en": "Cursed Body",
+    "fr": "Corps Maudit",
+    "es": "Cuerpo Maldito",
+    "it": "Corpofunesto"
+   }
+  },
+  "cute-charm": {
+   "names": {
+    "de": "Charmebolzen",
+    "en": "Cute Charm",
+    "fr": "Joli Sourire",
+    "es": "Gran Encanto",
+    "it": "Incantevole"
+   }
+  },
+  "damp": {
+   "names": {
+    "de": "Feuchtigkeit",
+    "en": "Damp",
+    "fr": "Moiteur",
+    "es": "Humedad",
+    "it": "Umidità"
+   }
+  },
+  "dancer": {
+   "names": {
+    "de": "Tänzer",
+    "en": "Dancer",
+    "fr": "Danseuse",
+    "es": "Pareja de Baile",
+    "it": "Sincrodanza"
+   }
+  },
+  "dark-aura": {
+   "names": {
+    "de": "Dunkelaura",
+    "en": "Dark Aura",
+    "fr": "Aura Ténébreuse",
+    "es": "Aura Oscura",
+    "it": "Auratetra"
+   }
+  },
+  "dauntless-shield": {
+   "names": {
+    "de": "Wackerer Schild",
+    "en": "Dauntless Shield",
+    "fr": "Égide Inflexible",
+    "es": "Escudo Recio",
+    "it": "Scudo Saldo"
+   }
+  },
+  "daze": {
+   "names": {
+    "en": "Daze"
+   }
+  },
+  "dazzling": {
+   "names": {
+    "de": "Buntkörper",
+    "en": "Dazzling",
+    "fr": "Corps Coloré",
+    "es": "Cuerpo Vívido",
+    "it": "Corposgargiante"
+   }
+  },
+  "decoy": {
+   "names": {
+    "en": "Decoy"
+   }
+  },
+  "deep-sleep": {
+   "names": {
+    "en": "Deep Sleep"
+   }
+  },
+  "defeatist": {
+   "names": {
+    "de": "Schwächling",
+    "en": "Defeatist",
+    "fr": "Défaitiste",
+    "es": "Flaqueza",
+    "it": "Sconforto"
+   }
+  },
+  "defiant": {
+   "names": {
+    "de": "Siegeswille",
+    "en": "Defiant",
+    "fr": "Acharné",
+    "es": "Competitivo",
+    "it": "Agonismo"
+   }
+  },
+  "delta-stream": {
+   "names": {
+    "de": "Delta-Wind",
+    "en": "Delta Stream",
+    "fr": "Souffle Delta",
+    "es": "Ráfaga Delta",
+    "it": "Flusso Delta"
+   }
+  },
+  "desolate-land": {
+   "names": {
+    "de": "Endland",
+    "en": "Desolate Land",
+    "fr": "Terre Finale",
+    "es": "Tierra del Ocaso",
+    "it": "Terra Estrema"
+   }
+  },
+  "disguise": {
+   "names": {
+    "de": "Kostümspuk",
+    "en": "Disguise",
+    "fr": "Fantômasque",
+    "es": "Disfraz",
+    "it": "Fantasmanto"
+   }
+  },
+  "disgust": {
+   "names": {
+    "en": "Disgust"
+   }
+  },
+  "dodge": {
+   "names": {
+    "en": "Dodge"
+   }
+  },
+  "download": {
+   "names": {
+    "de": "Download",
+    "en": "Download",
+    "fr": "Télécharge",
+    "es": "Descarga",
+    "it": "Download"
+   }
+  },
+  "dragonize": {
+   "names": {
+    "de": "Drachenschicht",
+    "en": "Dragonize",
+    "fr": "Peau Draconique",
+    "es": "Piel Dragontina",
+    "it": "Pelledrago"
+   }
+  },
+  "dragons-maw": {
+   "names": {
+    "de": "Drachenkiefer",
+    "en": "Dragon’s Maw",
+    "fr": "Dent de Dragon",
+    "es": "Mandíbula Dragón",
+    "it": "Dragomascelle"
+   }
+  },
+  "drizzle": {
+   "names": {
+    "de": "Niesel",
+    "en": "Drizzle",
+    "fr": "Crachin",
+    "es": "Llovizna",
+    "it": "Piovischio"
+   }
+  },
+  "drought": {
+   "names": {
+    "de": "Dürre",
+    "en": "Drought",
+    "fr": "Sécheresse",
+    "es": "Sequía",
+    "it": "Siccità"
+   }
+  },
+  "dry-skin": {
+   "names": {
+    "de": "Trockenheit",
+    "en": "Dry Skin",
+    "fr": "Peau Sèche",
+    "es": "Piel Seca",
+    "it": "Pellearsa"
+   }
+  },
+  "early-bird": {
+   "names": {
+    "de": "Frühwecker",
+    "en": "Early Bird",
+    "fr": "Matinal",
+    "es": "Madrugar",
+    "it": "Sveglialampo"
+   }
+  },
+  "earth-eater": {
+   "names": {
+    "de": "Bodenschmaus",
+    "en": "Earth Eater",
+    "fr": "Absorbe-Terre",
+    "es": "Geofagia",
+    "it": "Mangiaterra"
+   }
+  },
+  "eelevate": {
+   "names": {
+    "de": "Emporwindung",
+    "en": "Eelevate",
+    "fr": "Lévitaboost",
+    "es": "Impulso Anguila",
+    "it": "Rapidascesa"
+   }
+  },
+  "effect-spore": {
+   "names": {
+    "de": "Sporenwirt",
+    "en": "Effect Spore",
+    "fr": "Pose Spore",
+    "es": "Efecto Espora",
+    "it": "Spargispora"
+   }
+  },
+  "electric-surge": {
+   "names": {
+    "de": "Elektro-Erzeuger",
+    "en": "Electric Surge",
+    "fr": "Créa-Élec",
+    "es": "Electrogénesis",
+    "it": "Elettrogenesi"
+   }
+  },
+  "electromorphosis": {
+   "names": {
+    "de": "Dynamo",
+    "en": "Electromorphosis",
+    "fr": "Grecharge",
+    "es": "Dinamo",
+    "it": "Convertivolt"
+   }
+  },
+  "embody-aspect": {
+   "names": {
+    "de": "Erinnerungskraft",
+    "en": "Embody Aspect",
+    "fr": "Force Mémorielle",
+    "es": "Evocarrecuerdos",
+    "it": "Albergamemorie"
+   }
+  },
+  "emergency-exit": {
+   "names": {
+    "de": "Rückzug",
+    "en": "Emergency Exit",
+    "fr": "Repli Tactique",
+    "es": "Retirada",
+    "it": "Passoindietro"
+   }
+  },
+  "explode": {
+   "names": {
+    "en": "Explode"
+   }
+  },
+  "fairy-aura": {
+   "names": {
+    "de": "Feenaura",
+    "en": "Fairy Aura",
+    "fr": "Aura Féérique",
+    "es": "Aura Feérica",
+    "it": "Aurafolletto"
+   }
+  },
+  "filter": {
+   "names": {
+    "de": "Filter",
+    "en": "Filter",
+    "fr": "Filtre",
+    "es": "Filtro",
+    "it": "Filtro"
+   }
+  },
+  "fire-mane": {
+   "names": {
+    "de": "Flammenmähne",
+    "en": "Fire Mane",
+    "fr": "Crinière de Feu",
+    "es": "Crin de Fuego",
+    "it": "Pirocriniera"
+   }
+  },
+  "flame-body": {
+   "names": {
+    "de": "Flammkörper",
+    "en": "Flame Body",
+    "fr": "Corps Ardent",
+    "es": "Cuerpo Llama",
+    "it": "Corpodifuoco"
+   }
+  },
+  "flame-boost": {
+   "names": {
+    "en": "Flame Boost"
+   }
+  },
+  "flare-boost": {
+   "names": {
+    "de": "Hitzewahn",
+    "en": "Flare Boost",
+    "fr": "Rage Brûlure",
+    "es": "Ímpetu Ardiente",
+    "it": "Bruciaimpeto"
+   }
+  },
+  "flash-fire": {
+   "names": {
+    "de": "Feuerfänger",
+    "en": "Flash Fire",
+    "fr": "Torche",
+    "es": "Absorbe Fuego",
+    "it": "Fuocardore"
+   }
+  },
+  "flower-gift": {
+   "names": {
+    "de": "Pflanzengabe",
+    "en": "Flower Gift",
+    "fr": "Don Floral",
+    "es": "Don Floral",
+    "it": "Regalfiore"
+   }
+  },
+  "flower-veil": {
+   "names": {
+    "de": "Blütenhülle",
+    "en": "Flower Veil",
+    "fr": "Flora-Voile",
+    "es": "Velo Flor",
+    "it": "Fiorvelo"
+   }
+  },
+  "fluffy": {
+   "names": {
+    "de": "Flauschigkeit",
+    "en": "Fluffy",
+    "fr": "Boule de Poils",
+    "es": "Peluche",
+    "it": "Morbidone"
+   }
+  },
+  "forecast": {
+   "names": {
+    "de": "Prognose",
+    "en": "Forecast",
+    "fr": "Météo",
+    "es": "Predicción",
+    "it": "Previsioni"
+   }
+  },
+  "forewarn": {
+   "names": {
+    "de": "Vorwarnung",
+    "en": "Forewarn",
+    "fr": "Prédiction",
+    "es": "Alerta",
+    "it": "Premonizione"
+   }
+  },
+  "fortune": {
+   "names": {
+    "en": "Fortune"
+   }
+  },
+  "friend-guard": {
+   "names": {
+    "de": "Freundeshut",
+    "en": "Friend Guard",
+    "fr": "Garde-Ami",
+    "es": "Compiescolta",
+    "it": "Amicoscudo"
+   }
+  },
+  "frighten": {
+   "names": {
+    "en": "Frighten"
+   }
+  },
+  "frisk": {
+   "names": {
+    "de": "Schnüffler",
+    "en": "Frisk",
+    "fr": "Fouille",
+    "es": "Cacheo",
+    "it": "Indagine"
+   }
+  },
+  "frostbite": {
+   "names": {
+    "en": "Frostbite"
+   }
+  },
+  "full-metal-body": {
+   "names": {
+    "de": "Metallprotektor",
+    "en": "Full Metal Body",
+    "fr": "Métallo-Garde",
+    "es": "Guardia Metálica",
+    "it": "Metalprotezione"
+   }
+  },
+  "fur-coat": {
+   "names": {
+    "de": "Fellkleid",
+    "en": "Fur Coat",
+    "fr": "Toison Épaisse",
+    "es": "Pelaje Recio",
+    "it": "Foltopelo"
+   }
+  },
+  "gale-wings": {
+   "names": {
+    "de": "Orkanschwingen",
+    "en": "Gale Wings",
+    "fr": "Ailes Bourrasque",
+    "es": "Alas Vendaval",
+    "it": "Aliraffica"
+   }
+  },
+  "galvanize": {
+   "names": {
+    "de": "Elektrohaut",
+    "en": "Galvanize",
+    "fr": "Peau Électrique",
+    "es": "Piel Eléctrica",
+    "it": "Pellelettro"
+   }
+  },
+  "gluttony": {
+   "names": {
+    "de": "Völlerei",
+    "en": "Gluttony",
+    "fr": "Gloutonnerie",
+    "es": "Gula",
+    "it": "Voracità"
+   }
+  },
+  "good-as-gold": {
+   "names": {
+    "de": "Goldkörper",
+    "en": "Good as Gold",
+    "fr": "Corps en Or",
+    "es": "Cuerpo Áureo",
+    "it": "Corpo Aureo"
+   }
+  },
+  "gooey": {
+   "names": {
+    "de": "Viskosität",
+    "en": "Gooey",
+    "fr": "Poisseux",
+    "es": "Baba",
+    "it": "Viscosità"
+   }
+  },
+  "gorilla-tactics": {
+   "names": {
+    "de": "Affenfokus",
+    "en": "Gorilla Tactics",
+    "fr": "Entêtement",
+    "es": "Monotema",
+    "it": "Vigorilla"
+   }
+  },
+  "grass-cloak": {
+   "names": {
+    "en": "Grass Cloak"
+   }
+  },
+  "grass-pelt": {
+   "names": {
+    "de": "Pflanzenpelz",
+    "en": "Grass Pelt",
+    "fr": "Toison Herbue",
+    "es": "Manto Frondoso",
+    "it": "Peloderba"
+   }
+  },
+  "grassy-surge": {
+   "names": {
+    "de": "Gras-Erzeuger",
+    "en": "Grassy Surge",
+    "fr": "Créa-Herbe",
+    "es": "Herbogénesis",
+    "it": "Erbogenesi"
+   }
+  },
+  "grim-neigh": {
+   "names": {
+    "de": "Dunkles Wiehern",
+    "en": "Grim Neigh",
+    "fr": "Sombre Ruade",
+    "es": "Relincho Negro",
+    "it": "Nitrito Nero"
+   }
+  },
+  "guard-dog": {
+   "names": {
+    "de": "Wachhund",
+    "en": "Guard Dog",
+    "fr": "Chien de Garde",
+    "es": "Perro Guardián",
+    "it": "Cane da Guardia"
+   }
+  },
+  "gulp": {
+   "names": {
+    "en": "Gulp"
+   }
+  },
+  "gulp-missile": {
+   "names": {
+    "de": "Würggeschoss",
+    "en": "Gulp Missile",
+    "fr": "Dégobage",
+    "es": "Tragamisil",
+    "it": "Inghiottimissile"
+   }
+  },
+  "guts": {
+   "names": {
+    "de": "Adrenalin",
+    "en": "Guts",
+    "fr": "Cran",
+    "es": "Agallas",
+    "it": "Dentistretti"
+   }
+  },
+  "hadron-engine": {
+   "names": {
+    "de": "Hadronen-Motor",
+    "en": "Hadron Engine",
+    "fr": "Moteur à Hadrons",
+    "es": "Motor Hadrónico",
+    "it": "Motore Adronico"
+   }
+  },
+  "harvest": {
+   "names": {
+    "de": "Reiche Ernte",
+    "en": "Harvest",
+    "fr": "Récolte",
+    "es": "Cosecha",
+    "it": "Coglibacche"
+   }
+  },
+  "healer": {
+   "names": {
+    "de": "Heilherz",
+    "en": "Healer",
+    "fr": "Cœur Soin",
+    "es": "Alma Cura",
+    "it": "Curacuore"
+   }
+  },
+  "heatproof": {
+   "names": {
+    "de": "Hitzeschutz",
+    "en": "Heatproof",
+    "fr": "Ignifugé",
+    "es": "Ignífugo",
+    "it": "Antifuoco"
+   }
+  },
+  "heavy-metal": {
+   "names": {
+    "de": "Schwermetall",
+    "en": "Heavy Metal",
+    "fr": "Heavy Metal",
+    "es": "Metal Pesado",
+    "it": "Metalpesante"
+   }
+  },
+  "herbivore": {
+   "names": {
+    "en": "Herbivore"
+   }
+  },
+  "hero": {
+   "names": {
+    "en": "Hero"
+   }
+  },
+  "high-rise": {
+   "names": {
+    "en": "High-rise"
+   }
+  },
+  "honey-gather": {
+   "names": {
+    "de": "Honigmaul",
+    "en": "Honey Gather",
+    "fr": "Cherche Miel",
+    "es": "Recogemiel",
+    "it": "Mielincetta"
+   }
+  },
+  "hospitality": {
+   "names": {
+    "de": "Gastlichkeit",
+    "en": "Hospitality",
+    "fr": "Aux Petits Soins",
+    "es": "Hospitalidad",
+    "it": "Ospitalità"
+   }
+  },
+  "hot-blooded": {
+   "names": {
+    "en": "Hot Blooded"
+   }
+  },
+  "huge-power": {
+   "names": {
+    "de": "Kraftkoloss",
+    "en": "Huge Power",
+    "fr": "Coloforce",
+    "es": "Potencia",
+    "it": "Macroforza"
+   }
+  },
+  "hunger-switch": {
+   "names": {
+    "de": "Heißhunger",
+    "en": "Hunger Switch",
+    "fr": "Déclic Fringale",
+    "es": "Mutapetito",
+    "it": "Pancialterna"
+   }
+  },
+  "hustle": {
+   "names": {
+    "de": "Übereifer",
+    "en": "Hustle",
+    "fr": "Agitation",
+    "es": "Entusiasmo",
+    "it": "Tuttafretta"
+   }
+  },
+  "hydration": {
+   "names": {
+    "de": "Hydration",
+    "en": "Hydration",
+    "fr": "Hydratation",
+    "es": "Hidratación",
+    "it": "Idratazione"
+   }
+  },
+  "hyper-cutter": {
+   "names": {
+    "de": "Scherenmacht",
+    "en": "Hyper Cutter",
+    "fr": "Hyper Cutter",
+    "es": "Corte Fuerte",
+    "it": "Ipertaglio"
+   }
+  },
+  "ice-body": {
+   "names": {
+    "de": "Eishaut",
+    "en": "Ice Body",
+    "fr": "Corps Gel",
+    "es": "Gélido",
+    "it": "Corpogelo"
+   }
+  },
+  "ice-face": {
+   "names": {
+    "de": "Tiefkühlkopf",
+    "en": "Ice Face",
+    "fr": "Tête de Gel",
+    "es": "Cara de Hielo",
+    "it": "Gelofaccia"
+   }
+  },
+  "ice-scales": {
+   "names": {
+    "de": "Eisflügelstaub",
+    "en": "Ice Scales",
+    "fr": "Écailles Glacées",
+    "es": "Escama de Hielo",
+    "it": "Geloscaglie"
+   }
+  },
+  "illuminate": {
+   "names": {
+    "de": "Erleuchtung",
+    "en": "Illuminate",
+    "fr": "Lumiattirance",
+    "es": "Iluminación",
+    "it": "Risplendi"
+   }
+  },
+  "illusion": {
+   "names": {
+    "de": "Trugbild",
+    "en": "Illusion",
+    "fr": "Illusion",
+    "es": "Ilusión",
+    "it": "Illusione"
+   }
+  },
+  "immunity": {
+   "names": {
+    "de": "Immunität",
+    "en": "Immunity",
+    "fr": "Vaccin",
+    "es": "Inmunidad",
+    "it": "Immunità"
+   }
+  },
+  "imposter": {
+   "names": {
+    "de": "Doppelgänger",
+    "en": "Imposter",
+    "fr": "Imposteur",
+    "es": "Impostor",
+    "it": "Sosia"
+   }
+  },
+  "infiltrator": {
+   "names": {
+    "de": "Schwebedurch",
+    "en": "Infiltrator",
+    "fr": "Infiltration",
+    "es": "Allanamiento",
+    "it": "Intrapasso"
+   }
+  },
+  "innards-out": {
+   "names": {
+    "de": "Magenkrempler",
+    "en": "Innards Out",
+    "fr": "Expuls’Organes",
+    "es": "Revés",
+    "it": "Espellinterno"
+   }
+  },
+  "inner-focus": {
+   "names": {
+    "de": "Konzentrator",
+    "en": "Inner Focus",
+    "fr": "Attention",
+    "es": "Fuerza Mental",
+    "it": "Forza Interiore"
+   }
+  },
+  "insomnia": {
+   "names": {
+    "de": "Insomnia",
+    "en": "Insomnia",
+    "fr": "Insomnia",
+    "es": "Insomnio",
+    "it": "Insonnia"
+   }
+  },
+  "instinct": {
+   "names": {
+    "en": "Instinct"
+   }
+  },
+  "interference": {
+   "names": {
+    "en": "Interference"
+   }
+  },
+  "intimidate": {
+   "names": {
+    "de": "Bedroher",
+    "en": "Intimidate",
+    "fr": "Intimidation",
+    "es": "Intimidación",
+    "it": "Prepotenza"
+   }
+  },
+  "intrepid-sword": {
+   "names": {
+    "de": "Kühnes Schwert",
+    "en": "Intrepid Sword",
+    "fr": "Lame Indomptable",
+    "es": "Espada Indómita",
+    "it": "Spada Indomita"
+   }
+  },
+  "iron-barbs": {
+   "names": {
+    "de": "Eisenstachel",
+    "en": "Iron Barbs",
+    "fr": "Épine de Fer",
+    "es": "Punta Acero",
+    "it": "Spineferrate"
+   }
+  },
+  "iron-fist": {
+   "names": {
+    "de": "Eisenfaust",
+    "en": "Iron Fist",
+    "fr": "Poing de Fer",
+    "es": "Puño Férreo",
+    "it": "Ferropugno"
+   }
+  },
+  "jagged-edge": {
+   "names": {
+    "en": "Jagged Edge"
+   }
+  },
+  "justified": {
+   "names": {
+    "de": "Redlichkeit",
+    "en": "Justified",
+    "fr": "Cœur Noble",
+    "es": "Justiciero",
+    "it": "Giustizia"
+   }
+  },
+  "keen-eye": {
+   "names": {
+    "de": "Adlerauge",
+    "en": "Keen Eye",
+    "fr": "Regard Vif",
+    "es": "Vista Lince",
+    "it": "Sguardofermo"
+   }
+  },
+  "klutz": {
+   "names": {
+    "de": "Tollpatsch",
+    "en": "Klutz",
+    "fr": "Maladresse",
+    "es": "Zoquete",
+    "it": "Impaccio"
+   }
+  },
+  "last-bastion": {
+   "names": {
+    "en": "Last Bastion"
+   }
+  },
+  "leaf-guard": {
+   "names": {
+    "de": "Floraschild",
+    "en": "Leaf Guard",
+    "fr": "Feuille Garde",
+    "es": "Defensa Hoja",
+    "it": "Fogliamanto"
+   }
+  },
+  "levitate": {
+   "names": {
+    "de": "Schwebe",
+    "en": "Levitate",
+    "fr": "Lévitation",
+    "es": "Levitación",
+    "it": "Levitazione"
+   }
+  },
+  "libero": {
+   "names": {
+    "de": "Libero",
+    "en": "Libero",
+    "fr": "Libéro",
+    "es": "Líbero",
+    "it": "Libero"
+   }
+  },
+  "life-force": {
+   "names": {
+    "en": "Life Force"
+   }
+  },
+  "light-metal": {
+   "names": {
+    "de": "Leichtmetall",
+    "en": "Light Metal",
+    "fr": "Light Metal",
+    "es": "Metal Liviano",
+    "it": "Metalleggero"
+   }
+  },
+  "lightning-rod": {
+   "names": {
+    "de": "Blitzfänger",
+    "en": "Lightning Rod",
+    "fr": "Paratonnerre",
+    "es": "Pararrayos",
+    "it": "Parafulmine"
+   }
+  },
+  "limber": {
+   "names": {
+    "de": "Flexibilität",
+    "en": "Limber",
+    "fr": "Échauffement",
+    "es": "Flexibilidad",
+    "it": "Scioltezza"
+   }
+  },
+  "lingering-aroma": {
+   "names": {
+    "de": "Duftschwade",
+    "en": "Lingering Aroma",
+    "fr": "Odeur Tenace",
+    "es": "Olor Persistente",
+    "it": "Odore Tenace"
+   }
+  },
+  "liquid-ooze": {
+   "names": {
+    "de": "Kloakensoße",
+    "en": "Liquid Ooze",
+    "fr": "Suintement",
+    "es": "Lodo Líquido",
+    "it": "Melma"
+   }
+  },
+  "liquid-voice": {
+   "names": {
+    "de": "Plätscherstimme",
+    "en": "Liquid Voice",
+    "fr": "Hydrata-Son",
+    "es": "Voz Fluida",
+    "it": "Idrovoce"
+   }
+  },
+  "long-reach": {
+   "names": {
+    "de": "Langstrecke",
+    "en": "Long Reach",
+    "fr": "Longue Portée",
+    "es": "Remoto",
+    "it": "Distacco"
+   }
+  },
+  "lullaby": {
+   "names": {
+    "en": "Lullaby"
+   }
+  },
+  "lunchbox": {
+   "names": {
+    "en": "Lunchbox"
+   }
+  },
+  "magic-bounce": {
+   "names": {
+    "de": "Magiespiegel",
+    "en": "Magic Bounce",
+    "fr": "Miroir Magik",
+    "es": "Espejo Mágico",
+    "it": "Magispecchio"
+   }
+  },
+  "magic-guard": {
+   "names": {
+    "de": "Magieschild",
+    "en": "Magic Guard",
+    "fr": "Garde Magik",
+    "es": "Muro Mágico",
+    "it": "Magicscudo"
+   }
+  },
+  "magician": {
+   "names": {
+    "de": "Zauberer",
+    "en": "Magician",
+    "fr": "Magicien",
+    "es": "Prestidigitador",
+    "it": "Prestigiatore"
+   }
+  },
+  "magma-armor": {
+   "names": {
+    "de": "Magmapanzer",
+    "en": "Magma Armor",
+    "fr": "Armumagma",
+    "es": "Escudo Magma",
+    "it": "Magmascudo"
+   }
+  },
+  "magnet-pull": {
+   "names": {
+    "de": "Magnetfalle",
+    "en": "Magnet Pull",
+    "fr": "Magnépiège",
+    "es": "Imán",
+    "it": "Magnetismo"
+   }
+  },
+  "marvel-scale": {
+   "names": {
+    "de": "Notschutz",
+    "en": "Marvel Scale",
+    "fr": "Écaille Spéciale",
+    "es": "Escama Especial",
+    "it": "Pelledura"
+   }
+  },
+  "medic": {
+   "names": {
+    "en": "Medic"
+   }
+  },
+  "mega-launcher": {
+   "names": {
+    "de": "Megawumme",
+    "en": "Mega Launcher",
+    "fr": "Méga Blaster",
+    "es": "Megadisparador",
+    "it": "Megalancio"
+   }
+  },
+  "mega-sol": {
+   "names": {
+    "de": "Mega-Solarladung",
+    "en": "Mega Sol",
+    "fr": "Méga-Soleil",
+    "es": "Megasolar",
+    "it": "Megasolar"
+   }
+  },
+  "melee": {
+   "names": {
+    "en": "Melee"
+   }
+  },
+  "merciless": {
+   "names": {
+    "de": "Quälerei",
+    "en": "Merciless",
+    "fr": "Cruauté",
+    "es": "Ensañamiento",
+    "it": "Spietatezza"
+   }
+  },
+  "mimicry": {
+   "names": {
+    "de": "Mimese",
+    "en": "Mimicry",
+    "fr": "Mimétisme",
+    "es": "Mimetismo",
+    "it": "Mimetismo"
+   }
+  },
+  "minds-eye": {
+   "names": {
+    "de": "Geistiges Auge",
+    "en": "Mind’s Eye",
+    "fr": "Œil Révélateur",
+    "es": "Ojo Mental",
+    "it": "Occhio Interiore"
+   }
+  },
+  "minus": {
+   "names": {
+    "de": "Minus",
+    "en": "Minus",
+    "fr": "Moins",
+    "es": "Menos",
+    "it": "Meno"
+   }
+  },
+  "mirror-armor": {
+   "names": {
+    "de": "Spiegelrüstung",
+    "en": "Mirror Armor",
+    "fr": "Armure Miroir",
+    "es": "Coraza Reflejo",
+    "it": "Blindospecchio"
+   }
+  },
+  "misty-surge": {
+   "names": {
+    "de": "Nebel-Erzeuger",
+    "en": "Misty Surge",
+    "fr": "Créa-Brume",
+    "es": "Nebulogénesis",
+    "it": "Nebbiogenesi"
+   }
+  },
+  "mold-breaker": {
+   "names": {
+    "de": "Überbrückung",
+    "en": "Mold Breaker",
+    "fr": "Brise Moule",
+    "es": "Rompemoldes",
+    "it": "Rompiforma"
+   }
+  },
+  "mood-maker": {
+   "names": {
+    "en": "Mood Maker"
+   }
+  },
+  "moody": {
+   "names": {
+    "de": "Gefühlswippe",
+    "en": "Moody",
+    "fr": "Lunatique",
+    "es": "Veleta",
+    "it": "Altalena"
+   }
+  },
+  "motor-drive": {
+   "names": {
+    "de": "Starthilfe",
+    "en": "Motor Drive",
+    "fr": "Motorisé",
+    "es": "Electromotor",
+    "it": "Elettrorapid"
+   }
+  },
+  "mountaineer": {
+   "names": {
+    "en": "Mountaineer"
+   }
+  },
+  "moxie": {
+   "names": {
+    "de": "Hochmut",
+    "en": "Moxie",
+    "fr": "Impudence",
+    "es": "Autoestima",
+    "it": "Arroganza"
+   }
+  },
+  "multiscale": {
+   "names": {
+    "de": "Multischuppe",
+    "en": "Multiscale",
+    "fr": "Multiécaille",
+    "es": "Multiescamas",
+    "it": "Multisquame"
+   }
+  },
+  "multitype": {
+   "names": {
+    "de": "Variabilität",
+    "en": "Multitype",
+    "fr": "Multi-Type",
+    "es": "Multitipo",
+    "it": "Multitipo"
+   }
+  },
+  "mummy": {
+   "names": {
+    "de": "Mumie",
+    "en": "Mummy",
+    "fr": "Momie",
+    "es": "Momia",
+    "it": "Mummia"
+   }
+  },
+  "mycelium-might": {
+   "names": {
+    "de": "Myzelienkraft",
+    "en": "Mycelium Might",
+    "fr": "Force Fongique",
+    "es": "Poder Fúngico",
+    "it": "Micoforza"
+   }
+  },
+  "natural-cure": {
+   "names": {
+    "de": "Innere Kraft",
+    "en": "Natural Cure",
+    "fr": "Médic Nature",
+    "es": "Cura Natural",
+    "it": "Alternacura"
+   }
+  },
+  "neuroforce": {
+   "names": {
+    "de": "Zerebralmacht",
+    "en": "Neuroforce",
+    "fr": "Cérébro-Force",
+    "es": "Fuerza Cerebral",
+    "it": "Cerebroforza"
+   }
+  },
+  "neutralizing-gas": {
+   "names": {
+    "de": "Reaktionsgas",
+    "en": "Neutralizing Gas",
+    "fr": "Gaz Inhibiteur",
+    "es": "Gas Reactivo",
+    "it": "Gas Reagente"
+   }
+  },
+  "no-guard": {
+   "names": {
+    "de": "Schildlos",
+    "en": "No Guard",
+    "fr": "Annule Garde",
+    "es": "Indefenso",
+    "it": "Nullodifesa"
+   }
+  },
+  "nomad": {
+   "names": {
+    "en": "Nomad"
+   }
+  },
+  "normalize": {
+   "names": {
+    "de": "Regulierung",
+    "en": "Normalize",
+    "fr": "Normalise",
+    "es": "Normalidad",
+    "it": "Normalità"
+   }
+  },
+  "nurse": {
+   "names": {
+    "en": "Nurse"
+   }
+  },
+  "oblivious": {
+   "names": {
+    "de": "Dösigkeit",
+    "en": "Oblivious",
+    "fr": "Benêt",
+    "es": "Despiste",
+    "it": "Indifferenza"
+   }
+  },
+  "omnipotent": {
+   "names": {
+    "en": "Omnipotent"
+   }
+  },
+  "opportunist": {
+   "names": {
+    "de": "Profiteur",
+    "en": "Opportunist",
+    "fr": "Opportuniste",
+    "es": "Oportunista",
+    "it": "Scrocco"
+   }
+  },
+  "orichalcum-pulse": {
+   "names": {
+    "de": "Orichalkum-Puls",
+    "en": "Orichalcum Pulse",
+    "fr": "Pouls Orichalque",
+    "es": "Latido Oricalco",
+    "it": "Ritmo d’Oricalco"
+   }
+  },
+  "overcoat": {
+   "names": {
+    "de": "Partikelschutz",
+    "en": "Overcoat",
+    "fr": "Envelocape",
+    "es": "Funda",
+    "it": "Copricapo"
+   }
+  },
+  "overgrow": {
+   "names": {
+    "de": "Notdünger",
+    "en": "Overgrow",
+    "fr": "Engrais",
+    "es": "Espesura",
+    "it": "Erbaiuto"
+   }
+  },
+  "own-tempo": {
+   "names": {
+    "de": "Tempomacher",
+    "en": "Own Tempo",
+    "fr": "Tempo Perso",
+    "es": "Ritmo Propio",
+    "it": "Mente Locale"
+   }
+  },
+  "parental-bond": {
+   "names": {
+    "de": "Familienbande",
+    "en": "Parental Bond",
+    "fr": "Amour Filial",
+    "es": "Amor Filial",
+    "it": "Amorefiliale"
+   }
+  },
+  "parry": {
+   "names": {
+    "en": "Parry"
+   }
+  },
+  "pastel-veil": {
+   "names": {
+    "de": "Pastellhülle",
+    "en": "Pastel Veil",
+    "fr": "Voile Pastel",
+    "es": "Velo Pastel",
+    "it": "Pastelvelo"
+   }
+  },
+  "perception": {
+   "names": {
+    "en": "Perception"
+   }
+  },
+  "perish-body": {
+   "names": {
+    "de": "Unheilskörper",
+    "en": "Perish Body",
+    "fr": "Corps Condamné",
+    "es": "Cuerpo Mortal",
+    "it": "Ultimotocco"
+   }
+  },
+  "pickpocket": {
+   "names": {
+    "de": "Langfinger",
+    "en": "Pickpocket",
+    "fr": "Pickpocket",
+    "es": "Hurto",
+    "it": "Arraffalesto"
+   }
+  },
+  "pickup": {
+   "names": {
+    "de": "Mitnahme",
+    "en": "Pickup",
+    "fr": "Ramassage",
+    "es": "Recogida",
+    "it": "Raccolta"
+   }
+  },
+  "piercing-drill": {
+   "names": {
+    "de": "Stichbohrer",
+    "en": "Piercing Drill",
+    "fr": "Transperceuse",
+    "es": "Turbotaladro",
+    "it": "Punta Perforante"
+   }
+  },
+  "pixilate": {
+   "names": {
+    "de": "Feenschicht",
+    "en": "Pixilate",
+    "fr": "Peau Féérique",
+    "es": "Piel Feérica",
+    "it": "Pellefolletto"
+   }
+  },
+  "plus": {
+   "names": {
+    "de": "Plus",
+    "en": "Plus",
+    "fr": "Plus",
+    "es": "Más",
+    "it": "Più"
+   }
+  },
+  "poison-heal": {
+   "names": {
+    "de": "Aufheber",
+    "en": "Poison Heal",
+    "fr": "Soin Poison",
+    "es": "Antídoto",
+    "it": "Velencura"
+   }
+  },
+  "poison-point": {
+   "names": {
+    "de": "Giftdorn",
+    "en": "Poison Point",
+    "fr": "Point Poison",
+    "es": "Punto Tóxico",
+    "it": "Velenopunto"
+   }
+  },
+  "poison-puppeteer": {
+   "names": {
+    "de": "Giftpuppenspiel",
+    "en": "Poison Puppeteer",
+    "fr": "Emprise Toxique",
+    "es": "Títere Tóxico",
+    "it": "Malia Tossica"
+   }
+  },
+  "poison-touch": {
+   "names": {
+    "de": "Giftgriff",
+    "en": "Poison Touch",
+    "fr": "Toxitouche",
+    "es": "Toque Tóxico",
+    "it": "Velentocco"
+   }
+  },
+  "power-construct": {
+   "names": {
+    "de": "Scharwandel",
+    "en": "Power Construct",
+    "fr": "Rassemblement",
+    "es": "Agrupamiento",
+    "it": "Sciamefusione"
+   }
+  },
+  "power-nap": {
+   "names": {
+    "en": "Power Nap"
+   }
+  },
+  "power-of-alchemy": {
+   "names": {
+    "de": "Chemiekraft",
+    "en": "Power of Alchemy",
+    "fr": "Osmose",
+    "es": "Reacción Química",
+    "it": "Forza Chimica"
+   }
+  },
+  "power-spot": {
+   "names": {
+    "de": "Kraftquelle",
+    "en": "Power Spot",
+    "fr": "Cercle d’Énergie",
+    "es": "Fuente Energía",
+    "it": "Fonte Energetica"
+   }
+  },
+  "prankster": {
+   "names": {
+    "de": "Strolch",
+    "en": "Prankster",
+    "fr": "Farceur",
+    "es": "Bromista",
+    "it": "Burla"
+   }
+  },
+  "pressure": {
+   "names": {
+    "de": "Erzwinger",
+    "en": "Pressure",
+    "fr": "Pression",
+    "es": "Presión",
+    "it": "Pressione"
+   }
+  },
+  "pride": {
+   "names": {
+    "en": "Pride"
+   }
+  },
+  "primordial-sea": {
+   "names": {
+    "de": "Urmeer",
+    "en": "Primordial Sea",
+    "fr": "Mer Primaire",
+    "es": "Mar del Albor",
+    "it": "Mare Primordiale"
+   }
+  },
+  "prism-armor": {
+   "names": {
+    "de": "Prismarüstung",
+    "en": "Prism Armor",
+    "fr": "Prisme-Armure",
+    "es": "Armadura Prisma",
+    "it": "Scudoprisma"
+   }
+  },
+  "propeller-tail": {
+   "names": {
+    "de": "Schraubflosse",
+    "en": "Propeller Tail",
+    "fr": "Propulseur",
+    "es": "Hélice Caudal",
+    "it": "Elicopinna"
+   }
+  },
+  "protean": {
+   "names": {
+    "de": "Wandlungskunst",
+    "en": "Protean",
+    "fr": "Protéen",
+    "es": "Mutatipo",
+    "it": "Mutatipo"
+   }
+  },
+  "protosynthesis": {
+   "names": {
+    "de": "Paläosynthese",
+    "en": "Protosynthesis",
+    "fr": "Paléosynthèse",
+    "es": "Paleosíntesis",
+    "it": "Paleoattivazione"
+   }
+  },
+  "psychic-surge": {
+   "names": {
+    "de": "Psycho-Erzeuger",
+    "en": "Psychic Surge",
+    "fr": "Créa-Psy",
+    "es": "Psicogénesis",
+    "it": "Psicogenesi"
+   }
+  },
+  "punk-rock": {
+   "names": {
+    "de": "Punk Rock",
+    "en": "Punk Rock",
+    "fr": "Punk Rock",
+    "es": "Punk Rock",
+    "it": "Punk Rock"
+   }
+  },
+  "pure-power": {
+   "names": {
+    "de": "Mentalkraft",
+    "en": "Pure Power",
+    "fr": "Force Pure",
+    "es": "Energía Pura",
+    "it": "Forzapura"
+   }
+  },
+  "purifying-salt": {
+   "names": {
+    "de": "Läutersalz",
+    "en": "Purifying Salt",
+    "fr": "Sel Purificateur",
+    "es": "Sal Purificadora",
+    "it": "Sale Purificante"
+   }
+  },
+  "quark-drive": {
+   "names": {
+    "de": "Quantenantrieb",
+    "en": "Quark Drive",
+    "fr": "Charge Quantique",
+    "es": "Carga Cuark",
+    "it": "Carica Quark"
+   }
+  },
+  "queenly-majesty": {
+   "names": {
+    "de": "Majestät",
+    "en": "Queenly Majesty",
+    "fr": "Prestance Royale",
+    "es": "Regia Presencia",
+    "it": "Regalità"
+   }
+  },
+  "quick-draw": {
+   "names": {
+    "de": "Schnellschuss",
+    "en": "Quick Draw",
+    "fr": "Tir Vif",
+    "es": "Mano Rápida",
+    "it": "Colpolesto"
+   }
+  },
+  "quick-feet": {
+   "names": {
+    "de": "Rasanz",
+    "en": "Quick Feet",
+    "fr": "Pied Véloce",
+    "es": "Pies Rápidos",
+    "it": "Piedisvelti"
+   }
+  },
+  "rain-dish": {
+   "names": {
+    "de": "Regengenuss",
+    "en": "Rain Dish",
+    "fr": "Cuvette",
+    "es": "Cura Lluvia",
+    "it": "Copripioggia"
+   }
+  },
+  "rattled": {
+   "names": {
+    "de": "Hasenfuß",
+    "en": "Rattled",
+    "fr": "Phobique",
+    "es": "Cobardía",
+    "it": "Paura"
+   }
+  },
+  "receiver": {
+   "names": {
+    "de": "Receiver",
+    "en": "Receiver",
+    "fr": "Receveur",
+    "es": "Receptor",
+    "it": "Ricezione"
+   }
+  },
+  "reckless": {
+   "names": {
+    "de": "Achtlos",
+    "en": "Reckless",
+    "fr": "Téméraire",
+    "es": "Audaz",
+    "it": "Temerarietà"
+   }
+  },
+  "refrigerate": {
+   "names": {
+    "de": "Frostschicht",
+    "en": "Refrigerate",
+    "fr": "Peau Gelée",
+    "es": "Piel Helada",
+    "it": "Pellegelo"
+   }
+  },
+  "regenerator": {
+   "names": {
+    "de": "Belebekraft",
+    "en": "Regenerator",
+    "fr": "Régé-Force",
+    "es": "Regeneración",
+    "it": "Rigenergia"
+   }
+  },
+  "ripen": {
+   "names": {
+    "de": "Heranreifen",
+    "en": "Ripen",
+    "fr": "Mûrissement",
+    "es": "Maduración",
+    "it": "Maturazione"
+   }
+  },
+  "rivalry": {
+   "names": {
+    "de": "Rivalität",
+    "en": "Rivalry",
+    "fr": "Rivalité",
+    "es": "Rivalidad",
+    "it": "Antagonismo"
+   }
+  },
+  "rks-system": {
+   "names": {
+    "de": "Alpha-System",
+    "en": "RKS System",
+    "fr": "Système Alpha",
+    "es": "Sistema Alfa",
+    "it": "Sistema Primevo"
+   }
+  },
+  "rock-head": {
+   "names": {
+    "de": "Steinhaupt",
+    "en": "Rock Head",
+    "fr": "Tête de Roc",
+    "es": "Cabeza Roca",
+    "it": "Testadura"
+   }
+  },
+  "rocky-payload": {
+   "names": {
+    "de": "Steinträger",
+    "en": "Rocky Payload",
+    "fr": "Porte-Roche",
+    "es": "Transportarrocas",
+    "it": "Portamassi"
+   }
+  },
+  "rough-skin": {
+   "names": {
+    "de": "Rauhaut",
+    "en": "Rough Skin",
+    "fr": "Peau Dure",
+    "es": "Piel Tosca",
+    "it": "Cartavetro"
+   }
+  },
+  "run-away": {
+   "names": {
+    "de": "Angsthase",
+    "en": "Run Away",
+    "fr": "Fuite",
+    "es": "Fuga",
+    "it": "Fugafacile"
+   }
+  },
+  "run-up": {
+   "names": {
+    "en": "Run Up"
+   }
+  },
+  "sand-force": {
+   "names": {
+    "de": "Sandgewalt",
+    "en": "Sand Force",
+    "fr": "Force Sable",
+    "es": "Poder Arena",
+    "it": "Silicoforza"
+   }
+  },
+  "sand-rush": {
+   "names": {
+    "de": "Sandscharrer",
+    "en": "Sand Rush",
+    "fr": "Baigne Sable",
+    "es": "Ímpetu Arena",
+    "it": "Remasabbia"
+   }
+  },
+  "sand-spit": {
+   "names": {
+    "de": "Sandspeier",
+    "en": "Sand Spit",
+    "fr": "Expul’Sable",
+    "es": "Expulsarena",
+    "it": "Sputasabbia"
+   }
+  },
+  "sand-stream": {
+   "names": {
+    "de": "Sandsturm",
+    "en": "Sand Stream",
+    "fr": "Sable Volant",
+    "es": "Chorro Arena",
+    "it": "Sabbiafiume"
+   }
+  },
+  "sand-veil": {
+   "names": {
+    "de": "Sandschleier",
+    "en": "Sand Veil",
+    "fr": "Voile Sable",
+    "es": "Velo Arena",
+    "it": "Sabbiavelo"
+   }
+  },
+  "sandpit": {
+   "names": {
+    "en": "Sandpit"
+   }
+  },
+  "sap-sipper": {
+   "names": {
+    "de": "Vegetarier",
+    "en": "Sap Sipper",
+    "fr": "Herbivore",
+    "es": "Herbívoro",
+    "it": "Mangiaerba"
+   }
+  },
+  "schooling": {
+   "names": {
+    "de": "Fischschwarm",
+    "en": "Schooling",
+    "fr": "Banc",
+    "es": "Banco",
+    "it": "Banco"
+   }
+  },
+  "scrappy": {
+   "names": {
+    "de": "Rauflust",
+    "en": "Scrappy",
+    "fr": "Querelleur",
+    "es": "Intrépido",
+    "it": "Nervisaldi"
+   }
+  },
+  "screen-cleaner": {
+   "names": {
+    "de": "Hemmungslos",
+    "en": "Screen Cleaner",
+    "fr": "Brise-Barrière",
+    "es": "Antibarrera",
+    "it": "Annullabarriere"
+   }
+  },
+  "seed-sower": {
+   "names": {
+    "de": "Streusaat",
+    "en": "Seed Sower",
+    "fr": "Semencier",
+    "es": "Disemillar",
+    "it": "Spargisemi"
+   }
+  },
+  "sequence": {
+   "names": {
+    "en": "Sequence"
+   }
+  },
+  "serene-grace": {
+   "names": {
+    "de": "Edelmut",
+    "en": "Serene Grace",
+    "fr": "Sérénité",
+    "es": "Dicha",
+    "it": "Leggiadro"
+   }
+  },
+  "shackle": {
+   "names": {
+    "en": "Shackle"
+   }
+  },
+  "shadow-dash": {
+   "names": {
+    "en": "Shadow Dash"
+   }
+  },
+  "shadow-shield": {
+   "names": {
+    "de": "Phantomschutz",
+    "en": "Shadow Shield",
+    "fr": "Spectro-Bouclier",
+    "es": "Guardia Espectro",
+    "it": "Spettroguardia"
+   }
+  },
+  "shadow-tag": {
+   "names": {
+    "de": "Wegsperre",
+    "en": "Shadow Tag",
+    "fr": "Marque Ombre",
+    "es": "Sombra Trampa",
+    "it": "Pedinombra"
+   }
+  },
+  "share": {
+   "names": {
+    "en": "Share"
+   }
+  },
+  "sharpness": {
+   "names": {
+    "de": "Scharfkantig",
+    "en": "Sharpness",
+    "fr": "Incisif",
+    "es": "Cortante",
+    "it": "Affilama"
+   }
+  },
+  "shed-skin": {
+   "names": {
+    "de": "Expidermis",
+    "en": "Shed Skin",
+    "fr": "Mue",
+    "es": "Mudar",
+    "it": "Muta"
+   }
+  },
+  "sheer-force": {
+   "names": {
+    "de": "Rohe Gewalt",
+    "en": "Sheer Force",
+    "fr": "Sans Limite",
+    "es": "Potencia Bruta",
+    "it": "Forzabruta"
+   }
+  },
+  "shell-armor": {
+   "names": {
+    "de": "Panzerhaut",
+    "en": "Shell Armor",
+    "fr": "Coque Armure",
+    "es": "Caparazón",
+    "it": "Guscioscudo"
+   }
+  },
+  "shield": {
+   "names": {
+    "en": "Shield"
+   }
+  },
+  "shield-dust": {
+   "names": {
+    "de": "Puderabwehr",
+    "en": "Shield Dust",
+    "fr": "Écran Poudre",
+    "es": "Polvo Escudo",
+    "it": "Polvoscudo"
+   }
+  },
+  "shields-down": {
+   "names": {
+    "de": "Limitschild",
+    "en": "Shields Down",
+    "fr": "Bouclier-Carcan",
+    "es": "Escudo Limitado",
+    "it": "Scudosoglia"
+   }
+  },
+  "simple": {
+   "names": {
+    "de": "Wankelmut",
+    "en": "Simple",
+    "fr": "Simple",
+    "es": "Simple",
+    "it": "Disinvoltura"
+   }
+  },
+  "skater": {
+   "names": {
+    "en": "Skater"
+   }
+  },
+  "skill-link": {
+   "names": {
+    "de": "Wertelink",
+    "en": "Skill Link",
+    "fr": "Multi-Coups",
+    "es": "Encadenado",
+    "it": "Abillegame"
+   }
+  },
+  "slow-start": {
+   "names": {
+    "de": "Saumselig",
+    "en": "Slow Start",
+    "fr": "Début Calme",
+    "es": "Inicio Lento",
+    "it": "Lentoinizio"
+   }
+  },
+  "slush-rush": {
+   "names": {
+    "de": "Schneescharrer",
+    "en": "Slush Rush",
+    "fr": "Chasse-Neige",
+    "es": "Quitanieves",
+    "it": "Spalaneve"
+   }
+  },
+  "sniper": {
+   "names": {
+    "de": "Superschütze",
+    "en": "Sniper",
+    "fr": "Sniper",
+    "es": "Francotirador",
+    "it": "Cecchino"
+   }
+  },
+  "snow-cloak": {
+   "names": {
+    "de": "Schneemantel",
+    "en": "Snow Cloak",
+    "fr": "Rideau Neige",
+    "es": "Manto Níveo",
+    "it": "Mantelneve"
+   }
+  },
+  "snow-warning": {
+   "names": {
+    "de": "Hagelalarm",
+    "en": "Snow Warning",
+    "fr": "Alerte Neige",
+    "es": "Nevada",
+    "it": "Scendineve"
+   }
+  },
+  "solar-power": {
+   "names": {
+    "de": "Solarkraft",
+    "en": "Solar Power",
+    "fr": "Force Soleil",
+    "es": "Poder Solar",
+    "it": "Solarpotere"
+   }
+  },
+  "solid-rock": {
+   "names": {
+    "de": "Felskern",
+    "en": "Solid Rock",
+    "fr": "Solide Roc",
+    "es": "Roca Sólida",
+    "it": "Solidroccia"
+   }
+  },
+  "soul-heart": {
+   "names": {
+    "de": "Seelenherz",
+    "en": "Soul-Heart",
+    "fr": "Animacœur",
+    "es": "Coránima",
+    "it": "Cuoreanima"
+   }
+  },
+  "soundproof": {
+   "names": {
+    "de": "Lärmschutz",
+    "en": "Soundproof",
+    "fr": "Anti-Bruit",
+    "es": "Insonorizar",
+    "it": "Antisuono"
+   }
+  },
+  "speed-boost": {
+   "names": {
+    "de": "Temposchub",
+    "en": "Speed Boost",
+    "fr": "Turbo",
+    "es": "Impulso",
+    "it": "Acceleratore"
+   }
+  },
+  "spicy-spray": {
+   "names": {
+    "de": "Chilispritzer",
+    "en": "Spicy Spray",
+    "fr": "Habanéruption",
+    "es": "Salpicante",
+    "it": "Spargipiccante"
+   }
+  },
+  "spirit": {
+   "names": {
+    "en": "Spirit"
+   }
+  },
+  "sponge": {
+   "names": {
+    "en": "Sponge"
+   }
+  },
+  "sprint": {
+   "names": {
+    "en": "Sprint"
+   }
+  },
+  "stakeout": {
+   "names": {
+    "de": "Beschattung",
+    "en": "Stakeout",
+    "fr": "Filature",
+    "es": "Vigilante",
+    "it": "Sorveglianza"
+   }
+  },
+  "stall": {
+   "names": {
+    "de": "Zeitspiel",
+    "en": "Stall",
+    "fr": "Frein",
+    "es": "Rezagado",
+    "it": "Rallentatore"
+   }
+  },
+  "stalwart": {
+   "names": {
+    "de": "Stahlrückgrat",
+    "en": "Stalwart",
+    "fr": "Nerfs d’Acier",
+    "es": "Acérrimo",
+    "it": "Volontà di Ferro"
+   }
+  },
+  "stamina": {
+   "names": {
+    "de": "Zähigkeit",
+    "en": "Stamina",
+    "fr": "Endurance",
+    "es": "Firmeza",
+    "it": "Sopportazione"
+   }
+  },
+  "stance-change": {
+   "names": {
+    "de": "Taktikwechsel",
+    "en": "Stance Change",
+    "fr": "Déclic Tactique",
+    "es": "Cambio Táctico",
+    "it": "Accendilotta"
+   }
+  },
+  "static": {
+   "names": {
+    "de": "Statik",
+    "en": "Static",
+    "fr": "Statik",
+    "es": "Electricidad Estática",
+    "it": "Statico"
+   }
+  },
+  "steadfast": {
+   "names": {
+    "de": "Felsenfest",
+    "en": "Steadfast",
+    "fr": "Impassible",
+    "es": "Impasible",
+    "it": "Cuordeciso"
+   }
+  },
+  "stealth": {
+   "names": {
+    "en": "Stealth"
+   }
+  },
+  "steam-engine": {
+   "names": {
+    "de": "Dampfantrieb",
+    "en": "Steam Engine",
+    "fr": "Turbine",
+    "es": "Combustible",
+    "it": "Vapormacchina"
+   }
+  },
+  "steelworker": {
+   "names": {
+    "de": "Stahlprofi",
+    "en": "Steelworker",
+    "fr": "Expert Acier",
+    "es": "Acero Templado",
+    "it": "Tempracciaio"
+   }
+  },
+  "steely-spirit": {
+   "names": {
+    "de": "Stählerner Wille",
+    "en": "Steely Spirit",
+    "fr": "Boost Acier",
+    "es": "Alma Acerada",
+    "it": "Spiritoferreo"
+   }
+  },
+  "stench": {
+   "names": {
+    "de": "Duftnote",
+    "en": "Stench",
+    "fr": "Puanteur",
+    "es": "Hedor",
+    "it": "Tanfo"
+   }
+  },
+  "sticky-hold": {
+   "names": {
+    "de": "Klebekörper",
+    "en": "Sticky Hold",
+    "fr": "Glu",
+    "es": "Viscosidad",
+    "it": "Antifurto"
+   }
+  },
+  "storm-drain": {
+   "names": {
+    "de": "Sturmsog",
+    "en": "Storm Drain",
+    "fr": "Lavabo",
+    "es": "Colector",
+    "it": "Acquascolo"
+   }
+  },
+  "strong-jaw": {
+   "names": {
+    "de": "Titankiefer",
+    "en": "Strong Jaw",
+    "fr": "Prognathe",
+    "es": "Mandíbula Fuerte",
+    "it": "Ferromascella"
+   }
+  },
+  "sturdy": {
+   "names": {
+    "de": "Robustheit",
+    "en": "Sturdy",
+    "fr": "Fermeté",
+    "es": "Robustez",
+    "it": "Vigore"
+   }
+  },
+  "suction-cups": {
+   "names": {
+    "de": "Saugnapf",
+    "en": "Suction Cups",
+    "fr": "Ventouse",
+    "es": "Ventosas",
+    "it": "Ventose"
+   }
+  },
+  "super-luck": {
+   "names": {
+    "de": "Glückspilz",
+    "en": "Super Luck",
+    "fr": "Chanceux",
+    "es": "Afortunado",
+    "it": "Supersorte"
+   }
+  },
+  "supersweet-syrup": {
+   "names": {
+    "de": "Süßer Nektar",
+    "en": "Supersweet Syrup",
+    "fr": "Nectar Mielleux",
+    "es": "Néctar Dulce",
+    "it": "Sciroppo Sublime"
+   }
+  },
+  "supreme-overlord": {
+   "names": {
+    "de": "Feldherr",
+    "en": "Supreme Overlord",
+    "fr": "Général Suprême",
+    "es": "General Supremo",
+    "it": "Generale Supremo"
+   }
+  },
+  "surge-surfer": {
+   "names": {
+    "de": "Surf-Schweif",
+    "en": "Surge Surfer",
+    "fr": "Surf Caudal",
+    "es": "Cola Surf",
+    "it": "Codasurf"
+   }
+  },
+  "swarm": {
+   "names": {
+    "de": "Hexaplaga",
+    "en": "Swarm",
+    "fr": "Essaim",
+    "es": "Enjambre",
+    "it": "Aiutinsetto"
+   }
+  },
+  "sweet-veil": {
+   "names": {
+    "de": "Zuckerhülle",
+    "en": "Sweet Veil",
+    "fr": "Gluco-Voile",
+    "es": "Velo Dulce",
+    "it": "Dolcevelo"
+   }
+  },
+  "swift-swim": {
+   "names": {
+    "de": "Wassertempo",
+    "en": "Swift Swim",
+    "fr": "Glissade",
+    "es": "Nado Rápido",
+    "it": "Nuotovelox"
+   }
+  },
+  "sword-of-ruin": {
+   "names": {
+    "de": "Unheilsschwert",
+    "en": "Sword of Ruin",
+    "fr": "Épée du Fléau",
+    "es": "Espada Debacle",
+    "it": "Spada Nefasta"
+   }
+  },
+  "symbiosis": {
+   "names": {
+    "de": "Nutznießer",
+    "en": "Symbiosis",
+    "fr": "Symbiose",
+    "es": "Simbiosis",
+    "it": "Simbiosi"
+   }
+  },
+  "synchronize": {
+   "names": {
+    "de": "Synchro",
+    "en": "Synchronize",
+    "fr": "Synchro",
+    "es": "Sincronía",
+    "it": "Sincronismo"
+   }
+  },
+  "tablets-of-ruin": {
+   "names": {
+    "de": "Unheilstafeln",
+    "en": "Tablets of Ruin",
+    "fr": "Bois du Fléau",
+    "es": "Tablilla Debacle",
+    "it": "Amuleto Nefasto"
+   }
+  },
+  "tangled-feet": {
+   "names": {
+    "de": "Fußangel",
+    "en": "Tangled Feet",
+    "fr": "Pieds Confus",
+    "es": "Tumbos",
+    "it": "Intricopiedi"
+   }
+  },
+  "tangling-hair": {
+   "names": {
+    "de": "Lockenkopf",
+    "en": "Tangling Hair",
+    "fr": "Mèche Rebelle",
+    "es": "Rizos Rebeldes",
+    "it": "Boccolidoro"
+   }
+  },
+  "technician": {
+   "names": {
+    "de": "Techniker",
+    "en": "Technician",
+    "fr": "Technicien",
+    "es": "Experto",
+    "it": "Tecnico"
+   }
+  },
+  "telepathy": {
+   "names": {
+    "de": "Telepathie",
+    "en": "Telepathy",
+    "fr": "Télépathe",
+    "es": "Telepatía",
+    "it": "Telepatia"
+   }
+  },
+  "tenacity": {
+   "names": {
+    "en": "Tenacity"
+   }
+  },
+  "tera-shell": {
+   "names": {
+    "de": "Tera-Panzer",
+    "en": "Tera Shell",
+    "fr": "Téra-Carapace",
+    "es": "Teracaparazón",
+    "it": "Teraguscio"
+   }
+  },
+  "tera-shift": {
+   "names": {
+    "de": "Tera-Wandel",
+    "en": "Tera Shift",
+    "fr": "Téramorphose",
+    "es": "Teracambio",
+    "it": "Teramorfosi"
+   }
+  },
+  "teraform-zero": {
+   "names": {
+    "de": "Teraforming Null",
+    "en": "Teraform Zero",
+    "fr": "Téraformation 0",
+    "es": "Teraformación 0",
+    "it": "Zeroformazione"
+   }
+  },
+  "teravolt": {
+   "names": {
+    "de": "Teravolt",
+    "en": "Teravolt",
+    "fr": "Téra-Voltage",
+    "es": "Terravoltaje",
+    "it": "Teravolt"
+   }
+  },
+  "thermal-exchange": {
+   "names": {
+    "de": "Thermowandel",
+    "en": "Thermal Exchange",
+    "fr": "Thermodynamique",
+    "es": "Termoconversión",
+    "it": "Termoscambio"
+   }
+  },
+  "thick-fat": {
+   "names": {
+    "de": "Speckschicht",
+    "en": "Thick Fat",
+    "fr": "Isograisse",
+    "es": "Sebo",
+    "it": "Grassospesso"
+   }
+  },
+  "thrust": {
+   "names": {
+    "en": "Thrust"
+   }
+  },
+  "tinted-lens": {
+   "names": {
+    "de": "Aufwertung",
+    "en": "Tinted Lens",
+    "fr": "Lentiteintée",
+    "es": "Cromolente",
+    "it": "Lentifumé"
+   }
+  },
+  "torrent": {
+   "names": {
+    "de": "Sturzbach",
+    "en": "Torrent",
+    "fr": "Torrent",
+    "es": "Torrente",
+    "it": "Acquaiuto"
+   }
+  },
+  "tough-claws": {
+   "names": {
+    "de": "Krallenwucht",
+    "en": "Tough Claws",
+    "fr": "Griffe Dure",
+    "es": "Garra Dura",
+    "it": "Unghiedure"
+   }
+  },
+  "toxic-boost": {
+   "names": {
+    "de": "Giftwahn",
+    "en": "Toxic Boost",
+    "fr": "Rage Poison",
+    "es": "Ímpetu Tóxico",
+    "it": "Velenimpeto"
+   }
+  },
+  "toxic-chain": {
+   "names": {
+    "de": "Giftkette",
+    "en": "Toxic Chain",
+    "fr": "Chaîne Toxique",
+    "es": "Cadena Tóxica",
+    "it": "Catena Tossica"
+   }
+  },
+  "toxic-debris": {
+   "names": {
+    "de": "Giftbelag",
+    "en": "Toxic Debris",
+    "fr": "Dépôt Toxique",
+    "es": "Capa Tóxica",
+    "it": "Mantossina"
+   }
+  },
+  "trace": {
+   "names": {
+    "de": "Erfassen",
+    "en": "Trace",
+    "fr": "Calque",
+    "es": "Calco",
+    "it": "Traccia"
+   }
+  },
+  "transistor": {
+   "names": {
+    "de": "Transistor",
+    "en": "Transistor",
+    "fr": "Transistor",
+    "es": "Transistor",
+    "it": "Transistor"
+   }
+  },
+  "triage": {
+   "names": {
+    "de": "Heilwandel",
+    "en": "Triage",
+    "fr": "Prioguérison",
+    "es": "Primer Auxilio",
+    "it": "Primacura"
+   }
+  },
+  "truant": {
+   "names": {
+    "de": "Schnarchnase",
+    "en": "Truant",
+    "fr": "Absentéisme",
+    "es": "Ausente",
+    "it": "Pigrone"
+   }
+  },
+  "turboblaze": {
+   "names": {
+    "de": "Turbobrand",
+    "en": "Turboblaze",
+    "fr": "Turbo Brasier",
+    "es": "Turbollama",
+    "it": "Piroturbina"
+   }
+  },
+  "unaware": {
+   "names": {
+    "de": "Unkenntnis",
+    "en": "Unaware",
+    "fr": "Inconscient",
+    "es": "Ignorante",
+    "it": "Imprudenza"
+   }
+  },
+  "unburden": {
+   "names": {
+    "de": "Entlastung",
+    "en": "Unburden",
+    "fr": "Délestage",
+    "es": "Liviano",
+    "it": "Agiltecnica"
+   }
+  },
+  "unnerve": {
+   "names": {
+    "de": "Anspannung",
+    "en": "Unnerve",
+    "fr": "Tension",
+    "es": "Nerviosismo",
+    "it": "Agitazione"
+   }
+  },
+  "unseen-fist": {
+   "names": {
+    "de": "Verborgene Faust",
+    "en": "Unseen Fist",
+    "fr": "Poing Invisible",
+    "es": "Puño Invisible",
+    "it": "Pugni Invisibili"
+   }
+  },
+  "vanguard": {
+   "names": {
+    "en": "Vanguard"
+   }
+  },
+  "vessel-of-ruin": {
+   "names": {
+    "de": "Unheilsgefäß",
+    "en": "Vessel of Ruin",
+    "fr": "Urne du Fléau",
+    "es": "Caldero Debacle",
+    "it": "Vaso Nefasto"
+   }
+  },
+  "victory-star": {
+   "names": {
+    "de": "Triumphstern",
+    "en": "Victory Star",
+    "fr": "Victorieux",
+    "es": "Tinovictoria",
+    "it": "Vittorstella"
+   }
+  },
+  "vital-spirit": {
+   "names": {
+    "de": "Munterkeit",
+    "en": "Vital Spirit",
+    "fr": "Esprit Vital",
+    "es": "Espíritu Vital",
+    "it": "Spiritovivo"
+   }
+  },
+  "volt-absorb": {
+   "names": {
+    "de": "Voltabsorber",
+    "en": "Volt Absorb",
+    "fr": "Absorbe-Volt",
+    "es": "Absorbe Electricidad",
+    "it": "Assorbivolt"
+   }
+  },
+  "wandering-spirit": {
+   "names": {
+    "de": "Rastlose Seele",
+    "en": "Wandering Spirit",
+    "fr": "Âme Vagabonde",
+    "es": "Alma Errante",
+    "it": "Anima Errante"
+   }
+  },
+  "warm-blanket": {
+   "names": {
+    "en": "Warm Blanket"
+   }
+  },
+  "water-absorb": {
+   "names": {
+    "de": "H2O-Absorber",
+    "en": "Water Absorb",
+    "fr": "Absorbe-Eau",
+    "es": "Absorbe Agua",
+    "it": "Assorbacqua"
+   }
+  },
+  "water-bubble": {
+   "names": {
+    "de": "Wasserblase",
+    "en": "Water Bubble",
+    "fr": "Aquabulle",
+    "es": "Pompa",
+    "it": "Bolladacqua"
+   }
+  },
+  "water-compaction": {
+   "names": {
+    "de": "Verklumpen",
+    "en": "Water Compaction",
+    "fr": "Sable Humide",
+    "es": "Hidrorrefuerzo",
+    "it": "Idrorinforzo"
+   }
+  },
+  "water-veil": {
+   "names": {
+    "de": "Aquahülle",
+    "en": "Water Veil",
+    "fr": "Ignifu-Voile",
+    "es": "Velo Agua",
+    "it": "Idrovelo"
+   }
+  },
+  "wave-rider": {
+   "names": {
+    "en": "Wave Rider"
+   }
+  },
+  "weak-armor": {
+   "names": {
+    "de": "Bruchrüstung",
+    "en": "Weak Armor",
+    "fr": "Armurouillée",
+    "es": "Armadura Frágil",
+    "it": "Sottilguscio"
+   }
+  },
+  "well-baked-body": {
+   "names": {
+    "de": "Knusperkruste",
+    "en": "Well-Baked Body",
+    "fr": "Bien Cuit",
+    "es": "Cuerpo Horneado",
+    "it": "Bentostato"
+   }
+  },
+  "white-smoke": {
+   "names": {
+    "de": "Pulverrauch",
+    "en": "White Smoke",
+    "fr": "Écran Fumée",
+    "es": "Humo Blanco",
+    "it": "Fumochiaro"
+   }
+  },
+  "wimp-out": {
+   "names": {
+    "de": "Reißaus",
+    "en": "Wimp Out",
+    "fr": "Escampette",
+    "es": "Huida",
+    "it": "Fuggifuggi"
+   }
+  },
+  "wind-power": {
+   "names": {
+    "de": "Windkraft",
+    "en": "Wind Power",
+    "fr": "Turbine Éolienne",
+    "es": "Energía Eólica",
+    "it": "Energia Eolica"
+   }
+  },
+  "wind-rider": {
+   "names": {
+    "de": "Windreiter",
+    "en": "Wind Rider",
+    "fr": "Aéroporté",
+    "es": "Surcavientos",
+    "it": "Vento Propizio"
+   }
+  },
+  "wonder-guard": {
+   "names": {
+    "de": "Wunderwache",
+    "en": "Wonder Guard",
+    "fr": "Garde Mystik",
+    "es": "Superguarda",
+    "it": "Magidifesa"
+   }
+  },
+  "wonder-skin": {
+   "names": {
+    "de": "Wunderhaut",
+    "en": "Wonder Skin",
+    "fr": "Peau Miracle",
+    "es": "Piel Milagro",
+    "it": "Splendicute"
+   }
+  },
+  "zen-mode": {
+   "names": {
+    "de": "Trance-Modus",
+    "en": "Zen Mode",
+    "fr": "Mode Transe",
+    "es": "Modo Daruma",
+    "it": "Stato Zen"
+   }
+  },
+  "zero-to-hero": {
+   "names": {
+    "de": "Superwechsel",
+    "en": "Zero to Hero",
+    "fr": "Supermutation",
+    "es": "Cambio Heroico",
+    "it": "Supercambio"
+   }
+  }
+ }
+}

@@ -1,0 +1,883 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Starter",
+      "en": "Starter",
+      "fr": "Starter",
+      "es": "Starter",
+      "it": "Starter"
+    },
+    "type": "static"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Route 101",
+      "en": "Route 101",
+      "fr": "Route 101",
+      "es": "Route 101",
+      "it": "Route 101"
+    },
+    "type": "route"
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Route 102",
+      "en": "Route 102",
+      "fr": "Route 102",
+      "es": "Route 102",
+      "it": "Route 102"
+    },
+    "type": "route"
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Route 103",
+      "en": "Route 103",
+      "fr": "Route 103",
+      "es": "Route 103",
+      "it": "Route 103"
+    },
+    "type": "route"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Petalburg City",
+      "en": "Petalburg City",
+      "fr": "Petalburg City",
+      "es": "Petalburg City",
+      "it": "Petalburg City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Route 104",
+      "en": "Route 104",
+      "fr": "Route 104",
+      "es": "Route 104",
+      "it": "Route 104"
+    },
+    "type": "route"
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Petalburg Woods",
+      "en": "Petalburg Woods",
+      "fr": "Petalburg Woods",
+      "es": "Petalburg Woods",
+      "it": "Petalburg Woods"
+    },
+    "type": "route"
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Rustboro City",
+      "en": "Rustboro City",
+      "fr": "Rustboro City",
+      "es": "Rustboro City",
+      "it": "Rustboro City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Route 105",
+      "en": "Route 105",
+      "fr": "Route 105",
+      "es": "Route 105",
+      "it": "Route 105"
+    },
+    "type": "route"
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Route 116",
+      "en": "Route 116",
+      "fr": "Route 116",
+      "es": "Route 116",
+      "it": "Route 116"
+    },
+    "type": "route"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Rusturf Tunnel",
+      "en": "Rusturf Tunnel",
+      "fr": "Rusturf Tunnel",
+      "es": "Rusturf Tunnel",
+      "it": "Rusturf Tunnel"
+    },
+    "type": "route"
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Dewford Town",
+      "en": "Dewford Town",
+      "fr": "Dewford Town",
+      "es": "Dewford Town",
+      "it": "Dewford Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Route 106",
+      "en": "Route 106",
+      "fr": "Route 106",
+      "es": "Route 106",
+      "it": "Route 106"
+    },
+    "type": "route"
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Granite Cave",
+      "en": "Granite Cave",
+      "fr": "Granite Cave",
+      "es": "Granite Cave",
+      "it": "Granite Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Route 107",
+      "en": "Route 107",
+      "fr": "Route 107",
+      "es": "Route 107",
+      "it": "Route 107"
+    },
+    "type": "route"
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Slateport City",
+      "en": "Slateport City",
+      "fr": "Slateport City",
+      "es": "Slateport City",
+      "it": "Slateport City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Route 110",
+      "en": "Route 110",
+      "fr": "Route 110",
+      "es": "Route 110",
+      "it": "Route 110"
+    },
+    "type": "route"
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "New Mauville",
+      "en": "New Mauville",
+      "fr": "New Mauville",
+      "es": "New Mauville",
+      "it": "New Mauville"
+    },
+    "type": "route"
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Route 117",
+      "en": "Route 117",
+      "fr": "Route 117",
+      "es": "Route 117",
+      "it": "Route 117"
+    },
+    "type": "route"
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Verdanturf Town",
+      "en": "Verdanturf Town",
+      "fr": "Verdanturf Town",
+      "es": "Verdanturf Town",
+      "it": "Verdanturf Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Route 111",
+      "en": "Route 111",
+      "fr": "Route 111",
+      "es": "Route 111",
+      "it": "Route 111"
+    },
+    "type": "route"
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Route 112",
+      "en": "Route 112",
+      "fr": "Route 112",
+      "es": "Route 112",
+      "it": "Route 112"
+    },
+    "type": "route"
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Fiery Path",
+      "en": "Fiery Path",
+      "fr": "Fiery Path",
+      "es": "Fiery Path",
+      "it": "Fiery Path"
+    },
+    "type": "route"
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Route 113",
+      "en": "Route 113",
+      "fr": "Route 113",
+      "es": "Route 113",
+      "it": "Route 113"
+    },
+    "type": "route"
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Fallarbor Town",
+      "en": "Fallarbor Town",
+      "fr": "Fallarbor Town",
+      "es": "Fallarbor Town",
+      "it": "Fallarbor Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "Route 114",
+      "en": "Route 114",
+      "fr": "Route 114",
+      "es": "Route 114",
+      "it": "Route 114"
+    },
+    "type": "route"
+  },
+  {
+    "id": 27,
+    "names": {
+      "de": "Meteor Falls",
+      "en": "Meteor Falls",
+      "fr": "Meteor Falls",
+      "es": "Meteor Falls",
+      "it": "Meteor Falls"
+    },
+    "type": "route"
+  },
+  {
+    "id": 28,
+    "names": {
+      "de": "Route 115",
+      "en": "Route 115",
+      "fr": "Route 115",
+      "es": "Route 115",
+      "it": "Route 115"
+    },
+    "type": "route"
+  },
+  {
+    "id": 29,
+    "names": {
+      "de": "Jagged Pass",
+      "en": "Jagged Pass",
+      "fr": "Jagged Pass",
+      "es": "Jagged Pass",
+      "it": "Jagged Pass"
+    },
+    "type": "route"
+  },
+  {
+    "id": 30,
+    "names": {
+      "de": "Lavaridge Town",
+      "en": "Lavaridge Town",
+      "fr": "Lavaridge Town",
+      "es": "Lavaridge Town",
+      "it": "Lavaridge Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 31,
+    "names": {
+      "de": "Route 118",
+      "en": "Route 118",
+      "fr": "Route 118",
+      "es": "Route 118",
+      "it": "Route 118"
+    },
+    "type": "route"
+  },
+  {
+    "id": 32,
+    "names": {
+      "de": "Southern Island",
+      "en": "Southern Island",
+      "fr": "Southern Island",
+      "es": "Southern Island",
+      "it": "Southern Island"
+    },
+    "type": "route"
+  },
+  {
+    "id": 33,
+    "names": {
+      "de": "Route 119",
+      "en": "Route 119",
+      "fr": "Route 119",
+      "es": "Route 119",
+      "it": "Route 119"
+    },
+    "type": "route"
+  },
+  {
+    "id": 34,
+    "names": {
+      "de": "Weather Institute",
+      "en": "Weather Institute",
+      "fr": "Weather Institute",
+      "es": "Weather Institute",
+      "it": "Weather Institute"
+    },
+    "type": "route"
+  },
+  {
+    "id": 35,
+    "names": {
+      "de": "Route 120",
+      "en": "Route 120",
+      "fr": "Route 120",
+      "es": "Route 120",
+      "it": "Route 120"
+    },
+    "type": "route"
+  },
+  {
+    "id": 36,
+    "names": {
+      "de": "Scorched Slab",
+      "en": "Scorched Slab",
+      "fr": "Scorched Slab",
+      "es": "Scorched Slab",
+      "it": "Scorched Slab"
+    },
+    "type": "route"
+  },
+  {
+    "id": 37,
+    "names": {
+      "de": "Route 121",
+      "en": "Route 121",
+      "fr": "Route 121",
+      "es": "Route 121",
+      "it": "Route 121"
+    },
+    "type": "route"
+  },
+  {
+    "id": 38,
+    "names": {
+      "de": "Route 122",
+      "en": "Route 122",
+      "fr": "Route 122",
+      "es": "Route 122",
+      "it": "Route 122"
+    },
+    "type": "route"
+  },
+  {
+    "id": 39,
+    "names": {
+      "de": "Mt. Pyre",
+      "en": "Mt. Pyre",
+      "fr": "Mt. Pyre",
+      "es": "Mt. Pyre",
+      "it": "Mt. Pyre"
+    },
+    "type": "route"
+  },
+  {
+    "id": 40,
+    "names": {
+      "de": "Route 123",
+      "en": "Route 123",
+      "fr": "Route 123",
+      "es": "Route 123",
+      "it": "Route 123"
+    },
+    "type": "route"
+  },
+  {
+    "id": 41,
+    "names": {
+      "de": "Safari Zone",
+      "en": "Safari Zone",
+      "fr": "Safari Zone",
+      "es": "Safari Zone",
+      "it": "Safari Zone"
+    },
+    "type": "route"
+  },
+  {
+    "id": 42,
+    "names": {
+      "de": "Lilycove City",
+      "en": "Lilycove City",
+      "fr": "Lilycove City",
+      "es": "Lilycove City",
+      "it": "Lilycove City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 43,
+    "names": {
+      "de": "Team Magma Hideout",
+      "en": "Team Magma Hideout",
+      "fr": "Team Magma Hideout",
+      "es": "Team Magma Hideout",
+      "it": "Team Magma Hideout"
+    },
+    "type": "route"
+  },
+  {
+    "id": 44,
+    "names": {
+      "de": "Route 124",
+      "en": "Route 124",
+      "fr": "Route 124",
+      "es": "Route 124",
+      "it": "Route 124"
+    },
+    "type": "route"
+  },
+  {
+    "id": 45,
+    "names": {
+      "de": "Mossdeep City",
+      "en": "Mossdeep City",
+      "fr": "Mossdeep City",
+      "es": "Mossdeep City",
+      "it": "Mossdeep City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 46,
+    "names": {
+      "de": "Route 125",
+      "en": "Route 125",
+      "fr": "Route 125",
+      "es": "Route 125",
+      "it": "Route 125"
+    },
+    "type": "route"
+  },
+  {
+    "id": 47,
+    "names": {
+      "de": "Shoal Cave",
+      "en": "Shoal Cave",
+      "fr": "Shoal Cave",
+      "es": "Shoal Cave",
+      "it": "Shoal Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 48,
+    "names": {
+      "de": "Route 127",
+      "en": "Route 127",
+      "fr": "Route 127",
+      "es": "Route 127",
+      "it": "Route 127"
+    },
+    "type": "route"
+  },
+  {
+    "id": 49,
+    "names": {
+      "de": "Route 128",
+      "en": "Route 128",
+      "fr": "Route 128",
+      "es": "Route 128",
+      "it": "Route 128"
+    },
+    "type": "route"
+  },
+  {
+    "id": 50,
+    "names": {
+      "de": "Seafloor Cavern",
+      "en": "Seafloor Cavern",
+      "fr": "Seafloor Cavern",
+      "es": "Seafloor Cavern",
+      "it": "Seafloor Cavern"
+    },
+    "type": "route"
+  },
+  {
+    "id": 51,
+    "names": {
+      "de": "Route 126",
+      "en": "Route 126",
+      "fr": "Route 126",
+      "es": "Route 126",
+      "it": "Route 126"
+    },
+    "type": "route"
+  },
+  {
+    "id": 52,
+    "names": {
+      "de": "Sootopolis City",
+      "en": "Sootopolis City",
+      "fr": "Sootopolis City",
+      "es": "Sootopolis City",
+      "it": "Sootopolis City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 53,
+    "names": {
+      "de": "Cave of Origin",
+      "en": "Cave of Origin",
+      "fr": "Cave of Origin",
+      "es": "Cave of Origin",
+      "it": "Cave of Origin"
+    },
+    "type": "route"
+  },
+  {
+    "id": 54,
+    "names": {
+      "de": "Soaring",
+      "en": "Soaring",
+      "fr": "Soaring",
+      "es": "Soaring",
+      "it": "Soaring"
+    },
+    "type": "route"
+  },
+  {
+    "id": 55,
+    "names": {
+      "de": "Route 129",
+      "en": "Route 129",
+      "fr": "Route 129",
+      "es": "Route 129",
+      "it": "Route 129"
+    },
+    "type": "route"
+  },
+  {
+    "id": 56,
+    "names": {
+      "de": "Route 130",
+      "en": "Route 130",
+      "fr": "Route 130",
+      "es": "Route 130",
+      "it": "Route 130"
+    },
+    "type": "route"
+  },
+  {
+    "id": 57,
+    "names": {
+      "de": "Route 131",
+      "en": "Route 131",
+      "fr": "Route 131",
+      "es": "Route 131",
+      "it": "Route 131"
+    },
+    "type": "route"
+  },
+  {
+    "id": 58,
+    "names": {
+      "de": "Sky Pillar",
+      "en": "Sky Pillar",
+      "fr": "Sky Pillar",
+      "es": "Sky Pillar",
+      "it": "Sky Pillar"
+    },
+    "type": "route"
+  },
+  {
+    "id": 59,
+    "names": {
+      "de": "Edge of space",
+      "en": "Edge of space",
+      "fr": "Edge of space",
+      "es": "Edge of space",
+      "it": "Edge of space"
+    },
+    "type": "route"
+  },
+  {
+    "id": 60,
+    "names": {
+      "de": "Pacifidlog Town",
+      "en": "Pacifidlog Town",
+      "fr": "Pacifidlog Town",
+      "es": "Pacifidlog Town",
+      "it": "Pacifidlog Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 61,
+    "names": {
+      "de": "Mirage Island",
+      "en": "Mirage Island",
+      "fr": "Mirage Island",
+      "es": "Mirage Island",
+      "it": "Mirage Island"
+    },
+    "type": "route"
+  },
+  {
+    "id": 62,
+    "names": {
+      "de": "Route 108",
+      "en": "Route 108",
+      "fr": "Route 108",
+      "es": "Route 108",
+      "it": "Route 108"
+    },
+    "type": "route"
+  },
+  {
+    "id": 63,
+    "names": {
+      "de": "Sea Mauville",
+      "en": "Sea Mauville",
+      "fr": "Sea Mauville",
+      "es": "Sea Mauville",
+      "it": "Sea Mauville"
+    },
+    "type": "route"
+  },
+  {
+    "id": 64,
+    "names": {
+      "de": "Route 109",
+      "en": "Route 109",
+      "fr": "Route 109",
+      "es": "Route 109",
+      "it": "Route 109"
+    },
+    "type": "route"
+  },
+  {
+    "id": 65,
+    "names": {
+      "de": "Route 132",
+      "en": "Route 132",
+      "fr": "Route 132",
+      "es": "Route 132",
+      "it": "Route 132"
+    },
+    "type": "route"
+  },
+  {
+    "id": 66,
+    "names": {
+      "de": "Route 133",
+      "en": "Route 133",
+      "fr": "Route 133",
+      "es": "Route 133",
+      "it": "Route 133"
+    },
+    "type": "route"
+  },
+  {
+    "id": 67,
+    "names": {
+      "de": "Route 134",
+      "en": "Route 134",
+      "fr": "Route 134",
+      "es": "Route 134",
+      "it": "Route 134"
+    },
+    "type": "route"
+  },
+  {
+    "id": 68,
+    "names": {
+      "de": "Ever Grande City",
+      "en": "Ever Grande City",
+      "fr": "Ever Grande City",
+      "es": "Ever Grande City",
+      "it": "Ever Grande City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 69,
+    "names": {
+      "de": "Victory Road",
+      "en": "Victory Road",
+      "fr": "Victory Road",
+      "es": "Victory Road",
+      "it": "Victory Road"
+    },
+    "type": "route"
+  },
+  {
+    "id": 70,
+    "names": {
+      "de": "Battle Resort",
+      "en": "Battle Resort",
+      "fr": "Battle Resort",
+      "es": "Battle Resort",
+      "it": "Battle Resort"
+    },
+    "type": "route"
+  },
+  {
+    "id": 71,
+    "names": {
+      "de": "S.S. Tidal",
+      "en": "S.S. Tidal",
+      "fr": "S.S. Tidal",
+      "es": "S.S. Tidal",
+      "it": "S.S. Tidal"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 72,
+    "names": {
+      "de": "Pathless Plain",
+      "en": "Pathless Plain",
+      "fr": "Pathless Plain",
+      "es": "Pathless Plain",
+      "it": "Pathless Plain"
+    },
+    "type": "route"
+  },
+  {
+    "id": 73,
+    "names": {
+      "de": "Nameless Cavern",
+      "en": "Nameless Cavern",
+      "fr": "Nameless Cavern",
+      "es": "Nameless Cavern",
+      "it": "Nameless Cavern"
+    },
+    "type": "route"
+  },
+  {
+    "id": 74,
+    "names": {
+      "de": "Fabled Cave",
+      "en": "Fabled Cave",
+      "fr": "Fabled Cave",
+      "es": "Fabled Cave",
+      "it": "Fabled Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 75,
+    "names": {
+      "de": "Gnarled Den",
+      "en": "Gnarled Den",
+      "fr": "Gnarled Den",
+      "es": "Gnarled Den",
+      "it": "Gnarled Den"
+    },
+    "type": "route"
+  },
+  {
+    "id": 76,
+    "names": {
+      "de": "Trackless Forest",
+      "en": "Trackless Forest",
+      "fr": "Trackless Forest",
+      "es": "Trackless Forest",
+      "it": "Trackless Forest"
+    },
+    "type": "route"
+  },
+  {
+    "id": 77,
+    "names": {
+      "de": "Crescent Isle",
+      "en": "Crescent Isle",
+      "fr": "Crescent Isle",
+      "es": "Crescent Isle",
+      "it": "Crescent Isle"
+    },
+    "type": "route"
+  },
+  {
+    "id": 78,
+    "names": {
+      "de": "Mirage Cave",
+      "en": "Mirage Cave",
+      "fr": "Mirage Cave",
+      "es": "Mirage Cave",
+      "it": "Mirage Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 79,
+    "names": {
+      "de": "Mirage Forest",
+      "en": "Mirage Forest",
+      "fr": "Mirage Forest",
+      "es": "Mirage Forest",
+      "it": "Mirage Forest"
+    },
+    "type": "route"
+  },
+  {
+    "id": 80,
+    "names": {
+      "de": "Mirage Mountain",
+      "en": "Mirage Mountain",
+      "fr": "Mirage Mountain",
+      "es": "Mirage Mountain",
+      "it": "Mirage Mountain"
+    },
+    "type": "route"
+  }
+]

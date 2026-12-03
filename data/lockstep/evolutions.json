@@ -1,0 +1,8009 @@
+[
+  {
+    "id": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      2
+    ]
+  },
+  {
+    "id": 2,
+    "evolvesFrom": 1,
+    "evolvesTo": [
+      3
+    ],
+    "method": {
+      "kind": "level",
+      "level": 16
+    }
+  },
+  {
+    "id": 3,
+    "evolvesFrom": 2,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 32
+    }
+  },
+  {
+    "id": 4,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      5
+    ]
+  },
+  {
+    "id": 5,
+    "evolvesFrom": 4,
+    "evolvesTo": [
+      6
+    ],
+    "method": {
+      "kind": "level",
+      "level": 16
+    }
+  },
+  {
+    "id": 6,
+    "evolvesFrom": 5,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 7,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      8
+    ]
+  },
+  {
+    "id": 8,
+    "evolvesFrom": 7,
+    "evolvesTo": [
+      9
+    ],
+    "method": {
+      "kind": "level",
+      "level": 16
+    }
+  },
+  {
+    "id": 9,
+    "evolvesFrom": 8,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 10,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      11
+    ]
+  },
+  {
+    "id": 11,
+    "evolvesFrom": 10,
+    "evolvesTo": [
+      12
+    ],
+    "method": {
+      "kind": "level",
+      "level": 7
+    }
+  },
+  {
+    "id": 12,
+    "evolvesFrom": 11,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 10
+    }
+  },
+  {
+    "id": 13,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      14
+    ]
+  },
+  {
+    "id": 14,
+    "evolvesFrom": 13,
+    "evolvesTo": [
+      15
+    ],
+    "method": {
+      "kind": "level",
+      "level": 7
+    }
+  },
+  {
+    "id": 15,
+    "evolvesFrom": 14,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 10
+    }
+  },
+  {
+    "id": 16,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      17
+    ]
+  },
+  {
+    "id": 17,
+    "evolvesFrom": 16,
+    "evolvesTo": [
+      18
+    ],
+    "method": {
+      "kind": "level",
+      "level": 18
+    }
+  },
+  {
+    "id": 18,
+    "evolvesFrom": 17,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 19,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      20
+    ]
+  },
+  {
+    "id": 20,
+    "evolvesFrom": 19,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 20
+    }
+  },
+  {
+    "id": 21,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      22
+    ]
+  },
+  {
+    "id": 22,
+    "evolvesFrom": 21,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 20
+    }
+  },
+  {
+    "id": 23,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      24
+    ]
+  },
+  {
+    "id": 24,
+    "evolvesFrom": 23,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 22
+    }
+  },
+  {
+    "id": 25,
+    "evolvesFrom": 172,
+    "evolvesTo": [
+      26
+    ],
+    "method": {
+      "kind": "happiness",
+      "time": null
+    }
+  },
+  {
+    "id": 26,
+    "evolvesFrom": 25,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "thunder-stone"
+    }
+  },
+  {
+    "id": 27,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      28
+    ]
+  },
+  {
+    "id": 28,
+    "evolvesFrom": 27,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 22
+    }
+  },
+  {
+    "id": 29,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      30
+    ]
+  },
+  {
+    "id": 30,
+    "evolvesFrom": 29,
+    "evolvesTo": [
+      31
+    ],
+    "method": {
+      "kind": "level",
+      "level": 16
+    }
+  },
+  {
+    "id": 31,
+    "evolvesFrom": 30,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "moon-stone"
+    }
+  },
+  {
+    "id": 32,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      33
+    ]
+  },
+  {
+    "id": 33,
+    "evolvesFrom": 32,
+    "evolvesTo": [
+      34
+    ],
+    "method": {
+      "kind": "level",
+      "level": 16
+    }
+  },
+  {
+    "id": 34,
+    "evolvesFrom": 33,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "moon-stone"
+    }
+  },
+  {
+    "id": 35,
+    "evolvesFrom": 173,
+    "evolvesTo": [
+      36
+    ],
+    "method": {
+      "kind": "happiness",
+      "time": null
+    }
+  },
+  {
+    "id": 36,
+    "evolvesFrom": 35,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "moon-stone"
+    }
+  },
+  {
+    "id": 37,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      38
+    ]
+  },
+  {
+    "id": 38,
+    "evolvesFrom": 37,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "fire-stone"
+    }
+  },
+  {
+    "id": 39,
+    "evolvesFrom": 174,
+    "evolvesTo": [
+      40
+    ],
+    "method": {
+      "kind": "happiness",
+      "time": null
+    }
+  },
+  {
+    "id": 40,
+    "evolvesFrom": 39,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "moon-stone"
+    }
+  },
+  {
+    "id": 41,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      42
+    ]
+  },
+  {
+    "id": 42,
+    "evolvesFrom": 41,
+    "evolvesTo": [
+      169
+    ],
+    "method": {
+      "kind": "level",
+      "level": 22
+    }
+  },
+  {
+    "id": 43,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      44
+    ]
+  },
+  {
+    "id": 44,
+    "evolvesFrom": 43,
+    "evolvesTo": [
+      45,
+      182
+    ],
+    "method": {
+      "kind": "level",
+      "level": 21
+    }
+  },
+  {
+    "id": 45,
+    "evolvesFrom": 44,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "leaf-stone"
+    }
+  },
+  {
+    "id": 46,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      47
+    ]
+  },
+  {
+    "id": 47,
+    "evolvesFrom": 46,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 24
+    }
+  },
+  {
+    "id": 48,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      49
+    ]
+  },
+  {
+    "id": 49,
+    "evolvesFrom": 48,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 31
+    }
+  },
+  {
+    "id": 50,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      51
+    ]
+  },
+  {
+    "id": 51,
+    "evolvesFrom": 50,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 26
+    }
+  },
+  {
+    "id": 52,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      53,
+      863
+    ]
+  },
+  {
+    "id": 53,
+    "evolvesFrom": 52,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 28
+    }
+  },
+  {
+    "id": 54,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      55
+    ]
+  },
+  {
+    "id": 55,
+    "evolvesFrom": 54,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 33
+    }
+  },
+  {
+    "id": 56,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      57
+    ]
+  },
+  {
+    "id": 57,
+    "evolvesFrom": 56,
+    "evolvesTo": [
+      979
+    ],
+    "method": {
+      "kind": "level",
+      "level": 28
+    }
+  },
+  {
+    "id": 58,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      59
+    ]
+  },
+  {
+    "id": 59,
+    "evolvesFrom": 58,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "fire-stone"
+    }
+  },
+  {
+    "id": 60,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      61
+    ]
+  },
+  {
+    "id": 61,
+    "evolvesFrom": 60,
+    "evolvesTo": [
+      62,
+      186
+    ],
+    "method": {
+      "kind": "level",
+      "level": 25
+    }
+  },
+  {
+    "id": 62,
+    "evolvesFrom": 61,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "water-stone"
+    }
+  },
+  {
+    "id": 63,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      64
+    ]
+  },
+  {
+    "id": 64,
+    "evolvesFrom": 63,
+    "evolvesTo": [
+      65
+    ],
+    "method": {
+      "kind": "level",
+      "level": 16
+    }
+  },
+  {
+    "id": 65,
+    "evolvesFrom": 64,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade"
+    }
+  },
+  {
+    "id": 66,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      67
+    ]
+  },
+  {
+    "id": 67,
+    "evolvesFrom": 66,
+    "evolvesTo": [
+      68
+    ],
+    "method": {
+      "kind": "level",
+      "level": 28
+    }
+  },
+  {
+    "id": 68,
+    "evolvesFrom": 67,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade"
+    }
+  },
+  {
+    "id": 69,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      70
+    ]
+  },
+  {
+    "id": 70,
+    "evolvesFrom": 69,
+    "evolvesTo": [
+      71
+    ],
+    "method": {
+      "kind": "level",
+      "level": 21
+    }
+  },
+  {
+    "id": 71,
+    "evolvesFrom": 70,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "leaf-stone"
+    }
+  },
+  {
+    "id": 72,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      73
+    ]
+  },
+  {
+    "id": 73,
+    "evolvesFrom": 72,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 74,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      75
+    ]
+  },
+  {
+    "id": 75,
+    "evolvesFrom": 74,
+    "evolvesTo": [
+      76
+    ],
+    "method": {
+      "kind": "level",
+      "level": 25
+    }
+  },
+  {
+    "id": 76,
+    "evolvesFrom": 75,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade"
+    }
+  },
+  {
+    "id": 77,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      78
+    ]
+  },
+  {
+    "id": 78,
+    "evolvesFrom": 77,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 40
+    }
+  },
+  {
+    "id": 79,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      80,
+      199
+    ]
+  },
+  {
+    "id": 80,
+    "evolvesFrom": 79,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 37
+    }
+  },
+  {
+    "id": 81,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      82
+    ]
+  },
+  {
+    "id": 82,
+    "evolvesFrom": 81,
+    "evolvesTo": [
+      462
+    ],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 83,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      865
+    ]
+  },
+  {
+    "id": 84,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      85
+    ]
+  },
+  {
+    "id": 85,
+    "evolvesFrom": 84,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 31
+    }
+  },
+  {
+    "id": 86,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      87
+    ]
+  },
+  {
+    "id": 87,
+    "evolvesFrom": 86,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 34
+    }
+  },
+  {
+    "id": 88,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      89
+    ]
+  },
+  {
+    "id": 89,
+    "evolvesFrom": 88,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 38
+    }
+  },
+  {
+    "id": 90,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      91
+    ]
+  },
+  {
+    "id": 91,
+    "evolvesFrom": 90,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "water-stone"
+    }
+  },
+  {
+    "id": 92,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      93
+    ]
+  },
+  {
+    "id": 93,
+    "evolvesFrom": 92,
+    "evolvesTo": [
+      94
+    ],
+    "method": {
+      "kind": "level",
+      "level": 25
+    }
+  },
+  {
+    "id": 94,
+    "evolvesFrom": 93,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade"
+    }
+  },
+  {
+    "id": 95,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      208
+    ]
+  },
+  {
+    "id": 96,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      97
+    ]
+  },
+  {
+    "id": 97,
+    "evolvesFrom": 96,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 26
+    }
+  },
+  {
+    "id": 98,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      99
+    ]
+  },
+  {
+    "id": 99,
+    "evolvesFrom": 98,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 28
+    }
+  },
+  {
+    "id": 100,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      101
+    ]
+  },
+  {
+    "id": 101,
+    "evolvesFrom": 100,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 102,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      103
+    ]
+  },
+  {
+    "id": 103,
+    "evolvesFrom": 102,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "leaf-stone"
+    }
+  },
+  {
+    "id": 104,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      105
+    ]
+  },
+  {
+    "id": 105,
+    "evolvesFrom": 104,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 28
+    }
+  },
+  {
+    "id": 106,
+    "evolvesFrom": 236,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 20
+    }
+  },
+  {
+    "id": 107,
+    "evolvesFrom": 236,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 20
+    }
+  },
+  {
+    "id": 108,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      463
+    ]
+  },
+  {
+    "id": 109,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      110
+    ]
+  },
+  {
+    "id": 110,
+    "evolvesFrom": 109,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 35
+    }
+  },
+  {
+    "id": 111,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      112
+    ]
+  },
+  {
+    "id": 112,
+    "evolvesFrom": 111,
+    "evolvesTo": [
+      464
+    ],
+    "method": {
+      "kind": "level",
+      "level": 42
+    }
+  },
+  {
+    "id": 113,
+    "evolvesFrom": 440,
+    "evolvesTo": [
+      242
+    ],
+    "method": {
+      "kind": "levelHeld",
+      "item": "oval-stone",
+      "time": "day"
+    }
+  },
+  {
+    "id": 114,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      465
+    ]
+  },
+  {
+    "id": 115,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 116,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      117
+    ]
+  },
+  {
+    "id": 117,
+    "evolvesFrom": 116,
+    "evolvesTo": [
+      230
+    ],
+    "method": {
+      "kind": "level",
+      "level": 32
+    }
+  },
+  {
+    "id": 118,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      119
+    ]
+  },
+  {
+    "id": 119,
+    "evolvesFrom": 118,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 33
+    }
+  },
+  {
+    "id": 120,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      121
+    ]
+  },
+  {
+    "id": 121,
+    "evolvesFrom": 120,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "water-stone"
+    }
+  },
+  {
+    "id": 122,
+    "evolvesFrom": 439,
+    "evolvesTo": [
+      866
+    ],
+    "method": {
+      "kind": "levelMove",
+      "move": "mimic",
+      "time": null
+    }
+  },
+  {
+    "id": 123,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      212,
+      900
+    ]
+  },
+  {
+    "id": 124,
+    "evolvesFrom": 238,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 125,
+    "evolvesFrom": 239,
+    "evolvesTo": [
+      466
+    ],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 126,
+    "evolvesFrom": 240,
+    "evolvesTo": [
+      467
+    ],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 127,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 128,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 129,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      130
+    ]
+  },
+  {
+    "id": 130,
+    "evolvesFrom": 129,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 20
+    }
+  },
+  {
+    "id": 131,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 132,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 133,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      134,
+      135,
+      136,
+      196,
+      197,
+      470,
+      471,
+      700
+    ]
+  },
+  {
+    "id": 134,
+    "evolvesFrom": 133,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "water-stone"
+    }
+  },
+  {
+    "id": 135,
+    "evolvesFrom": 133,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "thunder-stone"
+    }
+  },
+  {
+    "id": 136,
+    "evolvesFrom": 133,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "fire-stone"
+    }
+  },
+  {
+    "id": 137,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      233
+    ]
+  },
+  {
+    "id": 138,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      139
+    ]
+  },
+  {
+    "id": 139,
+    "evolvesFrom": 138,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 40
+    }
+  },
+  {
+    "id": 140,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      141
+    ]
+  },
+  {
+    "id": 141,
+    "evolvesFrom": 140,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 40
+    }
+  },
+  {
+    "id": 142,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 143,
+    "evolvesFrom": 446,
+    "evolvesTo": [],
+    "method": {
+      "kind": "happiness",
+      "time": null
+    }
+  },
+  {
+    "id": 144,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 145,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 146,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 147,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      148
+    ]
+  },
+  {
+    "id": 148,
+    "evolvesFrom": 147,
+    "evolvesTo": [
+      149
+    ],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 149,
+    "evolvesFrom": 148,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 55
+    }
+  },
+  {
+    "id": 150,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 151,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 152,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      153
+    ]
+  },
+  {
+    "id": 153,
+    "evolvesFrom": 152,
+    "evolvesTo": [
+      154
+    ],
+    "method": {
+      "kind": "level",
+      "level": 16
+    }
+  },
+  {
+    "id": 154,
+    "evolvesFrom": 153,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 32
+    }
+  },
+  {
+    "id": 155,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      156
+    ]
+  },
+  {
+    "id": 156,
+    "evolvesFrom": 155,
+    "evolvesTo": [
+      157
+    ],
+    "method": {
+      "kind": "level",
+      "level": 14
+    }
+  },
+  {
+    "id": 157,
+    "evolvesFrom": 156,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 158,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      159
+    ]
+  },
+  {
+    "id": 159,
+    "evolvesFrom": 158,
+    "evolvesTo": [
+      160
+    ],
+    "method": {
+      "kind": "level",
+      "level": 18
+    }
+  },
+  {
+    "id": 160,
+    "evolvesFrom": 159,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 161,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      162
+    ]
+  },
+  {
+    "id": 162,
+    "evolvesFrom": 161,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 15
+    }
+  },
+  {
+    "id": 163,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      164
+    ]
+  },
+  {
+    "id": 164,
+    "evolvesFrom": 163,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 20
+    }
+  },
+  {
+    "id": 165,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      166
+    ]
+  },
+  {
+    "id": 166,
+    "evolvesFrom": 165,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 18
+    }
+  },
+  {
+    "id": 167,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      168
+    ]
+  },
+  {
+    "id": 168,
+    "evolvesFrom": 167,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 22
+    }
+  },
+  {
+    "id": 169,
+    "evolvesFrom": 42,
+    "evolvesTo": [],
+    "method": {
+      "kind": "happiness",
+      "time": null
+    }
+  },
+  {
+    "id": 170,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      171
+    ]
+  },
+  {
+    "id": 171,
+    "evolvesFrom": 170,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 27
+    }
+  },
+  {
+    "id": 172,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      25
+    ]
+  },
+  {
+    "id": 173,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      35
+    ]
+  },
+  {
+    "id": 174,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      39
+    ]
+  },
+  {
+    "id": 175,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      176
+    ]
+  },
+  {
+    "id": 176,
+    "evolvesFrom": 175,
+    "evolvesTo": [
+      468
+    ],
+    "method": {
+      "kind": "happiness",
+      "time": null
+    }
+  },
+  {
+    "id": 177,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      178
+    ]
+  },
+  {
+    "id": 178,
+    "evolvesFrom": 177,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 25
+    }
+  },
+  {
+    "id": 179,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      180
+    ]
+  },
+  {
+    "id": 180,
+    "evolvesFrom": 179,
+    "evolvesTo": [
+      181
+    ],
+    "method": {
+      "kind": "level",
+      "level": 15
+    }
+  },
+  {
+    "id": 181,
+    "evolvesFrom": 180,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 182,
+    "evolvesFrom": 44,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "sun-stone"
+    }
+  },
+  {
+    "id": 183,
+    "evolvesFrom": 298,
+    "evolvesTo": [
+      184
+    ],
+    "method": {
+      "kind": "happiness",
+      "time": null
+    }
+  },
+  {
+    "id": 184,
+    "evolvesFrom": 183,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 18
+    }
+  },
+  {
+    "id": 185,
+    "evolvesFrom": 438,
+    "evolvesTo": [],
+    "method": {
+      "kind": "levelMove",
+      "move": "mimic",
+      "time": null
+    }
+  },
+  {
+    "id": 186,
+    "evolvesFrom": 61,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade",
+      "item": "kings-rock"
+    }
+  },
+  {
+    "id": 187,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      188
+    ]
+  },
+  {
+    "id": 188,
+    "evolvesFrom": 187,
+    "evolvesTo": [
+      189
+    ],
+    "method": {
+      "kind": "level",
+      "level": 18
+    }
+  },
+  {
+    "id": 189,
+    "evolvesFrom": 188,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 27
+    }
+  },
+  {
+    "id": 190,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      424
+    ]
+  },
+  {
+    "id": 191,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      192
+    ]
+  },
+  {
+    "id": 192,
+    "evolvesFrom": 191,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "sun-stone"
+    }
+  },
+  {
+    "id": 193,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      469
+    ]
+  },
+  {
+    "id": 194,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      195,
+      980
+    ]
+  },
+  {
+    "id": 195,
+    "evolvesFrom": 194,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 20
+    }
+  },
+  {
+    "id": 196,
+    "evolvesFrom": 133,
+    "evolvesTo": [],
+    "method": {
+      "kind": "happiness",
+      "time": "day"
+    }
+  },
+  {
+    "id": 197,
+    "evolvesFrom": 133,
+    "evolvesTo": [],
+    "method": {
+      "kind": "happiness",
+      "time": "night"
+    }
+  },
+  {
+    "id": 198,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      430
+    ]
+  },
+  {
+    "id": 199,
+    "evolvesFrom": 79,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade",
+      "item": "kings-rock"
+    }
+  },
+  {
+    "id": 200,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      429
+    ]
+  },
+  {
+    "id": 201,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 202,
+    "evolvesFrom": 360,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 15
+    }
+  },
+  {
+    "id": 203,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      981
+    ]
+  },
+  {
+    "id": 204,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      205
+    ]
+  },
+  {
+    "id": 205,
+    "evolvesFrom": 204,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 31
+    }
+  },
+  {
+    "id": 206,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      982
+    ]
+  },
+  {
+    "id": 207,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      472
+    ]
+  },
+  {
+    "id": 208,
+    "evolvesFrom": 95,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade",
+      "item": "metal-coat"
+    }
+  },
+  {
+    "id": 209,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      210
+    ]
+  },
+  {
+    "id": 210,
+    "evolvesFrom": 209,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 23
+    }
+  },
+  {
+    "id": 211,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      904
+    ]
+  },
+  {
+    "id": 212,
+    "evolvesFrom": 123,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade",
+      "item": "metal-coat"
+    }
+  },
+  {
+    "id": 213,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 214,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 215,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      461,
+      903
+    ]
+  },
+  {
+    "id": 216,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      217
+    ]
+  },
+  {
+    "id": 217,
+    "evolvesFrom": 216,
+    "evolvesTo": [
+      901
+    ],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 218,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      219
+    ]
+  },
+  {
+    "id": 219,
+    "evolvesFrom": 218,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 38
+    }
+  },
+  {
+    "id": 220,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      221
+    ]
+  },
+  {
+    "id": 221,
+    "evolvesFrom": 220,
+    "evolvesTo": [
+      473
+    ],
+    "method": {
+      "kind": "level",
+      "level": 33
+    }
+  },
+  {
+    "id": 222,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      864
+    ]
+  },
+  {
+    "id": 223,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      224
+    ]
+  },
+  {
+    "id": 224,
+    "evolvesFrom": 223,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 25
+    }
+  },
+  {
+    "id": 225,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 226,
+    "evolvesFrom": 458,
+    "evolvesTo": [],
+    "method": {
+      "kind": "levelParty",
+      "species": "remoraid"
+    }
+  },
+  {
+    "id": 227,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 228,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      229
+    ]
+  },
+  {
+    "id": 229,
+    "evolvesFrom": 228,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 24
+    }
+  },
+  {
+    "id": 230,
+    "evolvesFrom": 117,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade",
+      "item": "dragon-scale"
+    }
+  },
+  {
+    "id": 231,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      232
+    ]
+  },
+  {
+    "id": 232,
+    "evolvesFrom": 231,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 25
+    }
+  },
+  {
+    "id": 233,
+    "evolvesFrom": 137,
+    "evolvesTo": [
+      474
+    ],
+    "method": {
+      "kind": "trade",
+      "item": "up-grade"
+    }
+  },
+  {
+    "id": 234,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      899
+    ]
+  },
+  {
+    "id": 235,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 236,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      106,
+      107,
+      237
+    ]
+  },
+  {
+    "id": 237,
+    "evolvesFrom": 236,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 20
+    }
+  },
+  {
+    "id": 238,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      124
+    ]
+  },
+  {
+    "id": 239,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      125
+    ]
+  },
+  {
+    "id": 240,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      126
+    ]
+  },
+  {
+    "id": 241,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 242,
+    "evolvesFrom": 113,
+    "evolvesTo": [],
+    "method": {
+      "kind": "happiness",
+      "time": null
+    }
+  },
+  {
+    "id": 243,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 244,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 245,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 246,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      247
+    ]
+  },
+  {
+    "id": 247,
+    "evolvesFrom": 246,
+    "evolvesTo": [
+      248
+    ],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 248,
+    "evolvesFrom": 247,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 55
+    }
+  },
+  {
+    "id": 249,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 250,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 251,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 252,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      253
+    ]
+  },
+  {
+    "id": 253,
+    "evolvesFrom": 252,
+    "evolvesTo": [
+      254
+    ],
+    "method": {
+      "kind": "level",
+      "level": 16
+    }
+  },
+  {
+    "id": 254,
+    "evolvesFrom": 253,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 255,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      256
+    ]
+  },
+  {
+    "id": 256,
+    "evolvesFrom": 255,
+    "evolvesTo": [
+      257
+    ],
+    "method": {
+      "kind": "level",
+      "level": 16
+    }
+  },
+  {
+    "id": 257,
+    "evolvesFrom": 256,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 258,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      259
+    ]
+  },
+  {
+    "id": 259,
+    "evolvesFrom": 258,
+    "evolvesTo": [
+      260
+    ],
+    "method": {
+      "kind": "level",
+      "level": 16
+    }
+  },
+  {
+    "id": 260,
+    "evolvesFrom": 259,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 261,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      262
+    ]
+  },
+  {
+    "id": 262,
+    "evolvesFrom": 261,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 18
+    }
+  },
+  {
+    "id": 263,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      264
+    ]
+  },
+  {
+    "id": 264,
+    "evolvesFrom": 263,
+    "evolvesTo": [
+      862
+    ],
+    "method": {
+      "kind": "level",
+      "level": 20
+    }
+  },
+  {
+    "id": 265,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      266,
+      268
+    ]
+  },
+  {
+    "id": 266,
+    "evolvesFrom": 265,
+    "evolvesTo": [
+      267
+    ],
+    "method": {
+      "kind": "level",
+      "level": 7
+    }
+  },
+  {
+    "id": 267,
+    "evolvesFrom": 266,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 10
+    }
+  },
+  {
+    "id": 268,
+    "evolvesFrom": 265,
+    "evolvesTo": [
+      269
+    ],
+    "method": {
+      "kind": "level",
+      "level": 7
+    }
+  },
+  {
+    "id": 269,
+    "evolvesFrom": 268,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 10
+    }
+  },
+  {
+    "id": 270,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      271
+    ]
+  },
+  {
+    "id": 271,
+    "evolvesFrom": 270,
+    "evolvesTo": [
+      272
+    ],
+    "method": {
+      "kind": "level",
+      "level": 14
+    }
+  },
+  {
+    "id": 272,
+    "evolvesFrom": 271,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "water-stone"
+    }
+  },
+  {
+    "id": 273,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      274
+    ]
+  },
+  {
+    "id": 274,
+    "evolvesFrom": 273,
+    "evolvesTo": [
+      275
+    ],
+    "method": {
+      "kind": "level",
+      "level": 14
+    }
+  },
+  {
+    "id": 275,
+    "evolvesFrom": 274,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "leaf-stone"
+    }
+  },
+  {
+    "id": 276,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      277
+    ]
+  },
+  {
+    "id": 277,
+    "evolvesFrom": 276,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 22
+    }
+  },
+  {
+    "id": 278,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      279
+    ]
+  },
+  {
+    "id": 279,
+    "evolvesFrom": 278,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 25
+    }
+  },
+  {
+    "id": 280,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      281
+    ]
+  },
+  {
+    "id": 281,
+    "evolvesFrom": 280,
+    "evolvesTo": [
+      282,
+      475
+    ],
+    "method": {
+      "kind": "level",
+      "level": 20
+    }
+  },
+  {
+    "id": 282,
+    "evolvesFrom": 281,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 283,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      284
+    ]
+  },
+  {
+    "id": 284,
+    "evolvesFrom": 283,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 22
+    }
+  },
+  {
+    "id": 285,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      286
+    ]
+  },
+  {
+    "id": 286,
+    "evolvesFrom": 285,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 23
+    }
+  },
+  {
+    "id": 287,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      288
+    ]
+  },
+  {
+    "id": 288,
+    "evolvesFrom": 287,
+    "evolvesTo": [
+      289
+    ],
+    "method": {
+      "kind": "level",
+      "level": 18
+    }
+  },
+  {
+    "id": 289,
+    "evolvesFrom": 288,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 290,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      291,
+      292
+    ]
+  },
+  {
+    "id": 291,
+    "evolvesFrom": 290,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 20
+    }
+  },
+  {
+    "id": 292,
+    "evolvesFrom": 290,
+    "evolvesTo": [],
+    "method": {
+      "kind": "shed"
+    }
+  },
+  {
+    "id": 293,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      294
+    ]
+  },
+  {
+    "id": 294,
+    "evolvesFrom": 293,
+    "evolvesTo": [
+      295
+    ],
+    "method": {
+      "kind": "level",
+      "level": 20
+    }
+  },
+  {
+    "id": 295,
+    "evolvesFrom": 294,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 40
+    }
+  },
+  {
+    "id": 296,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      297
+    ]
+  },
+  {
+    "id": 297,
+    "evolvesFrom": 296,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 24
+    }
+  },
+  {
+    "id": 298,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      183
+    ]
+  },
+  {
+    "id": 299,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      476
+    ]
+  },
+  {
+    "id": 300,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      301
+    ]
+  },
+  {
+    "id": 301,
+    "evolvesFrom": 300,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "moon-stone"
+    }
+  },
+  {
+    "id": 302,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 303,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 304,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      305
+    ]
+  },
+  {
+    "id": 305,
+    "evolvesFrom": 304,
+    "evolvesTo": [
+      306
+    ],
+    "method": {
+      "kind": "level",
+      "level": 32
+    }
+  },
+  {
+    "id": 306,
+    "evolvesFrom": 305,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 42
+    }
+  },
+  {
+    "id": 307,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      308
+    ]
+  },
+  {
+    "id": 308,
+    "evolvesFrom": 307,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 37
+    }
+  },
+  {
+    "id": 309,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      310
+    ]
+  },
+  {
+    "id": 310,
+    "evolvesFrom": 309,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 26
+    }
+  },
+  {
+    "id": 311,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 312,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 313,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 314,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 315,
+    "evolvesFrom": 406,
+    "evolvesTo": [
+      407
+    ],
+    "method": {
+      "kind": "happiness",
+      "time": "day"
+    }
+  },
+  {
+    "id": 316,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      317
+    ]
+  },
+  {
+    "id": 317,
+    "evolvesFrom": 316,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 26
+    }
+  },
+  {
+    "id": 318,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      319
+    ]
+  },
+  {
+    "id": 319,
+    "evolvesFrom": 318,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 320,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      321
+    ]
+  },
+  {
+    "id": 321,
+    "evolvesFrom": 320,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 40
+    }
+  },
+  {
+    "id": 322,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      323
+    ]
+  },
+  {
+    "id": 323,
+    "evolvesFrom": 322,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 33
+    }
+  },
+  {
+    "id": 324,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 325,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      326
+    ]
+  },
+  {
+    "id": 326,
+    "evolvesFrom": 325,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 32
+    }
+  },
+  {
+    "id": 327,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 328,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      329
+    ]
+  },
+  {
+    "id": 329,
+    "evolvesFrom": 328,
+    "evolvesTo": [
+      330
+    ],
+    "method": {
+      "kind": "level",
+      "level": 35
+    }
+  },
+  {
+    "id": 330,
+    "evolvesFrom": 329,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 45
+    }
+  },
+  {
+    "id": 331,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      332
+    ]
+  },
+  {
+    "id": 332,
+    "evolvesFrom": 331,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 32
+    }
+  },
+  {
+    "id": 333,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      334
+    ]
+  },
+  {
+    "id": 334,
+    "evolvesFrom": 333,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 35
+    }
+  },
+  {
+    "id": 335,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 336,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 337,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 338,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 339,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      340
+    ]
+  },
+  {
+    "id": 340,
+    "evolvesFrom": 339,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 341,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      342
+    ]
+  },
+  {
+    "id": 342,
+    "evolvesFrom": 341,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 343,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      344
+    ]
+  },
+  {
+    "id": 344,
+    "evolvesFrom": 343,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 345,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      346
+    ]
+  },
+  {
+    "id": 346,
+    "evolvesFrom": 345,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 40
+    }
+  },
+  {
+    "id": 347,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      348
+    ]
+  },
+  {
+    "id": 348,
+    "evolvesFrom": 347,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 40
+    }
+  },
+  {
+    "id": 349,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      350
+    ]
+  },
+  {
+    "id": 350,
+    "evolvesFrom": 349,
+    "evolvesTo": [],
+    "method": {
+      "kind": "beauty"
+    }
+  },
+  {
+    "id": 351,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 352,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 353,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      354
+    ]
+  },
+  {
+    "id": 354,
+    "evolvesFrom": 353,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 37
+    }
+  },
+  {
+    "id": 355,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      356
+    ]
+  },
+  {
+    "id": 356,
+    "evolvesFrom": 355,
+    "evolvesTo": [
+      477
+    ],
+    "method": {
+      "kind": "level",
+      "level": 37
+    }
+  },
+  {
+    "id": 357,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 358,
+    "evolvesFrom": 433,
+    "evolvesTo": [],
+    "method": {
+      "kind": "happiness",
+      "time": "night"
+    }
+  },
+  {
+    "id": 359,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 360,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      202
+    ]
+  },
+  {
+    "id": 361,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      362,
+      478
+    ]
+  },
+  {
+    "id": 362,
+    "evolvesFrom": 361,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 42
+    }
+  },
+  {
+    "id": 363,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      364
+    ]
+  },
+  {
+    "id": 364,
+    "evolvesFrom": 363,
+    "evolvesTo": [
+      365
+    ],
+    "method": {
+      "kind": "level",
+      "level": 32
+    }
+  },
+  {
+    "id": 365,
+    "evolvesFrom": 364,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 44
+    }
+  },
+  {
+    "id": 366,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      367,
+      368
+    ]
+  },
+  {
+    "id": 367,
+    "evolvesFrom": 366,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade",
+      "item": "deep-sea-tooth"
+    }
+  },
+  {
+    "id": 368,
+    "evolvesFrom": 366,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade",
+      "item": "deep-sea-scale"
+    }
+  },
+  {
+    "id": 369,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 370,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 371,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      372
+    ]
+  },
+  {
+    "id": 372,
+    "evolvesFrom": 371,
+    "evolvesTo": [
+      373
+    ],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 373,
+    "evolvesFrom": 372,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 50
+    }
+  },
+  {
+    "id": 374,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      375
+    ]
+  },
+  {
+    "id": 375,
+    "evolvesFrom": 374,
+    "evolvesTo": [
+      376
+    ],
+    "method": {
+      "kind": "level",
+      "level": 20
+    }
+  },
+  {
+    "id": 376,
+    "evolvesFrom": 375,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 45
+    }
+  },
+  {
+    "id": 377,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 378,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 379,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 380,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 381,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 382,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 383,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 384,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 385,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 386,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 387,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      388
+    ]
+  },
+  {
+    "id": 388,
+    "evolvesFrom": 387,
+    "evolvesTo": [
+      389
+    ],
+    "method": {
+      "kind": "level",
+      "level": 18
+    }
+  },
+  {
+    "id": 389,
+    "evolvesFrom": 388,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 32
+    }
+  },
+  {
+    "id": 390,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      391
+    ]
+  },
+  {
+    "id": 391,
+    "evolvesFrom": 390,
+    "evolvesTo": [
+      392
+    ],
+    "method": {
+      "kind": "level",
+      "level": 14
+    }
+  },
+  {
+    "id": 392,
+    "evolvesFrom": 391,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 393,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      394
+    ]
+  },
+  {
+    "id": 394,
+    "evolvesFrom": 393,
+    "evolvesTo": [
+      395
+    ],
+    "method": {
+      "kind": "level",
+      "level": 16
+    }
+  },
+  {
+    "id": 395,
+    "evolvesFrom": 394,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 396,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      397
+    ]
+  },
+  {
+    "id": 397,
+    "evolvesFrom": 396,
+    "evolvesTo": [
+      398
+    ],
+    "method": {
+      "kind": "level",
+      "level": 14
+    }
+  },
+  {
+    "id": 398,
+    "evolvesFrom": 397,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 34
+    }
+  },
+  {
+    "id": 399,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      400
+    ]
+  },
+  {
+    "id": 400,
+    "evolvesFrom": 399,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 15
+    }
+  },
+  {
+    "id": 401,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      402
+    ]
+  },
+  {
+    "id": 402,
+    "evolvesFrom": 401,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 10
+    }
+  },
+  {
+    "id": 403,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      404
+    ]
+  },
+  {
+    "id": 404,
+    "evolvesFrom": 403,
+    "evolvesTo": [
+      405
+    ],
+    "method": {
+      "kind": "level",
+      "level": 15
+    }
+  },
+  {
+    "id": 405,
+    "evolvesFrom": 404,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 406,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      315
+    ]
+  },
+  {
+    "id": 407,
+    "evolvesFrom": 315,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "shiny-stone"
+    }
+  },
+  {
+    "id": 408,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      409
+    ]
+  },
+  {
+    "id": 409,
+    "evolvesFrom": 408,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 410,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      411
+    ]
+  },
+  {
+    "id": 411,
+    "evolvesFrom": 410,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 412,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      413,
+      414
+    ]
+  },
+  {
+    "id": 413,
+    "evolvesFrom": 412,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 20
+    }
+  },
+  {
+    "id": 414,
+    "evolvesFrom": 412,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 20
+    }
+  },
+  {
+    "id": 415,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      416
+    ]
+  },
+  {
+    "id": 416,
+    "evolvesFrom": 415,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 21
+    }
+  },
+  {
+    "id": 417,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 418,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      419
+    ]
+  },
+  {
+    "id": 419,
+    "evolvesFrom": 418,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 26
+    }
+  },
+  {
+    "id": 420,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      421
+    ]
+  },
+  {
+    "id": 421,
+    "evolvesFrom": 420,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 25
+    }
+  },
+  {
+    "id": 422,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      423
+    ]
+  },
+  {
+    "id": 423,
+    "evolvesFrom": 422,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 424,
+    "evolvesFrom": 190,
+    "evolvesTo": [],
+    "method": {
+      "kind": "levelMove",
+      "move": "double-hit",
+      "time": null
+    }
+  },
+  {
+    "id": 425,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      426
+    ]
+  },
+  {
+    "id": 426,
+    "evolvesFrom": 425,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 28
+    }
+  },
+  {
+    "id": 427,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      428
+    ]
+  },
+  {
+    "id": 428,
+    "evolvesFrom": 427,
+    "evolvesTo": [],
+    "method": {
+      "kind": "happiness",
+      "time": null
+    }
+  },
+  {
+    "id": 429,
+    "evolvesFrom": 200,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "dusk-stone"
+    }
+  },
+  {
+    "id": 430,
+    "evolvesFrom": 198,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "dusk-stone"
+    }
+  },
+  {
+    "id": 431,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      432
+    ]
+  },
+  {
+    "id": 432,
+    "evolvesFrom": 431,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 38
+    }
+  },
+  {
+    "id": 433,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      358
+    ]
+  },
+  {
+    "id": 434,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      435
+    ]
+  },
+  {
+    "id": 435,
+    "evolvesFrom": 434,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 34
+    }
+  },
+  {
+    "id": 436,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      437
+    ]
+  },
+  {
+    "id": 437,
+    "evolvesFrom": 436,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 33
+    }
+  },
+  {
+    "id": 438,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      185
+    ]
+  },
+  {
+    "id": 439,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      122
+    ]
+  },
+  {
+    "id": 440,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      113
+    ]
+  },
+  {
+    "id": 441,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 442,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 443,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      444
+    ]
+  },
+  {
+    "id": 444,
+    "evolvesFrom": 443,
+    "evolvesTo": [
+      445
+    ],
+    "method": {
+      "kind": "level",
+      "level": 24
+    }
+  },
+  {
+    "id": 445,
+    "evolvesFrom": 444,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 48
+    }
+  },
+  {
+    "id": 446,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      143
+    ]
+  },
+  {
+    "id": 447,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      448
+    ]
+  },
+  {
+    "id": 448,
+    "evolvesFrom": 447,
+    "evolvesTo": [],
+    "method": {
+      "kind": "happiness",
+      "time": "day"
+    }
+  },
+  {
+    "id": 449,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      450
+    ]
+  },
+  {
+    "id": 450,
+    "evolvesFrom": 449,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 34
+    }
+  },
+  {
+    "id": 451,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      452
+    ]
+  },
+  {
+    "id": 452,
+    "evolvesFrom": 451,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 40
+    }
+  },
+  {
+    "id": 453,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      454
+    ]
+  },
+  {
+    "id": 454,
+    "evolvesFrom": 453,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 37
+    }
+  },
+  {
+    "id": 455,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 456,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      457
+    ]
+  },
+  {
+    "id": 457,
+    "evolvesFrom": 456,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 31
+    }
+  },
+  {
+    "id": 458,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      226
+    ]
+  },
+  {
+    "id": 459,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      460
+    ]
+  },
+  {
+    "id": 460,
+    "evolvesFrom": 459,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 40
+    }
+  },
+  {
+    "id": 461,
+    "evolvesFrom": 215,
+    "evolvesTo": [],
+    "method": {
+      "kind": "levelHeld",
+      "item": "razor-claw",
+      "time": "night"
+    }
+  },
+  {
+    "id": 462,
+    "evolvesFrom": 82,
+    "evolvesTo": [],
+    "method": {
+      "kind": "levelLocation",
+      "location": "mt-coronet"
+    }
+  },
+  {
+    "id": 463,
+    "evolvesFrom": 108,
+    "evolvesTo": [],
+    "method": {
+      "kind": "levelMove",
+      "move": "rollout",
+      "time": null
+    }
+  },
+  {
+    "id": 464,
+    "evolvesFrom": 112,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade",
+      "item": "protector"
+    }
+  },
+  {
+    "id": 465,
+    "evolvesFrom": 114,
+    "evolvesTo": [],
+    "method": {
+      "kind": "levelMove",
+      "move": "ancient-power",
+      "time": null
+    }
+  },
+  {
+    "id": 466,
+    "evolvesFrom": 125,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade",
+      "item": "electirizer"
+    }
+  },
+  {
+    "id": 467,
+    "evolvesFrom": 126,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade",
+      "item": "magmarizer"
+    }
+  },
+  {
+    "id": 468,
+    "evolvesFrom": 176,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "shiny-stone"
+    }
+  },
+  {
+    "id": 469,
+    "evolvesFrom": 193,
+    "evolvesTo": [],
+    "method": {
+      "kind": "levelMove",
+      "move": "ancient-power",
+      "time": null
+    }
+  },
+  {
+    "id": 470,
+    "evolvesFrom": 133,
+    "evolvesTo": [],
+    "method": {
+      "kind": "levelLocation",
+      "location": "eterna-forest"
+    }
+  },
+  {
+    "id": 471,
+    "evolvesFrom": 133,
+    "evolvesTo": [],
+    "method": {
+      "kind": "levelLocation",
+      "location": "sinnoh-route-217"
+    }
+  },
+  {
+    "id": 472,
+    "evolvesFrom": 207,
+    "evolvesTo": [],
+    "method": {
+      "kind": "levelHeld",
+      "item": "razor-fang",
+      "time": "night"
+    }
+  },
+  {
+    "id": 473,
+    "evolvesFrom": 221,
+    "evolvesTo": [],
+    "method": {
+      "kind": "levelMove",
+      "move": "ancient-power",
+      "time": null
+    }
+  },
+  {
+    "id": 474,
+    "evolvesFrom": 233,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade",
+      "item": "dubious-disc"
+    }
+  },
+  {
+    "id": 475,
+    "evolvesFrom": 281,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "dawn-stone"
+    }
+  },
+  {
+    "id": 476,
+    "evolvesFrom": 299,
+    "evolvesTo": [],
+    "method": {
+      "kind": "levelLocation",
+      "location": "mt-coronet"
+    }
+  },
+  {
+    "id": 477,
+    "evolvesFrom": 356,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade",
+      "item": "reaper-cloth"
+    }
+  },
+  {
+    "id": 478,
+    "evolvesFrom": 361,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "dawn-stone"
+    }
+  },
+  {
+    "id": 479,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 480,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 481,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 482,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 483,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 484,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 485,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 486,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 487,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 488,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 489,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 490,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 491,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 492,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 493,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 494,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 495,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      496
+    ]
+  },
+  {
+    "id": 496,
+    "evolvesFrom": 495,
+    "evolvesTo": [
+      497
+    ],
+    "method": {
+      "kind": "level",
+      "level": 17
+    }
+  },
+  {
+    "id": 497,
+    "evolvesFrom": 496,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 498,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      499
+    ]
+  },
+  {
+    "id": 499,
+    "evolvesFrom": 498,
+    "evolvesTo": [
+      500
+    ],
+    "method": {
+      "kind": "level",
+      "level": 17
+    }
+  },
+  {
+    "id": 500,
+    "evolvesFrom": 499,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 501,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      502
+    ]
+  },
+  {
+    "id": 502,
+    "evolvesFrom": 501,
+    "evolvesTo": [
+      503
+    ],
+    "method": {
+      "kind": "level",
+      "level": 17
+    }
+  },
+  {
+    "id": 503,
+    "evolvesFrom": 502,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 504,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      505
+    ]
+  },
+  {
+    "id": 505,
+    "evolvesFrom": 504,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 20
+    }
+  },
+  {
+    "id": 506,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      507
+    ]
+  },
+  {
+    "id": 507,
+    "evolvesFrom": 506,
+    "evolvesTo": [
+      508
+    ],
+    "method": {
+      "kind": "level",
+      "level": 16
+    }
+  },
+  {
+    "id": 508,
+    "evolvesFrom": 507,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 32
+    }
+  },
+  {
+    "id": 509,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      510
+    ]
+  },
+  {
+    "id": 510,
+    "evolvesFrom": 509,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 20
+    }
+  },
+  {
+    "id": 511,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      512
+    ]
+  },
+  {
+    "id": 512,
+    "evolvesFrom": 511,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "leaf-stone"
+    }
+  },
+  {
+    "id": 513,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      514
+    ]
+  },
+  {
+    "id": 514,
+    "evolvesFrom": 513,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "fire-stone"
+    }
+  },
+  {
+    "id": 515,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      516
+    ]
+  },
+  {
+    "id": 516,
+    "evolvesFrom": 515,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "water-stone"
+    }
+  },
+  {
+    "id": 517,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      518
+    ]
+  },
+  {
+    "id": 518,
+    "evolvesFrom": 517,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "moon-stone"
+    }
+  },
+  {
+    "id": 519,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      520
+    ]
+  },
+  {
+    "id": 520,
+    "evolvesFrom": 519,
+    "evolvesTo": [
+      521
+    ],
+    "method": {
+      "kind": "level",
+      "level": 21
+    }
+  },
+  {
+    "id": 521,
+    "evolvesFrom": 520,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 32
+    }
+  },
+  {
+    "id": 522,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      523
+    ]
+  },
+  {
+    "id": 523,
+    "evolvesFrom": 522,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 27
+    }
+  },
+  {
+    "id": 524,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      525
+    ]
+  },
+  {
+    "id": 525,
+    "evolvesFrom": 524,
+    "evolvesTo": [
+      526
+    ],
+    "method": {
+      "kind": "level",
+      "level": 25
+    }
+  },
+  {
+    "id": 526,
+    "evolvesFrom": 525,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade"
+    }
+  },
+  {
+    "id": 527,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      528
+    ]
+  },
+  {
+    "id": 528,
+    "evolvesFrom": 527,
+    "evolvesTo": [],
+    "method": {
+      "kind": "happiness",
+      "time": null
+    }
+  },
+  {
+    "id": 529,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      530
+    ]
+  },
+  {
+    "id": 530,
+    "evolvesFrom": 529,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 31
+    }
+  },
+  {
+    "id": 531,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 532,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      533
+    ]
+  },
+  {
+    "id": 533,
+    "evolvesFrom": 532,
+    "evolvesTo": [
+      534
+    ],
+    "method": {
+      "kind": "level",
+      "level": 25
+    }
+  },
+  {
+    "id": 534,
+    "evolvesFrom": 533,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade"
+    }
+  },
+  {
+    "id": 535,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      536
+    ]
+  },
+  {
+    "id": 536,
+    "evolvesFrom": 535,
+    "evolvesTo": [
+      537
+    ],
+    "method": {
+      "kind": "level",
+      "level": 25
+    }
+  },
+  {
+    "id": 537,
+    "evolvesFrom": 536,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 538,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 539,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 540,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      541
+    ]
+  },
+  {
+    "id": 541,
+    "evolvesFrom": 540,
+    "evolvesTo": [
+      542
+    ],
+    "method": {
+      "kind": "level",
+      "level": 20
+    }
+  },
+  {
+    "id": 542,
+    "evolvesFrom": 541,
+    "evolvesTo": [],
+    "method": {
+      "kind": "happiness",
+      "time": null
+    }
+  },
+  {
+    "id": 543,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      544
+    ]
+  },
+  {
+    "id": 544,
+    "evolvesFrom": 543,
+    "evolvesTo": [
+      545
+    ],
+    "method": {
+      "kind": "level",
+      "level": 22
+    }
+  },
+  {
+    "id": 545,
+    "evolvesFrom": 544,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 546,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      547
+    ]
+  },
+  {
+    "id": 547,
+    "evolvesFrom": 546,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "sun-stone"
+    }
+  },
+  {
+    "id": 548,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      549
+    ]
+  },
+  {
+    "id": 549,
+    "evolvesFrom": 548,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "sun-stone"
+    }
+  },
+  {
+    "id": 550,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      902
+    ]
+  },
+  {
+    "id": 551,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      552
+    ]
+  },
+  {
+    "id": 552,
+    "evolvesFrom": 551,
+    "evolvesTo": [
+      553
+    ],
+    "method": {
+      "kind": "level",
+      "level": 29
+    }
+  },
+  {
+    "id": 553,
+    "evolvesFrom": 552,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 40
+    }
+  },
+  {
+    "id": 554,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      555
+    ]
+  },
+  {
+    "id": 555,
+    "evolvesFrom": 554,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 35
+    }
+  },
+  {
+    "id": 556,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 557,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      558
+    ]
+  },
+  {
+    "id": 558,
+    "evolvesFrom": 557,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 34
+    }
+  },
+  {
+    "id": 559,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      560
+    ]
+  },
+  {
+    "id": 560,
+    "evolvesFrom": 559,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 39
+    }
+  },
+  {
+    "id": 561,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 562,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      563,
+      867
+    ]
+  },
+  {
+    "id": 563,
+    "evolvesFrom": 562,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 34
+    }
+  },
+  {
+    "id": 564,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      565
+    ]
+  },
+  {
+    "id": 565,
+    "evolvesFrom": 564,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 37
+    }
+  },
+  {
+    "id": 566,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      567
+    ]
+  },
+  {
+    "id": 567,
+    "evolvesFrom": 566,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 37
+    }
+  },
+  {
+    "id": 568,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      569
+    ]
+  },
+  {
+    "id": 569,
+    "evolvesFrom": 568,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 570,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      571
+    ]
+  },
+  {
+    "id": 571,
+    "evolvesFrom": 570,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 572,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      573
+    ]
+  },
+  {
+    "id": 573,
+    "evolvesFrom": 572,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "shiny-stone"
+    }
+  },
+  {
+    "id": 574,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      575
+    ]
+  },
+  {
+    "id": 575,
+    "evolvesFrom": 574,
+    "evolvesTo": [
+      576
+    ],
+    "method": {
+      "kind": "level",
+      "level": 32
+    }
+  },
+  {
+    "id": 576,
+    "evolvesFrom": 575,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 41
+    }
+  },
+  {
+    "id": 577,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      578
+    ]
+  },
+  {
+    "id": 578,
+    "evolvesFrom": 577,
+    "evolvesTo": [
+      579
+    ],
+    "method": {
+      "kind": "level",
+      "level": 32
+    }
+  },
+  {
+    "id": 579,
+    "evolvesFrom": 578,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 41
+    }
+  },
+  {
+    "id": 580,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      581
+    ]
+  },
+  {
+    "id": 581,
+    "evolvesFrom": 580,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 35
+    }
+  },
+  {
+    "id": 582,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      583
+    ]
+  },
+  {
+    "id": 583,
+    "evolvesFrom": 582,
+    "evolvesTo": [
+      584
+    ],
+    "method": {
+      "kind": "level",
+      "level": 35
+    }
+  },
+  {
+    "id": 584,
+    "evolvesFrom": 583,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 47
+    }
+  },
+  {
+    "id": 585,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      586
+    ]
+  },
+  {
+    "id": 586,
+    "evolvesFrom": 585,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 34
+    }
+  },
+  {
+    "id": 587,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 588,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      589
+    ]
+  },
+  {
+    "id": 589,
+    "evolvesFrom": 588,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade"
+    }
+  },
+  {
+    "id": 590,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      591
+    ]
+  },
+  {
+    "id": 591,
+    "evolvesFrom": 590,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 39
+    }
+  },
+  {
+    "id": 592,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      593
+    ]
+  },
+  {
+    "id": 593,
+    "evolvesFrom": 592,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 40
+    }
+  },
+  {
+    "id": 594,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 595,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      596
+    ]
+  },
+  {
+    "id": 596,
+    "evolvesFrom": 595,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 597,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      598
+    ]
+  },
+  {
+    "id": 598,
+    "evolvesFrom": 597,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 40
+    }
+  },
+  {
+    "id": 599,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      600
+    ]
+  },
+  {
+    "id": 600,
+    "evolvesFrom": 599,
+    "evolvesTo": [
+      601
+    ],
+    "method": {
+      "kind": "level",
+      "level": 38
+    }
+  },
+  {
+    "id": 601,
+    "evolvesFrom": 600,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 49
+    }
+  },
+  {
+    "id": 602,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      603
+    ]
+  },
+  {
+    "id": 603,
+    "evolvesFrom": 602,
+    "evolvesTo": [
+      604
+    ],
+    "method": {
+      "kind": "level",
+      "level": 39
+    }
+  },
+  {
+    "id": 604,
+    "evolvesFrom": 603,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "thunder-stone"
+    }
+  },
+  {
+    "id": 605,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      606
+    ]
+  },
+  {
+    "id": 606,
+    "evolvesFrom": 605,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 42
+    }
+  },
+  {
+    "id": 607,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      608
+    ]
+  },
+  {
+    "id": 608,
+    "evolvesFrom": 607,
+    "evolvesTo": [
+      609
+    ],
+    "method": {
+      "kind": "level",
+      "level": 41
+    }
+  },
+  {
+    "id": 609,
+    "evolvesFrom": 608,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "dusk-stone"
+    }
+  },
+  {
+    "id": 610,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      611
+    ]
+  },
+  {
+    "id": 611,
+    "evolvesFrom": 610,
+    "evolvesTo": [
+      612
+    ],
+    "method": {
+      "kind": "level",
+      "level": 38
+    }
+  },
+  {
+    "id": 612,
+    "evolvesFrom": 611,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 48
+    }
+  },
+  {
+    "id": 613,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      614
+    ]
+  },
+  {
+    "id": 614,
+    "evolvesFrom": 613,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 37
+    }
+  },
+  {
+    "id": 615,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 616,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      617
+    ]
+  },
+  {
+    "id": 617,
+    "evolvesFrom": 616,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade"
+    }
+  },
+  {
+    "id": 618,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 619,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      620
+    ]
+  },
+  {
+    "id": 620,
+    "evolvesFrom": 619,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 50
+    }
+  },
+  {
+    "id": 621,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 622,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      623
+    ]
+  },
+  {
+    "id": 623,
+    "evolvesFrom": 622,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 43
+    }
+  },
+  {
+    "id": 624,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      625
+    ]
+  },
+  {
+    "id": 625,
+    "evolvesFrom": 624,
+    "evolvesTo": [
+      983
+    ],
+    "method": {
+      "kind": "level",
+      "level": 52
+    }
+  },
+  {
+    "id": 626,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 627,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      628
+    ]
+  },
+  {
+    "id": 628,
+    "evolvesFrom": 627,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 54
+    }
+  },
+  {
+    "id": 629,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      630
+    ]
+  },
+  {
+    "id": 630,
+    "evolvesFrom": 629,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 54
+    }
+  },
+  {
+    "id": 631,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 632,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 633,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      634
+    ]
+  },
+  {
+    "id": 634,
+    "evolvesFrom": 633,
+    "evolvesTo": [
+      635
+    ],
+    "method": {
+      "kind": "level",
+      "level": 50
+    }
+  },
+  {
+    "id": 635,
+    "evolvesFrom": 634,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 64
+    }
+  },
+  {
+    "id": 636,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      637
+    ]
+  },
+  {
+    "id": 637,
+    "evolvesFrom": 636,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 59
+    }
+  },
+  {
+    "id": 638,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 639,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 640,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 641,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 642,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 643,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 644,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 645,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 646,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 647,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 648,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 649,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 650,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      651
+    ]
+  },
+  {
+    "id": 651,
+    "evolvesFrom": 650,
+    "evolvesTo": [
+      652
+    ],
+    "method": {
+      "kind": "level",
+      "level": 16
+    }
+  },
+  {
+    "id": 652,
+    "evolvesFrom": 651,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 653,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      654
+    ]
+  },
+  {
+    "id": 654,
+    "evolvesFrom": 653,
+    "evolvesTo": [
+      655
+    ],
+    "method": {
+      "kind": "level",
+      "level": 16
+    }
+  },
+  {
+    "id": 655,
+    "evolvesFrom": 654,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 656,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      657
+    ]
+  },
+  {
+    "id": 657,
+    "evolvesFrom": 656,
+    "evolvesTo": [
+      658
+    ],
+    "method": {
+      "kind": "level",
+      "level": 16
+    }
+  },
+  {
+    "id": 658,
+    "evolvesFrom": 657,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 659,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      660
+    ]
+  },
+  {
+    "id": 660,
+    "evolvesFrom": 659,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 20
+    }
+  },
+  {
+    "id": 661,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      662
+    ]
+  },
+  {
+    "id": 662,
+    "evolvesFrom": 661,
+    "evolvesTo": [
+      663
+    ],
+    "method": {
+      "kind": "level",
+      "level": 17
+    }
+  },
+  {
+    "id": 663,
+    "evolvesFrom": 662,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 35
+    }
+  },
+  {
+    "id": 664,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      665
+    ]
+  },
+  {
+    "id": 665,
+    "evolvesFrom": 664,
+    "evolvesTo": [
+      666
+    ],
+    "method": {
+      "kind": "level",
+      "level": 9
+    }
+  },
+  {
+    "id": 666,
+    "evolvesFrom": 665,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 12
+    }
+  },
+  {
+    "id": 667,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      668
+    ]
+  },
+  {
+    "id": 668,
+    "evolvesFrom": 667,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 35
+    }
+  },
+  {
+    "id": 669,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      670
+    ]
+  },
+  {
+    "id": 670,
+    "evolvesFrom": 669,
+    "evolvesTo": [
+      671
+    ],
+    "method": {
+      "kind": "level",
+      "level": 19
+    }
+  },
+  {
+    "id": 671,
+    "evolvesFrom": 670,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "shiny-stone"
+    }
+  },
+  {
+    "id": 672,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      673
+    ]
+  },
+  {
+    "id": 673,
+    "evolvesFrom": 672,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 32
+    }
+  },
+  {
+    "id": 674,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      675
+    ]
+  },
+  {
+    "id": 675,
+    "evolvesFrom": 674,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 32
+    }
+  },
+  {
+    "id": 676,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 677,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      678
+    ]
+  },
+  {
+    "id": 678,
+    "evolvesFrom": 677,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 25
+    }
+  },
+  {
+    "id": 679,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      680
+    ]
+  },
+  {
+    "id": 680,
+    "evolvesFrom": 679,
+    "evolvesTo": [
+      681
+    ],
+    "method": {
+      "kind": "level",
+      "level": 35
+    }
+  },
+  {
+    "id": 681,
+    "evolvesFrom": 680,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "dusk-stone"
+    }
+  },
+  {
+    "id": 682,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      683
+    ]
+  },
+  {
+    "id": 683,
+    "evolvesFrom": 682,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade",
+      "item": "sachet"
+    }
+  },
+  {
+    "id": 684,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      685
+    ]
+  },
+  {
+    "id": 685,
+    "evolvesFrom": 684,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade",
+      "item": "whipped-dream"
+    }
+  },
+  {
+    "id": 686,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      687
+    ]
+  },
+  {
+    "id": 687,
+    "evolvesFrom": 686,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 688,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      689
+    ]
+  },
+  {
+    "id": 689,
+    "evolvesFrom": 688,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 39
+    }
+  },
+  {
+    "id": 690,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      691
+    ]
+  },
+  {
+    "id": 691,
+    "evolvesFrom": 690,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 48
+    }
+  },
+  {
+    "id": 692,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      693
+    ]
+  },
+  {
+    "id": 693,
+    "evolvesFrom": 692,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 37
+    }
+  },
+  {
+    "id": 694,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      695
+    ]
+  },
+  {
+    "id": 695,
+    "evolvesFrom": 694,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "sun-stone"
+    }
+  },
+  {
+    "id": 696,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      697
+    ]
+  },
+  {
+    "id": 697,
+    "evolvesFrom": 696,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 39
+    }
+  },
+  {
+    "id": 698,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      699
+    ]
+  },
+  {
+    "id": 699,
+    "evolvesFrom": 698,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 39
+    }
+  },
+  {
+    "id": 700,
+    "evolvesFrom": 133,
+    "evolvesTo": [],
+    "method": {
+      "kind": "other",
+      "note": "sylveon"
+    }
+  },
+  {
+    "id": 701,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 702,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 703,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 704,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      705
+    ]
+  },
+  {
+    "id": 705,
+    "evolvesFrom": 704,
+    "evolvesTo": [
+      706
+    ],
+    "method": {
+      "kind": "level",
+      "level": 40
+    }
+  },
+  {
+    "id": 706,
+    "evolvesFrom": 705,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 50
+    }
+  },
+  {
+    "id": 707,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 708,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      709
+    ]
+  },
+  {
+    "id": 709,
+    "evolvesFrom": 708,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade"
+    }
+  },
+  {
+    "id": 710,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      711
+    ]
+  },
+  {
+    "id": 711,
+    "evolvesFrom": 710,
+    "evolvesTo": [],
+    "method": {
+      "kind": "trade"
+    }
+  },
+  {
+    "id": 712,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      713
+    ]
+  },
+  {
+    "id": 713,
+    "evolvesFrom": 712,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 37
+    }
+  },
+  {
+    "id": 714,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      715
+    ]
+  },
+  {
+    "id": 715,
+    "evolvesFrom": 714,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 48
+    }
+  },
+  {
+    "id": 716,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 717,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 718,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 719,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 720,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 721,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 722,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      723
+    ]
+  },
+  {
+    "id": 723,
+    "evolvesFrom": 722,
+    "evolvesTo": [
+      724
+    ],
+    "method": {
+      "kind": "level",
+      "level": 17
+    }
+  },
+  {
+    "id": 724,
+    "evolvesFrom": 723,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 34
+    }
+  },
+  {
+    "id": 725,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      726
+    ]
+  },
+  {
+    "id": 726,
+    "evolvesFrom": 725,
+    "evolvesTo": [
+      727
+    ],
+    "method": {
+      "kind": "level",
+      "level": 17
+    }
+  },
+  {
+    "id": 727,
+    "evolvesFrom": 726,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 34
+    }
+  },
+  {
+    "id": 728,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      729
+    ]
+  },
+  {
+    "id": 729,
+    "evolvesFrom": 728,
+    "evolvesTo": [
+      730
+    ],
+    "method": {
+      "kind": "level",
+      "level": 17
+    }
+  },
+  {
+    "id": 730,
+    "evolvesFrom": 729,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 34
+    }
+  },
+  {
+    "id": 731,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      732
+    ]
+  },
+  {
+    "id": 732,
+    "evolvesFrom": 731,
+    "evolvesTo": [
+      733
+    ],
+    "method": {
+      "kind": "level",
+      "level": 14
+    }
+  },
+  {
+    "id": 733,
+    "evolvesFrom": 732,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 28
+    }
+  },
+  {
+    "id": 734,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      735
+    ]
+  },
+  {
+    "id": 735,
+    "evolvesFrom": 734,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 20
+    }
+  },
+  {
+    "id": 736,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      737
+    ]
+  },
+  {
+    "id": 737,
+    "evolvesFrom": 736,
+    "evolvesTo": [
+      738
+    ],
+    "method": {
+      "kind": "level",
+      "level": 20
+    }
+  },
+  {
+    "id": 738,
+    "evolvesFrom": 737,
+    "evolvesTo": [],
+    "method": {
+      "kind": "levelLocation",
+      "location": "vast-poni-canyon"
+    }
+  },
+  {
+    "id": 739,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      740
+    ]
+  },
+  {
+    "id": 740,
+    "evolvesFrom": 739,
+    "evolvesTo": [],
+    "method": {
+      "kind": "levelLocation",
+      "location": "mount-lanakila"
+    }
+  },
+  {
+    "id": 741,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 742,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      743
+    ]
+  },
+  {
+    "id": 743,
+    "evolvesFrom": 742,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 25
+    }
+  },
+  {
+    "id": 744,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      745
+    ]
+  },
+  {
+    "id": 745,
+    "evolvesFrom": 744,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 25
+    }
+  },
+  {
+    "id": 746,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 747,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      748
+    ]
+  },
+  {
+    "id": 748,
+    "evolvesFrom": 747,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 38
+    }
+  },
+  {
+    "id": 749,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      750
+    ]
+  },
+  {
+    "id": 750,
+    "evolvesFrom": 749,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 751,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      752
+    ]
+  },
+  {
+    "id": 752,
+    "evolvesFrom": 751,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 22
+    }
+  },
+  {
+    "id": 753,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      754
+    ]
+  },
+  {
+    "id": 754,
+    "evolvesFrom": 753,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 34
+    }
+  },
+  {
+    "id": 755,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      756
+    ]
+  },
+  {
+    "id": 756,
+    "evolvesFrom": 755,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 24
+    }
+  },
+  {
+    "id": 757,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      758
+    ]
+  },
+  {
+    "id": 758,
+    "evolvesFrom": 757,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 33
+    }
+  },
+  {
+    "id": 759,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      760
+    ]
+  },
+  {
+    "id": 760,
+    "evolvesFrom": 759,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 27
+    }
+  },
+  {
+    "id": 761,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      762
+    ]
+  },
+  {
+    "id": 762,
+    "evolvesFrom": 761,
+    "evolvesTo": [
+      763
+    ],
+    "method": {
+      "kind": "level",
+      "level": 18
+    }
+  },
+  {
+    "id": 763,
+    "evolvesFrom": 762,
+    "evolvesTo": [],
+    "method": {
+      "kind": "levelMove",
+      "move": "stomp",
+      "time": null
+    }
+  },
+  {
+    "id": 764,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 765,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 766,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 767,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      768
+    ]
+  },
+  {
+    "id": 768,
+    "evolvesFrom": 767,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 769,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      770
+    ]
+  },
+  {
+    "id": 770,
+    "evolvesFrom": 769,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 42
+    }
+  },
+  {
+    "id": 771,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 772,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      773
+    ]
+  },
+  {
+    "id": 773,
+    "evolvesFrom": 772,
+    "evolvesTo": [],
+    "method": {
+      "kind": "happiness",
+      "time": null
+    }
+  },
+  {
+    "id": 774,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 775,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 776,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 777,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 778,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 779,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 780,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 781,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 782,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      783
+    ]
+  },
+  {
+    "id": 783,
+    "evolvesFrom": 782,
+    "evolvesTo": [
+      784
+    ],
+    "method": {
+      "kind": "level",
+      "level": 35
+    }
+  },
+  {
+    "id": 784,
+    "evolvesFrom": 783,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 45
+    }
+  },
+  {
+    "id": 785,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 786,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 787,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 788,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 789,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      790
+    ]
+  },
+  {
+    "id": 790,
+    "evolvesFrom": 789,
+    "evolvesTo": [
+      791,
+      792
+    ],
+    "method": {
+      "kind": "level",
+      "level": 43
+    }
+  },
+  {
+    "id": 791,
+    "evolvesFrom": 790,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 53
+    }
+  },
+  {
+    "id": 792,
+    "evolvesFrom": 790,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 53
+    }
+  },
+  {
+    "id": 793,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 794,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 795,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 796,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 797,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 798,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 799,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 800,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 801,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 802,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 803,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      804
+    ]
+  },
+  {
+    "id": 804,
+    "evolvesFrom": 803,
+    "evolvesTo": [],
+    "method": {
+      "kind": "levelMove",
+      "move": "dragon-pulse",
+      "time": null
+    }
+  },
+  {
+    "id": 805,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 806,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 807,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 808,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      809
+    ]
+  },
+  {
+    "id": 809,
+    "evolvesFrom": 808,
+    "evolvesTo": [],
+    "method": {
+      "kind": "other",
+      "note": "melmetal"
+    }
+  },
+  {
+    "id": 810,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      811
+    ]
+  },
+  {
+    "id": 811,
+    "evolvesFrom": 810,
+    "evolvesTo": [
+      812
+    ],
+    "method": {
+      "kind": "level",
+      "level": 16
+    }
+  },
+  {
+    "id": 812,
+    "evolvesFrom": 811,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 35
+    }
+  },
+  {
+    "id": 813,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      814
+    ]
+  },
+  {
+    "id": 814,
+    "evolvesFrom": 813,
+    "evolvesTo": [
+      815
+    ],
+    "method": {
+      "kind": "level",
+      "level": 16
+    }
+  },
+  {
+    "id": 815,
+    "evolvesFrom": 814,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 35
+    }
+  },
+  {
+    "id": 816,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      817
+    ]
+  },
+  {
+    "id": 817,
+    "evolvesFrom": 816,
+    "evolvesTo": [
+      818
+    ],
+    "method": {
+      "kind": "level",
+      "level": 16
+    }
+  },
+  {
+    "id": 818,
+    "evolvesFrom": 817,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 35
+    }
+  },
+  {
+    "id": 819,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      820
+    ]
+  },
+  {
+    "id": 820,
+    "evolvesFrom": 819,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 24
+    }
+  },
+  {
+    "id": 821,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      822
+    ]
+  },
+  {
+    "id": 822,
+    "evolvesFrom": 821,
+    "evolvesTo": [
+      823
+    ],
+    "method": {
+      "kind": "level",
+      "level": 18
+    }
+  },
+  {
+    "id": 823,
+    "evolvesFrom": 822,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 38
+    }
+  },
+  {
+    "id": 824,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      825
+    ]
+  },
+  {
+    "id": 825,
+    "evolvesFrom": 824,
+    "evolvesTo": [
+      826
+    ],
+    "method": {
+      "kind": "level",
+      "level": 10
+    }
+  },
+  {
+    "id": 826,
+    "evolvesFrom": 825,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 827,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      828
+    ]
+  },
+  {
+    "id": 828,
+    "evolvesFrom": 827,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 18
+    }
+  },
+  {
+    "id": 829,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      830
+    ]
+  },
+  {
+    "id": 830,
+    "evolvesFrom": 829,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 20
+    }
+  },
+  {
+    "id": 831,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      832
+    ]
+  },
+  {
+    "id": 832,
+    "evolvesFrom": 831,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 24
+    }
+  },
+  {
+    "id": 833,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      834
+    ]
+  },
+  {
+    "id": 834,
+    "evolvesFrom": 833,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 22
+    }
+  },
+  {
+    "id": 835,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      836
+    ]
+  },
+  {
+    "id": 836,
+    "evolvesFrom": 835,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 25
+    }
+  },
+  {
+    "id": 837,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      838
+    ]
+  },
+  {
+    "id": 838,
+    "evolvesFrom": 837,
+    "evolvesTo": [
+      839
+    ],
+    "method": {
+      "kind": "level",
+      "level": 18
+    }
+  },
+  {
+    "id": 839,
+    "evolvesFrom": 838,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 34
+    }
+  },
+  {
+    "id": 840,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      841,
+      842,
+      1011
+    ]
+  },
+  {
+    "id": 841,
+    "evolvesFrom": 840,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "tart-apple"
+    }
+  },
+  {
+    "id": 842,
+    "evolvesFrom": 840,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "sweet-apple"
+    }
+  },
+  {
+    "id": 843,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      844
+    ]
+  },
+  {
+    "id": 844,
+    "evolvesFrom": 843,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 845,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 846,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      847
+    ]
+  },
+  {
+    "id": 847,
+    "evolvesFrom": 846,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 26
+    }
+  },
+  {
+    "id": 848,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      849
+    ]
+  },
+  {
+    "id": 849,
+    "evolvesFrom": 848,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 850,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      851
+    ]
+  },
+  {
+    "id": 851,
+    "evolvesFrom": 850,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 28
+    }
+  },
+  {
+    "id": 852,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      853
+    ]
+  },
+  {
+    "id": 853,
+    "evolvesFrom": 852,
+    "evolvesTo": [],
+    "method": {
+      "kind": "levelMove",
+      "move": "taunt",
+      "time": null
+    }
+  },
+  {
+    "id": 854,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      855
+    ]
+  },
+  {
+    "id": 855,
+    "evolvesFrom": 854,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "cracked-pot"
+    }
+  },
+  {
+    "id": 856,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      857
+    ]
+  },
+  {
+    "id": 857,
+    "evolvesFrom": 856,
+    "evolvesTo": [
+      858
+    ],
+    "method": {
+      "kind": "level",
+      "level": 32
+    }
+  },
+  {
+    "id": 858,
+    "evolvesFrom": 857,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 42
+    }
+  },
+  {
+    "id": 859,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      860
+    ]
+  },
+  {
+    "id": 860,
+    "evolvesFrom": 859,
+    "evolvesTo": [
+      861
+    ],
+    "method": {
+      "kind": "level",
+      "level": 32
+    }
+  },
+  {
+    "id": 861,
+    "evolvesFrom": 860,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 42
+    }
+  },
+  {
+    "id": 862,
+    "evolvesFrom": 264,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 35
+    }
+  },
+  {
+    "id": 863,
+    "evolvesFrom": 52,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 28
+    }
+  },
+  {
+    "id": 864,
+    "evolvesFrom": 222,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 38
+    }
+  },
+  {
+    "id": 865,
+    "evolvesFrom": 83,
+    "evolvesTo": [],
+    "method": {
+      "kind": "other",
+      "note": "sirfetchd"
+    }
+  },
+  {
+    "id": 866,
+    "evolvesFrom": 122,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 42
+    }
+  },
+  {
+    "id": 867,
+    "evolvesFrom": 562,
+    "evolvesTo": [],
+    "method": {
+      "kind": "other",
+      "note": "runerigus"
+    }
+  },
+  {
+    "id": 868,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      869
+    ]
+  },
+  {
+    "id": 869,
+    "evolvesFrom": 868,
+    "evolvesTo": [],
+    "method": {
+      "kind": "other",
+      "note": "alcremie"
+    }
+  },
+  {
+    "id": 870,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 871,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 872,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      873
+    ]
+  },
+  {
+    "id": 873,
+    "evolvesFrom": 872,
+    "evolvesTo": [],
+    "method": {
+      "kind": "happiness",
+      "time": "night"
+    }
+  },
+  {
+    "id": 874,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 875,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 876,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 877,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 878,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      879
+    ]
+  },
+  {
+    "id": 879,
+    "evolvesFrom": 878,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 34
+    }
+  },
+  {
+    "id": 880,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 881,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 882,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 883,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 884,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      1018
+    ]
+  },
+  {
+    "id": 885,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      886
+    ]
+  },
+  {
+    "id": 886,
+    "evolvesFrom": 885,
+    "evolvesTo": [
+      887
+    ],
+    "method": {
+      "kind": "level",
+      "level": 50
+    }
+  },
+  {
+    "id": 887,
+    "evolvesFrom": 886,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 60
+    }
+  },
+  {
+    "id": 888,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 889,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 890,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 891,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      892
+    ]
+  },
+  {
+    "id": 892,
+    "evolvesFrom": 891,
+    "evolvesTo": [],
+    "method": {
+      "kind": "other",
+      "note": "urshifu"
+    }
+  },
+  {
+    "id": 893,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 894,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 895,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 896,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 897,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 898,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 899,
+    "evolvesFrom": 234,
+    "evolvesTo": [],
+    "method": {
+      "kind": "other",
+      "note": "wyrdeer"
+    }
+  },
+  {
+    "id": 900,
+    "evolvesFrom": 123,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "black-augurite"
+    }
+  },
+  {
+    "id": 901,
+    "evolvesFrom": 217,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "peat-block"
+    }
+  },
+  {
+    "id": 902,
+    "evolvesFrom": 550,
+    "evolvesTo": [],
+    "method": {
+      "kind": "other",
+      "note": "basculegion"
+    }
+  },
+  {
+    "id": 903,
+    "evolvesFrom": 215,
+    "evolvesTo": [],
+    "method": {
+      "kind": "levelHeld",
+      "item": "razor-claw",
+      "time": "day"
+    }
+  },
+  {
+    "id": 904,
+    "evolvesFrom": 211,
+    "evolvesTo": [],
+    "method": {
+      "kind": "other",
+      "note": "overqwil"
+    }
+  },
+  {
+    "id": 905,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 906,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      907
+    ]
+  },
+  {
+    "id": 907,
+    "evolvesFrom": 906,
+    "evolvesTo": [
+      908
+    ],
+    "method": {
+      "kind": "level",
+      "level": 16
+    }
+  },
+  {
+    "id": 908,
+    "evolvesFrom": 907,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 909,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      910
+    ]
+  },
+  {
+    "id": 910,
+    "evolvesFrom": 909,
+    "evolvesTo": [
+      911
+    ],
+    "method": {
+      "kind": "level",
+      "level": 16
+    }
+  },
+  {
+    "id": 911,
+    "evolvesFrom": 910,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 912,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      913
+    ]
+  },
+  {
+    "id": 913,
+    "evolvesFrom": 912,
+    "evolvesTo": [
+      914
+    ],
+    "method": {
+      "kind": "level",
+      "level": 16
+    }
+  },
+  {
+    "id": 914,
+    "evolvesFrom": 913,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "id": 915,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      916
+    ]
+  },
+  {
+    "id": 916,
+    "evolvesFrom": 915,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 18
+    }
+  },
+  {
+    "id": 917,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      918
+    ]
+  },
+  {
+    "id": 918,
+    "evolvesFrom": 917,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 15
+    }
+  },
+  {
+    "id": 919,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      920
+    ]
+  },
+  {
+    "id": 920,
+    "evolvesFrom": 919,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 24
+    }
+  },
+  {
+    "id": 921,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      922
+    ]
+  },
+  {
+    "id": 922,
+    "evolvesFrom": 921,
+    "evolvesTo": [
+      923
+    ],
+    "method": {
+      "kind": "level",
+      "level": 18
+    }
+  },
+  {
+    "id": 923,
+    "evolvesFrom": 922,
+    "evolvesTo": [],
+    "method": {
+      "kind": "other",
+      "note": "steps"
+    }
+  },
+  {
+    "id": 924,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      925
+    ]
+  },
+  {
+    "id": 925,
+    "evolvesFrom": 924,
+    "evolvesTo": [],
+    "method": {
+      "kind": "other",
+      "note": "maushold"
+    }
+  },
+  {
+    "id": 926,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      927
+    ]
+  },
+  {
+    "id": 927,
+    "evolvesFrom": 926,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 26
+    }
+  },
+  {
+    "id": 928,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      929
+    ]
+  },
+  {
+    "id": 929,
+    "evolvesFrom": 928,
+    "evolvesTo": [
+      930
+    ],
+    "method": {
+      "kind": "level",
+      "level": 25
+    }
+  },
+  {
+    "id": 930,
+    "evolvesFrom": 929,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 35
+    }
+  },
+  {
+    "id": 931,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 932,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      933
+    ]
+  },
+  {
+    "id": 933,
+    "evolvesFrom": 932,
+    "evolvesTo": [
+      934
+    ],
+    "method": {
+      "kind": "level",
+      "level": 24
+    }
+  },
+  {
+    "id": 934,
+    "evolvesFrom": 933,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 38
+    }
+  },
+  {
+    "id": 935,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      936,
+      937
+    ]
+  },
+  {
+    "id": 936,
+    "evolvesFrom": 935,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "auspicious-armor"
+    }
+  },
+  {
+    "id": 937,
+    "evolvesFrom": 935,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "malicious-armor"
+    }
+  },
+  {
+    "id": 938,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      939
+    ]
+  },
+  {
+    "id": 939,
+    "evolvesFrom": 938,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "thunder-stone"
+    }
+  },
+  {
+    "id": 940,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      941
+    ]
+  },
+  {
+    "id": 941,
+    "evolvesFrom": 940,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 25
+    }
+  },
+  {
+    "id": 942,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      943
+    ]
+  },
+  {
+    "id": 943,
+    "evolvesFrom": 942,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 944,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      945
+    ]
+  },
+  {
+    "id": 945,
+    "evolvesFrom": 944,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 28
+    }
+  },
+  {
+    "id": 946,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      947
+    ]
+  },
+  {
+    "id": 947,
+    "evolvesFrom": 946,
+    "evolvesTo": [],
+    "method": {
+      "kind": "other",
+      "note": "steps"
+    }
+  },
+  {
+    "id": 948,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      949
+    ]
+  },
+  {
+    "id": 949,
+    "evolvesFrom": 948,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 950,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 951,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      952
+    ]
+  },
+  {
+    "id": 952,
+    "evolvesFrom": 951,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "fire-stone"
+    }
+  },
+  {
+    "id": 953,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      954
+    ]
+  },
+  {
+    "id": 954,
+    "evolvesFrom": 953,
+    "evolvesTo": [],
+    "method": {
+      "kind": "other",
+      "note": "steps"
+    }
+  },
+  {
+    "id": 955,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      956
+    ]
+  },
+  {
+    "id": 956,
+    "evolvesFrom": 955,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 35
+    }
+  },
+  {
+    "id": 957,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      958
+    ]
+  },
+  {
+    "id": 958,
+    "evolvesFrom": 957,
+    "evolvesTo": [
+      959
+    ],
+    "method": {
+      "kind": "level",
+      "level": 24
+    }
+  },
+  {
+    "id": 959,
+    "evolvesFrom": 958,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 38
+    }
+  },
+  {
+    "id": 960,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      961
+    ]
+  },
+  {
+    "id": 961,
+    "evolvesFrom": 960,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 26
+    }
+  },
+  {
+    "id": 962,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 963,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      964
+    ]
+  },
+  {
+    "id": 964,
+    "evolvesFrom": 963,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 38
+    }
+  },
+  {
+    "id": 965,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      966
+    ]
+  },
+  {
+    "id": 966,
+    "evolvesFrom": 965,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 40
+    }
+  },
+  {
+    "id": 967,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 968,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 969,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      970
+    ]
+  },
+  {
+    "id": 970,
+    "evolvesFrom": 969,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 35
+    }
+  },
+  {
+    "id": 971,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      972
+    ]
+  },
+  {
+    "id": 972,
+    "evolvesFrom": 971,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "id": 973,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 974,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      975
+    ]
+  },
+  {
+    "id": 975,
+    "evolvesFrom": 974,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "ice-stone"
+    }
+  },
+  {
+    "id": 976,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 977,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 978,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 979,
+    "evolvesFrom": 57,
+    "evolvesTo": [],
+    "method": {
+      "kind": "other",
+      "note": "annihilape"
+    }
+  },
+  {
+    "id": 980,
+    "evolvesFrom": 194,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 20
+    }
+  },
+  {
+    "id": 981,
+    "evolvesFrom": 203,
+    "evolvesTo": [],
+    "method": {
+      "kind": "levelMove",
+      "move": "twin-beam",
+      "time": null
+    }
+  },
+  {
+    "id": 982,
+    "evolvesFrom": 206,
+    "evolvesTo": [],
+    "method": {
+      "kind": "levelMove",
+      "move": "hyper-drill",
+      "time": null
+    }
+  },
+  {
+    "id": 983,
+    "evolvesFrom": 625,
+    "evolvesTo": [],
+    "method": {
+      "kind": "other",
+      "note": "kingambit"
+    }
+  },
+  {
+    "id": 984,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 985,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 986,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 987,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 988,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 989,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 990,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 991,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 992,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 993,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 994,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 995,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 996,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      997
+    ]
+  },
+  {
+    "id": 997,
+    "evolvesFrom": 996,
+    "evolvesTo": [
+      998
+    ],
+    "method": {
+      "kind": "level",
+      "level": 35
+    }
+  },
+  {
+    "id": 998,
+    "evolvesFrom": 997,
+    "evolvesTo": [],
+    "method": {
+      "kind": "level",
+      "level": 54
+    }
+  },
+  {
+    "id": 999,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      1000
+    ]
+  },
+  {
+    "id": 1000,
+    "evolvesFrom": 999,
+    "evolvesTo": [],
+    "method": {
+      "kind": "other",
+      "note": "gholdengo"
+    }
+  },
+  {
+    "id": 1001,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 1002,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 1003,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 1004,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 1005,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 1006,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 1007,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 1008,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 1009,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 1010,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 1011,
+    "evolvesFrom": 840,
+    "evolvesTo": [
+      1019
+    ],
+    "method": {
+      "kind": "item",
+      "item": "syrupy-apple"
+    }
+  },
+  {
+    "id": 1012,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      1013
+    ]
+  },
+  {
+    "id": 1013,
+    "evolvesFrom": 1012,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "unremarkable-teacup"
+    }
+  },
+  {
+    "id": 1014,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 1015,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 1016,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 1017,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 1018,
+    "evolvesFrom": 884,
+    "evolvesTo": [],
+    "method": {
+      "kind": "item",
+      "item": "metal-alloy"
+    }
+  },
+  {
+    "id": 1019,
+    "evolvesFrom": 1011,
+    "evolvesTo": [],
+    "method": {
+      "kind": "levelMove",
+      "move": "dragon-cheer",
+      "time": null
+    }
+  },
+  {
+    "id": 1020,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 1021,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 1022,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 1023,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 1024,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 1025,
+    "evolvesFrom": null,
+    "evolvesTo": []
+  }
+]

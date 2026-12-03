@@ -1,0 +1,3310 @@
+{
+ "3": [
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 1,
+   "team": [
+    {
+     "pokemonId": 831,
+     "level": 3,
+     "moves": [
+      "tackle"
+     ],
+     "ability": "run-away"
+    },
+    {
+     "pokemonId": 816,
+     "level": 5,
+     "moves": [
+      "pound",
+      "growl"
+     ],
+     "ability": "torrent"
+    }
+   ],
+   "variant": "starter-grass"
+  },
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 1,
+   "team": [
+    {
+     "pokemonId": 831,
+     "level": 3,
+     "moves": [
+      "tackle"
+     ],
+     "ability": "run-away"
+    },
+    {
+     "pokemonId": 810,
+     "level": 5,
+     "moves": [
+      "scratch",
+      "growl"
+     ],
+     "ability": "overgrow"
+    }
+   ],
+   "variant": "starter-fire"
+  },
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 1,
+   "team": [
+    {
+     "pokemonId": 831,
+     "level": 3,
+     "moves": [
+      "tackle"
+     ],
+     "ability": "run-away"
+    },
+    {
+     "pokemonId": 813,
+     "level": 5,
+     "moves": [
+      "tackle",
+      "growl"
+     ],
+     "ability": "blaze"
+    }
+   ],
+   "variant": "starter-water"
+  }
+ ],
+ "5": [
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 2,
+   "team": [
+    {
+     "pokemonId": 831,
+     "level": 6,
+     "moves": [
+      "tackle",
+      "growl"
+     ],
+     "ability": "run-away"
+    },
+    {
+     "pokemonId": 821,
+     "level": 5,
+     "moves": [
+      "leer",
+      "peck"
+     ],
+     "ability": "unnerve"
+    },
+    {
+     "pokemonId": 816,
+     "level": 8,
+     "moves": [
+      "pound",
+      "growl",
+      "water-gun"
+     ],
+     "ability": "torrent"
+    }
+   ],
+   "variant": "starter-grass"
+  },
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 2,
+   "team": [
+    {
+     "pokemonId": 831,
+     "level": 6,
+     "moves": [
+      "tackle",
+      "growl"
+     ],
+     "ability": "run-away"
+    },
+    {
+     "pokemonId": 821,
+     "level": 5,
+     "moves": [
+      "leer",
+      "peck"
+     ],
+     "ability": "unnerve"
+    },
+    {
+     "pokemonId": 810,
+     "level": 8,
+     "moves": [
+      "scratch",
+      "growl",
+      "branch-poke"
+     ],
+     "ability": "overgrow"
+    }
+   ],
+   "variant": "starter-fire"
+  },
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 2,
+   "team": [
+    {
+     "pokemonId": 831,
+     "level": 6,
+     "moves": [
+      "tackle",
+      "growl"
+     ],
+     "ability": "run-away"
+    },
+    {
+     "pokemonId": 821,
+     "level": 5,
+     "moves": [
+      "leer",
+      "peck"
+     ],
+     "ability": "unnerve"
+    },
+    {
+     "pokemonId": 813,
+     "level": 8,
+     "moves": [
+      "tackle",
+      "growl",
+      "ember"
+     ],
+     "ability": "blaze"
+    }
+   ],
+   "variant": "starter-water"
+  }
+ ],
+ "14": [
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 3,
+   "team": [
+    {
+     "pokemonId": 831,
+     "level": 11,
+     "moves": [
+      "tackle",
+      "growl"
+     ],
+     "ability": "run-away"
+    },
+    {
+     "pokemonId": 821,
+     "level": 12,
+     "moves": [
+      "peck",
+      "leer"
+     ],
+     "ability": "unnerve"
+    },
+    {
+     "pokemonId": 816,
+     "level": 14,
+     "moves": [
+      "pound",
+      "growl",
+      "water-gun",
+      "bind"
+     ],
+     "ability": "torrent"
+    }
+   ],
+   "variant": "starter-grass"
+  },
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 3,
+   "team": [
+    {
+     "pokemonId": 831,
+     "level": 11,
+     "moves": [
+      "tackle",
+      "growl"
+     ],
+     "ability": "run-away"
+    },
+    {
+     "pokemonId": 821,
+     "level": 12,
+     "moves": [
+      "peck",
+      "leer"
+     ],
+     "ability": "unnerve"
+    },
+    {
+     "pokemonId": 810,
+     "level": 14,
+     "moves": [
+      "scratch",
+      "growl",
+      "branch-poke",
+      "taunt"
+     ],
+     "ability": "overgrow"
+    }
+   ],
+   "variant": "starter-fire"
+  },
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 3,
+   "team": [
+    {
+     "pokemonId": 831,
+     "level": 11,
+     "moves": [
+      "tackle",
+      "growl"
+     ],
+     "ability": "run-away"
+    },
+    {
+     "pokemonId": 821,
+     "level": 12,
+     "moves": [
+      "peck",
+      "leer"
+     ],
+     "ability": "unnerve"
+    },
+    {
+     "pokemonId": 813,
+     "level": 14,
+     "moves": [
+      "tackle",
+      "growl",
+      "ember",
+      "quick-attack"
+     ],
+     "ability": "blaze"
+    }
+   ],
+   "variant": "starter-water"
+  },
+  {
+   "name": {
+    "de": "Mary",
+    "en": "Marnie",
+    "fr": "Rosemary",
+    "es": "Roxy",
+    "it": "Mary"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 9,
+   "team": [
+    {
+     "pokemonId": 453,
+     "level": 24,
+     "moves": [
+      "poison-sting",
+      "venoshock",
+      "revenge",
+      "sucker-punch"
+     ],
+     "ability": "dry-skin"
+    },
+    {
+     "pokemonId": 559,
+     "level": 24,
+     "moves": [
+      "beat-up",
+      "headbutt",
+      "low-kick"
+     ],
+     "ability": "shed-skin"
+    },
+    {
+     "pokemonId": 877,
+     "level": 26,
+     "moves": [
+      "bite",
+      "quick-attack",
+      "thunder-shock"
+     ],
+     "ability": "hunger-switch"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Kabu",
+    "en": "Kabu",
+    "fr": "Kabu",
+    "es": "Naboru",
+    "it": "Kabu"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiter"
+   },
+   "levelCapId": 10,
+   "team": [
+    {
+     "pokemonId": 38,
+     "level": 25,
+     "moves": [
+      "will-o-wisp",
+      "fire-spin",
+      "quick-attack",
+      "ember"
+     ],
+     "ability": "flash-fire"
+    },
+    {
+     "pokemonId": 59,
+     "level": 25,
+     "moves": [
+      "will-o-wisp",
+      "flame-wheel",
+      "bite",
+      "agility"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 851,
+     "level": 27,
+     "moves": [
+      "flame-wheel",
+      "coil",
+      "bug-bite",
+      "smokescreen"
+     ],
+     "ability": "flash-fire"
+    }
+   ]
+  }
+ ],
+ "16": [
+  {
+   "name": {
+    "de": "Betys",
+    "en": "Bede",
+    "fr": "Travis",
+    "es": "Berto",
+    "it": "Beet"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 4,
+   "team": [
+    {
+     "pokemonId": 577,
+     "level": 13,
+     "moves": [
+      "endeavor",
+      "confusion"
+     ],
+     "ability": "magic-guard"
+    },
+    {
+     "pokemonId": 574,
+     "level": 15,
+     "moves": [
+      "psybeam",
+      "tickle",
+      "pound"
+     ],
+     "ability": "competitive"
+    },
+    {
+     "pokemonId": 856,
+     "level": 16,
+     "moves": [
+      "confusion",
+      "round",
+      "disarming-voice"
+     ],
+     "ability": "anticipation"
+    }
+   ]
+  }
+ ],
+ "17": [
+  {
+   "name": {
+    "de": "Yarro",
+    "en": "Milo",
+    "fr": "Percy",
+    "es": "Percy",
+    "it": "Yarrow"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiter"
+   },
+   "levelCapId": 5,
+   "team": [
+    {
+     "pokemonId": 829,
+     "level": 19,
+     "moves": [
+      "magical-leaf",
+      "round",
+      "rapid-spin"
+     ],
+     "ability": "regenerator"
+    },
+    {
+     "pokemonId": 830,
+     "level": 20,
+     "moves": [
+      "magical-leaf",
+      "leafage",
+      "round"
+     ],
+     "ability": "regenerator"
+    }
+   ]
+  }
+ ],
+ "18": [
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 6,
+   "team": [
+    {
+     "pokemonId": 831,
+     "level": 18,
+     "moves": [
+      "tackle",
+      "growl",
+      "defense-curl",
+      "double-kick"
+     ],
+     "ability": "run-away"
+    },
+    {
+     "pokemonId": 822,
+     "level": 19,
+     "moves": [
+      "leer",
+      "peck",
+      "fury-attack",
+      "pluck"
+     ],
+     "ability": "unnerve"
+    },
+    {
+     "pokemonId": 817,
+     "level": 21,
+     "moves": [
+      "round",
+      "growl",
+      "water-pulse",
+      "bind"
+     ],
+     "ability": "torrent"
+    }
+   ],
+   "variant": "starter-grass"
+  },
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 6,
+   "team": [
+    {
+     "pokemonId": 831,
+     "level": 18,
+     "moves": [
+      "tackle",
+      "growl",
+      "defense-curl",
+      "double-kick"
+     ],
+     "ability": "run-away"
+    },
+    {
+     "pokemonId": 822,
+     "level": 19,
+     "moves": [
+      "leer",
+      "peck",
+      "fury-attack",
+      "pluck"
+     ],
+     "ability": "unnerve"
+    },
+    {
+     "pokemonId": 811,
+     "level": 21,
+     "moves": [
+      "round",
+      "razor-leaf",
+      "double-hit",
+      "screech"
+     ],
+     "ability": "overgrow"
+    }
+   ],
+   "variant": "starter-fire"
+  },
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 6,
+   "team": [
+    {
+     "pokemonId": 831,
+     "level": 18,
+     "moves": [
+      "tackle",
+      "growl",
+      "defense-curl",
+      "double-kick"
+     ],
+     "ability": "run-away"
+    },
+    {
+     "pokemonId": 822,
+     "level": 19,
+     "moves": [
+      "leer",
+      "peck",
+      "fury-attack",
+      "pluck"
+     ],
+     "ability": "unnerve"
+    },
+    {
+     "pokemonId": 814,
+     "level": 21,
+     "moves": [
+      "round",
+      "growl",
+      "double-kick",
+      "flame-charge"
+     ],
+     "ability": "blaze"
+    }
+   ],
+   "variant": "starter-water"
+  }
+ ],
+ "19": [
+  {
+   "name": {
+    "de": "Kate",
+    "en": "Nessa",
+    "fr": "Donna",
+    "es": "Cathy",
+    "it": "Azzurra"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiterin"
+   },
+   "levelCapId": 7,
+   "team": [
+    {
+     "pokemonId": 118,
+     "level": 22,
+     "moves": [
+      "water-pulse",
+      "whirlpool",
+      "horn-attack",
+      "agility"
+     ],
+     "ability": "swift-swim"
+    },
+    {
+     "pokemonId": 846,
+     "level": 23,
+     "moves": [
+      "aqua-jet",
+      "bite",
+      "whirlpool",
+      "fury-attack"
+     ],
+     "ability": "swift-swim"
+    },
+    {
+     "pokemonId": 834,
+     "level": 24,
+     "moves": [
+      "razor-shell",
+      "water-gun",
+      "bite",
+      "headbutt"
+     ],
+     "ability": "swift-swim"
+    }
+   ]
+  }
+ ],
+ "20": [
+  {
+   "name": {
+    "de": "Betys",
+    "en": "Bede",
+    "fr": "Travis",
+    "es": "Berto",
+    "it": "Beet"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 8,
+   "team": [
+    {
+     "pokemonId": 577,
+     "level": 21,
+     "moves": [
+      "psyshock",
+      "psybeam",
+      "endeavor"
+     ],
+     "ability": "magic-guard"
+    },
+    {
+     "pokemonId": 574,
+     "level": 22,
+     "moves": [
+      "psyshock",
+      "rock-tomb",
+      "psybeam"
+     ],
+     "ability": "competitive"
+    },
+    {
+     "pokemonId": 10162,
+     "level": 22,
+     "moves": [
+      "confusion",
+      "fairy-wind"
+     ],
+     "ability": "pastel-veil"
+    },
+    {
+     "pokemonId": 856,
+     "level": 23,
+     "moves": [
+      "psybeam",
+      "disarming-voice"
+     ],
+     "ability": "anticipation"
+    }
+   ]
+  }
+ ],
+ "31": [
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 11,
+   "team": [
+    {
+     "pokemonId": 845,
+     "level": 28,
+     "moves": [
+      "dive",
+      "fury-attack",
+      "pluck"
+     ],
+     "ability": "gulp-missile"
+    },
+    {
+     "pokemonId": 848,
+     "level": 29,
+     "moves": [
+      "tearful-look",
+      "nuzzle",
+      "flail",
+      "acid"
+     ],
+     "ability": "static"
+    },
+    {
+     "pokemonId": 843,
+     "level": 30,
+     "moves": [
+      "glare",
+      "dig",
+      "brutal-swing"
+     ],
+     "ability": "shed-skin"
+    },
+    {
+     "pokemonId": 817,
+     "level": 33,
+     "moves": [
+      "water-pulse",
+      "sucker-punch",
+      "round",
+      "tearful-look"
+     ],
+     "ability": "torrent"
+    }
+   ],
+   "variant": "starter-grass"
+  },
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 11,
+   "team": [
+    {
+     "pokemonId": 845,
+     "level": 29,
+     "moves": [
+      "dive",
+      "fury-attack",
+      "pluck"
+     ],
+     "ability": "gulp-missile"
+    },
+    {
+     "pokemonId": 848,
+     "level": 29,
+     "moves": [
+      "tearful-look",
+      "nuzzle",
+      "flail",
+      "acid"
+     ],
+     "ability": "static"
+    },
+    {
+     "pokemonId": 843,
+     "level": 30,
+     "moves": [
+      "glare",
+      "dig",
+      "brutal-swing"
+     ],
+     "ability": "shed-skin"
+    },
+    {
+     "pokemonId": 811,
+     "level": 33,
+     "moves": [
+      "knock-off",
+      "razor-leaf",
+      "screech",
+      "round"
+     ],
+     "ability": "overgrow"
+    }
+   ],
+   "variant": "starter-fire"
+  },
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 11,
+   "team": [
+    {
+     "pokemonId": 845,
+     "level": 29,
+     "moves": [
+      "dive",
+      "fury-attack",
+      "pluck"
+     ],
+     "ability": "gulp-missile"
+    },
+    {
+     "pokemonId": 848,
+     "level": 29,
+     "moves": [
+      "tearful-look",
+      "nuzzle",
+      "flail",
+      "acid"
+     ],
+     "ability": "static"
+    },
+    {
+     "pokemonId": 843,
+     "level": 30,
+     "moves": [
+      "glare",
+      "dig",
+      "brutal-swing"
+     ],
+     "ability": "shed-skin"
+    },
+    {
+     "pokemonId": 814,
+     "level": 33,
+     "moves": [
+      "flame-charge",
+      "agility",
+      "round",
+      "double-kick"
+     ],
+     "ability": "blaze"
+    }
+   ],
+   "variant": "starter-water"
+  },
+  {
+   "name": {
+    "de": "Saida",
+    "en": "Bea",
+    "fr": "Faïza",
+    "es": "Judith",
+    "it": "Fabia"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiterin"
+   },
+   "levelCapId": 12,
+   "team": [
+    {
+     "pokemonId": 237,
+     "level": 34,
+     "moves": [
+      "triple-kick",
+      "quick-attack",
+      "counter",
+      "revenge"
+     ],
+     "ability": "technician"
+    },
+    {
+     "pokemonId": 675,
+     "level": 34,
+     "moves": [
+      "bullet-punch",
+      "circle-throw",
+      "night-slash",
+      "work-up"
+     ],
+     "ability": "mold-breaker"
+    },
+    {
+     "pokemonId": 865,
+     "level": 35,
+     "moves": [
+      "detect",
+      "swords-dance",
+      "brutal-swing",
+      "revenge"
+     ],
+     "ability": "steadfast"
+    },
+    {
+     "pokemonId": 68,
+     "level": 36,
+     "moves": [
+      "scary-face",
+      "revenge",
+      "knock-off",
+      "strength"
+     ],
+     "ability": "guts"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Betys",
+    "en": "Bede",
+    "fr": "Travis",
+    "es": "Berto",
+    "it": "Beet"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 13,
+   "team": [
+    {
+     "pokemonId": 578,
+     "level": 32,
+     "moves": [
+      "light-screen",
+      "reflect",
+      "psyshock",
+      "psybeam"
+     ],
+     "ability": "magic-guard"
+    },
+    {
+     "pokemonId": 575,
+     "level": 32,
+     "moves": [
+      "fake-tears",
+      "psybeam",
+      "rock-tomb"
+     ],
+     "ability": "competitive"
+    },
+    {
+     "pokemonId": 10162,
+     "level": 33,
+     "moves": [
+      "fairy-wind",
+      "psybeam",
+      "agility"
+     ],
+     "ability": "pastel-veil"
+    },
+    {
+     "pokemonId": 857,
+     "level": 35,
+     "moves": [
+      "dazzling-gleam",
+      "psybeam"
+     ],
+     "ability": "anticipation"
+    }
+   ]
+  }
+ ],
+ "32": [
+  {
+   "name": {
+    "de": "Papella",
+    "en": "Opal",
+    "fr": "Sally",
+    "es": "Sally",
+    "it": "Poppy"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiterin"
+   },
+   "levelCapId": 14,
+   "team": [
+    {
+     "pokemonId": 10167,
+     "level": 36,
+     "moves": [
+      "sludge",
+      "fairy-wind",
+      "tackle"
+     ],
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 303,
+     "level": 36,
+     "moves": [
+      "draining-kiss",
+      "crunch",
+      "iron-defense",
+      "astonish"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 468,
+     "level": 37,
+     "moves": [
+      "air-slash",
+      "draining-kiss",
+      "ancient-power"
+     ],
+     "ability": "hustle"
+    },
+    {
+     "pokemonId": 869,
+     "level": 38,
+     "moves": [
+      "draining-kiss",
+      "acid-armor",
+      "sweet-kiss"
+     ],
+     "ability": "sweet-veil"
+    }
+   ]
+  }
+ ],
+ "33": [
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 15,
+   "team": [
+    {
+     "pokemonId": 709,
+     "level": 34,
+     "moves": [
+      "horn-leech",
+      "shadow-claw",
+      "confuse-ray"
+     ],
+     "ability": "natural-cure"
+    },
+    {
+     "pokemonId": 631,
+     "level": 34,
+     "moves": [
+      "fire-lash",
+      "bug-bite",
+      "slash",
+      "lick"
+     ],
+     "ability": "flash-fire"
+    },
+    {
+     "pokemonId": 143,
+     "level": 35,
+     "moves": [
+      "body-slam",
+      "stockpile",
+      "heavy-slam"
+     ],
+     "ability": "thick-fat"
+    },
+    {
+     "pokemonId": 836,
+     "level": 35,
+     "moves": [
+      "spark",
+      "crunch",
+      "roar",
+      "nuzzle"
+     ],
+     "ability": "strong-jaw"
+    },
+    {
+     "pokemonId": 818,
+     "level": 37,
+     "moves": [
+      "snipe-shot",
+      "sucker-punch",
+      "tearful-look",
+      "whirlpool"
+     ],
+     "ability": "torrent"
+    }
+   ],
+   "variant": "starter-grass"
+  },
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 15,
+   "team": [
+    {
+     "pokemonId": 709,
+     "level": 34,
+     "moves": [
+      "horn-leech",
+      "shadow-claw",
+      "confuse-ray"
+     ],
+     "ability": "natural-cure"
+    },
+    {
+     "pokemonId": 631,
+     "level": 34,
+     "moves": [
+      "fire-lash",
+      "bug-bite",
+      "slash",
+      "lick"
+     ],
+     "ability": "flash-fire"
+    },
+    {
+     "pokemonId": 143,
+     "level": 35,
+     "moves": [
+      "body-slam",
+      "stockpile",
+      "heavy-slam"
+     ],
+     "ability": "thick-fat"
+    },
+    {
+     "pokemonId": 836,
+     "level": 35,
+     "moves": [
+      "spark",
+      "crunch",
+      "roar",
+      "nuzzle"
+     ],
+     "ability": "strong-jaw"
+    },
+    {
+     "pokemonId": 812,
+     "level": 37,
+     "moves": [
+      "drum-beating",
+      "knock-off",
+      "slam",
+      "brutal-swing"
+     ],
+     "ability": "overgrow"
+    }
+   ],
+   "variant": "starter-fire"
+  },
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 15,
+   "team": [
+    {
+     "pokemonId": 709,
+     "level": 34,
+     "moves": [
+      "horn-leech",
+      "shadow-claw",
+      "confuse-ray"
+     ],
+     "ability": "natural-cure"
+    },
+    {
+     "pokemonId": 631,
+     "level": 34,
+     "moves": [
+      "fire-lash",
+      "bug-bite",
+      "slash",
+      "lick"
+     ],
+     "ability": "flash-fire"
+    },
+    {
+     "pokemonId": 143,
+     "level": 35,
+     "moves": [
+      "body-slam",
+      "stockpile",
+      "heavy-slam"
+     ],
+     "ability": "thick-fat"
+    },
+    {
+     "pokemonId": 836,
+     "level": 35,
+     "moves": [
+      "spark",
+      "crunch",
+      "roar",
+      "nuzzle"
+     ],
+     "ability": "strong-jaw"
+    },
+    {
+     "pokemonId": 815,
+     "level": 37,
+     "moves": [
+      "pyro-ball",
+      "headbutt",
+      "acrobatics",
+      "agility"
+     ],
+     "ability": "blaze"
+    }
+   ],
+   "variant": "starter-water"
+  },
+  {
+   "name": {
+    "de": "Roy",
+    "en": "Raihan",
+    "fr": "Roy",
+    "es": "Roy",
+    "it": "Laburno"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiter"
+   },
+   "levelCapId": 20,
+   "team": [
+    {
+     "pokemonId": 526,
+     "level": 46,
+     "moves": [
+      "stealth-rock",
+      "sand-tomb",
+      "rock-blast",
+      "body-press"
+     ]
+    },
+    {
+     "pokemonId": 330,
+     "level": 47,
+     "moves": [
+      "thunder-punch",
+      "breaking-swipe",
+      "crunch",
+      "steel-wing"
+     ],
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 844,
+     "level": 46,
+     "moves": [
+      "protect",
+      "glare",
+      "fire-fang",
+      "earth-power"
+     ],
+     "ability": "sand-spit"
+    },
+    {
+     "pokemonId": 884,
+     "level": 48,
+     "moves": [
+      "breaking-swipe",
+      "body-press",
+      "stone-edge",
+      "iron-head"
+     ],
+     "ability": "heavy-metal"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Rose",
+    "en": "Rose",
+    "fr": "Shehroz",
+    "es": "Rose",
+    "it": "Rose"
+   },
+   "class": {
+    "en": "Macro Cosmos",
+    "de": "Macro Cosmos"
+   },
+   "levelCapId": 28,
+   "team": [
+    {
+     "pokemonId": 589,
+     "level": 55,
+     "moves": [
+      "drill-run",
+      "iron-head",
+      "megahorn",
+      "swords-dance"
+     ],
+     "ability": "shell-armor"
+    },
+    {
+     "pokemonId": 598,
+     "level": 55,
+     "moves": [
+      "gyro-ball",
+      "power-whip",
+      "body-press",
+      "curse"
+     ],
+     "ability": "iron-barbs"
+    },
+    {
+     "pokemonId": 863,
+     "level": 55,
+     "moves": [
+      "iron-head",
+      "screech",
+      "shadow-claw",
+      "throat-chop"
+     ],
+     "ability": "tough-claws"
+    },
+    {
+     "pokemonId": 601,
+     "level": 56,
+     "moves": [
+      "gear-grind",
+      "shift-gear",
+      "wild-charge",
+      "assurance"
+     ],
+     "ability": "minus"
+    },
+    {
+     "pokemonId": 879,
+     "level": 57,
+     "moves": [
+      "heavy-slam",
+      "iron-head",
+      "high-horsepower",
+      "zen-headbutt"
+     ],
+     "ability": "sheer-force"
+    }
+   ]
+  }
+ ],
+ "34": [
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 16,
+   "team": [
+    {
+     "pokemonId": 832,
+     "level": 40,
+     "moves": [
+      "double-kick",
+      "take-down",
+      "growl",
+      "defense-curl"
+     ],
+     "ability": "steadfast"
+    },
+    {
+     "pokemonId": 823,
+     "level": 40,
+     "moves": [
+      "drill-peck",
+      "scary-face",
+      "pluck",
+      "fury-attack"
+     ],
+     "ability": "unnerve"
+    },
+    {
+     "pokemonId": 871,
+     "level": 39,
+     "moves": [
+      "spark",
+      "bubble-beam",
+      "curse"
+     ],
+     "ability": "lightning-rod"
+    },
+    {
+     "pokemonId": 143,
+     "level": 39,
+     "moves": [
+      "heavy-slam",
+      "body-slam",
+      "crunch"
+     ],
+     "ability": "thick-fat"
+    },
+    {
+     "pokemonId": 818,
+     "level": 41,
+     "moves": [
+      "snipe-shot",
+      "tearful-look",
+      "sucker-punch",
+      "liquidation"
+     ],
+     "ability": "torrent"
+    }
+   ],
+   "variant": "starter-grass"
+  },
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 16,
+   "team": [
+    {
+     "pokemonId": 832,
+     "level": 40,
+     "moves": [
+      "double-kick",
+      "take-down",
+      "growl",
+      "defense-curl"
+     ],
+     "ability": "steadfast"
+    },
+    {
+     "pokemonId": 823,
+     "level": 40,
+     "moves": [
+      "drill-peck",
+      "scary-face",
+      "pluck",
+      "fury-attack"
+     ],
+     "ability": "unnerve"
+    },
+    {
+     "pokemonId": 871,
+     "level": 39,
+     "moves": [
+      "spark",
+      "bubble-beam",
+      "curse"
+     ],
+     "ability": "lightning-rod"
+    },
+    {
+     "pokemonId": 143,
+     "level": 39,
+     "moves": [
+      "heavy-slam",
+      "body-slam",
+      "crunch"
+     ],
+     "ability": "thick-fat"
+    },
+    {
+     "pokemonId": 812,
+     "level": 41,
+     "moves": [
+      "drum-beating",
+      "double-hit",
+      "brick-break",
+      "knock-off"
+     ],
+     "ability": "overgrow"
+    }
+   ],
+   "variant": "starter-fire"
+  },
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 16,
+   "team": [
+    {
+     "pokemonId": 832,
+     "level": 40,
+     "moves": [
+      "double-kick",
+      "take-down",
+      "growl",
+      "defense-curl"
+     ],
+     "ability": "steadfast"
+    },
+    {
+     "pokemonId": 823,
+     "level": 40,
+     "moves": [
+      "drill-peck",
+      "scary-face",
+      "pluck",
+      "fury-attack"
+     ],
+     "ability": "unnerve"
+    },
+    {
+     "pokemonId": 871,
+     "level": 39,
+     "moves": [
+      "spark",
+      "bubble-beam",
+      "curse"
+     ],
+     "ability": "lightning-rod"
+    },
+    {
+     "pokemonId": 143,
+     "level": 39,
+     "moves": [
+      "heavy-slam",
+      "body-slam",
+      "crunch"
+     ],
+     "ability": "thick-fat"
+    },
+    {
+     "pokemonId": 815,
+     "level": 41,
+     "moves": [
+      "pyro-ball",
+      "counter",
+      "mega-kick",
+      "double-kick"
+     ],
+     "ability": "blaze"
+    }
+   ],
+   "variant": "starter-water"
+  }
+ ],
+ "35": [
+  {
+   "name": {
+    "de": "Mac",
+    "en": "Gordie",
+    "fr": "Chaz",
+    "es": "Morris",
+    "it": "Milo"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiter"
+   },
+   "levelCapId": 17,
+   "team": [
+    {
+     "pokemonId": 689,
+     "level": 40,
+     "moves": [
+      "shell-smash",
+      "rock-tomb",
+      "razor-shell"
+     ],
+     "ability": "tough-claws"
+    },
+    {
+     "pokemonId": 213,
+     "level": 40,
+     "moves": [
+      "power-split",
+      "stone-edge",
+      "struggle-bug",
+      "rock-tomb"
+     ],
+     "ability": "contrary"
+    },
+    {
+     "pokemonId": 874,
+     "level": 41,
+     "moves": [
+      "stealth-rock",
+      "rock-tomb",
+      "body-slam",
+      "wonder-room"
+     ],
+     "ability": "power-spot"
+    },
+    {
+     "pokemonId": 839,
+     "level": 42,
+     "moves": [
+      "tar-shot",
+      "stealth-rock",
+      "heat-crash",
+      "rock-tomb"
+     ],
+     "ability": "steam-engine"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Mary",
+    "en": "Marnie",
+    "fr": "Rosemary",
+    "es": "Roxy",
+    "it": "Mary"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 18,
+   "team": [
+    {
+     "pokemonId": 510,
+     "level": 42,
+     "moves": [
+      "fake-out",
+      "torment",
+      "nasty-plot",
+      "sucker-punch"
+     ],
+     "ability": "prankster"
+    },
+    {
+     "pokemonId": 454,
+     "level": 43,
+     "moves": [
+      "venoshock",
+      "sucker-punch",
+      "swagger",
+      "poison-jab"
+     ],
+     "ability": "dry-skin"
+    },
+    {
+     "pokemonId": 560,
+     "level": 43,
+     "moves": [
+      "brick-break",
+      "scary-face",
+      "crunch",
+      "swagger"
+     ],
+     "ability": "shed-skin"
+    },
+    {
+     "pokemonId": 877,
+     "level": 44,
+     "moves": [
+      "quick-attack",
+      "torment",
+      "spark",
+      "bite"
+     ],
+     "ability": "hunger-switch"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Nezz",
+    "en": "Piers",
+    "fr": "Peterson",
+    "es": "Nerio",
+    "it": "Ginepro"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiter"
+   },
+   "levelCapId": 19,
+   "team": [
+    {
+     "pokemonId": 560,
+     "level": 44,
+     "moves": [
+      "fake-out",
+      "sand-attack",
+      "brick-break",
+      "payback"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 687,
+     "level": 45,
+     "moves": [
+      "night-slash",
+      "foul-play",
+      "psycho-cut",
+      "payback"
+     ],
+     "ability": "contrary"
+    },
+    {
+     "pokemonId": 435,
+     "level": 45,
+     "moves": [
+      "sucker-punch",
+      "screech",
+      "toxic",
+      "snarl"
+     ],
+     "ability": "aftermath"
+    },
+    {
+     "pokemonId": 862,
+     "level": 46,
+     "moves": [
+      "obstruct",
+      "throat-chop",
+      "counter",
+      "shadow-claw"
+     ],
+     "ability": "reckless"
+    }
+   ]
+  }
+ ],
+ "36": [
+  {
+   "name": {
+    "de": "Mary",
+    "en": "Marnie",
+    "fr": "Rosemary",
+    "es": "Roxy",
+    "it": "Mary"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 21,
+   "team": [
+    {
+     "pokemonId": 510,
+     "level": 47,
+     "moves": [
+      "fake-out",
+      "torment",
+      "nasty-plot",
+      "snarl"
+     ],
+     "ability": "prankster"
+    },
+    {
+     "pokemonId": 454,
+     "level": 47,
+     "moves": [
+      "venoshock",
+      "sucker-punch",
+      "swagger",
+      "toxic"
+     ],
+     "ability": "dry-skin"
+    },
+    {
+     "pokemonId": 560,
+     "level": 47,
+     "moves": [
+      "swagger",
+      "scary-face",
+      "brick-break",
+      "crunch"
+     ],
+     "ability": "shed-skin"
+    },
+    {
+     "pokemonId": 877,
+     "level": 48,
+     "moves": [
+      "bullet-seed",
+      "torment",
+      "spark",
+      "bite"
+     ],
+     "ability": "hunger-switch"
+    },
+    {
+     "pokemonId": 861,
+     "level": 49,
+     "moves": [
+      "spirit-break",
+      "darkest-lariat",
+      "bulk-up",
+      "torment"
+     ],
+     "ability": "prankster"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 22,
+   "team": [
+    {
+     "pokemonId": 832,
+     "level": 48,
+     "moves": [
+      "cotton-guard",
+      "reversal",
+      "body-slam",
+      "zen-headbutt"
+     ],
+     "ability": "steadfast"
+    },
+    {
+     "pokemonId": 823,
+     "level": 48,
+     "moves": [
+      "steel-wing",
+      "drill-peck",
+      "scary-face",
+      "swagger"
+     ],
+     "ability": "unnerve"
+    },
+    {
+     "pokemonId": 871,
+     "level": 47,
+     "moves": [
+      "thunderbolt",
+      "poison-jab",
+      "curse"
+     ],
+     "ability": "lightning-rod"
+    },
+    {
+     "pokemonId": 143,
+     "level": 47,
+     "moves": [
+      "heavy-slam",
+      "high-horsepower",
+      "hammer-arm"
+     ],
+     "ability": "thick-fat"
+    },
+    {
+     "pokemonId": 818,
+     "level": 49,
+     "moves": [
+      "snipe-shot",
+      "mud-shot",
+      "icy-wind",
+      "dark-pulse"
+     ],
+     "ability": "torrent"
+    }
+   ],
+   "variant": "starter-grass"
+  },
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 22,
+   "team": [
+    {
+     "pokemonId": 832,
+     "level": 48,
+     "moves": [
+      "cotton-guard",
+      "reversal",
+      "body-slam",
+      "zen-headbutt"
+     ],
+     "ability": "steadfast"
+    },
+    {
+     "pokemonId": 823,
+     "level": 48,
+     "moves": [
+      "steel-wing",
+      "drill-peck",
+      "scary-face",
+      "swagger"
+     ],
+     "ability": "unnerve"
+    },
+    {
+     "pokemonId": 871,
+     "level": 47,
+     "moves": [
+      "thunderbolt",
+      "poison-jab",
+      "curse"
+     ],
+     "ability": "lightning-rod"
+    },
+    {
+     "pokemonId": 143,
+     "level": 47,
+     "moves": [
+      "heavy-slam",
+      "high-horsepower",
+      "hammer-arm"
+     ],
+     "ability": "thick-fat"
+    },
+    {
+     "pokemonId": 812,
+     "level": 49,
+     "moves": [
+      "drum-beating",
+      "high-horsepower",
+      "snarl",
+      "uproar"
+     ],
+     "ability": "overgrow"
+    }
+   ],
+   "variant": "starter-fire"
+  },
+  {
+   "name": {
+    "de": "Hop",
+    "en": "Hop",
+    "fr": "Nabil",
+    "es": "Paul",
+    "it": "Hop"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 22,
+   "team": [
+    {
+     "pokemonId": 832,
+     "level": 48,
+     "moves": [
+      "cotton-guard",
+      "reversal",
+      "body-slam",
+      "zen-headbutt"
+     ],
+     "ability": "steadfast"
+    },
+    {
+     "pokemonId": 823,
+     "level": 48,
+     "moves": [
+      "steel-wing",
+      "drill-peck",
+      "scary-face",
+      "swagger"
+     ],
+     "ability": "unnerve"
+    },
+    {
+     "pokemonId": 871,
+     "level": 47,
+     "moves": [
+      "thunderbolt",
+      "poison-jab",
+      "curse"
+     ],
+     "ability": "lightning-rod"
+    },
+    {
+     "pokemonId": 143,
+     "level": 47,
+     "moves": [
+      "heavy-slam",
+      "high-horsepower",
+      "hammer-arm"
+     ],
+     "ability": "thick-fat"
+    },
+    {
+     "pokemonId": 815,
+     "level": 49,
+     "moves": [
+      "pyro-ball",
+      "counter",
+      "gunk-shot",
+      "bounce"
+     ],
+     "ability": "blaze"
+    }
+   ],
+   "variant": "starter-water"
+  },
+  {
+   "name": {
+    "de": "Olivia",
+    "en": "Oleana",
+    "fr": "Liv",
+    "es": "Olivia",
+    "it": "Olive"
+   },
+   "class": {
+    "en": "Macro Cosmos",
+    "de": "Macro Cosmos"
+   },
+   "levelCapId": 23,
+   "team": [
+    {
+     "pokemonId": 478,
+     "level": 50,
+     "moves": [
+      "hex",
+      "icy-wind",
+      "will-o-wisp",
+      "double-team"
+     ],
+     "ability": "snow-cloak"
+    },
+    {
+     "pokemonId": 763,
+     "level": 50,
+     "moves": [
+      "trop-kick",
+      "stomp",
+      "attract",
+      "acrobatics"
+     ],
+     "ability": "queenly-majesty"
+    },
+    {
+     "pokemonId": 758,
+     "level": 50,
+     "moves": [
+      "venoshock",
+      "incinerate",
+      "poison-gas",
+      "dragon-pulse"
+     ],
+     "ability": "corrosion"
+    },
+    {
+     "pokemonId": 350,
+     "level": 51,
+     "moves": [
+      "surf",
+      "safeguard",
+      "aqua-ring",
+      "recover"
+     ],
+     "ability": "competitive"
+    },
+    {
+     "pokemonId": 569,
+     "level": 52,
+     "moves": [
+      "gunk-shot",
+      "stomping-tantrum",
+      "rock-blast",
+      "toxic-spikes"
+     ],
+     "ability": "weak-armor"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Betys",
+    "en": "Bede",
+    "fr": "Travis",
+    "es": "Berto",
+    "it": "Beet"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiter"
+   },
+   "levelCapId": 24,
+   "team": [
+    {
+     "pokemonId": 303,
+     "level": 51,
+     "moves": [
+      "play-rough",
+      "iron-head",
+      "crunch"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 282,
+     "level": 51,
+     "moves": [
+      "dazzling-gleam",
+      "psychic",
+      "calm-mind",
+      "wish"
+     ],
+     "ability": "synchronize"
+    },
+    {
+     "pokemonId": 10163,
+     "level": 52,
+     "moves": [
+      "psycho-cut",
+      "take-down",
+      "dazzling-gleam",
+      "quick-attack"
+     ],
+     "ability": "pastel-veil"
+    },
+    {
+     "pokemonId": 858,
+     "level": 53,
+     "moves": [
+      "psychic",
+      "dazzling-gleam",
+      "calm-mind",
+      "mystical-fire"
+     ],
+     "ability": "anticipation"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Kate",
+    "en": "Nessa",
+    "fr": "Donna",
+    "es": "Cathy",
+    "it": "Azzurra"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiterin"
+   },
+   "levelCapId": 25,
+   "team": [
+    {
+     "pokemonId": 768,
+     "level": 51,
+     "moves": [
+      "first-impression",
+      "liquidation",
+      "swords-dance",
+      "shadow-claw"
+     ],
+     "ability": "emergency-exit"
+    },
+    {
+     "pokemonId": 279,
+     "level": 51,
+     "moves": [
+      "roost",
+      "air-slash",
+      "water-pulse",
+      "tailwind"
+     ],
+     "ability": "drizzle"
+    },
+    {
+     "pokemonId": 847,
+     "level": 52,
+     "moves": [
+      "liquidation",
+      "throat-chop",
+      "ice-fang",
+      "drill-run"
+     ],
+     "ability": "swift-swim"
+    },
+    {
+     "pokemonId": 119,
+     "level": 52,
+     "moves": [
+      "smart-strike",
+      "megahorn",
+      "aqua-ring",
+      "waterfall"
+     ],
+     "ability": "swift-swim"
+    },
+    {
+     "pokemonId": 834,
+     "level": 53,
+     "moves": [
+      "liquidation",
+      "jaw-lock",
+      "rock-tomb",
+      "crunch"
+     ],
+     "ability": "shell-armor"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Saida",
+    "en": "Bea",
+    "fr": "Faïza",
+    "es": "Judith",
+    "it": "Fabia"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiterin"
+   },
+   "levelCapId": 26,
+   "team": [
+    {
+     "pokemonId": 701,
+     "level": 52,
+     "moves": [
+      "flying-press",
+      "high-jump-kick",
+      "bounce"
+     ],
+     "ability": "limber"
+    },
+    {
+     "pokemonId": 853,
+     "level": 52,
+     "moves": [
+      "octolock",
+      "submission",
+      "bind",
+      "mega-punch"
+     ],
+     "ability": "limber"
+    },
+    {
+     "pokemonId": 865,
+     "level": 53,
+     "moves": [
+      "leaf-blade",
+      "slam",
+      "brick-break",
+      "brutal-swing"
+     ],
+     "ability": "steadfast"
+    },
+    {
+     "pokemonId": 870,
+     "level": 53,
+     "moves": [
+      "no-retreat",
+      "bulk-up",
+      "close-combat",
+      "rock-tomb"
+     ],
+     "ability": "battle-armor"
+    },
+    {
+     "pokemonId": 68,
+     "level": 54,
+     "moves": [
+      "cross-chop",
+      "revenge",
+      "fire-punch",
+      "strength"
+     ],
+     "ability": "guts"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Roy",
+    "en": "Raihan",
+    "fr": "Roy",
+    "es": "Roy",
+    "it": "Laburno"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiter"
+   },
+   "levelCapId": 27,
+   "team": [
+    {
+     "pokemonId": 324,
+     "level": 53,
+     "moves": [
+      "lava-plume",
+      "body-press",
+      "solar-beam",
+      "yawn"
+     ],
+     "ability": "drought"
+    },
+    {
+     "pokemonId": 706,
+     "level": 54,
+     "moves": [
+      "rain-dance",
+      "surf",
+      "thunder",
+      "muddy-water"
+     ],
+     "ability": "sap-sipper"
+    },
+    {
+     "pokemonId": 776,
+     "level": 54,
+     "moves": [
+      "sunny-day",
+      "dragon-pulse",
+      "shell-trap",
+      "fire-blast"
+     ],
+     "ability": "shell-armor"
+    },
+    {
+     "pokemonId": 330,
+     "level": 54,
+     "moves": [
+      "sandstorm",
+      "dragon-claw",
+      "earthquake",
+      "crunch"
+     ],
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 884,
+     "level": 55,
+     "moves": [
+      "dragon-claw",
+      "body-press",
+      "stone-edge",
+      "iron-head"
+     ],
+     "ability": "light-metal"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Delion",
+    "en": "Champion Leon",
+    "fr": "Tarak",
+    "es": "Lionel",
+    "it": "Dandel"
+   },
+   "class": {
+    "en": "Champion",
+    "de": "Champ"
+   },
+   "levelCapId": 29,
+   "team": [
+    {
+     "pokemonId": 681,
+     "level": 62,
+     "moves": [
+      "kings-shield",
+      "shadow-ball",
+      "sacred-sword",
+      "flash-cannon"
+     ],
+     "ability": "stance-change"
+    },
+    {
+     "pokemonId": 887,
+     "level": 62,
+     "moves": [
+      "shadow-ball",
+      "flamethrower",
+      "thunderbolt",
+      "dragon-breath"
+     ],
+     "ability": "clear-body"
+    },
+    {
+     "pokemonId": 612,
+     "level": 63,
+     "moves": [
+      "poison-jab",
+      "iron-tail",
+      "outrage",
+      "earthquake"
+     ],
+     "ability": "mold-breaker"
+    },
+    {
+     "pokemonId": 537,
+     "level": 64,
+     "moves": [
+      "toxic",
+      "drain-punch",
+      "liquidation",
+      "earthquake"
+     ],
+     "ability": "water-absorb"
+    },
+    {
+     "pokemonId": 815,
+     "level": 64,
+     "moves": [
+      "pyro-ball",
+      "feint",
+      "acrobatics",
+      "quick-attack"
+     ],
+     "ability": "blaze"
+    },
+    {
+     "pokemonId": 6,
+     "level": 65,
+     "moves": [
+      "fire-blast",
+      "air-slash",
+      "solar-beam",
+      "ancient-power"
+     ],
+     "ability": "blaze"
+    }
+   ],
+   "variant": "starter-grass"
+  },
+  {
+   "name": {
+    "de": "Delion",
+    "en": "Champion Leon",
+    "fr": "Tarak",
+    "es": "Lionel",
+    "it": "Dandel"
+   },
+   "class": {
+    "en": "Champion",
+    "de": "Champ"
+   },
+   "levelCapId": 29,
+   "team": [
+    {
+     "pokemonId": 681,
+     "level": 62,
+     "moves": [
+      "kings-shield",
+      "shadow-ball",
+      "sacred-sword",
+      "flash-cannon"
+     ],
+     "ability": "stance-change"
+    },
+    {
+     "pokemonId": 887,
+     "level": 62,
+     "moves": [
+      "shadow-ball",
+      "flamethrower",
+      "thunderbolt",
+      "dragon-breath"
+     ],
+     "ability": "clear-body"
+    },
+    {
+     "pokemonId": 612,
+     "level": 63,
+     "moves": [
+      "poison-jab",
+      "iron-tail",
+      "outrage",
+      "earthquake"
+     ],
+     "ability": "mold-breaker"
+    },
+    {
+     "pokemonId": 866,
+     "level": 64,
+     "moves": [
+      "teeter-dance",
+      "psychic",
+      "freeze-dry",
+      "thunderbolt"
+     ],
+     "ability": "tangled-feet"
+    },
+    {
+     "pokemonId": 818,
+     "level": 64,
+     "moves": [
+      "snipe-shot",
+      "dark-pulse",
+      "mud-shot",
+      "tearful-look"
+     ],
+     "ability": "torrent"
+    },
+    {
+     "pokemonId": 6,
+     "level": 65,
+     "moves": [
+      "fire-blast",
+      "air-slash",
+      "solar-beam",
+      "ancient-power"
+     ],
+     "ability": "blaze"
+    }
+   ],
+   "variant": "starter-fire"
+  },
+  {
+   "name": {
+    "de": "Delion",
+    "en": "Champion Leon",
+    "fr": "Tarak",
+    "es": "Lionel",
+    "it": "Dandel"
+   },
+   "class": {
+    "en": "Champion",
+    "de": "Champ"
+   },
+   "levelCapId": 29,
+   "team": [
+    {
+     "pokemonId": 681,
+     "level": 62,
+     "moves": [
+      "kings-shield",
+      "shadow-ball",
+      "sacred-sword",
+      "flash-cannon"
+     ],
+     "ability": "stance-change"
+    },
+    {
+     "pokemonId": 887,
+     "level": 62,
+     "moves": [
+      "shadow-ball",
+      "flamethrower",
+      "thunderbolt",
+      "dragon-breath"
+     ],
+     "ability": "clear-body"
+    },
+    {
+     "pokemonId": 612,
+     "level": 63,
+     "moves": [
+      "poison-jab",
+      "iron-tail",
+      "outrage",
+      "earthquake"
+     ],
+     "ability": "mold-breaker"
+    },
+    {
+     "pokemonId": 464,
+     "level": 64,
+     "moves": [
+      "earthquake",
+      "stone-edge",
+      "megahorn",
+      "heat-crash"
+     ],
+     "ability": "solid-rock"
+    },
+    {
+     "pokemonId": 812,
+     "level": 64,
+     "moves": [
+      "drum-beating",
+      "knock-off",
+      "high-horsepower",
+      "endeavor"
+     ],
+     "ability": "overgrow"
+    },
+    {
+     "pokemonId": 6,
+     "level": 65,
+     "moves": [
+      "fire-blast",
+      "air-slash",
+      "solar-beam",
+      "ancient-power"
+     ],
+     "ability": "blaze"
+    }
+   ],
+   "variant": "starter-water"
+  }
+ ],
+ "38": [
+  {
+   "name": {
+    "de": "Sophora",
+    "en": "Klara",
+    "fr": "Sophora",
+    "es": "Sófora",
+    "it": "Sofora"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 30,
+   "team": [
+    {
+     "pokemonId": 543,
+     "level": 58,
+     "moves": [
+      "poison-tail"
+     ],
+     "ability": "poison-point"
+    },
+    {
+     "pokemonId": 10164,
+     "level": 60,
+     "moves": [
+      "confusion",
+      "acid"
+     ],
+     "ability": "gluttony"
+    }
+   ]
+  }
+ ],
+ "46": [
+  {
+   "name": {
+    "de": "Mastrich",
+    "en": "Mustard",
+    "fr": "Mustar",
+    "es": "Mostaz",
+    "it": "Mustard"
+   },
+   "class": {
+    "en": "Dojo-Meister",
+    "de": "Dojo-Meister"
+   },
+   "levelCapId": 31,
+   "team": [
+    {
+     "pokemonId": 619,
+     "level": 61,
+     "moves": [
+      "fake-out",
+      "u-turn",
+      "force-palm"
+     ],
+     "ability": "regenerator"
+    },
+    {
+     "pokemonId": 403,
+     "level": 61,
+     "moves": [
+      "bite",
+      "spark"
+     ],
+     "ability": "intimidate"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Sophora",
+    "en": "Klara",
+    "fr": "Sophora",
+    "es": "Sófora",
+    "it": "Sofora"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 33,
+   "team": [
+    {
+     "pokemonId": 451,
+     "level": 65,
+     "moves": [
+      "bite",
+      "poison-fang"
+     ],
+     "ability": "battle-armor"
+    },
+    {
+     "pokemonId": 10167,
+     "level": 66,
+     "moves": [
+      "clear-smog",
+      "assurance"
+     ],
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 544,
+     "level": 66,
+     "moves": [
+      "poison-tail",
+      "bug-bite"
+     ],
+     "ability": "poison-point"
+    },
+    {
+     "pokemonId": 10165,
+     "level": 67,
+     "moves": [
+      "water-pulse",
+      "shell-side-arm",
+      "confusion"
+     ],
+     "ability": "quick-draw"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Sophora",
+    "en": "Klara",
+    "fr": "Sophora",
+    "es": "Sófora",
+    "it": "Sofora"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 33,
+   "team": [
+    {
+     "pokemonId": 452,
+     "level": 65,
+     "moves": [
+      "x-scissor",
+      "poison-fang",
+      "crunch",
+      "ice-fang"
+     ],
+     "ability": "battle-armor"
+    },
+    {
+     "pokemonId": 10167,
+     "level": 66,
+     "moves": [
+      "toxic",
+      "heat-wave",
+      "protect",
+      "strange-steam"
+     ],
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 545,
+     "level": 66,
+     "moves": [
+      "smart-strike",
+      "poison-jab",
+      "megahorn",
+      "protect"
+     ],
+     "ability": "poison-point"
+    },
+    {
+     "pokemonId": 10165,
+     "level": 67,
+     "moves": [
+      "scald",
+      "shell-side-arm",
+      "focus-blast",
+      "psychic"
+     ],
+     "ability": "quick-draw"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Mastrich",
+    "en": "Master Mustard",
+    "fr": "Mustar",
+    "es": "Mostaz",
+    "it": "Mustard"
+   },
+   "class": {
+    "en": "Dojo-Meister",
+    "de": "Dojo-Meister"
+   },
+   "levelCapId": 34,
+   "team": [
+    {
+     "pokemonId": 620,
+     "level": 80,
+     "moves": [
+      "fake-out",
+      "u-turn",
+      "blaze-kick",
+      "close-combat"
+     ],
+     "ability": "inner-focus"
+    },
+    {
+     "pokemonId": 784,
+     "level": 80,
+     "moves": [
+      "clanging-scales",
+      "aura-sphere",
+      "flash-cannon",
+      "clangorous-soul"
+     ],
+     "ability": "soundproof"
+    },
+    {
+     "pokemonId": 10191,
+     "level": 80,
+     "moves": [
+      "surging-strikes",
+      "close-combat",
+      "poison-jab",
+      "iron-head"
+     ],
+     "ability": "unseen-fist"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Mastrich",
+    "en": "Master Mustard",
+    "fr": "Mustar",
+    "es": "Mostaz",
+    "it": "Mustard"
+   },
+   "class": {
+    "en": "Dojo-Meister",
+    "de": "Dojo-Meister"
+   },
+   "levelCapId": 34,
+   "team": [
+    {
+     "pokemonId": 620,
+     "level": 78,
+     "moves": [
+      "fake-out",
+      "u-turn",
+      "blaze-kick",
+      "close-combat"
+     ],
+     "ability": "inner-focus"
+    },
+    {
+     "pokemonId": 405,
+     "level": 78,
+     "moves": [
+      "psychic-fangs",
+      "wild-charge",
+      "crunch",
+      "play-rough"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 745,
+     "level": 80,
+     "moves": [
+      "accelerock",
+      "stealth-rock",
+      "stone-edge",
+      "play-rough"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 823,
+     "level": 79,
+     "moves": [
+      "iron-head",
+      "brave-bird",
+      "body-press",
+      "light-screen"
+     ],
+     "ability": "unnerve"
+    },
+    {
+     "pokemonId": 784,
+     "level": 80,
+     "moves": [
+      "clanging-scales",
+      "aura-sphere",
+      "flash-cannon",
+      "clangorous-soul"
+     ],
+     "ability": "soundproof"
+    },
+    {
+     "pokemonId": 10191,
+     "level": 80,
+     "moves": [
+      "surging-strikes",
+      "close-combat",
+      "poison-jab",
+      "iron-head"
+     ],
+     "ability": "unseen-fist"
+    }
+   ]
+  }
+ ],
+ "47": [
+  {
+   "name": {
+    "de": "Sophora",
+    "en": "Klara",
+    "fr": "Sophora",
+    "es": "Sófora",
+    "it": "Sofora"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 32,
+   "team": [
+    {
+     "pokemonId": 10164,
+     "level": 62,
+     "moves": [
+      "acid",
+      "confusion"
+     ],
+     "ability": "gluttony"
+    },
+    {
+     "pokemonId": 109,
+     "level": 62,
+     "moves": [
+      "clear-smog",
+      "assurance"
+     ],
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 544,
+     "level": 63,
+     "moves": [
+      "poison-tail",
+      "bug-bite"
+     ],
+     "ability": "poison-point"
+    }
+   ]
+  }
+ ],
+ "54": [
+  {
+   "name": {
+    "de": "Peony",
+    "en": "Peony",
+    "fr": "Dhilan",
+    "es": "Peony",
+    "it": "Peony"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 35,
+   "team": [
+    {
+     "pokemonId": 879,
+     "level": 70,
+     "moves": [
+      "heavy-slam",
+      "play-rough",
+      "high-horsepower",
+      "superpower"
+     ],
+     "ability": "sheer-force"
+    },
+    {
+     "pokemonId": 306,
+     "level": 70,
+     "moves": [
+      "crunch",
+      "iron-head",
+      "stone-edge",
+      "body-press"
+     ],
+     "item": "sitrus-berry",
+     "ability": "sturdy"
+    }
+   ]
+  }
+ ],
+ "55": [
+  {
+   "name": {
+    "de": "Peony",
+    "en": "Peony",
+    "fr": "Dhilan",
+    "es": "Peony",
+    "it": "Peony"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 36,
+   "team": [
+    {
+     "pokemonId": 863,
+     "level": 74,
+     "moves": [
+      "u-turn",
+      "iron-head",
+      "seed-bomb",
+      "throat-chop"
+     ],
+     "ability": "steely-spirit"
+    },
+    {
+     "pokemonId": 212,
+     "level": 73,
+     "moves": [
+      "bullet-punch",
+      "x-scissor",
+      "wing-attack",
+      "double-hit"
+     ],
+     "ability": "technician"
+    },
+    {
+     "pokemonId": 437,
+     "level": 73,
+     "moves": [
+      "flash-cannon",
+      "extrasensory",
+      "shadow-ball",
+      "calm-mind"
+     ],
+     "ability": "heatproof"
+    },
+    {
+     "pokemonId": 306,
+     "level": 74,
+     "moves": [
+      "crunch",
+      "iron-head",
+      "stone-edge",
+      "body-press"
+     ],
+     "ability": "sturdy"
+    },
+    {
+     "pokemonId": 879,
+     "level": 74,
+     "moves": [
+      "heavy-slam",
+      "play-rough",
+      "high-horsepower",
+      "superpower"
+     ],
+     "ability": "sheer-force"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Peony",
+    "en": "Peony",
+    "fr": "Dhilan",
+    "es": "Peony",
+    "it": "Peony"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer"
+   },
+   "levelCapId": 36,
+   "team": [
+    {
+     "pokemonId": 863,
+     "level": 74,
+     "moves": [
+      "u-turn",
+      "iron-head",
+      "seed-bomb",
+      "throat-chop"
+     ],
+     "ability": "steely-spirit"
+    },
+    {
+     "pokemonId": 306,
+     "level": 74,
+     "moves": [
+      "crunch",
+      "iron-head",
+      "stone-edge",
+      "body-press"
+     ],
+     "ability": "sturdy"
+    },
+    {
+     "pokemonId": 879,
+     "level": 74,
+     "moves": [
+      "heavy-slam",
+      "play-rough",
+      "high-horsepower",
+      "superpower"
+     ],
+     "ability": "sheer-force"
+    }
+   ]
+  }
+ ]
+}

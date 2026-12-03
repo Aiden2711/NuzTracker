@@ -1,0 +1,17 @@
+{
+  "id": "soulsilver",
+  "sort": 13,
+  "kind": "official",
+  "generation": 4,
+  "dexLimit": 493,
+  "spriteSet": "heartgold-soulsilver",
+  "versionGroup": "heartgold-soulsilver",
+  "trainerSet": "heartgold-soulsilver",
+  "names": {
+    "de": "Silberne Edition SoulSilver",
+    "en": "SoulSilver",
+    "fr": "Version Argent SoulSilver",
+    "es": "Edición Plata SoulSilver",
+    "it": "Versione Argento SoulSilver"
+  }
+}

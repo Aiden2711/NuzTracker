@@ -1,0 +1,10255 @@
+{
+ "2": [
+  {
+   "name": {
+    "en": "Professor Kukui",
+    "de": "Professor Kukui"
+   },
+   "class": {
+    "en": "Prof. Kukui",
+    "de": "Professor Kukui",
+    "fr": "Prof. Euphorbe",
+    "es": "Prof. Kukui",
+    "it": "Prof. Kukui"
+   },
+   "team": [
+    {
+     "pokemonId": 744,
+     "level": 7,
+     "moves": [
+      "tackle",
+      "leer",
+      "sand-attack",
+      "bite"
+     ],
+     "ability": "vital-spirit"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Max",
+    "de": "Max"
+   },
+   "class": {
+    "en": "Youngster",
+    "de": "Knirps",
+    "fr": "Gamin",
+    "es": "Joven",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 10091,
+     "level": 3,
+     "moves": [
+      "tackle",
+      "tail-whip"
+     ],
+     "ability": "hustle"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Yui",
+    "de": "Yui"
+   },
+   "class": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 10,
+     "level": 3,
+     "moves": [
+      "tackle",
+      "string-shot"
+     ],
+     "ability": "shield-dust"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Frank",
+    "de": "Frank"
+   },
+   "class": {
+    "en": "Preschooler",
+    "de": "Vorschüler",
+    "fr": "Petit",
+    "es": "Preescolar",
+    "it": "Bimbo"
+   },
+   "team": [
+    {
+     "pokemonId": 734,
+     "level": 4,
+     "moves": [
+      "tackle",
+      "leer"
+     ],
+     "ability": "strong-jaw"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Moritz",
+    "de": "Moritz"
+   },
+   "class": {
+    "en": "Youngster",
+    "de": "Knirps",
+    "fr": "Gamin",
+    "es": "Joven",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 736,
+     "level": 6,
+     "moves": [
+      "vice-grip",
+      "string-shot"
+     ],
+     "ability": "swarm"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Laura",
+    "de": "Laura"
+   },
+   "class": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 278,
+     "level": 6,
+     "moves": [
+      "growl",
+      "water-gun",
+      "supersonic"
+     ],
+     "ability": "hydration"
+    }
+   ]
+  }
+ ],
+ "3": [
+  {
+   "name": {
+    "de": "Tali",
+    "en": "Hau",
+    "fr": "Tili",
+    "es": "Tilo",
+    "it": "Hau"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 1,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 728,
+     "level": 5,
+     "moves": [
+      "pound",
+      "water-gun",
+      "growl"
+     ],
+     "ability": "torrent",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Tali",
+    "en": "Hau",
+    "fr": "Tili",
+    "es": "Tilo",
+    "it": "Hau"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 1,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 722,
+     "level": 5,
+     "moves": [
+      "leafage",
+      "tackle",
+      "growl"
+     ],
+     "ability": "overgrow",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Tali",
+    "en": "Hau",
+    "fr": "Tili",
+    "es": "Tilo",
+    "it": "Hau"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 1,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 725,
+     "level": 5,
+     "moves": [
+      "ember",
+      "scratch",
+      "growl"
+     ],
+     "ability": "blaze",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Tali",
+    "en": "Hau",
+    "fr": "Tili",
+    "es": "Tilo",
+    "it": "Hau"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 2,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 172,
+     "level": 6,
+     "moves": [
+      "thunder-shock",
+      "charm",
+      "tail-whip"
+     ],
+     "ability": "static",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 728,
+     "level": 7,
+     "moves": [
+      "pound",
+      "water-gun",
+      "growl"
+     ],
+     "ability": "torrent",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Tali",
+    "en": "Hau",
+    "fr": "Tili",
+    "es": "Tilo",
+    "it": "Hau"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 2,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 172,
+     "level": 6,
+     "moves": [
+      "thunder-shock",
+      "charm",
+      "tail-whip"
+     ],
+     "ability": "static",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 722,
+     "level": 7,
+     "moves": [
+      "tackle",
+      "leafage",
+      "growl"
+     ],
+     "ability": "overgrow",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Tali",
+    "en": "Hau",
+    "fr": "Tili",
+    "es": "Tilo",
+    "it": "Hau"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 2,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 172,
+     "level": 6,
+     "moves": [
+      "thunder-shock",
+      "charm",
+      "tail-whip"
+     ],
+     "ability": "static",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 725,
+     "level": 7,
+     "moves": [
+      "scratch",
+      "ember",
+      "growl"
+     ],
+     "ability": "blaze",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Hala",
+    "en": "Hala",
+    "fr": "Pectorius",
+    "es": "Kaudan",
+    "it": "Hala"
+   },
+   "class": {
+    "en": "Island Kahuna",
+    "de": "Inselkönig",
+    "fr": "Doyen",
+    "es": "Kahuna",
+    "it": "Kahuna"
+   },
+   "levelCapId": 6,
+   "team": [
+    {
+     "pokemonId": 56,
+     "level": 14,
+     "moves": [
+      "karate-chop",
+      "pursuit",
+      "focus-energy"
+     ],
+     "ability": "anger-point",
+     "nature": "adamant"
+    },
+    {
+     "pokemonId": 296,
+     "level": 14,
+     "moves": [
+      "arm-thrust",
+      "sand-attack",
+      "fake-out"
+     ],
+     "ability": "thick-fat",
+     "nature": "adamant"
+    },
+    {
+     "pokemonId": 739,
+     "level": 15,
+     "moves": [
+      "pursuit",
+      "power-up-punch",
+      "leer"
+     ],
+     "item": "fightinium-z--held",
+     "ability": "iron-fist",
+     "nature": "adamant"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Professor Kukui",
+    "de": "Professor Kukui"
+   },
+   "class": {
+    "en": "Prof. Kukui",
+    "de": "Professor Kukui",
+    "fr": "Prof. Euphorbe",
+    "es": "Prof. Kukui",
+    "it": "Prof. Kukui"
+   },
+   "team": [
+    {
+     "pokemonId": 744,
+     "level": 7,
+     "moves": [
+      "tackle",
+      "leer",
+      "sand-attack",
+      "bite"
+     ],
+     "ability": "vital-spirit"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Max",
+    "de": "Max"
+   },
+   "class": {
+    "en": "Youngster",
+    "de": "Knirps",
+    "fr": "Gamin",
+    "es": "Joven",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 10091,
+     "level": 3,
+     "moves": [
+      "tackle",
+      "tail-whip"
+     ],
+     "ability": "hustle"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Yui",
+    "de": "Yui"
+   },
+   "class": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 10,
+     "level": 3,
+     "moves": [
+      "tackle",
+      "string-shot"
+     ],
+     "ability": "shield-dust"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Frank",
+    "de": "Frank"
+   },
+   "class": {
+    "en": "Preschooler",
+    "de": "Vorschüler",
+    "fr": "Petit",
+    "es": "Preescolar",
+    "it": "Bimbo"
+   },
+   "team": [
+    {
+     "pokemonId": 734,
+     "level": 4,
+     "moves": [
+      "tackle",
+      "leer"
+     ],
+     "ability": "strong-jaw"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Moritz",
+    "de": "Moritz"
+   },
+   "class": {
+    "en": "Youngster",
+    "de": "Knirps",
+    "fr": "Gamin",
+    "es": "Joven",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 736,
+     "level": 6,
+     "moves": [
+      "vice-grip",
+      "string-shot"
+     ],
+     "ability": "swarm"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Laura",
+    "de": "Laura"
+   },
+   "class": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 278,
+     "level": 6,
+     "moves": [
+      "growl",
+      "water-gun",
+      "supersonic"
+     ],
+     "ability": "hydration"
+    }
+   ]
+  }
+ ],
+ "4": [
+  {
+   "name": {
+    "en": "Julia",
+    "de": "Julia"
+   },
+   "class": {
+    "en": "Youth Athlete",
+    "de": "Sportskanone",
+    "fr": "Petit Sportif",
+    "es": "Alevín",
+    "it": "Sportivo"
+   },
+   "team": [
+    {
+     "pokemonId": 731,
+     "level": 8,
+     "moves": [
+      "peck",
+      "growl",
+      "echoed-voice"
+     ],
+     "ability": "skill-link"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Alex",
+    "de": "Alex"
+   },
+   "class": {
+    "en": "Youngster",
+    "de": "Knirps",
+    "fr": "Gamin",
+    "es": "Joven",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 11,
+     "level": 7,
+     "moves": [
+      "tackle",
+      "harden"
+     ],
+     "ability": "shed-skin"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Ruben",
+    "de": "Ruben"
+   },
+   "class": {
+    "en": "Rising Star",
+    "de": "Trainerhoffnung",
+    "fr": "Dresseur Prometteur",
+    "es": "Entrenador Promesa",
+    "it": "Giovane speranza"
+   },
+   "team": [
+    {
+     "pokemonId": 10112,
+     "level": 8,
+     "moves": [
+      "pound",
+      "poison-gas",
+      "harden",
+      "bite"
+     ],
+     "ability": "poison-touch"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Elima Z",
+    "de": "Elima Z"
+   },
+   "class": {
+    "en": "Captain",
+    "de": "Captain",
+    "fr": "Capitaine",
+    "es": "Capitana",
+    "it": "Capitano"
+   },
+   "team": [
+    {
+     "pokemonId": 735,
+     "level": 15,
+     "moves": [
+      "tackle",
+      "pursuit",
+      "leer"
+     ],
+     "item": "normalium-z--held",
+     "ability": "stakeout"
+    },
+    {
+     "pokemonId": 235,
+     "level": 14,
+     "moves": [
+      "quick-attack",
+      "ember",
+      "water-gun",
+      "leafage"
+     ],
+     "ability": "technician"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Aurelia",
+    "de": "Aurelia"
+   },
+   "class": {
+    "en": "Preschooler",
+    "de": "Vorschülerin",
+    "fr": "Petite",
+    "es": "Preescolar",
+    "it": "Bimba"
+   },
+   "team": [
+    {
+     "pokemonId": 438,
+     "level": 7,
+     "moves": [
+      "fake-tears",
+      "copycat",
+      "flail"
+     ],
+     "ability": "rock-head"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Elke",
+    "de": "Elke"
+   },
+   "class": {
+    "en": "Teacher",
+    "de": "Lehrerin",
+    "fr": "Prof",
+    "es": "\u0001",
+    "it": "Insegnante"
+   },
+   "team": [
+    {
+     "pokemonId": 81,
+     "level": 8,
+     "moves": [
+      "tackle",
+      "thunder-shock"
+     ],
+     "ability": "sturdy"
+    },
+    {
+     "pokemonId": 10107,
+     "level": 9,
+     "moves": [
+      "scratch",
+      "bite"
+     ],
+     "ability": "pickup"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Gabriel",
+    "de": "Gabriel"
+   },
+   "class": {
+    "en": "Black Belt",
+    "de": "Schwarzgurt",
+    "fr": "\u0001",
+    "es": "Cinturón Negro",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 57,
+     "level": 55,
+     "moves": [
+      "close-combat",
+      "screech",
+      "stomping-tantrum",
+      "outrage"
+     ],
+     "ability": "vital-spirit"
+    },
+    {
+     "pokemonId": 448,
+     "level": 56,
+     "moves": [
+      "work-up",
+      "calm-mind",
+      "heal-pulse",
+      "close-combat"
+     ],
+     "ability": "inner-focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Fiona",
+    "de": "Fiona"
+   },
+   "class": {
+    "en": "Principal",
+    "de": "Schuldirektorin",
+    "fr": "Directrice",
+    "es": "Directora Escolar",
+    "it": "Preside"
+   },
+   "team": [
+    {
+     "pokemonId": 210,
+     "level": 57,
+     "moves": [
+      "play-rough",
+      "crunch",
+      "charm",
+      "payback"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 508,
+     "level": 57,
+     "moves": [
+      "ice-fang",
+      "thunder-fang",
+      "fire-fang",
+      "retaliate"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 59,
+     "level": 57,
+     "moves": [
+      "reversal",
+      "extreme-speed",
+      "outrage",
+      "flare-blitz"
+     ],
+     "ability": "intimidate"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Enya",
+    "de": "Enya"
+   },
+   "class": {
+    "en": "Eevee users",
+    "de": "Aquana-Profi",
+    "fr": "l'Expert en \u0001",
+    "es": "Experto en \u0001",
+    "it": "Esperto di \u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 134,
+     "level": 55,
+     "moves": [
+      "haze",
+      "muddy-water",
+      "last-resort",
+      "hydro-pump"
+     ],
+     "ability": "water-absorb"
+    }
+   ]
+  }
+ ],
+ "5": [
+  {
+   "name": {
+    "de": "Elima",
+    "en": "Ilima",
+    "fr": "Althéo",
+    "es": "Liam",
+    "it": "Liam"
+   },
+   "class": {
+    "en": "Captain",
+    "de": "Captain",
+    "fr": "Capitaine",
+    "es": "Capitán",
+    "it": "Capitano"
+   },
+   "levelCapId": 3,
+   "team": [
+    {
+     "pokemonId": 734,
+     "level": 9,
+     "moves": [
+      "tackle",
+      "pursuit",
+      "leer"
+     ],
+     "ability": "stakeout",
+     "nature": "adamant"
+    },
+    {
+     "pokemonId": 235,
+     "level": 10,
+     "moves": [
+      "ember",
+      "tackle"
+     ],
+     "ability": "technician",
+     "nature": "hasty"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "class": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "team": [
+    {
+     "pokemonId": 734,
+     "level": 25,
+     "moves": [
+      "leer",
+      "pursuit",
+      "bite"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rüpel B",
+    "de": "Rüpel B"
+   },
+   "class": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "team": [
+    {
+     "pokemonId": 41,
+     "level": 8,
+     "moves": [
+      "absorb",
+      "supersonic",
+      "astonish"
+     ],
+     "ability": "inner-focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Elima Z",
+    "de": "Elima Z"
+   },
+   "class": {
+    "en": "Captain",
+    "de": "Captain",
+    "fr": "Capitaine",
+    "es": "Capitana",
+    "it": "Capitano"
+   },
+   "team": [
+    {
+     "pokemonId": 735,
+     "level": 15,
+     "moves": [
+      "tackle",
+      "pursuit",
+      "leer"
+     ],
+     "item": "normalium-z--held",
+     "ability": "stakeout"
+    },
+    {
+     "pokemonId": 235,
+     "level": 14,
+     "moves": [
+      "quick-attack",
+      "ember",
+      "water-gun",
+      "leafage"
+     ],
+     "ability": "technician"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bromley",
+    "de": "Bromley"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
+   },
+   "team": [
+    {
+     "pokemonId": 768,
+     "level": 63,
+     "moves": [
+      "sucker-punch",
+      "waterfall",
+      "first-impression"
+     ],
+     "ability": "emergency-exit"
+    },
+    {
+     "pokemonId": 168,
+     "level": 63,
+     "moves": [
+      "fell-stinger",
+      "sucker-punch",
+      "toxic-thread",
+      "cross-poison"
+     ],
+     "ability": "swarm"
+    },
+    {
+     "pokemonId": 127,
+     "level": 63,
+     "moves": [
+      "guillotine",
+      "storm-throw",
+      "x-scissor",
+      "stone-edge"
+     ],
+     "ability": "mold-breaker"
+    },
+    {
+     "pokemonId": 284,
+     "level": 63,
+     "moves": [
+      "air-slash",
+      "bug-buzz",
+      "ice-beam",
+      "energy-ball"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 212,
+     "level": 63,
+     "moves": [
+      "x-scissor",
+      "iron-head",
+      "night-slash",
+      "bullet-punch"
+     ],
+     "ability": "technician"
+    }
+   ]
+  }
+ ],
+ "6": [
+  {
+   "name": {
+    "en": "Charlize",
+    "de": "Charlize"
+   },
+   "class": {
+    "en": "Beauty",
+    "de": "Schönheit",
+    "fr": "Canon",
+    "es": "\u0001",
+    "it": "Bellezza"
+   },
+   "team": [
+    {
+     "pokemonId": 92,
+     "level": 9,
+     "moves": [
+      "hypnosis",
+      "lick",
+      "spite",
+      "mean-look"
+     ],
+     "ability": "levitate"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Cedric",
+    "de": "Cedric"
+   },
+   "class": {
+    "en": "Preschooler",
+    "de": "Vorschüler",
+    "fr": "Petit",
+    "es": "Preescolar",
+    "it": "Bimbo"
+   },
+   "team": [
+    {
+     "pokemonId": 21,
+     "level": 8,
+     "moves": [
+      "peck",
+      "growl",
+      "leer",
+      "pursuit"
+     ],
+     "ability": "keen-eye"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lena",
+    "de": "Lena"
+   },
+   "class": {
+    "en": "Backpacker",
+    "de": "Backpackerin",
+    "fr": "Randonneuse",
+    "es": "Mochilera",
+    "it": "Giramondo"
+   },
+   "team": [
+    {
+     "pokemonId": 546,
+     "level": 10,
+     "moves": [
+      "fairy-wind",
+      "growth",
+      "leech-seed",
+      "stun-spore"
+     ],
+     "ability": "prankster"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Carsten",
+    "de": "Carsten"
+   },
+   "class": {
+    "en": "Pokémon Breeder",
+    "de": "Pokémon-Züchter",
+    "fr": "Éleveur",
+    "es": "Criapokémon",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 12,
+     "level": 10,
+     "moves": [
+      "gust",
+      "confusion"
+     ],
+     "ability": "compound-eyes"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Chloe",
+    "de": "Chloe"
+   },
+   "class": {
+    "en": "Preschooler",
+    "de": "Vorschülerin",
+    "fr": "Petite",
+    "es": "Preescolar",
+    "it": "Bimba"
+   },
+   "team": [
+    {
+     "pokemonId": 742,
+     "level": 9,
+     "moves": [
+      "absorb",
+      "fairy-wind",
+      "stun-spore"
+     ],
+     "ability": "shield-dust"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Alma",
+    "de": "Alma"
+   },
+   "class": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 200,
+     "level": 9,
+     "moves": [
+      "growl",
+      "psywave",
+      "spite"
+     ],
+     "ability": "levitate"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Professor Kukui",
+    "de": "Professor Kukui"
+   },
+   "class": {
+    "en": "Prof. Kukui",
+    "de": "Professor Kukui",
+    "fr": "Prof. Euphorbe",
+    "es": "Prof. Kukui",
+    "it": "Prof. Kukui"
+   },
+   "team": [
+    {
+     "pokemonId": 744,
+     "level": 19,
+     "moves": [
+      "tackle",
+      "leer",
+      "sand-attack",
+      "bite"
+     ],
+     "item": "normalium-z--held",
+     "ability": "vital-spirit"
+    }
+   ]
+  }
+ ],
+ "8": [
+  {
+   "name": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "class": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "team": [
+    {
+     "pokemonId": 96,
+     "level": 10,
+     "moves": [
+      "pound"
+     ],
+     "ability": "insomnia"
+    }
+   ]
+  }
+ ],
+ "9": [
+  {
+   "name": {
+    "en": "Nayla",
+    "de": "Nayla"
+   },
+   "class": {
+    "en": "Pokémon Breeder",
+    "de": "Pokémon-Züchterin",
+    "fr": "Éleveuse",
+    "es": "Criapokémon",
+    "it": "Allevapokémon"
+   },
+   "team": [
+    {
+     "pokemonId": 25,
+     "level": 9,
+     "moves": [
+      "tail-whip",
+      "thunder-shock",
+      "growl",
+      "play-nice"
+     ],
+     "ability": "static"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Winfrid",
+    "de": "Winfrid"
+   },
+   "class": {
+    "en": "Gentleman",
+    "de": "Gentleman",
+    "fr": "Gentleman",
+    "es": "\u0001",
+    "it": "Gentiluomo"
+   },
+   "team": [
+    {
+     "pokemonId": 296,
+     "level": 9,
+     "moves": [
+      "tackle",
+      "focus-energy",
+      "sand-attack",
+      "arm-thrust"
+     ],
+     "ability": "thick-fat"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Keanu",
+    "de": "Keanu"
+   },
+   "class": {
+    "en": "Office Worker",
+    "de": "Angestellter",
+    "fr": "Employé",
+    "es": "Empresario",
+    "it": "Affarista"
+   },
+   "team": [
+    {
+     "pokemonId": 10105,
+     "level": 9,
+     "moves": [
+      "sand-attack",
+      "metal-claw",
+      "growl",
+      "astonish"
+     ],
+     "ability": "sand-veil"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Kol",
+    "de": "Kol"
+   },
+   "class": {
+    "en": "Eevee users",
+    "de": "Nachtara-Profi",
+    "fr": "l'Expert en \u0001",
+    "es": "Experto en \u0001",
+    "it": "Esperto di \u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 197,
+     "level": 55,
+     "moves": [
+      "moonlight",
+      "mean-look",
+      "last-resort",
+      "guard-swap"
+     ],
+     "ability": "synchronize"
+    }
+   ]
+  }
+ ],
+ "10": [
+  {
+   "name": {
+    "de": "Tali",
+    "en": "Hau",
+    "fr": "Tili",
+    "es": "Tilo",
+    "it": "Hau"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 5,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 25,
+     "level": 13,
+     "moves": [
+      "growl",
+      "play-nice",
+      "quick-attack",
+      "electro-ball"
+     ],
+     "ability": "static",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 728,
+     "level": 14,
+     "moves": [
+      "water-gun",
+      "growl",
+      "disarming-voice",
+      "baby-doll-eyes"
+     ],
+     "ability": "torrent",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Tali",
+    "en": "Hau",
+    "fr": "Tili",
+    "es": "Tilo",
+    "it": "Hau"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 5,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 25,
+     "level": 13,
+     "moves": [
+      "growl",
+      "play-nice",
+      "quick-attack",
+      "electro-ball"
+     ],
+     "ability": "static",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 722,
+     "level": 14,
+     "moves": [
+      "tackle",
+      "growl",
+      "peck",
+      "astonish"
+     ],
+     "ability": "overgrow",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Tali",
+    "en": "Hau",
+    "fr": "Tili",
+    "es": "Tilo",
+    "it": "Hau"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 5,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 25,
+     "level": 13,
+     "moves": [
+      "growl",
+      "play-nice",
+      "quick-attack",
+      "electro-ball"
+     ],
+     "ability": "static",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 725,
+     "level": 14,
+     "moves": [
+      "scratch",
+      "growl",
+      "lick",
+      "leer"
+     ],
+     "ability": "blaze",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Thorsten",
+    "de": "Thorsten"
+   },
+   "class": {
+    "en": "Rising Star",
+    "de": "Trainerhoffnung",
+    "fr": "Dresseur Prometteur",
+    "es": "Entrenador Promesa",
+    "it": "Giovane speranza"
+   },
+   "team": [
+    {
+     "pokemonId": 54,
+     "level": 13,
+     "moves": [
+      "water-gun"
+     ],
+     "ability": "damp"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Cassie",
+    "de": "Cassie"
+   },
+   "class": {
+    "en": "Rising Star",
+    "de": "Trainerhoffnung",
+    "fr": "Dresseur Prometteur",
+    "es": "Entrenador Promesa",
+    "it": "Giovane speranza"
+   },
+   "team": [
+    {
+     "pokemonId": 548,
+     "level": 13,
+     "moves": [
+      "mega-drain"
+     ],
+     "ability": "own-tempo"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jay",
+    "de": "Jay"
+   },
+   "class": {
+    "en": "Rising Star",
+    "de": "Trainerhoffnung",
+    "fr": "Dresseur Prometteur",
+    "es": "Entrenador Promesa",
+    "it": "Giovane speranza"
+   },
+   "team": [
+    {
+     "pokemonId": 58,
+     "level": 13,
+     "moves": [
+      "ember"
+     ],
+     "ability": "flash-fire"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Christopher",
+    "de": "Christopher"
+   },
+   "class": {
+    "en": "Ace Trainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "\u0001",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 744,
+     "level": 13,
+     "moves": [
+      "stealth-rock",
+      "bite"
+     ],
+     "item": "red-card",
+     "ability": "vital-spirit"
+    },
+    {
+     "pokemonId": 79,
+     "level": 14,
+     "moves": [
+      "yawn",
+      "confusion",
+      "water-gun"
+     ],
+     "item": "red-card",
+     "ability": "own-tempo"
+    }
+   ]
+  }
+ ],
+ "15": [
+  {
+   "name": {
+    "en": "Mitch",
+    "de": "Mitch"
+   },
+   "class": {
+    "en": "Youngster",
+    "de": "Knirps",
+    "fr": "Gamin",
+    "es": "Joven",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 744,
+     "level": 28,
+     "moves": [
+      "leer",
+      "pursuit",
+      "bite"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Fran",
+    "de": "Fran"
+   },
+   "class": {
+    "en": "Plumeria",
+    "de": "Skull-Vorstand",
+    "fr": "Apocyne",
+    "es": "Francine",
+    "it": "Plumeria"
+   },
+   "team": [
+    {
+     "pokemonId": 42,
+     "level": 36,
+     "moves": [
+      "air-cutter"
+     ],
+     "ability": "inner-focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Irene",
+    "de": "Irene"
+   },
+   "class": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 731,
+     "level": 36,
+     "moves": [
+      "rock-smash",
+      "supersonic",
+      "fury-attack"
+     ]
+    },
+    {
+     "pokemonId": 744,
+     "level": 36,
+     "moves": [
+      "bite",
+      "howl"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jerry",
+    "de": "Jerry"
+   },
+   "class": {
+    "en": "Rising Star",
+    "de": "Trainerhoffnung",
+    "fr": "Dresseur Prometteur",
+    "es": "Entrenador Promesa",
+    "it": "Giovane speranza"
+   },
+   "team": [
+    {
+     "pokemonId": 731,
+     "level": 36,
+     "moves": [
+      "rock-smash",
+      "fury-attack"
+     ]
+    },
+    {
+     "pokemonId": 734,
+     "level": 38,
+     "moves": [
+      "leer",
+      "pursuit",
+      "bite"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Brenda",
+    "de": "Brenda"
+   },
+   "class": {
+    "en": "Ace Trainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "\u0001",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 782,
+     "level": 38,
+     "moves": [
+      "headbutt",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 25,
+     "level": 42,
+     "moves": [
+      "electro-ball"
+     ]
+    }
+   ]
+  }
+ ],
+ "16": [
+  {
+   "name": {
+    "de": "Dexio",
+    "en": "Dexio",
+    "fr": "Dexio",
+    "es": "Dexio",
+    "it": "Dexio"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 7,
+   "team": [
+    {
+     "pokemonId": 79,
+     "level": 15,
+     "moves": [
+      "confusion",
+      "water-gun"
+     ],
+     "ability": "own-tempo",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 196,
+     "level": 16,
+     "moves": [
+      "confusion",
+      "quick-attack"
+     ],
+     "ability": "synchronize",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Gladio",
+    "en": "Gladion",
+    "fr": "Gladio",
+    "es": "Gladio",
+    "it": "Iridio"
+   },
+   "class": {
+    "en": "Team Skull",
+    "de": "Team Skull",
+    "fr": "Team Skull",
+    "es": "Team Skull",
+    "it": "Team Skull"
+   },
+   "levelCapId": 9,
+   "team": [
+    {
+     "pokemonId": 41,
+     "level": 17,
+     "moves": [
+      "bite",
+      "wing-attack"
+     ],
+     "ability": "inner-focus",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 772,
+     "level": 18,
+     "moves": [
+      "tackle",
+      "pursuit"
+     ],
+     "ability": "battle-armor",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "George",
+    "de": "George"
+   },
+   "class": {
+    "en": "Bellhop",
+    "de": "Hotelpage",
+    "fr": "Groom",
+    "es": "Botones",
+    "it": "Facchino"
+   },
+   "team": [
+    {
+     "pokemonId": 425,
+     "level": 14,
+     "moves": [
+      "minimize",
+      "astonish",
+      "gust",
+      "focus-energy"
+     ],
+     "ability": "unburden"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Toa",
+    "de": "Toa"
+   },
+   "class": {
+    "en": "Collector",
+    "de": "Pokémon-Sammler",
+    "fr": "\u0001",
+    "es": "Pokécolector",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 446,
+     "level": 13,
+     "moves": [
+      "tackle",
+      "defense-curl",
+      "amnesia",
+      "lick"
+     ],
+     "ability": "thick-fat"
+    },
+    {
+     "pokemonId": 371,
+     "level": 14,
+     "moves": [
+      "ember",
+      "leer",
+      "bite",
+      "dragon-breath"
+     ],
+     "ability": "rock-head"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Shinichi",
+    "de": "Shinichi"
+   },
+   "class": {
+    "en": "Sightseer",
+    "de": "Urlauber",
+    "fr": "Vacancier",
+    "es": "Veraneante",
+    "it": "Vacanziere"
+   },
+   "team": [
+    {
+     "pokemonId": 19,
+     "level": 14,
+     "moves": [
+      "quick-attack",
+      "focus-energy",
+      "bite",
+      "pursuit"
+     ],
+     "ability": "run-away"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Johann",
+    "de": "Johann"
+   },
+   "class": {
+    "en": "Cook",
+    "de": "Küchenchef",
+    "fr": "Cuisinier",
+    "es": "Chef",
+    "it": "Cuoco"
+   },
+   "team": [
+    {
+     "pokemonId": 742,
+     "level": 14,
+     "moves": [
+      "fairy-wind",
+      "stun-spore",
+      "struggle-bug",
+      "silver-wind"
+     ],
+     "ability": "honey-gather"
+    }
+   ]
+  }
+ ],
+ "18": [
+  {
+   "name": {
+    "de": "Tali",
+    "en": "Hau",
+    "fr": "Tili",
+    "es": "Tilo",
+    "it": "Hau"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 8,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 25,
+     "level": 16,
+     "moves": [
+      "electro-ball",
+      "quick-attack"
+     ],
+     "ability": "static",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 729,
+     "level": 17,
+     "moves": [
+      "aqua-jet",
+      "disarming-voice",
+      "pound"
+     ],
+     "item": "normalium-z--held",
+     "ability": "torrent",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Tali",
+    "en": "Hau",
+    "fr": "Tili",
+    "es": "Tilo",
+    "it": "Hau"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 8,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 25,
+     "level": 16,
+     "moves": [
+      "electro-ball",
+      "quick-attack"
+     ],
+     "ability": "static",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 723,
+     "level": 17,
+     "moves": [
+      "razor-leaf",
+      "peck",
+      "tackle"
+     ],
+     "item": "normalium-z--held",
+     "ability": "overgrow",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Tali",
+    "en": "Hau",
+    "fr": "Tili",
+    "es": "Tilo",
+    "it": "Hau"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 8,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 25,
+     "level": 16,
+     "moves": [
+      "electro-ball",
+      "quick-attack"
+     ],
+     "ability": "static",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 726,
+     "level": 17,
+     "moves": [
+      "fire-fang",
+      "lick",
+      "scratch"
+     ],
+     "item": "normalium-z--held",
+     "ability": "blaze",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Matea",
+    "de": "Matea"
+   },
+   "class": {
+    "en": "Pokémon Breeder",
+    "de": "Pokémon-Züchterin",
+    "fr": "Éleveuse",
+    "es": "Criapokémon",
+    "it": "Allevapokémon"
+   },
+   "team": [
+    {
+     "pokemonId": 506,
+     "level": 14,
+     "moves": [
+      "odor-sleuth",
+      "bite",
+      "baby-doll-eyes",
+      "helping-hand"
+     ],
+     "ability": "vital-spirit"
+    },
+    {
+     "pokemonId": 58,
+     "level": 15,
+     "moves": [
+      "ember",
+      "leer",
+      "odor-sleuth",
+      "helping-hand"
+     ],
+     "ability": "intimidate"
+    }
+   ]
+  }
+ ],
+ "19": [
+  {
+   "name": {
+    "en": "Franzi&nbsp;&&nbsp;Lea",
+    "de": "Franzi&nbsp;&&nbsp;Lea"
+   },
+   "class": {
+    "en": "Twins",
+    "de": "Zwillinge",
+    "fr": "Jumelles",
+    "es": "Gemelas",
+    "it": "Gemelle"
+   },
+   "team": [
+    {
+     "pokemonId": 440,
+     "level": 15,
+     "moves": [
+      "charm",
+      "copycat",
+      "refresh",
+      "sweet-kiss"
+     ],
+     "ability": "natural-cure"
+    },
+    {
+     "pokemonId": 174,
+     "level": 15,
+     "moves": [
+      "defense-curl",
+      "pound",
+      "sweet-kiss",
+      "copycat"
+     ],
+     "ability": "cute-charm"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Manuela",
+    "de": "Manuela"
+   },
+   "class": {
+    "en": "Pokémon Breeder",
+    "de": "Pokémon-Züchterin",
+    "fr": "Éleveuse",
+    "es": "Criapokémon",
+    "it": "Allevapokémon"
+   },
+   "team": [
+    {
+     "pokemonId": 755,
+     "level": 15,
+     "moves": [
+      "astonish",
+      "flash",
+      "moonlight",
+      "mega-drain"
+     ],
+     "ability": "effect-spore"
+    },
+    {
+     "pokemonId": 165,
+     "level": 16,
+     "moves": [
+      "light-screen",
+      "reflect",
+      "safeguard",
+      "mach-punch"
+     ],
+     "ability": "early-bird"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Nicole&nbsp;&&nbsp;Silao",
+    "de": "Nicole&nbsp;&&nbsp;Silao"
+   },
+   "class": {
+    "en": "Rising Star Duo",
+    "de": "Trainerhoffnungen",
+    "fr": "Dresseurs en Herbe",
+    "es": "Dúo Promesa",
+    "it": "Duo Giovani Speranze"
+   },
+   "team": [
+    {
+     "pokemonId": 629,
+     "level": 17,
+     "moves": [
+      "leer",
+      "fury-attack",
+      "pluck",
+      "nasty-plot"
+     ],
+     "ability": "overcoat"
+    },
+    {
+     "pokemonId": 627,
+     "level": 17,
+     "moves": [
+      "leer",
+      "fury-attack",
+      "wing-attack",
+      "hone-claws"
+     ],
+     "ability": "keen-eye"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Guido",
+    "de": "Guido"
+   },
+   "class": {
+    "en": "Pokémon Breeder",
+    "de": "Pokémon-Züchter",
+    "fr": "Éleveur",
+    "es": "Criapokémon",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 46,
+     "level": 15,
+     "moves": [
+      "scratch",
+      "stun-spore",
+      "poison-powder",
+      "absorb"
+     ],
+     "ability": "effect-spore"
+    },
+    {
+     "pokemonId": 167,
+     "level": 16,
+     "moves": [
+      "absorb",
+      "infestation",
+      "scary-face",
+      "night-shade"
+     ],
+     "ability": "insomnia"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Prüfungshelfer Z",
+    "de": "Prüfungshelfer Z"
+   },
+   "class": {
+    "en": "Trial Guide",
+    "de": "Prüfungshelfer",
+    "fr": "Assistant Épreuve",
+    "es": "Ayudante de Prueba",
+    "it": "Aiutante delle prove"
+   },
+   "team": [
+    {
+     "pokemonId": 79,
+     "level": 22,
+     "moves": [
+      "confusion",
+      "water-gun"
+     ],
+     "item": "psychium-z--held",
+     "ability": "own-tempo"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Pats",
+    "de": "Pats"
+   },
+   "class": {
+    "en": "Youngster",
+    "de": "Knirps",
+    "fr": "Gamin",
+    "es": "Joven",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 737,
+     "level": 20,
+     "moves": [
+      "bite",
+      "bug-bite",
+      "spark",
+      "acrobatics"
+     ],
+     "ability": "battery"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Oliver",
+    "de": "Oliver"
+   },
+   "class": {
+    "en": "Hiker",
+    "de": "Wanderer",
+    "fr": "Montagnard",
+    "es": "Montañero",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 749,
+     "level": 21,
+     "moves": [
+      "rototiller",
+      "bulldoze",
+      "double-kick",
+      "stomp"
+     ],
+     "ability": "own-tempo"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Virginia",
+    "de": "Virginia"
+   },
+   "class": {
+    "en": "Ace Trainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "\u0001",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 704,
+     "level": 22,
+     "moves": [
+      "dragon-breath",
+      "bide"
+     ],
+     "ability": "sap-sipper"
+    },
+    {
+     "pokemonId": 700,
+     "level": 23,
+     "moves": [
+      "draining-kiss",
+      "swift"
+     ],
+     "ability": "cute-charm"
+    }
+   ]
+  }
+ ],
+ "20": [
+  {
+   "name": {
+    "en": "Lono",
+    "de": "Lono"
+   },
+   "class": {
+    "en": "Fisher",
+    "de": "Angler",
+    "fr": "Pêcheur",
+    "es": "Pescador",
+    "it": "Pescatore"
+   },
+   "team": [
+    {
+     "pokemonId": 339,
+     "level": 16,
+     "moves": [
+      "water-sport",
+      "water-gun",
+      "mud-bomb",
+      "amnesia"
+     ],
+     "ability": "anticipation"
+    },
+    {
+     "pokemonId": 118,
+     "level": 17,
+     "moves": [
+      "supersonic",
+      "horn-attack",
+      "flail",
+      "water-pulse"
+     ],
+     "ability": "swift-swim"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Annika",
+    "de": "Annika"
+   },
+   "class": {
+    "en": "Backpacker",
+    "de": "Backpackerin",
+    "fr": "Randonneuse",
+    "es": "Mochilera",
+    "it": "Giramondo"
+   },
+   "team": [
+    {
+     "pokemonId": 661,
+     "level": 17,
+     "moves": [
+      "quick-attack",
+      "peck",
+      "agility",
+      "flail"
+     ],
+     "ability": "big-pecks"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jaden",
+    "de": "Jaden"
+   },
+   "class": {
+    "en": "Fisher",
+    "de": "Angler",
+    "fr": "Pêcheur",
+    "es": "Pescador",
+    "it": "Pescatore"
+   },
+   "team": [
+    {
+     "pokemonId": 60,
+     "level": 17,
+     "moves": [
+      "water-gun",
+      "hypnosis",
+      "bubble",
+      "double-slap"
+     ],
+     "ability": "water-absorb"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Josef",
+    "de": "Josef"
+   },
+   "class": {
+    "en": "Fisher",
+    "de": "Angler",
+    "fr": "Pêcheur",
+    "es": "Pescador",
+    "it": "Pescatore"
+   },
+   "team": [
+    {
+     "pokemonId": 72,
+     "level": 17,
+     "moves": [
+      "constrict",
+      "acid",
+      "toxic-spikes",
+      "water-pulse"
+     ],
+     "ability": "liquid-ooze"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Martin",
+    "de": "Martin"
+   },
+   "class": {
+    "en": "Fisher",
+    "de": "Angler",
+    "fr": "Pêcheur",
+    "es": "Pescador",
+    "it": "Pescatore"
+   },
+   "team": [
+    {
+     "pokemonId": 129,
+     "level": 16,
+     "moves": [
+      "splash",
+      "tackle"
+     ],
+     "ability": "swift-swim"
+    },
+    {
+     "pokemonId": 129,
+     "level": 17,
+     "moves": [
+      "splash",
+      "tackle"
+     ],
+     "ability": "swift-swim"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Tracy Z",
+    "de": "Tracy Z"
+   },
+   "class": {
+    "en": "Captain",
+    "de": "Captain",
+    "fr": "Capitaine",
+    "es": "Capitana",
+    "it": "Capitano"
+   },
+   "team": [
+    {
+     "pokemonId": 170,
+     "level": 26,
+     "moves": [
+      "electro-ball",
+      "bubble-beam",
+      "thunder-wave"
+     ],
+     "ability": "volt-absorb"
+    },
+    {
+     "pokemonId": 90,
+     "level": 26,
+     "moves": [
+      "supersonic",
+      "icicle-spear",
+      "water-gun"
+     ],
+     "ability": "skill-link"
+    },
+    {
+     "pokemonId": 752,
+     "level": 27,
+     "moves": [
+      "bubble-beam",
+      "bug-bite",
+      "bite"
+     ],
+     "item": "waterium-z--held",
+     "ability": "water-bubble"
+    }
+   ]
+  }
+ ],
+ "13": [
+  {
+   "name": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "class": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "team": [
+    {
+     "pokemonId": 734,
+     "level": 25,
+     "moves": [
+      "leer",
+      "pursuit",
+      "bite"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rüpel B",
+    "de": "Rüpel B"
+   },
+   "class": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "team": [
+    {
+     "pokemonId": 41,
+     "level": 8,
+     "moves": [
+      "absorb",
+      "supersonic",
+      "astonish"
+     ],
+     "ability": "inner-focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Elima Z",
+    "de": "Elima Z"
+   },
+   "class": {
+    "en": "Captain",
+    "de": "Captain",
+    "fr": "Capitaine",
+    "es": "Capitana",
+    "it": "Capitano"
+   },
+   "team": [
+    {
+     "pokemonId": 735,
+     "level": 15,
+     "moves": [
+      "tackle",
+      "pursuit",
+      "leer"
+     ],
+     "item": "normalium-z--held",
+     "ability": "stakeout"
+    },
+    {
+     "pokemonId": 235,
+     "level": 14,
+     "moves": [
+      "quick-attack",
+      "ember",
+      "water-gun",
+      "leafage"
+     ],
+     "ability": "technician"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bromley",
+    "de": "Bromley"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
+   },
+   "team": [
+    {
+     "pokemonId": 768,
+     "level": 63,
+     "moves": [
+      "sucker-punch",
+      "waterfall",
+      "first-impression"
+     ],
+     "ability": "emergency-exit"
+    },
+    {
+     "pokemonId": 168,
+     "level": 63,
+     "moves": [
+      "fell-stinger",
+      "sucker-punch",
+      "toxic-thread",
+      "cross-poison"
+     ],
+     "ability": "swarm"
+    },
+    {
+     "pokemonId": 127,
+     "level": 63,
+     "moves": [
+      "guillotine",
+      "storm-throw",
+      "x-scissor",
+      "stone-edge"
+     ],
+     "ability": "mold-breaker"
+    },
+    {
+     "pokemonId": 284,
+     "level": 63,
+     "moves": [
+      "air-slash",
+      "bug-buzz",
+      "ice-beam",
+      "energy-ball"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 212,
+     "level": 63,
+     "moves": [
+      "x-scissor",
+      "iron-head",
+      "night-slash",
+      "bullet-punch"
+     ],
+     "ability": "technician"
+    }
+   ]
+  }
+ ],
+ "21": [
+  {
+   "name": {
+    "en": "Anthony",
+    "de": "Anthony"
+   },
+   "class": {
+    "en": "Youngster",
+    "de": "Knirps",
+    "fr": "Gamin",
+    "es": "Joven",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 240,
+     "level": 15,
+     "moves": [
+      "ember",
+      "smokescreen",
+      "feint-attack",
+      "fire-spin"
+     ],
+     "ability": "flame-body"
+    },
+    {
+     "pokemonId": 734,
+     "level": 16,
+     "moves": [
+      "pursuit",
+      "sand-attack",
+      "odor-sleuth",
+      "bide"
+     ],
+     "ability": "strong-jaw"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "William",
+    "de": "William"
+   },
+   "class": {
+    "en": "Pokémon Breeder",
+    "de": "Pokémon-Züchter",
+    "fr": "Éleveur",
+    "es": "Criapokémon",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 185,
+     "level": 17,
+     "moves": [
+      "flail",
+      "low-kick",
+      "rock-throw",
+      "mimic"
+     ],
+     "ability": "sturdy"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "class": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "team": [
+    {
+     "pokemonId": 96,
+     "level": 17,
+     "moves": [
+      "disable",
+      "confusion",
+      "headbutt",
+      "poison-gas"
+     ],
+     "ability": "insomnia"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Dorka",
+    "de": "Dorka"
+   },
+   "class": {
+    "en": "Beauty",
+    "de": "Schönheit",
+    "fr": "Canon",
+    "es": "\u0001",
+    "it": "Bellezza"
+   },
+   "team": [
+    {
+     "pokemonId": 104,
+     "level": 17,
+     "moves": [
+      "bone-club",
+      "headbutt",
+      "leer",
+      "focus-energy"
+     ],
+     "ability": "lightning-rod"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Sonja",
+    "de": "Sonja"
+   },
+   "class": {
+    "en": "Dancer",
+    "de": "Tänzerin",
+    "fr": "Danseuse",
+    "es": "Bailarina",
+    "it": "Ballerina"
+   },
+   "team": [
+    {
+     "pokemonId": 10124,
+     "level": 17,
+     "moves": [
+      "peck",
+      "helping-hand",
+      "air-cutter",
+      "baton-pass"
+     ],
+     "ability": "dancer"
+    }
+   ]
+  }
+ ],
+ "22": [
+  {
+   "name": {
+    "en": "Pierre",
+    "de": "Pierre"
+   },
+   "class": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 283,
+     "level": 19,
+     "moves": [
+      "quick-attack",
+      "sweet-scent",
+      "water-sport",
+      "bubble-beam"
+     ],
+     "ability": "swift-swim"
+    },
+    {
+     "pokemonId": 751,
+     "level": 19,
+     "moves": [
+      "infestation",
+      "spider-web",
+      "bug-bite",
+      "bubble-beam"
+     ],
+     "ability": "water-bubble"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Schwimmerin",
+    "de": "Schwimmerin"
+   },
+   "class": {
+    "en": "Swimmer",
+    "de": "Schwimmerin",
+    "fr": "Nageuse",
+    "es": "Nadadora",
+    "it": "Nuotatrice"
+   },
+   "team": [
+    {
+     "pokemonId": 594,
+     "level": 19,
+     "moves": [
+      "aqua-ring",
+      "aqua-jet",
+      "double-slap",
+      "heal-pulse"
+     ],
+     "ability": "healer"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Marco",
+    "de": "Marco"
+   },
+   "class": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 747,
+     "level": 19,
+     "moves": [
+      "peck",
+      "bite",
+      "toxic-spikes",
+      "wide-guard"
+     ],
+     "ability": "merciless"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Clemence",
+    "de": "Clemence"
+   },
+   "class": {
+    "en": "Swimmer",
+    "de": "Schwimmerin",
+    "fr": "Nageuse",
+    "es": "Nadadora",
+    "it": "Nuotatrice"
+   },
+   "team": [
+    {
+     "pokemonId": 90,
+     "level": 18,
+     "moves": [
+      "withdraw",
+      "supersonic",
+      "icicle-spear",
+      "protect"
+     ],
+     "ability": "skill-link"
+    },
+    {
+     "pokemonId": 222,
+     "level": 19,
+     "moves": [
+      "recover",
+      "bubble-beam",
+      "refresh",
+      "ancient-power"
+     ],
+     "ability": "hustle"
+    }
+   ]
+  }
+ ],
+ "23": [
+  {
+   "name": {
+    "en": "Gareth",
+    "de": "Gareth"
+   },
+   "class": {
+    "en": "Hiker",
+    "de": "Wanderer",
+    "fr": "Montagnard",
+    "es": "Montañero",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 126,
+     "level": 19,
+     "moves": [
+      "smokescreen",
+      "feint-attack",
+      "fire-spin",
+      "clear-smog"
+     ],
+     "ability": "flame-body"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Babsi",
+    "de": "Babsi"
+   },
+   "class": {
+    "en": "Sightseer",
+    "de": "Urlauberin",
+    "fr": "Vacancière",
+    "es": "Veraneante",
+    "it": "Vacanziera"
+   },
+   "team": [
+    {
+     "pokemonId": 52,
+     "level": 19,
+     "moves": [
+      "bite",
+      "fake-out",
+      "fury-swipes",
+      "screech"
+     ],
+     "ability": "technician"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Phil",
+    "de": "Phil"
+   },
+   "class": {
+    "en": "Ace Trainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "\u0001",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 64,
+     "level": 21,
+     "moves": [
+      "psybeam",
+      "disable"
+     ],
+     "ability": "inner-focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Oscar",
+    "de": "Oscar"
+   },
+   "class": {
+    "en": "Hiker",
+    "de": "Wanderer",
+    "fr": "Montagnard",
+    "es": "Montañero",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 524,
+     "level": 18,
+     "moves": [
+      "sand-attack",
+      "headbutt",
+      "rock-blast",
+      "mud-slap"
+     ],
+     "ability": "weak-armor"
+    },
+    {
+     "pokemonId": 66,
+     "level": 19,
+     "moves": [
+      "foresight",
+      "low-sweep",
+      "seismic-toss",
+      "revenge"
+     ],
+     "ability": "no-guard"
+    }
+   ]
+  }
+ ],
+ "24": [
+  {
+   "name": {
+    "en": "Aymeric",
+    "de": "Aymeric"
+   },
+   "class": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 72,
+     "level": 18,
+     "moves": [
+      "constrict",
+      "acid",
+      "toxic-spikes",
+      "water-pulse"
+     ],
+     "ability": "clear-body"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lio",
+    "de": "Lio"
+   },
+   "class": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 746,
+     "level": 18,
+     "moves": [
+      "helping-hand",
+      "feint-attack",
+      "brine",
+      "aqua-ring"
+     ],
+     "ability": "schooling"
+    },
+    {
+     "pokemonId": 339,
+     "level": 18,
+     "moves": [
+      "water-gun",
+      "mud-bomb",
+      "amnesia",
+      "water-pulse"
+     ],
+     "ability": "oblivious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Stefanie",
+    "de": "Stefanie"
+   },
+   "class": {
+    "en": "Swimmer",
+    "de": "Schwimmerin",
+    "fr": "Nageuse",
+    "es": "Nadadora",
+    "it": "Nuotatrice"
+   },
+   "team": [
+    {
+     "pokemonId": 456,
+     "level": 18,
+     "moves": [
+      "water-gun",
+      "attract",
+      "rain-dance",
+      "gust"
+     ],
+     "ability": "storm-drain"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Schwimmerin",
+    "de": "Schwimmerin"
+   },
+   "class": {
+    "en": "Swimmer",
+    "de": "Schwimmerin",
+    "fr": "Nageuse",
+    "es": "Nadadora",
+    "it": "Nuotatrice"
+   },
+   "team": [
+    {
+     "pokemonId": 222,
+     "level": 18,
+     "moves": [
+      "recover",
+      "bubble-beam",
+      "refresh",
+      "ancient-power"
+     ],
+     "ability": "hustle"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Yuki",
+    "de": "Yuki"
+   },
+   "class": {
+    "en": "Swimmer",
+    "de": "Schwimmerin",
+    "fr": "Nageuse",
+    "es": "Nadadora",
+    "it": "Nuotatrice"
+   },
+   "team": [
+    {
+     "pokemonId": 370,
+     "level": 18,
+     "moves": [
+      "clamp",
+      "water-gun",
+      "whirlpool",
+      "iron-defense"
+     ],
+     "ability": "shell-armor"
+    },
+    {
+     "pokemonId": 370,
+     "level": 18,
+     "moves": [
+      "agility",
+      "draining-kiss",
+      "lucky-chant",
+      "water-pulse"
+     ],
+     "ability": "swift-swim"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Schwimmerin",
+    "de": "Schwimmerin"
+   },
+   "class": {
+    "en": "Swimmer",
+    "de": "Schwimmerin",
+    "fr": "Nageuse",
+    "es": "Nadadora",
+    "it": "Nuotatrice"
+   },
+   "team": [
+    {
+     "pokemonId": 118,
+     "level": 13,
+     "moves": [
+      "water-sport",
+      "supersonic",
+      "horn-attack",
+      "flail"
+     ],
+     "ability": "water-veil"
+    }
+   ]
+  }
+ ],
+ "25": [
+  {
+   "name": {
+    "en": "Inga",
+    "de": "Inga"
+   },
+   "class": {
+    "en": "Backpacker",
+    "de": "Backpackerin",
+    "fr": "Randonneuse",
+    "es": "Mochilera",
+    "it": "Giramondo"
+   },
+   "team": [
+    {
+     "pokemonId": 133,
+     "level": 20,
+     "moves": [
+      "quick-attack",
+      "bite",
+      "swift",
+      "refresh"
+     ],
+     "ability": "run-away"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Marvin",
+    "de": "Marvin"
+   },
+   "class": {
+    "en": "Rising Star",
+    "de": "Trainerhoffnung",
+    "fr": "Dresseur Prometteur",
+    "es": "Entrenador Promesa",
+    "it": "Giovane speranza"
+   },
+   "team": [
+    {
+     "pokemonId": 761,
+     "level": 20,
+     "moves": [
+      "play-nice",
+      "rapid-spin",
+      "razor-leaf",
+      "sweet-scent"
+     ],
+     "ability": "oblivious"
+    },
+    {
+     "pokemonId": 732,
+     "level": 21,
+     "moves": [
+      "rock-smash",
+      "supersonic",
+      "pluck",
+      "roost"
+     ],
+     "ability": "skill-link"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Oliana",
+    "de": "Oliana"
+   },
+   "class": {
+    "en": "Rising Star",
+    "de": "Trainerhoffnung",
+    "fr": "Dresseur Prometteur",
+    "es": "Entrenador Promesa",
+    "it": "Giovane speranza"
+   },
+   "team": [
+    {
+     "pokemonId": 241,
+     "level": 21,
+     "moves": [
+      "stomp",
+      "milk-drink",
+      "bide",
+      "rollout"
+     ],
+     "ability": "thick-fat"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Cyril",
+    "de": "Cyril"
+   },
+   "class": {
+    "en": "Scientist",
+    "de": "Forscher",
+    "fr": "Scientifique",
+    "es": "Científico",
+    "it": "Scienziato"
+   },
+   "team": [
+    {
+     "pokemonId": 566,
+     "level": 20,
+     "moves": [
+      "double-team",
+      "scary-face",
+      "pluck",
+      "ancient-power"
+     ],
+     "ability": "defeatist"
+    },
+    {
+     "pokemonId": 410,
+     "level": 20,
+     "moves": [
+      "taunt",
+      "metal-sound",
+      "take-down",
+      "iron-defense"
+     ],
+     "ability": "sturdy"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Florian",
+    "de": "Florian"
+   },
+   "class": {
+    "en": "Golfer",
+    "de": "Golfer",
+    "fr": "Golfeur",
+    "es": "Golfista",
+    "it": "Golfista"
+   },
+   "team": [
+    {
+     "pokemonId": 744,
+     "level": 20,
+     "moves": [
+      "bite",
+      "howl",
+      "rock-throw",
+      "odor-sleuth"
+     ],
+     "ability": "keen-eye"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Alena",
+    "de": "Alena"
+   },
+   "class": {
+    "en": "Golfer",
+    "de": "Golferin",
+    "fr": "Golfeuse",
+    "es": "Golfista",
+    "it": "Golfista"
+   },
+   "team": [
+    {
+     "pokemonId": 10107,
+     "level": 20,
+     "moves": [
+      "bite",
+      "fake-out",
+      "fury-swipes",
+      "screech"
+     ],
+     "ability": "pickup"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Tim&nbsp;und&nbsp;Jonathan",
+    "de": "Tim&nbsp;und&nbsp;Jonathan"
+   },
+   "class": {
+    "en": "Karate Family",
+    "de": "Karate-Familie",
+    "fr": "Karatékas Sr et Jr",
+    "es": "Familia Karateka",
+    "it": "Famiglia Karate"
+   },
+   "team": [
+    {
+     "pokemonId": 66,
+     "level": 19,
+     "moves": [
+      "karate-chop",
+      "foresight"
+     ],
+     "ability": "no-guard"
+    },
+    {
+     "pokemonId": 66,
+     "level": 21,
+     "moves": [
+      "karate-chop",
+      "leer"
+     ],
+     "ability": "no-guard"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Ass-Trainer Z",
+    "de": "Ass-Trainer Z"
+   },
+   "class": {
+    "en": "Ace Trainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "\u0001",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 278,
+     "level": 21,
+     "moves": [
+      "air-cutter",
+      "water-pulse",
+      "quick-attack"
+     ],
+     "ability": "hydration"
+    },
+    {
+     "pokemonId": 22,
+     "level": 22,
+     "moves": [
+      "aerial-ace",
+      "pursuit",
+      "fury-attack"
+     ],
+     "item": "flyinium-z--held",
+     "ability": "keen-eye"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Anabel",
+    "de": "Anabel"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
+   },
+   "team": [
+    {
+     "pokemonId": 65,
+     "level": 61,
+     "moves": [
+      "psychic",
+      "focus-blast",
+      "psyshock",
+      "disable"
+     ],
+     "ability": "inner-focus"
+    },
+    {
+     "pokemonId": 461,
+     "level": 61,
+     "moves": [
+      "night-slash",
+      "quick-attack",
+      "x-scissor",
+      "brick-break"
+     ],
+     "ability": "pressure"
+    },
+    {
+     "pokemonId": 429,
+     "level": 61,
+     "moves": [
+      "shadow-ball",
+      "dazzling-gleam",
+      "energy-ball",
+      "thunderbolt"
+     ],
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 373,
+     "level": 61,
+     "moves": [
+      "dragon-claw",
+      "zen-headbutt",
+      "fire-fang",
+      "thunder-fang"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 143,
+     "level": 61,
+     "moves": [
+      "body-slam",
+      "crunch",
+      "heavy-slam",
+      "yawn"
+     ],
+     "ability": "immunity"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Matsurika",
+    "de": "Matsurika"
+   },
+   "class": {
+    "en": "Captain",
+    "de": "Captain",
+    "fr": "Capitaine",
+    "es": "Capitana",
+    "it": "Capitano"
+   },
+   "team": [
+    {
+     "pokemonId": 707,
+     "level": 61,
+     "moves": [
+      "dazzling-gleam",
+      "flash-cannon",
+      "light-screen",
+      "reflect"
+     ],
+     "ability": "prankster"
+    },
+    {
+     "pokemonId": 210,
+     "level": 61,
+     "moves": [
+      "crunch",
+      "play-rough",
+      "earthquake",
+      "stone-edge"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 756,
+     "level": 61,
+     "moves": [
+      "spore",
+      "moonblast",
+      "dream-eater",
+      "giga-drain"
+     ],
+     "ability": "effect-spore"
+    },
+    {
+     "pokemonId": 40,
+     "level": 61,
+     "moves": [
+      "dazzling-gleam",
+      "hyper-voice",
+      "flamethrower",
+      "ice-beam"
+     ],
+     "ability": "competitive"
+    },
+    {
+     "pokemonId": 743,
+     "level": 61,
+     "moves": [
+      "pollen-puff",
+      "dazzling-gleam",
+      "psychic",
+      "energy-ball"
+     ],
+     "ability": "shield-dust"
+    }
+   ]
+  }
+ ],
+ "27": [
+  {
+   "name": {
+    "en": "Maho",
+    "de": "Maho"
+   },
+   "class": {
+    "en": "Captain",
+    "de": "Captain",
+    "fr": "Capitaine",
+    "es": "Capitana",
+    "it": "Capitano"
+   },
+   "team": [
+    {
+     "pokemonId": 708,
+     "level": 26,
+     "moves": [
+      "leech-seed",
+      "feint-attack",
+      "confuse-ray",
+      "astonish"
+     ],
+     "ability": "natural-cure"
+    },
+    {
+     "pokemonId": 756,
+     "level": 26,
+     "moves": [
+      "ingrain",
+      "mega-drain",
+      "sleep-powder",
+      "astonish"
+     ],
+     "ability": "effect-spore"
+    },
+    {
+     "pokemonId": 762,
+     "level": 27,
+     "moves": [
+      "teeter-dance",
+      "magical-leaf",
+      "double-slap",
+      "rapid-spin"
+     ],
+     "ability": "leaf-guard"
+    }
+   ]
+  }
+ ],
+ "28": [
+  {
+   "name": {
+    "en": "James",
+    "de": "James"
+   },
+   "class": {
+    "en": "Worker",
+    "de": "Arbeiter",
+    "fr": "Ouvrier",
+    "es": "Operario",
+    "it": "Lavoratore"
+   },
+   "team": [
+    {
+     "pokemonId": 10105,
+     "level": 22,
+     "moves": [
+      "mud-slap",
+      "magnitude",
+      "bulldoze",
+      "sucker-punch"
+     ],
+     "ability": "tangling-hair"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Tadasu",
+    "de": "Tadasu"
+   },
+   "class": {
+    "en": "Worker",
+    "de": "Arbeiter",
+    "fr": "Ouvrier",
+    "es": "Operario",
+    "it": "Lavoratore"
+   },
+   "team": [
+    {
+     "pokemonId": 524,
+     "level": 21,
+     "moves": [
+      "headbutt",
+      "rock-blast",
+      "mud-slap",
+      "iron-defense"
+     ],
+     "ability": "weak-armor"
+    },
+    {
+     "pokemonId": 749,
+     "level": 22,
+     "moves": [
+      "bulldoze",
+      "double-kick",
+      "stomp",
+      "bide"
+     ],
+     "ability": "stamina"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Fabrice",
+    "de": "Fabrice"
+   },
+   "class": {
+    "en": "Worker",
+    "de": "Arbeiter",
+    "fr": "Ouvrier",
+    "es": "Operario",
+    "it": "Lavoratore"
+   },
+   "team": [
+    {
+     "pokemonId": 66,
+     "level": 22,
+     "moves": [
+      "low-sweep",
+      "seismic-toss",
+      "revenge",
+      "knock-off"
+     ],
+     "ability": "guts"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Schwarzgurt Z",
+    "de": "Schwarzgurt Z"
+   },
+   "class": {
+    "en": "Black Belt",
+    "de": "Schwarzgurt",
+    "fr": "\u0001",
+    "es": "Cinturón Negro",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 297,
+     "level": 23,
+     "moves": [
+      "force-palm",
+      "knock-off"
+     ],
+     "item": "fightinium-z--held",
+     "ability": "thick-fat"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "class": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "team": [
+    {
+     "pokemonId": 757,
+     "level": 22,
+     "moves": [
+      "sweet-scent",
+      "dragon-rage",
+      "smog",
+      "double-slap"
+     ],
+     "ability": "corrosion"
+    },
+    {
+     "pokemonId": 753,
+     "level": 22,
+     "moves": [
+      "leafage",
+      "razor-leaf",
+      "growth",
+      "ingrain"
+     ],
+     "ability": "leaf-guard"
+    }
+   ],
+   "double": true
+  },
+  {
+   "name": {
+    "en": "Tali Z",
+    "de": "Tali Z"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
+   },
+   "team": [
+    {
+     "pokemonId": 25,
+     "level": 23,
+     "moves": [
+      "electro-ball",
+      "quick-attack"
+     ],
+     "ability": "static"
+    },
+    {
+     "pokemonId": 133,
+     "level": 23,
+     "moves": [
+      "quick-attack",
+      "bite"
+     ],
+     "ability": "run-away"
+    },
+    {
+     "pokemonId": 729,
+     "level": 24,
+     "moves": [
+      "bubble-beam",
+      "disarming-voice"
+     ],
+     "item": "waterium-z--held",
+     "ability": "torrent"
+    }
+   ],
+   "variant": "starter-fire",
+   "double": true
+  },
+  {
+   "name": {
+    "en": "Tali Z",
+    "de": "Tali Z"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
+   },
+   "team": [
+    {
+     "pokemonId": 25,
+     "level": 23,
+     "moves": [
+      "electro-ball",
+      "quick-attack"
+     ],
+     "ability": "static"
+    },
+    {
+     "pokemonId": 133,
+     "level": 23,
+     "moves": [
+      "quick-attack",
+      "bite"
+     ],
+     "ability": "run-away"
+    },
+    {
+     "pokemonId": 723,
+     "level": 24,
+     "moves": [
+      "razor-leaf",
+      "pluck"
+     ],
+     "item": "grassium-z--held",
+     "ability": "overgrow"
+    }
+   ],
+   "variant": "starter-water",
+   "double": true
+  },
+  {
+   "name": {
+    "en": "Tali Z",
+    "de": "Tali Z"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
+   },
+   "team": [
+    {
+     "pokemonId": 25,
+     "level": 23,
+     "moves": [
+      "electro-ball",
+      "quick-attack"
+     ],
+     "ability": "static"
+    },
+    {
+     "pokemonId": 133,
+     "level": 23,
+     "moves": [
+      "quick-attack",
+      "bite"
+     ],
+     "ability": "run-away"
+    },
+    {
+     "pokemonId": 726,
+     "level": 24,
+     "moves": [
+      "fire-fang",
+      "bite"
+     ],
+     "item": "firium-z--held",
+     "ability": "blaze"
+    }
+   ],
+   "variant": "starter-grass",
+   "double": true
+  }
+ ],
+ "29": [
+  {
+   "name": {
+    "en": "Greg",
+    "de": "Greg"
+   },
+   "class": {
+    "en": "Police Officer",
+    "de": "Polizist",
+    "fr": "\u0001",
+    "es": "Policía",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 58,
+     "level": 24,
+     "moves": [
+      "flame-wheel",
+      "reversal",
+      "fire-fang",
+      "take-down"
+     ],
+     "ability": "intimidate"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Matthias",
+    "de": "Matthias"
+   },
+   "class": {
+    "en": "Fisher",
+    "de": "Angler",
+    "fr": "Pêcheur",
+    "es": "Pescador",
+    "it": "Pescatore"
+   },
+   "team": [
+    {
+     "pokemonId": 170,
+     "level": 23,
+     "moves": [
+      "water-gun",
+      "confuse-ray",
+      "bubble-beam",
+      "spark"
+     ],
+     "ability": "volt-absorb"
+    }
+   ]
+  }
+ ],
+ "31": [
+  {
+   "name": {
+    "en": "Harrison",
+    "de": "Harrison"
+   },
+   "class": {
+    "en": "Gentleman",
+    "de": "Gentleman",
+    "fr": "Gentleman",
+    "es": "\u0001",
+    "it": "Gentiluomo"
+   },
+   "team": [
+    {
+     "pokemonId": 197,
+     "level": 23,
+     "moves": [
+      "baby-doll-eyes",
+      "quick-attack",
+      "confuse-ray",
+      "feint-attack"
+     ],
+     "ability": "synchronize"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Diego",
+    "de": "Diego"
+   },
+   "class": {
+    "en": "Preschooler",
+    "de": "Vorschüler",
+    "fr": "Petit",
+    "es": "Preescolar",
+    "it": "Bimbo"
+   },
+   "team": [
+    {
+     "pokemonId": 39,
+     "level": 21,
+     "moves": [
+      "disarming-voice",
+      "disable",
+      "double-slap",
+      "rollout"
+     ],
+     "ability": "competitive"
+    },
+    {
+     "pokemonId": 166,
+     "level": 22,
+     "moves": [
+      "reflect",
+      "safeguard",
+      "mach-punch",
+      "silver-wind"
+     ],
+     "ability": "early-bird"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Margaret",
+    "de": "Margaret"
+   },
+   "class": {
+    "en": "Madame",
+    "de": "Dame",
+    "fr": "Mondaine",
+    "es": "\u0001",
+    "it": "Madame"
+   },
+   "team": [
+    {
+     "pokemonId": 764,
+     "level": 23,
+     "moves": [
+      "growth",
+      "wrap",
+      "sweet-kiss",
+      "natural-gift"
+     ],
+     "ability": "triage"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Malu",
+    "de": "Malu"
+   },
+   "class": {
+    "en": "Punk Girl",
+    "de": "Punkerin",
+    "fr": "Vaurienne",
+    "es": "Chica Mala",
+    "it": "Ribelle"
+   },
+   "team": [
+    {
+     "pokemonId": 168,
+     "level": 23,
+     "moves": [
+      "scary-face",
+      "night-shade",
+      "shadow-sneak",
+      "fury-swipes"
+     ],
+     "ability": "swarm"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rüpel&nbsp;A",
+    "de": "Rüpel&nbsp;A"
+   },
+   "class": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "team": [
+    {
+     "pokemonId": 10092,
+     "level": 23,
+     "moves": [
+      "bite",
+      "pursuit",
+      "hyper-fang",
+      "assurance"
+     ],
+     "ability": "hustle"
+    }
+   ]
+  }
+ ],
+ "32": [
+  {
+   "name": {
+    "de": "Fran",
+    "en": "Plumeria",
+    "fr": "Apocyne",
+    "es": "Francine",
+    "it": "Plumeria"
+   },
+   "class": {
+    "en": "Team Skull Admin",
+    "de": "Skull-Vorstand",
+    "fr": "Admin Team Skull",
+    "es": "Comandante Skull",
+    "it": "Ufficiale Team Skull"
+   },
+   "levelCapId": 13,
+   "team": [
+    {
+     "pokemonId": 42,
+     "level": 25,
+     "moves": [
+      "air-cutter",
+      "confuse-ray"
+     ],
+     "ability": "inner-focus",
+     "nature": "jolly"
+    },
+    {
+     "pokemonId": 757,
+     "level": 26,
+     "moves": [
+      "flame-burst",
+      "double-slap",
+      "poison-gas"
+     ],
+     "ability": "corrosion",
+     "nature": "hasty"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bertrand",
+    "de": "Bertrand"
+   },
+   "class": {
+    "en": "Fisher",
+    "de": "Angler",
+    "fr": "Pêcheur",
+    "es": "Pescador",
+    "it": "Pescatore"
+   },
+   "team": [
+    {
+     "pokemonId": 120,
+     "level": 23,
+     "moves": [
+      "psywave",
+      "swift",
+      "bubble-beam",
+      "camouflage"
+     ],
+     "ability": "illuminate"
+    },
+    {
+     "pokemonId": 130,
+     "level": 23,
+     "moves": [
+      "bite",
+      "thrash",
+      "leer"
+     ],
+     "ability": "intimidate"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Kenji",
+    "de": "Kenji"
+   },
+   "class": {
+    "en": "Black Belt",
+    "de": "Schwarzgurt",
+    "fr": "\u0001",
+    "es": "Cinturón Negro",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 297,
+     "level": 24,
+     "moves": [
+      "force-palm",
+      "whirlwind",
+      "knock-off",
+      "vital-throw"
+     ],
+     "ability": "guts"
+    }
+   ]
+  }
+ ],
+ "33": [
+  {
+   "name": {
+    "en": "Schwimmerin",
+    "de": "Schwimmerin"
+   },
+   "class": {
+    "en": "Swimmer",
+    "de": "Schwimmerin",
+    "fr": "Nageuse",
+    "es": "Nadadora",
+    "it": "Nuotatrice"
+   },
+   "team": [
+    {
+     "pokemonId": 771,
+     "level": 25,
+     "moves": [
+      "safeguard",
+      "counter",
+      "purify",
+      "curse"
+     ],
+     "ability": "innards-out"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Ozi",
+    "de": "Ozi"
+   },
+   "class": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 130,
+     "level": 25,
+     "moves": [
+      "bite",
+      "thrash",
+      "leer",
+      "twister"
+     ],
+     "ability": "intimidate"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Nami",
+    "de": "Nami"
+   },
+   "class": {
+    "en": "Swimmer",
+    "de": "Schwimmerin",
+    "fr": "Nageuse",
+    "es": "Nadadora",
+    "it": "Nuotatrice"
+   },
+   "team": [
+    {
+     "pokemonId": 456,
+     "level": 24,
+     "moves": [
+      "attract",
+      "rain-dance",
+      "gust",
+      "water-pulse"
+     ],
+     "ability": "swift-swim"
+    },
+    {
+     "pokemonId": 90,
+     "level": 25,
+     "moves": [
+      "icicle-spear",
+      "protect",
+      "leer",
+      "clamp"
+     ],
+     "ability": "skill-link"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Nami",
+    "de": "Nami"
+   },
+   "class": {
+    "en": "Swimmer",
+    "de": "Schwimmerin",
+    "fr": "Nageuse",
+    "es": "Nadadora",
+    "it": "Nuotatrice"
+   },
+   "team": [
+    {
+     "pokemonId": 118,
+     "level": 25,
+     "moves": [
+      "flail",
+      "water-pulse",
+      "aqua-ring",
+      "fury-attack"
+     ],
+     "ability": "swift-swim"
+    },
+    {
+     "pokemonId": 120,
+     "level": 25,
+     "moves": [
+      "swift",
+      "bubble-beam",
+      "camouflage",
+      "gyro-ball"
+     ],
+     "ability": "natural-cure"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Alberto",
+    "de": "Alberto"
+   },
+   "class": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 278,
+     "level": 24,
+     "moves": [
+      "mist",
+      "water-pulse",
+      "quick-attack",
+      "air-cutter"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 339,
+     "level": 25,
+     "moves": [
+      "water-pulse",
+      "magnitude",
+      "rest",
+      "snore"
+     ],
+     "ability": "oblivious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Becca",
+    "de": "Becca"
+   },
+   "class": {
+    "en": "Swimmer",
+    "de": "Schwimmerin",
+    "fr": "Nageuse",
+    "es": "Nadadora",
+    "it": "Nuotatrice"
+   },
+   "team": [
+    {
+     "pokemonId": 54,
+     "level": 25,
+     "moves": [
+      "water-pulse",
+      "disable",
+      "screech",
+      "zen-headbutt"
+     ],
+     "ability": "damp"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Enrique",
+    "de": "Enrique"
+   },
+   "class": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 746,
+     "level": 25,
+     "moves": [
+      "brine",
+      "aqua-ring",
+      "tearful-look",
+      "take-down"
+     ],
+     "ability": "schooling"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Schwimmerin",
+    "de": "Schwimmerin"
+   },
+   "class": {
+    "en": "Eevee users",
+    "de": "Folipurba-Profi",
+    "fr": "l'Expert en \u0001",
+    "es": "Experto en \u0001",
+    "it": "Esperto di \u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 470,
+     "level": 55,
+     "moves": [
+      "synthesis",
+      "sunny-day",
+      "last-resort",
+      "leaf-blade"
+     ],
+     "ability": "leaf-guard"
+    }
+   ]
+  }
+ ],
+ "34": [
+  {
+   "name": {
+    "de": "Yasu",
+    "en": "Island Kahuna Nanu",
+    "fr": "Danh",
+    "es": "Denio",
+    "it": "Augusto"
+   },
+   "class": {
+    "en": "Island Kahuna",
+    "de": "Inselkönig",
+    "fr": "Doyen",
+    "es": "Kahuna",
+    "it": "Kahuna"
+   },
+   "levelCapId": 23,
+   "team": [
+    {
+     "pokemonId": 302,
+     "level": 38,
+     "moves": [
+      "power-gem",
+      "shadow-ball",
+      "fake-out"
+     ],
+     "ability": "keen-eye",
+     "nature": "impish"
+    },
+    {
+     "pokemonId": 552,
+     "level": 38,
+     "moves": [
+      "crunch",
+      "assurance",
+      "swagger",
+      "earthquake"
+     ],
+     "ability": "intimidate",
+     "nature": "jolly"
+    },
+    {
+     "pokemonId": 10108,
+     "level": 39,
+     "moves": [
+      "power-gem",
+      "fake-out",
+      "dark-pulse"
+     ],
+     "item": "darkinium-z--held",
+     "ability": "fur-coat",
+     "nature": "timid"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Tali",
+    "en": "Hau",
+    "fr": "Tili",
+    "es": "Tilo",
+    "it": "Hau"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 15,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 10100,
+     "level": 28,
+     "moves": [
+      "electro-ball",
+      "quick-attack",
+      "psychic"
+     ],
+     "ability": "surge-surfer",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 136,
+     "level": 28,
+     "moves": [
+      "fire-fang",
+      "quick-attack"
+     ],
+     "ability": "flash-fire",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 729,
+     "level": 29,
+     "moves": [
+      "bubble-beam",
+      "disarming-voice"
+     ],
+     "item": "waterium-z--held",
+     "ability": "torrent",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Tali",
+    "en": "Hau",
+    "fr": "Tili",
+    "es": "Tilo",
+    "it": "Hau"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 15,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 10100,
+     "level": 28,
+     "moves": [
+      "electro-ball",
+      "quick-attack",
+      "psychic"
+     ],
+     "ability": "surge-surfer",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 134,
+     "level": 28,
+     "moves": [
+      "water-pulse",
+      "quick-attack"
+     ],
+     "ability": "water-absorb",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 723,
+     "level": 29,
+     "moves": [
+      "razor-leaf",
+      "pluck"
+     ],
+     "item": "grassium-z--held",
+     "ability": "overgrow",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Tali",
+    "en": "Hau",
+    "fr": "Tili",
+    "es": "Tilo",
+    "it": "Hau"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 15,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 10100,
+     "level": 28,
+     "moves": [
+      "electro-ball",
+      "quick-attack",
+      "psychic"
+     ],
+     "ability": "surge-surfer",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 470,
+     "level": 28,
+     "moves": [
+      "giga-drain",
+      "quick-attack"
+     ],
+     "ability": "leaf-guard",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 726,
+     "level": 29,
+     "moves": [
+      "fire-fang",
+      "bite"
+     ],
+     "item": "firium-z--held",
+     "ability": "blaze",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Malcom",
+    "de": "Malcom"
+   },
+   "class": {
+    "en": "Janitor",
+    "de": "Hausmeister",
+    "fr": "Nettoyeur",
+    "es": "Limpiador",
+    "it": "Netturbino"
+   },
+   "team": [
+    {
+     "pokemonId": 568,
+     "level": 26,
+     "moves": [
+      "mud-bomb",
+      "stockpile",
+      "swallow",
+      "take-down"
+     ],
+     "ability": "sticky-hold"
+    },
+    {
+     "pokemonId": 568,
+     "level": 27,
+     "moves": [
+      "mud-bomb",
+      "stockpile",
+      "swallow",
+      "take-down"
+     ],
+     "ability": "sticky-hold"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Gerald",
+    "de": "Gerald"
+   },
+   "class": {
+    "en": "Janitor",
+    "de": "Hausmeister",
+    "fr": "Nettoyeur",
+    "es": "Limpiador",
+    "it": "Netturbino"
+   },
+   "team": [
+    {
+     "pokemonId": 10113,
+     "level": 27,
+     "moves": [
+      "acid-spray",
+      "poison-fang",
+      "minimize",
+      "fling"
+     ],
+     "ability": "gluttony"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Linus",
+    "de": "Linus"
+   },
+   "class": {
+    "en": "Ace Trainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "\u0001",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 10112,
+     "level": 29,
+     "moves": [
+      "poison-fang",
+      "minimize",
+      "fling",
+      "knock-off"
+     ],
+     "ability": "poison-touch"
+    }
+   ]
+  }
+ ],
+ "35": [
+  {
+   "name": {
+    "de": "Bromley",
+    "en": "Guzma",
+    "fr": "Guzma",
+    "es": "Guzmán",
+    "it": "Guzman"
+   },
+   "class": {
+    "en": "Team Skull Boss",
+    "de": "Skull-Boss",
+    "fr": "Boss Team Skull",
+    "es": "Jefe del Team Skull",
+    "it": "Capo Team Skull"
+   },
+   "levelCapId": 18,
+   "team": [
+    {
+     "pokemonId": 768,
+     "level": 31,
+     "moves": [
+      "swords-dance",
+      "razor-shell",
+      "first-impression"
+     ],
+     "ability": "emergency-exit",
+     "nature": "adamant"
+    },
+    {
+     "pokemonId": 168,
+     "level": 30,
+     "moves": [
+      "fell-stinger",
+      "sucker-punch",
+      "shadow-sneak",
+      "infestation"
+     ],
+     "ability": "swarm",
+     "nature": "adamant"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Ulf",
+    "de": "Ulf"
+   },
+   "class": {
+    "en": "Sightseer",
+    "de": "Urlauber",
+    "fr": "Vacancier",
+    "es": "Veraneante",
+    "it": "Vacanziere"
+   },
+   "team": [
+    {
+     "pokemonId": 53,
+     "level": 27,
+     "moves": [
+      "fury-swipes",
+      "screech",
+      "feint-attack",
+      "taunt"
+     ],
+     "ability": "limber"
+    },
+    {
+     "pokemonId": 105,
+     "level": 26,
+     "moves": [
+      "leer",
+      "focus-energy",
+      "bonemerang",
+      "rage"
+     ],
+     "ability": "rock-head"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Sally",
+    "de": "Sally"
+   },
+   "class": {
+    "en": "Preschooler",
+    "de": "Vorschülerin",
+    "fr": "Petite",
+    "es": "Preescolar",
+    "it": "Bimba"
+   },
+   "team": [
+    {
+     "pokemonId": 173,
+     "level": 26,
+     "moves": [
+      "sing",
+      "sweet-kiss",
+      "copycat",
+      "magical-leaf"
+     ],
+     "ability": "cute-charm"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Claudia",
+    "de": "Claudia"
+   },
+   "class": {
+    "en": "Sightseer",
+    "de": "Urlauberin",
+    "fr": "Vacancière",
+    "es": "Veraneante",
+    "it": "Vacanziera"
+   },
+   "team": [
+    {
+     "pokemonId": 20,
+     "level": 26,
+     "moves": [
+      "pursuit",
+      "hyper-fang",
+      "assurance",
+      "crunch"
+     ],
+     "ability": "run-away"
+    },
+    {
+     "pokemonId": 26,
+     "level": 27,
+     "moves": [
+      "thunder-shock",
+      "tail-whip",
+      "quick-attack",
+      "thunderbolt"
+     ],
+     "ability": "static"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Charlie",
+    "de": "Charlie"
+   },
+   "class": {
+    "en": "Rising Star",
+    "de": "Trainerhoffnung",
+    "fr": "Dresseur Prometteur",
+    "es": "Entrenador Promesa",
+    "it": "Giovane speranza"
+   },
+   "team": [
+    {
+     "pokemonId": 10,
+     "level": 29,
+     "moves": [
+      "tackle",
+      "string-shot",
+      "bug-bite"
+     ],
+     "ability": "shield-dust"
+    },
+    {
+     "pokemonId": 13,
+     "level": 30,
+     "moves": [
+      "poison-sting",
+      "string-shot",
+      "bug-bite"
+     ],
+     "ability": "shield-dust"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jenny",
+    "de": "Jenny"
+   },
+   "class": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 16,
+     "level": 27,
+     "moves": [
+      "quick-attack",
+      "whirlwind",
+      "twister",
+      "feather-dance"
+     ],
+     "ability": "tangled-feet"
+    },
+    {
+     "pokemonId": 29,
+     "level": 28,
+     "moves": [
+      "poison-sting",
+      "fury-swipes",
+      "bite",
+      "helping-hand"
+     ],
+     "ability": "poison-point"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "José",
+    "de": "José"
+   },
+   "class": {
+    "en": "Youngster",
+    "de": "Knirps",
+    "fr": "Gamin",
+    "es": "Joven",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 19,
+     "level": 27,
+     "moves": [
+      "hyper-fang",
+      "assurance",
+      "crunch",
+      "sucker-punch"
+     ],
+     "ability": "run-away"
+    },
+    {
+     "pokemonId": 23,
+     "level": 27,
+     "moves": [
+      "acid",
+      "stockpile",
+      "swallow",
+      "spit-up"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 41,
+     "level": 28,
+     "moves": [
+      "confuse-ray",
+      "air-cutter",
+      "swift",
+      "poison-fang"
+     ],
+     "ability": "inner-focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Suse",
+    "de": "Suse"
+   },
+   "class": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 16,
+     "level": 28,
+     "moves": [
+      "quick-attack",
+      "whirlwind",
+      "twister",
+      "feather-dance"
+     ],
+     "ability": "tangled-feet"
+    },
+    {
+     "pokemonId": 29,
+     "level": 28,
+     "moves": [
+      "poison-sting",
+      "fury-swipes",
+      "bite",
+      "helping-hand"
+     ],
+     "ability": "poison-point"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Melvin",
+    "de": "Melvin"
+   },
+   "class": {
+    "en": "Rising Star",
+    "de": "Trainerhoffnung",
+    "fr": "Dresseur Prometteur",
+    "es": "Entrenador Promesa",
+    "it": "Giovane speranza"
+   },
+   "team": [
+    {
+     "pokemonId": 56,
+     "level": 30,
+     "moves": [
+      "swagger",
+      "cross-chop",
+      "assurance",
+      "punishment"
+     ],
+     "ability": "vital-spirit"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Melvin",
+    "de": "Melvin"
+   },
+   "class": {
+    "en": "Rising Star",
+    "de": "Trainerhoffnung",
+    "fr": "Dresseur Prometteur",
+    "es": "Entrenador Promesa",
+    "it": "Giovane speranza"
+   },
+   "team": [
+    {
+     "pokemonId": 56,
+     "level": 32,
+     "moves": [
+      "swagger",
+      "cross-chop",
+      "assurance",
+      "punishment"
+     ],
+     "ability": "anger-point"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Eduard",
+    "de": "Eduard"
+   },
+   "class": {
+    "en": "Veteran",
+    "de": "Veteran",
+    "fr": "Vénérable",
+    "es": "Veterano",
+    "it": "Veterano"
+   },
+   "team": [
+    {
+     "pokemonId": 23,
+     "level": 30,
+     "moves": [
+      "stockpile",
+      "swallow",
+      "spit-up",
+      "acid-spray"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 41,
+     "level": 31,
+     "moves": [
+      "swift",
+      "poison-fang",
+      "mean-look",
+      "leech-life"
+     ],
+     "ability": "inner-focus"
+    }
+   ]
+  }
+ ],
+ "36": [
+  {
+   "name": {
+    "en": "Mike",
+    "de": "Mike"
+   },
+   "class": {
+    "en": "Firefighter",
+    "de": "Feuerwehrmann",
+    "fr": "Pompier",
+    "es": "Bombero",
+    "it": "Pompiere"
+   },
+   "team": [
+    {
+     "pokemonId": 61,
+     "level": 28,
+     "moves": [
+      "double-slap",
+      "rain-dance",
+      "body-slam",
+      "bubble-beam"
+     ],
+     "ability": "damp"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Chiara",
+    "de": "Chiara"
+   },
+   "class": {
+    "en": "Beauty",
+    "de": "Schönheit",
+    "fr": "Canon",
+    "es": "\u0001",
+    "it": "Bellezza"
+   },
+   "team": [
+    {
+     "pokemonId": 762,
+     "level": 27,
+     "moves": [
+      "razor-leaf",
+      "sweet-scent",
+      "magical-leaf",
+      "teeter-dance"
+     ],
+     "ability": "leaf-guard"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Peter",
+    "de": "Peter"
+   },
+   "class": {
+    "en": "Police Officer",
+    "de": "Polizist",
+    "fr": "\u0001",
+    "es": "Policía",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 58,
+     "level": 28,
+     "moves": [
+      "reversal",
+      "fire-fang",
+      "take-down",
+      "flame-burst"
+     ],
+     "ability": "intimidate"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rüpel&nbsp;B",
+    "de": "Rüpel&nbsp;B"
+   },
+   "class": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "team": [
+    {
+     "pokemonId": 42,
+     "level": 27,
+     "moves": [
+      "confuse-ray",
+      "air-cutter",
+      "swift",
+      "poison-fang"
+     ],
+     "ability": "inner-focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rüpel&nbsp;A",
+    "de": "Rüpel&nbsp;A"
+   },
+   "class": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "team": [
+    {
+     "pokemonId": 10092,
+     "level": 27,
+     "moves": [
+      "pursuit",
+      "hyper-fang",
+      "assurance",
+      "crunch"
+     ],
+     "ability": "gluttony"
+    }
+   ]
+  }
+ ],
+ "37": [
+  {
+   "name": {
+    "de": "Marlon",
+    "en": "Molayne",
+    "fr": "Molène",
+    "es": "Lario",
+    "it": "Tapso"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 16,
+   "team": [
+    {
+     "pokemonId": 227,
+     "level": 29,
+     "moves": [
+      "air-cutter",
+      "metal-claw"
+     ],
+     "ability": "sturdy",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 375,
+     "level": 29,
+     "moves": [
+      "zen-headbutt",
+      "bullet-punch",
+      "pursuit"
+     ],
+     "ability": "clear-body",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 10106,
+     "level": 30,
+     "moves": [
+      "metal-claw",
+      "mud-bomb",
+      "sucker-punch"
+     ],
+     "ability": "tangling-hair",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Nancy",
+    "de": "Nancy"
+   },
+   "class": {
+    "en": "Office Worker",
+    "de": "Angestellte",
+    "fr": "Employée",
+    "es": "Oficinista",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 35,
+     "level": 28,
+     "moves": [
+      "bestow",
+      "wake-up-slap",
+      "minimize",
+      "stored-power"
+     ],
+     "ability": "cute-charm"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Herbert",
+    "de": "Herbert"
+   },
+   "class": {
+    "en": "Hiker",
+    "de": "Wanderer",
+    "fr": "Montagnard",
+    "es": "Montañero",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 525,
+     "level": 27,
+     "moves": [
+      "rock-blast",
+      "mud-slap",
+      "iron-defense",
+      "smack-down"
+     ],
+     "ability": "sturdy"
+    },
+    {
+     "pokemonId": 10109,
+     "level": 28,
+     "moves": [
+      "smack-down",
+      "thunder-punch",
+      "self-destruct",
+      "stealth-rock"
+     ],
+     "ability": "sturdy"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Philipp",
+    "de": "Philipp"
+   },
+   "class": {
+    "en": "Collector",
+    "de": "Pokémon-Sammler",
+    "fr": "\u0001",
+    "es": "Pokécolector",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 766,
+     "level": 28,
+     "moves": [
+      "beat-up",
+      "scary-face",
+      "take-down",
+      "bestow"
+     ],
+     "ability": "receiver"
+    },
+    {
+     "pokemonId": 765,
+     "level": 28,
+     "moves": [
+      "stored-power",
+      "psych-up",
+      "feint-attack",
+      "nasty-plot"
+     ],
+     "ability": "telepathy"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Veteran Z",
+    "de": "Veteran Z"
+   },
+   "class": {
+    "en": "Veteran",
+    "de": "Veteran",
+    "fr": "Vénérable",
+    "es": "Veterano",
+    "it": "Veterano"
+   },
+   "team": [
+    {
+     "pokemonId": 359,
+     "level": 30,
+     "moves": [
+      "night-slash",
+      "slash",
+      "quick-attack"
+     ],
+     "item": "darkinium-z--held",
+     "ability": "super-luck"
+    }
+   ]
+  }
+ ],
+ "38": [
+  {
+   "name": {
+    "en": "Gabrysia&nbsp;und&nbsp;Irek",
+    "de": "Gabrysia&nbsp;und&nbsp;Irek"
+   },
+   "class": {
+    "en": "Athletic Siblings",
+    "de": "Sportskanonen",
+    "fr": "Sportifs en Herbe",
+    "es": "Hermanos Alevines",
+    "it": "Fratelli Sportivi"
+   },
+   "team": [
+    {
+     "pokemonId": 507,
+     "level": 27,
+     "moves": [
+      "helping-hand",
+      "take-down",
+      "crunch"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 662,
+     "level": 27,
+     "moves": [
+      "ember",
+      "peck",
+      "quick-attack"
+     ],
+     "ability": "flame-body"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lasse",
+    "de": "Lasse"
+   },
+   "class": {
+    "en": "Preschooler",
+    "de": "Vorschüler",
+    "fr": "Petit",
+    "es": "Preescolar",
+    "it": "Bimbo"
+   },
+   "team": [
+    {
+     "pokemonId": 759,
+     "level": 26,
+     "moves": [
+      "baby-doll-eyes",
+      "brutal-swing",
+      "flail",
+      "payback"
+     ],
+     "ability": "klutz"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Keigo",
+    "de": "Keigo"
+   },
+   "class": {
+    "en": "Black Belt",
+    "de": "Schwarzgurt",
+    "fr": "\u0001",
+    "es": "Cinturón Negro",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 297,
+     "level": 28,
+     "moves": [
+      "whirlwind",
+      "knock-off",
+      "vital-throw",
+      "belly-drum"
+     ],
+     "ability": "thick-fat"
+    }
+   ]
+  }
+ ],
+ "39": [
+  {
+   "name": {
+    "en": "Lizzy&nbsp;und&nbsp;Steffen",
+    "de": "Lizzy&nbsp;und&nbsp;Steffen"
+   },
+   "class": {
+    "en": "Punk Pair",
+    "de": "Punker-Duo",
+    "fr": "Vauriens",
+    "es": "Pareja Gamberra",
+    "it": "Duo Ribelle"
+   },
+   "team": [
+    {
+     "pokemonId": 674,
+     "level": 29,
+     "moves": [
+      "comet-punch",
+      "slash",
+      "circle-throw",
+      "vital-throw"
+     ],
+     "ability": "mold-breaker"
+    },
+    {
+     "pokemonId": 552,
+     "level": 29,
+     "moves": [
+      "mud-slap",
+      "embargo",
+      "swagger",
+      "crunch"
+     ],
+     "ability": "moxie"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lizzy&nbsp;und&nbsp;Steffen",
+    "de": "Lizzy&nbsp;und&nbsp;Steffen"
+   },
+   "class": {
+    "en": "Punk Pair",
+    "de": "Punker-Duo",
+    "fr": "Vauriens",
+    "es": "Pareja Gamberra",
+    "it": "Duo Ribelle"
+   },
+   "team": [
+    {
+     "pokemonId": 674,
+     "level": 32,
+     "moves": [
+      "comet-punch",
+      "slash",
+      "circle-throw",
+      "vital-throw"
+     ],
+     "ability": "iron-fist"
+    },
+    {
+     "pokemonId": 552,
+     "level": 32,
+     "moves": [
+      "embargo",
+      "swagger",
+      "crunch",
+      "dig"
+     ],
+     "ability": "intimidate"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Andrea",
+    "de": "Andrea"
+   },
+   "class": {
+    "en": "Rising Star",
+    "de": "Trainerhoffnung",
+    "fr": "Dresseur Prometteur",
+    "es": "Entrenador Promesa",
+    "it": "Giovane speranza"
+   },
+   "team": [
+    {
+     "pokemonId": 564,
+     "level": 30,
+     "moves": [
+      "ancient-power",
+      "crunch",
+      "wide-guard",
+      "brine"
+     ],
+     "ability": "sturdy"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Fabio",
+    "de": "Fabio"
+   },
+   "class": {
+    "en": "Rising Star",
+    "de": "Trainerhoffnung",
+    "fr": "Dresseur Prometteur",
+    "es": "Entrenador Promesa",
+    "it": "Giovane speranza"
+   },
+   "team": [
+    {
+     "pokemonId": 408,
+     "level": 30,
+     "moves": [
+      "take-down",
+      "scary-face",
+      "assurance",
+      "chip-away"
+     ],
+     "ability": "mold-breaker"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Morgan",
+    "de": "Morgan"
+   },
+   "class": {
+    "en": "Scientist",
+    "de": "Forscher",
+    "fr": "Scientifique",
+    "es": "Científico",
+    "it": "Scienziato"
+   },
+   "team": [
+    {
+     "pokemonId": 137,
+     "level": 28,
+     "moves": [
+      "psybeam",
+      "agility",
+      "recover",
+      "magnet-rise"
+     ],
+     "ability": "download"
+    },
+    {
+     "pokemonId": 82,
+     "level": 29,
+     "moves": [
+      "spark",
+      "mirror-shot",
+      "metal-sound",
+      "electro-ball"
+     ],
+     "ability": "magnet-pull"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Pokémon-Sammler Z",
+    "de": "Pokémon-Sammler Z"
+   },
+   "class": {
+    "en": "Collector",
+    "de": "Pokémon-Sammler",
+    "fr": "\u0001",
+    "es": "Pokécolector",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 166,
+     "level": 28,
+     "moves": [
+      "silver-wind",
+      "light-screen",
+      "reflect",
+      "mach-punch"
+     ],
+     "ability": "swarm"
+    },
+    {
+     "pokemonId": 127,
+     "level": 29,
+     "moves": [
+      "x-scissor",
+      "brick-break",
+      "swords-dance"
+     ],
+     "item": "buginium-z--held",
+     "ability": "hyper-cutter"
+    }
+   ]
+  }
+ ],
+ "40": [
+  {
+   "name": {
+    "en": "Eltje",
+    "de": "Eltje"
+   },
+   "class": {
+    "en": "Swimmer",
+    "de": "Schwimmerin",
+    "fr": "Nageuse",
+    "es": "Nadadora",
+    "it": "Nuotatrice"
+   },
+   "team": [
+    {
+     "pokemonId": 594,
+     "level": 30,
+     "moves": [
+      "heal-pulse",
+      "protect",
+      "water-pulse",
+      "wake-up-slap"
+     ],
+     "ability": "hydration"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Felix",
+    "de": "Felix"
+   },
+   "class": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 340,
+     "level": 29,
+     "moves": [
+      "magnitude",
+      "rest",
+      "snore",
+      "aqua-tail"
+     ],
+     "ability": "oblivious"
+    },
+    {
+     "pokemonId": 769,
+     "level": 30,
+     "moves": [
+      "sand-tomb",
+      "mega-drain",
+      "bulldoze",
+      "hypnosis"
+     ],
+     "ability": "water-compaction"
+    }
+   ]
+  }
+ ],
+ "41": [
+  {
+   "name": {
+    "en": "Taylor",
+    "de": "Taylor"
+   },
+   "class": {
+    "en": "Office Worker",
+    "de": "Angestellter",
+    "fr": "Employé",
+    "es": "Empresario",
+    "it": "Affarista"
+   },
+   "team": [
+    {
+     "pokemonId": 54,
+     "level": 29,
+     "moves": [
+      "disable",
+      "screech",
+      "zen-headbutt",
+      "aqua-tail"
+     ],
+     "ability": "damp"
+    },
+    {
+     "pokemonId": 22,
+     "level": 30,
+     "moves": [
+      "aerial-ace",
+      "mirror-move",
+      "assurance",
+      "agility"
+     ],
+     "ability": "keen-eye"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Hugh",
+    "de": "Hugh"
+   },
+   "class": {
+    "en": "Eevee users",
+    "de": "Psiana-Profi",
+    "fr": "l'Expert en \u0001",
+    "es": "Experto en \u0001",
+    "it": "Esperto di \u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 196,
+     "level": 55,
+     "moves": [
+      "morning-sun",
+      "psychic",
+      "last-resort",
+      "power-swap"
+     ],
+     "ability": "synchronize"
+    }
+   ]
+  }
+ ],
+ "44": [
+  {
+   "name": {
+    "de": "Fran",
+    "en": "Plumeria",
+    "fr": "Apocyne",
+    "es": "Francine",
+    "it": "Plumeria"
+   },
+   "class": {
+    "en": "Team Skull Admin",
+    "de": "Skull-Vorstand",
+    "fr": "Admin Team Skull",
+    "es": "Comandante Skull",
+    "it": "Ufficiale Team Skull"
+   },
+   "levelCapId": 20,
+   "team": [
+    {
+     "pokemonId": 42,
+     "level": 34,
+     "moves": [
+      "air-cutter",
+      "confuse-ray",
+      "poison-fang"
+     ],
+     "ability": "inner-focus",
+     "nature": "jolly"
+    },
+    {
+     "pokemonId": 758,
+     "level": 35,
+     "moves": [
+      "flame-burst",
+      "double-slap",
+      "toxic",
+      "dragon-rage"
+     ],
+     "ability": "corrosion",
+     "nature": "hasty"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Gladio",
+    "en": "Gladion",
+    "fr": "Gladio",
+    "es": "Gladio",
+    "it": "Iridio"
+   },
+   "class": {
+    "en": "Team Skull",
+    "de": "Team Skull",
+    "fr": "Team Skull",
+    "es": "Team Skull",
+    "it": "Team Skull"
+   },
+   "levelCapId": 22,
+   "team": [
+    {
+     "pokemonId": 42,
+     "level": 37,
+     "moves": [
+      "acrobatics",
+      "poison-fang"
+     ],
+     "ability": "inner-focus",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 215,
+     "level": 37,
+     "moves": [
+      "icy-wind",
+      "metal-claw",
+      "feint-attack",
+      "quick-attack"
+     ],
+     "ability": "inner-focus",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 772,
+     "level": 38,
+     "moves": [
+      "pursuit",
+      "crush-claw",
+      "x-scissor"
+     ],
+     "ability": "battle-armor",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Eric",
+    "de": "Eric"
+   },
+   "class": {
+    "en": "Preschooler",
+    "de": "Vorschüler",
+    "fr": "Petit",
+    "es": "Preescolar",
+    "it": "Bimbo"
+   },
+   "team": [
+    {
+     "pokemonId": 239,
+     "level": 30,
+     "moves": [
+      "thunder-wave",
+      "electro-ball",
+      "light-screen",
+      "thunder-punch"
+     ],
+     "ability": "static"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "class": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "team": [
+    {
+     "pokemonId": 96,
+     "level": 33,
+     "moves": [
+      "poison-gas",
+      "meditate",
+      "psybeam",
+      "psych-up"
+     ],
+     "ability": "forewarn"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Dominik",
+    "de": "Dominik"
+   },
+   "class": {
+    "en": "Ace Trainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "\u0001",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 10101,
+     "level": 32,
+     "moves": [
+      "fury-swipes",
+      "iron-defense",
+      "slash",
+      "iron-head"
+     ],
+     "ability": "snow-cloak"
+    },
+    {
+     "pokemonId": 10115,
+     "level": 33,
+     "moves": [
+      "bonemerang",
+      "will-o-wisp",
+      "shadow-bone",
+      "thrash"
+     ],
+     "ability": "lightning-rod"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lara",
+    "de": "Lara"
+   },
+   "class": {
+    "en": "Ace Trainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "\u0001",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 10103,
+     "level": 34,
+     "moves": [
+      "hex",
+      "aurora-beam",
+      "extrasensory",
+      "safeguard"
+     ],
+     "ability": "snow-cloak"
+    },
+    {
+     "pokemonId": 93,
+     "level": 34,
+     "moves": [
+      "confuse-ray",
+      "sucker-punch",
+      "payback",
+      "shadow-ball"
+     ],
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 40,
+     "level": 35,
+     "moves": [
+      "sing",
+      "defense-curl",
+      "disable",
+      "double-slap"
+     ],
+     "ability": "cute-charm"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Nestor",
+    "de": "Nestor"
+   },
+   "class": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 73,
+     "level": 33,
+     "moves": [
+      "acid-spray",
+      "bubble-beam",
+      "barrier",
+      "poison-jab"
+     ],
+     "ability": "clear-body"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Kris&nbsp;und&nbsp;Howard",
+    "de": "Kris&nbsp;und&nbsp;Howard"
+   },
+   "class": {
+    "en": "Swimmers",
+    "de": "Schwimmerpaar",
+    "fr": "Couple de Nageur",
+    "es": "Nadadores",
+    "it": "Coppia di Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 80,
+     "level": 33,
+     "moves": [
+      "disable",
+      "headbutt",
+      "water-pulse",
+      "zen-headbutt"
+     ],
+     "ability": "own-tempo"
+    },
+    {
+     "pokemonId": 55,
+     "level": 33,
+     "moves": [
+      "screech",
+      "zen-headbutt",
+      "aqua-tail",
+      "soak"
+     ],
+     "ability": "cloud-nine"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Schwimmerin",
+    "de": "Schwimmerin"
+   },
+   "class": {
+    "en": "Swimmer",
+    "de": "Schwimmerin",
+    "fr": "Nageuse",
+    "es": "Nadadora",
+    "it": "Nuotatrice"
+   },
+   "team": [
+    {
+     "pokemonId": 370,
+     "level": 33,
+     "moves": [
+      "attract",
+      "heart-stamp",
+      "flail",
+      "sweet-kiss"
+     ],
+     "ability": "swift-swim"
+    },
+    {
+     "pokemonId": 222,
+     "level": 33,
+     "moves": [
+      "lucky-chant",
+      "brine",
+      "iron-defense",
+      "rock-blast"
+     ],
+     "ability": "natural-cure"
+    },
+    {
+     "pokemonId": 594,
+     "level": 33,
+     "moves": [
+      "protect",
+      "water-pulse",
+      "wake-up-slap",
+      "soak"
+     ],
+     "ability": "hydration"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Prüfungshelferin Z",
+    "de": "Prüfungshelferin Z"
+   },
+   "class": {
+    "en": "Trial Guide",
+    "de": "Prüfungshelferin",
+    "fr": "Assistante Épreuve",
+    "es": "Ayudante de Prueba",
+    "it": "Aiutante delle prove"
+   },
+   "team": [
+    {
+     "pokemonId": 707,
+     "level": 34,
+     "moves": [
+      "mirror-shot",
+      "draining-kiss",
+      "spikes"
+     ],
+     "ability": "prankster"
+    },
+    {
+     "pokemonId": 227,
+     "level": 34,
+     "moves": [
+      "steel-wing",
+      "feint",
+      "fury-attack"
+     ],
+     "item": "steelium-z--held",
+     "ability": "sturdy"
+    }
+   ]
+  }
+ ],
+ "46": [
+  {
+   "name": {
+    "en": "Lars",
+    "de": "Lars"
+   },
+   "class": {
+    "en": "Fisher",
+    "de": "Angler",
+    "fr": "Pêcheur",
+    "es": "Pescador",
+    "it": "Pescatore"
+   },
+   "team": [
+    {
+     "pokemonId": 349,
+     "level": 30,
+     "moves": [
+      "splash",
+      "tackle",
+      "flail"
+     ],
+     "ability": "swift-swim"
+    },
+    {
+     "pokemonId": 130,
+     "level": 31,
+     "moves": [
+      "leer",
+      "twister",
+      "ice-fang",
+      "aqua-tail"
+     ],
+     "ability": "intimidate"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Robin",
+    "de": "Robin"
+   },
+   "class": {
+    "en": "Collector",
+    "de": "Pokémon-Sammler",
+    "fr": "\u0001",
+    "es": "Pokécolector",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 777,
+     "level": 30,
+     "moves": [
+      "spark",
+      "nuzzle",
+      "magnet-rise",
+      "discharge"
+     ],
+     "ability": "iron-barbs"
+    },
+    {
+     "pokemonId": 444,
+     "level": 31,
+     "moves": [
+      "sandstorm",
+      "take-down",
+      "sand-tomb",
+      "slash"
+     ],
+     "ability": "sand-veil"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rodrigo",
+    "de": "Rodrigo"
+   },
+   "class": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 771,
+     "level": 31,
+     "moves": [
+      "counter",
+      "purify",
+      "curse",
+      "gastro-acid"
+     ],
+     "ability": "innards-out"
+    }
+   ]
+  }
+ ],
+ "48": [
+  {
+   "name": {
+    "en": "Julian",
+    "de": "Julian"
+   },
+   "class": {
+    "en": "Scientist",
+    "de": "Forscher",
+    "fr": "Scientifique",
+    "es": "Científico",
+    "it": "Scienziato"
+   },
+   "team": [
+    {
+     "pokemonId": 737,
+     "level": 32,
+     "moves": [
+      "spark",
+      "acrobatics",
+      "crunch",
+      "x-scissor"
+     ],
+     "ability": "battery"
+    },
+    {
+     "pokemonId": 10113,
+     "level": 33,
+     "moves": [
+      "minimize",
+      "fling",
+      "knock-off",
+      "crunch"
+     ],
+     "ability": "gluttony"
+    }
+   ]
+  }
+ ],
+ "49": [
+  {
+   "name": {
+    "en": "Nadine",
+    "de": "Nadine"
+   },
+   "class": {
+    "en": "Dancer",
+    "de": "Tänzerin",
+    "fr": "Danseuse",
+    "es": "Bailarina",
+    "it": "Ballerina"
+   },
+   "team": [
+    {
+     "pokemonId": 741,
+     "level": 34,
+     "moves": [
+      "double-slap",
+      "teeter-dance",
+      "roost",
+      "captivate"
+     ],
+     "ability": "dancer"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Patricia",
+    "de": "Patricia"
+   },
+   "class": {
+    "en": "Office Worker",
+    "de": "Angestellte",
+    "fr": "Employée",
+    "es": "Oficinista",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 324,
+     "level": 33,
+     "moves": [
+      "curse",
+      "lava-plume",
+      "body-slam",
+      "protect"
+     ],
+     "ability": "drought"
+    },
+    {
+     "pokemonId": 119,
+     "level": 33,
+     "moves": [
+      "aqua-ring",
+      "fury-attack",
+      "agility",
+      "waterfall"
+     ],
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 470,
+     "level": 34,
+     "moves": [
+      "magical-leaf",
+      "giga-drain",
+      "swords-dance",
+      "synthesis"
+     ],
+     "ability": "leaf-guard"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Linda",
+    "de": "Linda"
+   },
+   "class": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 215,
+     "level": 33,
+     "moves": [
+      "metal-claw",
+      "hone-claws",
+      "beat-up",
+      "screech"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 775,
+     "level": 34,
+     "moves": [
+      "yawn",
+      "slam",
+      "flail",
+      "sucker-punch"
+     ],
+     "ability": "comatose"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Harry",
+    "de": "Harry"
+   },
+   "class": {
+    "en": "Golfer",
+    "de": "Golfer",
+    "fr": "Golfeur",
+    "es": "Golfista",
+    "it": "Golfista"
+   },
+   "team": [
+    {
+     "pokemonId": 297,
+     "level": 34,
+     "moves": [
+      "knock-off",
+      "fake-out",
+      "arm-thrust"
+     ],
+     "item": "flame-orb",
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 65,
+     "level": 34,
+     "moves": [
+      "recover",
+      "psybeam",
+      "trick"
+     ],
+     "item": "flame-orb",
+     "ability": "magic-guard"
+    }
+   ]
+  }
+ ],
+ "51": [
+  {
+   "name": {
+    "de": "Bromley",
+    "en": "Guzma",
+    "fr": "Guzma",
+    "es": "Guzmán",
+    "it": "Guzman"
+   },
+   "class": {
+    "en": "Team Skull Boss",
+    "de": "Skull-Boss",
+    "fr": "Boss Team Skull",
+    "es": "Jefe del Team Skull",
+    "it": "Capo Team Skull"
+   },
+   "levelCapId": 21,
+   "team": [
+    {
+     "pokemonId": 768,
+     "level": 37,
+     "moves": [
+      "swords-dance",
+      "razor-shell",
+      "first-impression"
+     ],
+     "ability": "emergency-exit",
+     "nature": "adamant"
+    },
+    {
+     "pokemonId": 168,
+     "level": 36,
+     "moves": [
+      "fell-stinger",
+      "sucker-punch",
+      "shadow-sneak",
+      "infestation"
+     ],
+     "ability": "swarm",
+     "nature": "adamant"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "class": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "team": [
+    {
+     "pokemonId": 42,
+     "level": 34,
+     "moves": [
+      "air-cutter",
+      "swift",
+      "poison-fang",
+      "mean-look"
+     ],
+     "ability": "inner-focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "class": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "team": [
+    {
+     "pokemonId": 747,
+     "level": 33,
+     "moves": [
+      "toxic",
+      "venoshock",
+      "spike-cannon",
+      "recover"
+     ],
+     "ability": "limber"
+    },
+    {
+     "pokemonId": 753,
+     "level": 34,
+     "moves": [
+      "ingrain",
+      "leaf-blade",
+      "synthesis",
+      "slash"
+     ],
+     "ability": "leaf-guard"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "class": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "team": [
+    {
+     "pokemonId": 757,
+     "level": 33,
+     "moves": [
+      "double-slap",
+      "flame-burst",
+      "toxic",
+      "nasty-plot"
+     ],
+     "ability": "corrosion"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "class": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "team": [
+    {
+     "pokemonId": 10091,
+     "level": 33,
+     "moves": [
+      "crunch",
+      "sucker-punch",
+      "super-fang",
+      "double-edge"
+     ],
+     "ability": "hustle"
+    },
+    {
+     "pokemonId": 10092,
+     "level": 34,
+     "moves": [
+      "assurance",
+      "crunch",
+      "sucker-punch",
+      "super-fang"
+     ],
+     "ability": "gluttony"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "class": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "team": [
+    {
+     "pokemonId": 96,
+     "level": 34,
+     "moves": [
+      "poison-gas",
+      "meditate",
+      "psybeam",
+      "psych-up"
+     ],
+     "ability": "insomnia"
+    },
+    {
+     "pokemonId": 93,
+     "level": 34,
+     "moves": [
+      "confuse-ray",
+      "sucker-punch",
+      "payback",
+      "shadow-ball"
+     ],
+     "ability": "levitate"
+    }
+   ]
+  }
+ ],
+ "53": [
+  {
+   "name": {
+    "en": "Pepe",
+    "de": "Pepe"
+   },
+   "class": {
+    "en": "Sightseer",
+    "de": "Urlauber",
+    "fr": "Vacancier",
+    "es": "Veraneante",
+    "it": "Vacanziere"
+   },
+   "team": [
+    {
+     "pokemonId": 102,
+     "level": 55,
+     "moves": [
+      "natural-gift",
+      "solar-beam",
+      "extrasensory",
+      "bestow"
+     ],
+     "ability": "chlorophyll"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Emma",
+    "de": "Emma"
+   },
+   "class": {
+    "en": "Eevee users",
+    "de": "Feelinara-Profi",
+    "fr": "l'Expert en \u0001",
+    "es": "Experto en \u0001",
+    "it": "Esperto di \u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 700,
+     "level": 54,
+     "moves": [
+      "light-screen",
+      "moonblast",
+      "last-resort",
+      "psych-up"
+     ],
+     "ability": "cute-charm"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Yasu",
+    "de": "Yasu"
+   },
+   "class": {
+    "en": "Inselkönig",
+    "de": "Inselkönig"
+   },
+   "team": [
+    {
+     "pokemonId": 302,
+     "level": 63,
+     "moves": [
+      "power-gem",
+      "dark-pulse",
+      "shadow-ball",
+      "toxic"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 553,
+     "level": 63,
+     "moves": [
+      "crunch",
+      "dragon-claw",
+      "aerial-ace",
+      "earthquake"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 430,
+     "level": 63,
+     "moves": [
+      "aerial-ace",
+      "sucker-punch",
+      "snarl",
+      "psychic"
+     ],
+     "ability": "insomnia"
+    },
+    {
+     "pokemonId": 359,
+     "level": 63,
+     "moves": [
+      "night-slash",
+      "psycho-cut",
+      "sucker-punch",
+      "aerial-ace"
+     ],
+     "ability": "super-luck"
+    },
+    {
+     "pokemonId": 10108,
+     "level": 63,
+     "moves": [
+      "power-gem",
+      "fake-out",
+      "dark-pulse",
+      "thunderbolt"
+     ],
+     "item": "darkinium-z--held",
+     "ability": "fur-coat"
+    }
+   ]
+  }
+ ],
+ "54": [
+  {
+   "name": {
+    "en": "Quinn",
+    "de": "Quinn"
+   },
+   "class": {
+    "en": "Ace Trainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "\u0001",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 227,
+     "level": 44,
+     "moves": [
+      "agility",
+      "steel-wing",
+      "slash",
+      "metal-sound"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 319,
+     "level": 45,
+     "moves": [
+      "scary-face",
+      "poison-fang",
+      "crunch",
+      "agility"
+     ],
+     "ability": "rough-skin"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Louisa",
+    "de": "Louisa"
+   },
+   "class": {
+    "en": "Dancer",
+    "de": "Tänzerin",
+    "fr": "Danseuse",
+    "es": "Bailarina",
+    "it": "Ballerina"
+   },
+   "team": [
+    {
+     "pokemonId": 10125,
+     "level": 43,
+     "moves": [
+      "captivate",
+      "air-slash",
+      "revelation-dance",
+      "mirror-move"
+     ],
+     "ability": "dancer"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Ass-Trainer Z",
+    "de": "Ass-Trainer Z"
+   },
+   "class": {
+    "en": "Ace Trainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "\u0001",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 569,
+     "level": 44,
+     "moves": [
+      "toxic",
+      "gunk-shot",
+      "protect",
+      "body-slam"
+     ],
+     "ability": "weak-armor"
+    },
+    {
+     "pokemonId": 748,
+     "level": 45,
+     "moves": [
+      "poison-jab",
+      "liquidation",
+      "pin-missile"
+     ],
+     "item": "poisonium-z--held",
+     "ability": "merciless"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lucas",
+    "de": "Lucas"
+   },
+   "class": {
+    "en": "Cook",
+    "de": "Küchenchef",
+    "fr": "Cuisinier",
+    "es": "Chef",
+    "it": "Cuoco"
+   },
+   "team": [
+    {
+     "pokemonId": 47,
+     "level": 43,
+     "moves": [
+      "fury-cutter",
+      "spore",
+      "slash",
+      "growth"
+     ],
+     "ability": "effect-spore"
+    },
+    {
+     "pokemonId": 743,
+     "level": 43,
+     "moves": [
+      "sweet-scent",
+      "bug-buzz",
+      "dazzling-gleam",
+      "aromatherapy"
+     ],
+     "ability": "shield-dust"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Alissa",
+    "de": "Alissa"
+   },
+   "class": {
+    "en": "Dancer",
+    "de": "Tänzerin",
+    "fr": "Danseuse",
+    "es": "Bailarina",
+    "it": "Ballerina"
+   },
+   "team": [
+    {
+     "pokemonId": 741,
+     "level": 43,
+     "moves": [
+      "air-slash",
+      "revelation-dance",
+      "teeter-dance"
+     ],
+     "item": "focus-sash",
+     "ability": "dancer"
+    },
+    {
+     "pokemonId": 10123,
+     "level": 43,
+     "moves": [
+      "air-slash",
+      "revelation-dance",
+      "teeter-dance"
+     ],
+     "item": "focus-sash",
+     "ability": "dancer"
+    },
+    {
+     "pokemonId": 10124,
+     "level": 43,
+     "moves": [
+      "air-slash",
+      "revelation-dance",
+      "teeter-dance"
+     ],
+     "item": "focus-sash",
+     "ability": "dancer"
+    },
+    {
+     "pokemonId": 10125,
+     "level": 43,
+     "moves": [
+      "air-slash",
+      "revelation-dance",
+      "teeter-dance"
+     ],
+     "item": "focus-sash",
+     "ability": "dancer"
+    }
+   ]
+  }
+ ],
+ "55": [
+  {
+   "name": {
+    "en": "Michael",
+    "de": "Michael"
+   },
+   "class": {
+    "en": "Collector",
+    "de": "Pokémon-Sammler",
+    "fr": "\u0001",
+    "es": "Pokécolector",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 776,
+     "level": 43,
+     "moves": [
+      "flamethrower",
+      "body-slam",
+      "shell-smash",
+      "dragon-pulse"
+     ],
+     "ability": "shell-armor"
+    },
+    {
+     "pokemonId": 780,
+     "level": 43,
+     "moves": [
+      "dragon-breath",
+      "safeguard",
+      "extrasensory",
+      "dragon-pulse"
+     ],
+     "ability": "berserk"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rüpel&nbsp;B",
+    "de": "Rüpel&nbsp;B"
+   },
+   "class": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "team": [
+    {
+     "pokemonId": 753,
+     "level": 44,
+     "moves": [
+      "synthesis",
+      "slash",
+      "sweet-scent",
+      "solar-beam"
+     ],
+     "ability": "leaf-guard"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rüpel&nbsp;A",
+    "de": "Rüpel&nbsp;A"
+   },
+   "class": {
+    "en": "Team Skull Grunt",
+    "de": "Team Skull Rüpel",
+    "fr": "Sbire de la Team Skull",
+    "es": "Recluta del Team Skull",
+    "it": "Recluta Team Skull"
+   },
+   "team": [
+    {
+     "pokemonId": 757,
+     "level": 43,
+     "moves": [
+      "toxic",
+      "nasty-plot",
+      "venoshock",
+      "flamethrower"
+     ],
+     "ability": "corrosion"
+    },
+    {
+     "pokemonId": 747,
+     "level": 43,
+     "moves": [
+      "spike-cannon",
+      "recover",
+      "poison-jab",
+      "venom-drench"
+     ],
+     "ability": "limber"
+    },
+    {
+     "pokemonId": 93,
+     "level": 44,
+     "moves": [
+      "payback",
+      "shadow-ball",
+      "dream-eater",
+      "dark-pulse"
+     ],
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 42,
+     "level": 44,
+     "moves": [
+      "mean-look",
+      "leech-life",
+      "haze",
+      "venoshock"
+     ],
+     "ability": "inner-focus"
+    },
+    {
+     "pokemonId": 10092,
+     "level": 44,
+     "moves": [
+      "sucker-punch",
+      "super-fang",
+      "double-edge",
+      "endeavor"
+     ],
+     "ability": "gluttony"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Dexio",
+    "de": "Dexio"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
+   },
+   "team": [
+    {
+     "pokemonId": 196,
+     "level": 61,
+     "moves": [
+      "psychic",
+      "shadow-ball",
+      "dazzling-gleam",
+      "power-swap"
+     ],
+     "ability": "synchronize"
+    },
+    {
+     "pokemonId": 10100,
+     "level": 61,
+     "moves": [
+      "psychic",
+      "thunderbolt",
+      "light-screen",
+      "reflect"
+     ],
+     "ability": "surge-surfer"
+    },
+    {
+     "pokemonId": 199,
+     "level": 61,
+     "moves": [
+      "psychic",
+      "power-gem",
+      "ice-beam",
+      "flamethrower"
+     ],
+     "ability": "own-tempo"
+    },
+    {
+     "pokemonId": 376,
+     "level": 61,
+     "moves": [
+      "meteor-mash",
+      "zen-headbutt",
+      "bullet-punch",
+      "brick-break"
+     ],
+     "ability": "clear-body"
+    },
+    {
+     "pokemonId": 65,
+     "level": 61,
+     "moves": [
+      "psychic",
+      "psyshock",
+      "focus-blast",
+      "energy-ball"
+     ],
+     "item": "alakazite",
+     "ability": "synchronize"
+    }
+   ]
+  }
+ ],
+ "56": [
+  {
+   "name": {
+    "en": "Silke",
+    "de": "Silke"
+   },
+   "class": {
+    "en": "Sightseer",
+    "de": "Urlauberin",
+    "fr": "Vacancière",
+    "es": "Veraneante",
+    "it": "Vacanziera"
+   },
+   "team": [
+    {
+     "pokemonId": 27,
+     "level": 43,
+     "moves": [
+      "dig",
+      "gyro-ball",
+      "swords-dance",
+      "sandstorm"
+     ],
+     "ability": "sand-veil"
+    },
+    {
+     "pokemonId": 74,
+     "level": 43,
+     "moves": [
+      "earthquake",
+      "explosion",
+      "double-edge",
+      "stone-edge"
+     ],
+     "ability": "sturdy"
+    },
+    {
+     "pokemonId": 37,
+     "level": 43,
+     "moves": [
+      "safeguard",
+      "flamethrower",
+      "imprison",
+      "fire-blast"
+     ],
+     "ability": "flash-fire"
+    },
+    {
+     "pokemonId": 75,
+     "level": 43,
+     "moves": [
+      "self-destruct",
+      "stealth-rock",
+      "rock-blast",
+      "earthquake"
+     ],
+     "ability": "sturdy"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Schwimmerin",
+    "de": "Schwimmerin"
+   },
+   "class": {
+    "en": "Swimmer",
+    "de": "Schwimmerinnen",
+    "fr": "Nageuse",
+    "es": "Nadadora",
+    "it": "Nuotatrice"
+   },
+   "team": [
+    {
+     "pokemonId": 457,
+     "level": 45,
+     "moves": [
+      "surf"
+     ],
+     "ability": "swift-swim"
+    },
+    {
+     "pokemonId": 171,
+     "level": 45,
+     "moves": [
+      "waterfall"
+     ],
+     "ability": "water-absorb"
+    }
+   ]
+  }
+ ],
+ "58": [
+  {
+   "name": {
+    "de": "Hapu’u",
+    "en": "Island Kahuna Hapu",
+    "fr": "Paulie",
+    "es": "Hela",
+    "it": "Hapi"
+   },
+   "class": {
+    "en": "Island Kahuna",
+    "de": "Inselkönigin",
+    "fr": "Doyenne",
+    "es": "Kahuna",
+    "it": "Kahuna"
+   },
+   "levelCapId": 28,
+   "team": [
+    {
+     "pokemonId": 10106,
+     "level": 47,
+     "moves": [
+      "iron-head",
+      "earthquake",
+      "sucker-punch",
+      "sandstorm"
+     ],
+     "ability": "sand-veil",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 423,
+     "level": 47,
+     "moves": [
+      "muddy-water",
+      "mud-bomb",
+      "recover"
+     ],
+     "ability": "sticky-hold",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 330,
+     "level": 47,
+     "moves": [
+      "earth-power",
+      "dragon-breath"
+     ],
+     "ability": "levitate",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 750,
+     "level": 48,
+     "moves": [
+      "heavy-slam",
+      "earthquake",
+      "double-kick",
+      "counter"
+     ],
+     "item": "groundium-z--held",
+     "ability": "stamina",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Leopold",
+    "de": "Leopold"
+   },
+   "class": {
+    "en": "Veteran",
+    "de": "Veteran",
+    "fr": "Vénérable",
+    "es": "Veterano",
+    "it": "Veterano"
+   },
+   "team": [
+    {
+     "pokemonId": 324,
+     "level": 46,
+     "moves": [
+      "heat-wave",
+      "body-slam"
+     ],
+     "ability": "drought"
+    },
+    {
+     "pokemonId": 59,
+     "level": 46,
+     "moves": [
+      "fire-fang",
+      "extreme-speed",
+      "retaliate"
+     ],
+     "ability": "intimidate"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Ricarda",
+    "de": "Ricarda"
+   },
+   "class": {
+    "en": "Backpacker",
+    "de": "Backpackerin",
+    "fr": "Randonneuse",
+    "es": "Mochilera",
+    "it": "Giramondo"
+   },
+   "team": [
+    {
+     "pokemonId": 547,
+     "level": 44,
+     "moves": [
+      "mega-drain",
+      "cotton-spore",
+      "gust",
+      "tailwind"
+     ],
+     "ability": "infiltrator"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jawad&nbsp;&&nbsp;Mina",
+    "de": "Jawad&nbsp;&&nbsp;Mina"
+   },
+   "class": {
+    "en": "Double Team",
+    "de": "Ass-Duo",
+    "fr": "\u0001",
+    "es": "\u0001",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 10102,
+     "level": 46,
+     "moves": [
+      "icicle-spear",
+      "metal-claw",
+      "slash",
+      "hail"
+     ],
+     "ability": "snow-cloak"
+    },
+    {
+     "pokemonId": 10104,
+     "level": 46,
+     "moves": [
+      "dazzling-gleam",
+      "ice-beam",
+      "ice-shard",
+      "hail"
+     ],
+     "ability": "snow-cloak"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Servando",
+    "de": "Servando"
+   },
+   "class": {
+    "en": "Hiker",
+    "de": "Wanderer",
+    "fr": "Montagnard",
+    "es": "Montañero",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 567,
+     "level": 44,
+     "moves": [
+      "acrobatics",
+      "dragon-breath",
+      "crunch",
+      "endeavor"
+     ],
+     "ability": "defeatist"
+    },
+    {
+     "pokemonId": 409,
+     "level": 44,
+     "moves": [
+      "assurance",
+      "chip-away",
+      "ancient-power",
+      "zen-headbutt"
+     ],
+     "ability": "mold-breaker"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Ute",
+    "de": "Ute"
+   },
+   "class": {
+    "en": "Veteran",
+    "de": "Veteranin",
+    "fr": "Vénérable",
+    "es": "Veterana",
+    "it": "Veterana"
+   },
+   "team": [
+    {
+     "pokemonId": 121,
+     "level": 46,
+     "moves": [
+      "psychic",
+      "power-gem",
+      "brine"
+     ],
+     "ability": "natural-cure"
+    },
+    {
+     "pokemonId": 756,
+     "level": 46,
+     "moves": [
+      "moonblast",
+      "spore",
+      "giga-drain",
+      "ingrain"
+     ],
+     "ability": "effect-spore"
+    },
+    {
+     "pokemonId": 663,
+     "level": 46,
+     "moves": [
+      "flame-charge",
+      "acrobatics",
+      "quick-attack"
+     ],
+     "ability": "flame-body"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Becky",
+    "de": "Becky"
+   },
+   "class": {
+    "en": "Ace Trainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "\u0001",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 549,
+     "level": 45,
+     "moves": [
+      "mega-drain",
+      "synthesis",
+      "teeter-dance",
+      "quiver-dance"
+     ],
+     "ability": "own-tempo"
+    },
+    {
+     "pokemonId": 461,
+     "level": 46,
+     "moves": [
+      "screech",
+      "night-slash",
+      "snatch",
+      "punishment"
+     ],
+     "ability": "pressure"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jason",
+    "de": "Jason"
+   },
+   "class": {
+    "en": "Scientist",
+    "de": "Forscher",
+    "fr": "Scientifique",
+    "es": "Científico",
+    "it": "Scienziato"
+   },
+   "team": [
+    {
+     "pokemonId": 10113,
+     "level": 43,
+     "moves": [
+      "knock-off",
+      "crunch",
+      "screech",
+      "gunk-shot"
+     ],
+     "ability": "poison-touch"
+    },
+    {
+     "pokemonId": 462,
+     "level": 44,
+     "moves": [
+      "electro-ball",
+      "flash-cannon",
+      "screech",
+      "discharge"
+     ],
+     "ability": "sturdy"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Daniel",
+    "de": "Daniel"
+   },
+   "class": {
+    "en": "Black Belt",
+    "de": "Schwarzgurt",
+    "fr": "\u0001",
+    "es": "Cinturón Negro",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 68,
+     "level": 46,
+     "moves": [
+      "wake-up-slap",
+      "dual-chop",
+      "submission",
+      "bulk-up"
+     ],
+     "ability": "no-guard"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Natsuki",
+    "de": "Natsuki"
+   },
+   "class": {
+    "en": "Punk Girl",
+    "de": "Punkerin",
+    "fr": "Vaurienne",
+    "es": "Chica Mala",
+    "it": "Ribelle"
+   },
+   "team": [
+    {
+     "pokemonId": 10108,
+     "level": 44,
+     "moves": [
+      "taunt",
+      "power-gem",
+      "slash",
+      "nasty-plot"
+     ],
+     "ability": "technician"
+    },
+    {
+     "pokemonId": 430,
+     "level": 44,
+     "moves": [
+      "haze",
+      "wing-attack",
+      "swagger",
+      "nasty-plot"
+     ],
+     "ability": "insomnia"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jules",
+    "de": "Jules"
+   },
+   "class": {
+    "en": "Punk Guy",
+    "de": "Punker",
+    "fr": "Vaurien",
+    "es": "Chico Malo",
+    "it": "Ribelle"
+   },
+   "team": [
+    {
+     "pokemonId": 675,
+     "level": 44,
+     "moves": [
+      "circle-throw",
+      "vital-throw",
+      "body-slam",
+      "crunch"
+     ],
+     "ability": "iron-fist"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Chuck",
+    "de": "Chuck"
+   },
+   "class": {
+    "en": "Black Belt",
+    "de": "Schwarzgurt",
+    "fr": "\u0001",
+    "es": "Cinturón Negro",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 62,
+     "level": 46,
+     "moves": [
+      "hypnosis",
+      "double-slap",
+      "dynamic-punch",
+      "mind-reader"
+     ],
+     "ability": "damp"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Malte",
+    "de": "Malte"
+   },
+   "class": {
+    "en": "Ace Trainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "\u0001",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 359,
+     "level": 46,
+     "moves": [
+      "detect",
+      "psycho-cut",
+      "me-first",
+      "sucker-punch"
+     ],
+     "ability": "pressure"
+    },
+    {
+     "pokemonId": 131,
+     "level": 47,
+     "moves": [
+      "ice-beam",
+      "brine",
+      "safeguard",
+      "hydro-pump"
+     ],
+     "ability": "shell-armor"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Christine",
+    "de": "Christine"
+   },
+   "class": {
+    "en": "Veteran",
+    "de": "Veteranin",
+    "fr": "Vénérable",
+    "es": "Veterana",
+    "it": "Veterana"
+   },
+   "team": [
+    {
+     "pokemonId": 508,
+     "level": 47,
+     "moves": [
+      "crunch",
+      "roar",
+      "retaliate",
+      "reversal"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 707,
+     "level": 47,
+     "moves": [
+      "imprison",
+      "recycle",
+      "play-rough",
+      "magic-room"
+     ],
+     "ability": "prankster"
+    },
+    {
+     "pokemonId": 763,
+     "level": 47,
+     "moves": [
+      "aromatic-mist",
+      "captivate",
+      "aromatherapy",
+      "leaf-storm"
+     ],
+     "ability": "queenly-majesty"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Owen",
+    "de": "Owen"
+   },
+   "class": {
+    "en": "Veteran",
+    "de": "Veteran",
+    "fr": "Vénérable",
+    "es": "Veterano",
+    "it": "Veterano"
+   },
+   "team": [
+    {
+     "pokemonId": 210,
+     "level": 47,
+     "moves": [
+      "headbutt",
+      "roar",
+      "rage",
+      "play-rough"
+     ],
+     "ability": "quick-feet"
+    },
+    {
+     "pokemonId": 91,
+     "level": 47,
+     "moves": [
+      "protect",
+      "aurora-beam",
+      "spike-cannon",
+      "spikes"
+     ],
+     "ability": "shell-armor"
+    },
+    {
+     "pokemonId": 10111,
+     "level": 47,
+     "moves": [
+      "stealth-rock",
+      "rock-blast",
+      "discharge",
+      "explosion"
+     ],
+     "ability": "magnet-pull"
+    },
+    {
+     "pokemonId": 94,
+     "level": 47,
+     "moves": [
+      "payback",
+      "shadow-ball",
+      "dream-eater",
+      "dark-pulse"
+     ],
+     "ability": "cursed-body"
+    }
+   ]
+  }
+ ],
+ "60": [
+  {
+   "name": {
+    "de": "Professor Kukui",
+    "en": "Kukui",
+    "fr": "Professeur Euphorbe",
+    "es": "Profesor Kukui",
+    "it": "Professor Kukui"
+   },
+   "class": {
+    "en": "Pokémon Professor",
+    "de": "Pokémon-Professor",
+    "fr": "Professeur Pokémon",
+    "es": "Profesor Pokémon",
+    "it": "Professore Pokémon"
+   },
+   "levelCapId": 37,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 745,
+     "level": 57,
+     "moves": [
+      "stone-edge",
+      "accelerock",
+      "crunch",
+      "stealth-rock"
+     ],
+     "ability": "keen-eye",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 10104,
+     "level": 56,
+     "moves": [
+      "dazzling-gleam",
+      "blizzard",
+      "ice-shard",
+      "safeguard"
+     ],
+     "ability": "snow-cloak",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 628,
+     "level": 56,
+     "moves": [
+      "crush-claw",
+      "brave-bird",
+      "whirlwind",
+      "tailwind"
+     ],
+     "ability": "keen-eye",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 462,
+     "level": 56,
+     "moves": [
+      "thunderbolt",
+      "flash-cannon",
+      "thunder-wave",
+      "mirror-coat"
+     ],
+     "ability": "sturdy",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 143,
+     "level": 56,
+     "moves": [
+      "body-slam",
+      "crunch",
+      "heavy-slam",
+      "high-horsepower"
+     ],
+     "ability": "thick-fat",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 727,
+     "level": 58,
+     "moves": [
+      "flare-blitz",
+      "darkest-lariat",
+      "outrage",
+      "cross-chop"
+     ],
+     "item": "firium-z--held",
+     "ability": "blaze",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Lola",
+    "en": "Acerola",
+    "fr": "Margie",
+    "es": "Zarala",
+    "it": "Malpi"
+   },
+   "class": {
+    "en": "Elite Four",
+    "de": "Top Vier",
+    "fr": "Conseil 4",
+    "es": "Alto Mando",
+    "it": "Superquattro"
+   },
+   "levelCapId": 35,
+   "team": [
+    {
+     "pokemonId": 302,
+     "level": 54,
+     "moves": [
+      "shadow-claw",
+      "zen-headbutt",
+      "confuse-ray",
+      "fake-out"
+     ],
+     "ability": "keen-eye",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 426,
+     "level": 54,
+     "moves": [
+      "ominous-wind",
+      "focus-energy",
+      "amnesia",
+      "baton-pass"
+     ],
+     "ability": "aftermath",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 781,
+     "level": 54,
+     "moves": [
+      "slam",
+      "shadow-ball",
+      "energy-ball",
+      "whirlpool"
+     ],
+     "ability": "steelworker",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 478,
+     "level": 54,
+     "moves": [
+      "blizzard",
+      "shadow-ball",
+      "confuse-ray",
+      "ice-shard"
+     ],
+     "ability": "snow-cloak",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 770,
+     "level": 55,
+     "moves": [
+      "shadow-ball",
+      "earth-power",
+      "giga-drain",
+      "iron-defense"
+     ],
+     "item": "ghostium-z--held",
+     "ability": "water-compaction",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Hala",
+    "en": "Hala",
+    "fr": "Pectorius",
+    "es": "Kaudan",
+    "it": "Hala"
+   },
+   "class": {
+    "en": "Elite Four",
+    "de": "Top Vier",
+    "fr": "Conseil 4",
+    "es": "Alto Mando",
+    "it": "Superquattro"
+   },
+   "levelCapId": 33,
+   "team": [
+    {
+     "pokemonId": 297,
+     "level": 54,
+     "moves": [
+      "fake-out",
+      "close-combat",
+      "knock-off"
+     ],
+     "ability": "thick-fat",
+     "nature": "adamant"
+    },
+    {
+     "pokemonId": 57,
+     "level": 54,
+     "moves": [
+      "cross-chop",
+      "outrage",
+      "punishment",
+      "pursuit"
+     ],
+     "ability": "anger-point",
+     "nature": "adamant"
+    },
+    {
+     "pokemonId": 760,
+     "level": 54,
+     "moves": [
+      "hammer-arm",
+      "brutal-swing"
+     ],
+     "ability": "fluffy",
+     "nature": "adamant"
+    },
+    {
+     "pokemonId": 62,
+     "level": 54,
+     "moves": [
+      "waterfall",
+      "submission"
+     ],
+     "ability": "water-absorb",
+     "nature": "adamant"
+    },
+    {
+     "pokemonId": 740,
+     "level": 55,
+     "moves": [
+      "ice-hammer",
+      "close-combat"
+     ],
+     "item": "fightinium-z--held",
+     "ability": "iron-fist",
+     "nature": "adamant"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Mayla",
+    "en": "Olivia",
+    "fr": "Alyxia",
+    "es": "Mayla",
+    "it": "Alyxia"
+   },
+   "class": {
+    "en": "Elite Four",
+    "de": "Top Vier",
+    "fr": "Conseil 4",
+    "es": "Alto Mando",
+    "it": "Superquattro"
+   },
+   "levelCapId": 34,
+   "team": [
+    {
+     "pokemonId": 369,
+     "level": 54,
+     "moves": [
+      "hydro-pump",
+      "ancient-power",
+      "yawn"
+     ],
+     "ability": "swift-swim",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 703,
+     "level": 54,
+     "moves": [
+      "power-gem",
+      "moonblast",
+      "reflect"
+     ],
+     "ability": "clear-body",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 10111,
+     "level": 54,
+     "moves": [
+      "thunder-punch",
+      "rock-blast",
+      "steamroller"
+     ],
+     "ability": "sturdy",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 476,
+     "level": 54,
+     "moves": [
+      "earth-power",
+      "power-gem",
+      "thunder-wave",
+      "sandstorm"
+     ],
+     "ability": "sturdy",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 10126,
+     "level": 55,
+     "moves": [
+      "crunch",
+      "stone-edge",
+      "counter",
+      "rock-climb"
+     ],
+     "item": "rockium-z--held",
+     "ability": "keen-eye",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Kahili",
+    "en": "Kahili",
+    "fr": "Kahili",
+    "es": "Kahili",
+    "it": "Kahili"
+   },
+   "class": {
+    "en": "Elite Four",
+    "de": "Top Vier",
+    "fr": "Conseil 4",
+    "es": "Alto Mando",
+    "it": "Superquattro"
+   },
+   "levelCapId": 36,
+   "team": [
+    {
+     "pokemonId": 227,
+     "level": 54,
+     "moves": [
+      "slash",
+      "steel-wing",
+      "feint",
+      "spikes"
+     ],
+     "ability": "sturdy",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 169,
+     "level": 54,
+     "moves": [
+      "air-slash",
+      "swift",
+      "supersonic",
+      "poison-fang"
+     ],
+     "ability": "inner-focus",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 741,
+     "level": 54,
+     "moves": [
+      "revelation-dance",
+      "teeter-dance",
+      "air-slash",
+      "feather-dance"
+     ],
+     "ability": "dancer",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 630,
+     "level": 54,
+     "moves": [
+      "bone-rush",
+      "brave-bird",
+      "punishment",
+      "flatter"
+     ],
+     "ability": "big-pecks",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 733,
+     "level": 55,
+     "moves": [
+      "bullet-seed",
+      "rock-blast",
+      "beak-blast",
+      "screech"
+     ],
+     "item": "flyinium-z--held",
+     "ability": "skill-link",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Gladio",
+    "en": "Gladion",
+    "fr": "Gladio",
+    "es": "Gladio",
+    "it": "Iridio"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 31,
+   "team": [
+    {
+     "pokemonId": 169,
+     "level": 52,
+     "moves": [
+      "acrobatics",
+      "cross-poison"
+     ],
+     "ability": "inner-focus",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 461,
+     "level": 52,
+     "moves": [
+      "ice-shard",
+      "night-slash",
+      "metal-claw"
+     ],
+     "ability": "pressure",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 448,
+     "level": 52,
+     "moves": [
+      "aura-sphere",
+      "metal-claw",
+      "quick-attack"
+     ],
+     "item": "steelium-z--held",
+     "ability": "inner-focus",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 773,
+     "level": 53,
+     "moves": [
+      "crunch",
+      "crush-claw",
+      "x-scissor",
+      "multi-attack"
+     ],
+     "item": "fire-memory",
+     "ability": "rks-system",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Mayla",
+    "en": "Olivia",
+    "fr": "Alyxia",
+    "es": "Mayla",
+    "it": "Alyxia"
+   },
+   "class": {
+    "en": "Jolteon User",
+    "de": "Blitza-Profi",
+    "fr": "Experte en Voltali",
+    "es": "Experta en Jolteon",
+    "it": "Esperta di Jolteon"
+   },
+   "levelCapId": 34,
+   "team": [
+    {
+     "pokemonId": 135,
+     "level": 55,
+     "moves": [
+      "thunder-wave",
+      "discharge",
+      "last-resort",
+      "thunder"
+     ],
+     "ability": "volt-absorb",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Professor Kukui",
+    "en": "Kukui",
+    "fr": "Professeur Euphorbe",
+    "es": "Profesor Kukui",
+    "it": "Professor Kukui"
+   },
+   "class": {
+    "en": "Pokémon Professor",
+    "de": "Pokémon-Professor",
+    "fr": "Professeur Pokémon",
+    "es": "Profesor Pokémon",
+    "it": "Professore Pokémon"
+   },
+   "levelCapId": 37,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 745,
+     "level": 57,
+     "moves": [
+      "stone-edge",
+      "accelerock",
+      "crunch",
+      "stealth-rock"
+     ],
+     "ability": "keen-eye",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 10104,
+     "level": 56,
+     "moves": [
+      "dazzling-gleam",
+      "blizzard",
+      "ice-shard",
+      "safeguard"
+     ],
+     "ability": "snow-cloak",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 628,
+     "level": 56,
+     "moves": [
+      "crush-claw",
+      "brave-bird",
+      "whirlwind",
+      "tailwind"
+     ],
+     "ability": "keen-eye",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 462,
+     "level": 56,
+     "moves": [
+      "thunderbolt",
+      "flash-cannon",
+      "thunder-wave",
+      "mirror-coat"
+     ],
+     "ability": "sturdy",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 143,
+     "level": 56,
+     "moves": [
+      "body-slam",
+      "crunch",
+      "heavy-slam",
+      "high-horsepower"
+     ],
+     "ability": "thick-fat",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 730,
+     "level": 58,
+     "moves": [
+      "sparkling-aria",
+      "moonblast",
+      "aqua-jet",
+      "hyper-voice"
+     ],
+     "item": "waterium-z--held",
+     "ability": "torrent",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Professor Kukui",
+    "en": "Kukui",
+    "fr": "Professeur Euphorbe",
+    "es": "Profesor Kukui",
+    "it": "Professor Kukui"
+   },
+   "class": {
+    "en": "Pokémon Professor",
+    "de": "Pokémon-Professor",
+    "fr": "Professeur Pokémon",
+    "es": "Profesor Pokémon",
+    "it": "Professore Pokémon"
+   },
+   "levelCapId": 37,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 745,
+     "level": 57,
+     "moves": [
+      "stone-edge",
+      "accelerock",
+      "crunch",
+      "stealth-rock"
+     ],
+     "ability": "keen-eye",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 10104,
+     "level": 56,
+     "moves": [
+      "dazzling-gleam",
+      "blizzard",
+      "ice-shard",
+      "safeguard"
+     ],
+     "ability": "snow-cloak",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 628,
+     "level": 56,
+     "moves": [
+      "crush-claw",
+      "brave-bird",
+      "whirlwind",
+      "tailwind"
+     ],
+     "ability": "keen-eye",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 462,
+     "level": 56,
+     "moves": [
+      "thunderbolt",
+      "flash-cannon",
+      "thunder-wave",
+      "mirror-coat"
+     ],
+     "ability": "sturdy",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 143,
+     "level": 56,
+     "moves": [
+      "body-slam",
+      "crunch",
+      "heavy-slam",
+      "high-horsepower"
+     ],
+     "ability": "thick-fat",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 724,
+     "level": 58,
+     "moves": [
+      "leaf-blade",
+      "spirit-shackle",
+      "brave-bird",
+      "sucker-punch"
+     ],
+     "item": "grassium-z--held",
+     "ability": "overgrow",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Tali",
+    "en": "Hau",
+    "fr": "Tili",
+    "es": "Tilo",
+    "it": "Hau"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 32,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 10100,
+     "level": 53,
+     "moves": [
+      "thunderbolt",
+      "quick-attack",
+      "psychic",
+      "focus-blast"
+     ],
+     "ability": "surge-surfer",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 136,
+     "level": 53,
+     "moves": [
+      "flare-blitz",
+      "quick-attack",
+      "charm",
+      "baby-doll-eyes"
+     ],
+     "ability": "flash-fire",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 775,
+     "level": 53,
+     "moves": [
+      "wood-hammer",
+      "sucker-punch",
+      "earthquake",
+      "shadow-claw"
+     ],
+     "ability": "comatose",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 730,
+     "level": 54,
+     "moves": [
+      "sparkling-aria",
+      "moonblast",
+      "hyper-voice"
+     ],
+     "item": "waterium-z--held",
+     "ability": "torrent",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Tali",
+    "en": "Hau",
+    "fr": "Tili",
+    "es": "Tilo",
+    "it": "Hau"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 32,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 10100,
+     "level": 53,
+     "moves": [
+      "thunderbolt",
+      "quick-attack",
+      "psychic",
+      "focus-blast"
+     ],
+     "ability": "surge-surfer",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 134,
+     "level": 53,
+     "moves": [
+      "hydro-pump",
+      "quick-attack",
+      "charm",
+      "baby-doll-eyes"
+     ],
+     "ability": "water-absorb",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 775,
+     "level": 53,
+     "moves": [
+      "wood-hammer",
+      "sucker-punch",
+      "earthquake",
+      "shadow-claw"
+     ],
+     "ability": "comatose",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 724,
+     "level": 54,
+     "moves": [
+      "spirit-shackle",
+      "leaf-blade",
+      "smack-down"
+     ],
+     "item": "grassium-z--held",
+     "ability": "overgrow",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Tali",
+    "en": "Hau",
+    "fr": "Tili",
+    "es": "Tilo",
+    "it": "Hau"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 32,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 10100,
+     "level": 53,
+     "moves": [
+      "thunderbolt",
+      "quick-attack",
+      "psychic",
+      "focus-blast"
+     ],
+     "ability": "surge-surfer",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 470,
+     "level": 53,
+     "moves": [
+      "leaf-blade",
+      "quick-attack",
+      "charm",
+      "baby-doll-eyes"
+     ],
+     "ability": "leaf-guard",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 775,
+     "level": 53,
+     "moves": [
+      "wood-hammer",
+      "sucker-punch",
+      "earthquake",
+      "shadow-claw"
+     ],
+     "ability": "comatose",
+     "nature": "serious"
+    },
+    {
+     "pokemonId": 727,
+     "level": 54,
+     "moves": [
+      "darkest-lariat",
+      "flare-blitz",
+      "earthquake"
+     ],
+     "item": "firium-z--held",
+     "ability": "blaze",
+     "nature": "serious"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Tali Z",
+    "de": "Tali Z"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
+   },
+   "team": [
+    {
+     "pokemonId": 10100,
+     "level": 53,
+     "moves": [
+      "thunderbolt",
+      "quick-attack",
+      "psychic",
+      "focus-blast"
+     ],
+     "ability": "surge-surfer"
+    },
+    {
+     "pokemonId": 775,
+     "level": 53,
+     "moves": [
+      "wood-hammer",
+      "sucker-punch",
+      "earthquake",
+      "shadow-claw"
+     ],
+     "ability": "comatose"
+    },
+    {
+     "pokemonId": 136,
+     "level": 53,
+     "moves": [
+      "flare-blitz",
+      "quick-attack",
+      "charm",
+      "baby-doll-eyes"
+     ],
+     "ability": "flash-fire"
+    },
+    {
+     "pokemonId": 730,
+     "level": 54,
+     "moves": [
+      "sparkling-aria",
+      "moonblast",
+      "hyper-voice"
+     ],
+     "item": "waterium-z--held",
+     "ability": "torrent"
+    }
+   ],
+   "variant": "starter-fire"
+  },
+  {
+   "name": {
+    "en": "Tali Z",
+    "de": "Tali Z"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
+   },
+   "team": [
+    {
+     "pokemonId": 10100,
+     "level": 53,
+     "moves": [
+      "thunderbolt",
+      "quick-attack",
+      "psychic",
+      "focus-blast"
+     ],
+     "ability": "surge-surfer"
+    },
+    {
+     "pokemonId": 775,
+     "level": 53,
+     "moves": [
+      "wood-hammer",
+      "sucker-punch",
+      "earthquake",
+      "shadow-claw"
+     ],
+     "ability": "comatose"
+    },
+    {
+     "pokemonId": 134,
+     "level": 53,
+     "moves": [
+      "hydro-pump",
+      "quick-attack",
+      "charm",
+      "baby-doll-eyes"
+     ],
+     "ability": "water-absorb"
+    },
+    {
+     "pokemonId": 724,
+     "level": 54,
+     "moves": [
+      "spirit-shackle",
+      "leaf-blade",
+      "smack-down"
+     ],
+     "item": "grassium-z--held",
+     "ability": "overgrow"
+    }
+   ],
+   "variant": "starter-water"
+  },
+  {
+   "name": {
+    "en": "Tali Z",
+    "de": "Tali Z"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
+   },
+   "team": [
+    {
+     "pokemonId": 10100,
+     "level": 53,
+     "moves": [
+      "thunderbolt",
+      "quick-attack",
+      "psychic",
+      "focus-blast"
+     ],
+     "ability": "surge-surfer"
+    },
+    {
+     "pokemonId": 775,
+     "level": 53,
+     "moves": [
+      "wood-hammer",
+      "sucker-punch",
+      "earthquake",
+      "shadow-claw"
+     ],
+     "ability": "comatose"
+    },
+    {
+     "pokemonId": 470,
+     "level": 53,
+     "moves": [
+      "leaf-blade",
+      "quick-attack",
+      "charm",
+      "baby-doll-eyes"
+     ],
+     "ability": "leaf-guard"
+    },
+    {
+     "pokemonId": 727,
+     "level": 54,
+     "moves": [
+      "darkest-lariat",
+      "flare-blitz",
+      "earthquake"
+     ],
+     "item": "firium-z--held",
+     "ability": "blaze"
+    }
+   ],
+   "variant": "starter-grass"
+  }
+ ],
+ "61": [
+  {
+   "name": {
+    "en": "Gaku",
+    "de": "Gaku"
+   },
+   "class": {
+    "en": "Black Belt",
+    "de": "Schwarzgurt",
+    "fr": "\u0001",
+    "es": "Cinturón Negro",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 740,
+     "level": 56,
+     "moves": [
+      "ice-hammer",
+      "iron-defense",
+      "dynamic-punch",
+      "close-combat"
+     ],
+     "ability": "iron-fist"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Sven",
+    "de": "Sven"
+   },
+   "class": {
+    "en": "Ace Trainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "\u0001",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 779,
+     "level": 55,
+     "moves": [
+      "aqua-tail",
+      "screech",
+      "psychic-fangs",
+      "synchronoise"
+     ],
+     "ability": "dazzling"
+    },
+    {
+     "pokemonId": 10115,
+     "level": 56,
+     "moves": [
+      "fling",
+      "stomping-tantrum",
+      "endeavor",
+      "flare-blitz"
+     ],
+     "ability": "lightning-rod"
+    },
+    {
+     "pokemonId": 628,
+     "level": 56,
+     "moves": [
+      "tailwind",
+      "air-slash",
+      "crush-claw",
+      "sky-drop"
+     ],
+     "ability": "keen-eye"
+    }
+   ]
+  }
+ ],
+ "62": [
+  {
+   "name": {
+    "en": "Kirsten",
+    "de": "Kirsten"
+   },
+   "class": {
+    "en": "Ace Trainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "\u0001",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 91,
+     "level": 58,
+     "moves": [
+      "aurora-beam",
+      "spike-cannon",
+      "spikes",
+      "icicle-crash"
+     ],
+     "ability": "shell-armor"
+    },
+    {
+     "pokemonId": 754,
+     "level": 59,
+     "moves": [
+      "slash",
+      "sweet-scent",
+      "solar-blade",
+      "sunny-day"
+     ],
+     "ability": "leaf-guard"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Wolfgang",
+    "de": "Wolfgang"
+   },
+   "class": {
+    "en": "Hiker",
+    "de": "Wanderer",
+    "fr": "Montagnard",
+    "es": "Montañero",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 745,
+     "level": 55,
+     "moves": [
+      "scary-face",
+      "crunch",
+      "rock-climb",
+      "stone-edge"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 526,
+     "level": 55,
+     "moves": [
+      "stealth-rock",
+      "sandstorm",
+      "stone-edge",
+      "explosion"
+     ],
+     "ability": "sturdy"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Leon",
+    "de": "Leon"
+   },
+   "class": {
+    "en": "Veteran",
+    "de": "Veteran",
+    "fr": "Vénérable",
+    "es": "Veterano",
+    "it": "Veterano"
+   },
+   "team": [
+    {
+     "pokemonId": 227,
+     "level": 59,
+     "moves": [
+      "metal-sound",
+      "air-slash",
+      "autotomize",
+      "night-slash"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 130,
+     "level": 59,
+     "moves": [
+      "dragon-dance",
+      "hurricane",
+      "rain-dance",
+      "hyper-beam"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 738,
+     "level": 59,
+     "moves": [
+      "bug-buzz",
+      "dig",
+      "zap-cannon",
+      "agility"
+     ],
+     "ability": "levitate"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Ass-Trainer Z",
+    "de": "Ass-Trainer Z"
+   },
+   "class": {
+    "en": "Ace Trainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "\u0001",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 780,
+     "level": 56,
+     "moves": [
+      "dragon-pulse",
+      "hyper-voice",
+      "extrasensory",
+      "light-screen"
+     ],
+     "ability": "sap-sipper"
+    },
+    {
+     "pokemonId": 706,
+     "level": 57,
+     "moves": [
+      "dragon-pulse",
+      "muddy-water",
+      "feint"
+     ],
+     "item": "dragonium-z--held",
+     "ability": "sap-sipper"
+    }
+   ]
+  }
+ ],
+ "64": [
+  {
+   "name": {
+    "en": "Elisa",
+    "de": "Elisa"
+   },
+   "class": {
+    "en": "Backpacker",
+    "de": "Backpackerin",
+    "fr": "Randonneuse",
+    "es": "Mochilera",
+    "it": "Giramondo"
+   },
+   "team": [
+    {
+     "pokemonId": 587,
+     "level": 57,
+     "moves": [
+      "encore",
+      "volt-switch",
+      "agility",
+      "discharge"
+     ],
+     "ability": "static"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Pablo",
+    "de": "Pablo"
+   },
+   "class": {
+    "en": "Hiker",
+    "de": "Wanderer",
+    "fr": "Montagnard",
+    "es": "Montañero",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 10106,
+     "level": 56,
+     "moves": [
+      "dig",
+      "iron-head",
+      "earthquake",
+      "fissure"
+     ],
+     "ability": "tangling-hair"
+    },
+    {
+     "pokemonId": 750,
+     "level": 57,
+     "moves": [
+      "heavy-slam",
+      "counter",
+      "earthquake",
+      "mega-kick"
+     ],
+     "ability": "stamina"
+    }
+   ]
+  }
+ ],
+ "65": [
+  {
+   "name": {
+    "en": "Tilla&nbsp;&&nbsp;Luis",
+    "de": "Tilla&nbsp;&&nbsp;Luis"
+   },
+   "class": {
+    "en": "Honeymooners",
+    "de": "Hochzeitsreisende",
+    "fr": "Jeunes Tourtereaux",
+    "es": "Recién Casados",
+    "it": "Sposini"
+   },
+   "team": [
+    {
+     "pokemonId": 38,
+     "level": 58,
+     "moves": [
+      "flamethrower",
+      "quick-attack",
+      "confuse-ray",
+      "safeguard"
+     ],
+     "ability": "flash-fire"
+    },
+    {
+     "pokemonId": 103,
+     "level": 59,
+     "moves": [
+      "psyshock",
+      "egg-bomb",
+      "wood-hammer",
+      "leaf-storm"
+     ],
+     "ability": "chlorophyll"
+    },
+    {
+     "pokemonId": 28,
+     "level": 58,
+     "moves": [
+      "gyro-ball",
+      "swords-dance",
+      "sandstorm",
+      "earthquake"
+     ],
+     "ability": "sand-veil"
+    },
+    {
+     "pokemonId": 76,
+     "level": 59,
+     "moves": [
+      "earthquake",
+      "explosion",
+      "double-edge",
+      "stone-edge"
+     ],
+     "ability": "sturdy"
+    }
+   ]
+  }
+ ],
+ "66": [
+  {
+   "name": {
+    "en": "Taro",
+    "de": "Taro"
+   },
+   "class": {
+    "en": "Scientist",
+    "de": "Forscher",
+    "fr": "Scientifique",
+    "es": "Científico",
+    "it": "Scienziato"
+   },
+   "team": [
+    {
+     "pokemonId": 132,
+     "level": 58,
+     "moves": [
+      "transform"
+     ],
+     "ability": "limber"
+    },
+    {
+     "pokemonId": 474,
+     "level": 59,
+     "moves": [
+      "discharge",
+      "lock-on",
+      "tri-attack",
+      "magic-coat"
+     ],
+     "ability": "download"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Brigitte",
+    "de": "Brigitte"
+   },
+   "class": {
+    "en": "Veteran",
+    "de": "Veteranin",
+    "fr": "Vénérable",
+    "es": "Veterana",
+    "it": "Veterana"
+   },
+   "team": [
+    {
+     "pokemonId": 461,
+     "level": 61,
+     "moves": [
+      "night-slash",
+      "snatch",
+      "punishment",
+      "dark-pulse"
+     ],
+     "ability": "pressure"
+    },
+    {
+     "pokemonId": 709,
+     "level": 61,
+     "moves": [
+      "destiny-bond",
+      "phantom-force",
+      "wood-hammer",
+      "horn-leech"
+     ],
+     "ability": "natural-cure"
+    },
+    {
+     "pokemonId": 467,
+     "level": 61,
+     "moves": [
+      "lava-plume",
+      "sunny-day",
+      "flamethrower",
+      "fire-blast"
+     ],
+     "ability": "flame-body"
+    },
+    {
+     "pokemonId": 784,
+     "level": 61,
+     "moves": [
+      "iron-defense",
+      "dragon-claw",
+      "noble-roar",
+      "dragon-dance"
+     ],
+     "ability": "bulletproof"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Angela",
+    "de": "Angela"
+   },
+   "class": {
+    "en": "Backpacker",
+    "de": "Backpackerin",
+    "fr": "Randonneuse",
+    "es": "Mochilera",
+    "it": "Giramondo"
+   },
+   "team": [
+    {
+     "pokemonId": 778,
+     "level": 59,
+     "moves": [
+      "shadow-claw",
+      "hone-claws",
+      "play-rough",
+      "pain-split"
+     ],
+     "ability": "disguise"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Beth&nbsp;&&nbsp;Flo",
+    "de": "Beth&nbsp;&&nbsp;Flo"
+   },
+   "class": {
+    "en": "Punk Pair",
+    "de": "Punker-Duo",
+    "fr": "Vauriens",
+    "es": "Pareja Gamberra",
+    "it": "Duo Ribelle"
+   },
+   "team": [
+    {
+     "pokemonId": 10126,
+     "level": 59,
+     "moves": [
+      "scary-face",
+      "crunch",
+      "rock-climb",
+      "stone-edge"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 430,
+     "level": 59,
+     "moves": [
+      "swagger",
+      "nasty-plot",
+      "foul-play",
+      "night-slash"
+     ],
+     "ability": "super-luck"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Takuma",
+    "de": "Takuma"
+   },
+   "class": {
+    "en": "Black Belt",
+    "de": "Schwarzgurt",
+    "fr": "\u0001",
+    "es": "Cinturón Negro",
+    "it": "\u0001"
+   },
+   "team": [
+    {
+     "pokemonId": 675,
+     "level": 60,
+     "moves": [
+      "entrainment",
+      "parting-shot",
+      "sky-uppercut",
+      "low-sweep"
+     ],
+     "ability": "mold-breaker"
+    },
+    {
+     "pokemonId": 68,
+     "level": 60,
+     "moves": [
+      "bulk-up",
+      "cross-chop",
+      "scary-face",
+      "dynamic-punch"
+     ],
+     "ability": "guts"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Robert&nbsp;&&nbsp;Veronika",
+    "de": "Robert&nbsp;&&nbsp;Veronika"
+   },
+   "class": {
+    "en": "Veteran Duo",
+    "de": "Veteranen",
+    "fr": "Vénérables",
+    "es": "Dúo Veterano",
+    "it": "Duo Veterani"
+   },
+   "team": [
+    {
+     "pokemonId": 746,
+     "level": 61,
+     "moves": [
+      "hydro-pump",
+      "ice-beam",
+      "return"
+     ],
+     "ability": "schooling"
+    },
+    {
+     "pokemonId": 776,
+     "level": 61,
+     "moves": [
+      "fire-blast",
+      "dragon-pulse",
+      "focus-blast",
+      "flash-cannon"
+     ],
+     "ability": "shell-armor"
+    },
+    {
+     "pokemonId": 466,
+     "level": 61,
+     "moves": [
+      "thunder-punch",
+      "fire-punch",
+      "quick-attack",
+      "brick-break"
+     ],
+     "ability": "motor-drive"
+    },
+    {
+     "pokemonId": 764,
+     "level": 61,
+     "moves": [
+      "floral-healing",
+      "light-screen",
+      "flower-shield",
+      "draining-kiss"
+     ],
+     "ability": "flower-veil"
+    },
+    {
+     "pokemonId": 549,
+     "level": 61,
+     "moves": [
+      "sunny-day",
+      "helping-hand",
+      "after-you",
+      "leaf-storm"
+     ],
+     "ability": "chlorophyll"
+    },
+    {
+     "pokemonId": 594,
+     "level": 61,
+     "moves": [
+      "helping-hand",
+      "aqua-jet",
+      "heal-pulse",
+      "soak"
+     ],
+     "ability": "healer"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Matsurika Z",
+    "de": "Matsurika Z"
+   },
+   "class": {
+    "en": "Captain",
+    "de": "Captain",
+    "fr": "Capitaine",
+    "es": "Capitana",
+    "it": "Capitano"
+   },
+   "team": [
+    {
+     "pokemonId": 707,
+     "level": 61,
+     "moves": [
+      "dazzling-gleam",
+      "flash-cannon",
+      "light-screen",
+      "reflect"
+     ],
+     "ability": "prankster"
+    },
+    {
+     "pokemonId": 210,
+     "level": 61,
+     "moves": [
+      "crunch",
+      "play-rough",
+      "earthquake",
+      "stone-edge"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 756,
+     "level": 61,
+     "moves": [
+      "spore",
+      "moonblast",
+      "dream-eater",
+      "giga-drain"
+     ],
+     "ability": "effect-spore"
+    },
+    {
+     "pokemonId": 40,
+     "level": 61,
+     "moves": [
+      "dazzling-gleam",
+      "hyper-voice",
+      "flamethrower",
+      "ice-beam"
+     ],
+     "ability": "competitive"
+    },
+    {
+     "pokemonId": 743,
+     "level": 61,
+     "moves": [
+      "pollen-puff",
+      "dazzling-gleam",
+      "psychic",
+      "energy-ball"
+     ],
+     "item": "fairium-z--held",
+     "ability": "shield-dust"
+    }
+   ]
+  }
+ ],
+ "68": [
+  {
+   "name": {
+    "de": "Mayla",
+    "en": "Island Kahuna Olivia",
+    "fr": "Alyxia",
+    "es": "Mayla",
+    "it": "Alyxia"
+   },
+   "class": {
+    "en": "Island Kahuna",
+    "de": "Inselkönigin",
+    "fr": "Doyenne",
+    "es": "Kahuna",
+    "it": "Kahuna"
+   },
+   "levelCapId": 14,
+   "team": [
+    {
+     "pokemonId": 299,
+     "level": 26,
+     "moves": [
+      "rock-slide",
+      "spark",
+      "thunder-wave"
+     ],
+     "ability": "sturdy",
+     "nature": "careful"
+    },
+    {
+     "pokemonId": 525,
+     "level": 26,
+     "moves": [
+      "rock-blast",
+      "mud-slap",
+      "headbutt"
+     ],
+     "ability": "sturdy",
+     "nature": "impish"
+    },
+    {
+     "pokemonId": 10126,
+     "level": 27,
+     "moves": [
+      "bite",
+      "rock-throw"
+     ],
+     "item": "rockium-z--held",
+     "ability": "vital-spirit",
+     "nature": "adamant"
+    }
+   ]
+  }
+ ],
+ "73": [
+  {
+   "name": {
+    "de": "Samantha",
+    "en": "Lusamine",
+    "fr": "Elsa-Mina",
+    "es": "Samina",
+    "it": "Samina"
+   },
+   "class": {
+    "en": "Aether President",
+    "de": "Æther-Präsidentin",
+    "fr": "Présidente d'Æther",
+    "es": "Presidenta Æther",
+    "it": "Direttrice Æther"
+   },
+   "levelCapId": 27,
+   "team": [
+    {
+     "pokemonId": 36,
+     "level": 41,
+     "moves": [
+      "moonblast",
+      "cosmic-power",
+      "metronome"
+     ],
+     "ability": "magic-guard",
+     "nature": "calm"
+    },
+    {
+     "pokemonId": 549,
+     "level": 41,
+     "moves": [
+      "petal-dance",
+      "teeter-dance",
+      "stun-spore"
+     ],
+     "ability": "own-tempo",
+     "nature": "modest"
+    },
+    {
+     "pokemonId": 429,
+     "level": 41,
+     "moves": [
+      "shadow-ball",
+      "mystical-fire",
+      "power-gem"
+     ],
+     "ability": "levitate",
+     "nature": "modest"
+    },
+    {
+     "pokemonId": 350,
+     "level": 41,
+     "moves": [
+      "hydro-pump",
+      "safeguard",
+      "flail"
+     ],
+     "ability": "marvel-scale",
+     "nature": "modest"
+    },
+    {
+     "pokemonId": 760,
+     "level": 41,
+     "moves": [
+      "baby-doll-eyes",
+      "hammer-arm",
+      "take-down"
+     ],
+     "ability": "fluffy",
+     "nature": "adamant"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Fabian",
+    "en": "Faba",
+    "fr": "Saubohne",
+    "es": "Fabio",
+    "it": "Vicio"
+   },
+   "class": {
+    "en": "Aether Branch Chief",
+    "de": "Æther-Regionalleiter",
+    "fr": "Directeur d'Æther",
+    "es": "Director Æther",
+    "it": "Capo Filiale Æther"
+   },
+   "levelCapId": 24,
+   "team": [
+    {
+     "pokemonId": 97,
+     "level": 39,
+     "moves": [
+      "psychic",
+      "hypnosis",
+      "disable",
+      "nightmare"
+     ],
+     "ability": "insomnia",
+     "nature": "timid"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Samantha",
+    "en": "Ultra Lusamine",
+    "fr": "Elsa-Mina",
+    "es": "Samina",
+    "it": "Samina"
+   },
+   "class": {
+    "en": "Aether President",
+    "de": "Æther-Präsidentin",
+    "fr": "Présidente d'Æther",
+    "es": "Presidenta Æther",
+    "it": "Direttrice Æther"
+   },
+   "levelCapId": 30,
+   "team": [
+    {
+     "pokemonId": 36,
+     "level": 50,
+     "moves": [
+      "moonblast",
+      "cosmic-power",
+      "metronome",
+      "moonlight"
+     ],
+     "ability": "magic-guard",
+     "nature": "calm"
+    },
+    {
+     "pokemonId": 549,
+     "level": 50,
+     "moves": [
+      "petal-dance",
+      "teeter-dance",
+      "stun-spore",
+      "leech-seed"
+     ],
+     "ability": "own-tempo",
+     "nature": "modest"
+    },
+    {
+     "pokemonId": 429,
+     "level": 50,
+     "moves": [
+      "shadow-ball",
+      "mystical-fire",
+      "power-gem",
+      "pain-split"
+     ],
+     "ability": "levitate",
+     "nature": "modest"
+    },
+    {
+     "pokemonId": 350,
+     "level": 50,
+     "moves": [
+      "hydro-pump",
+      "safeguard",
+      "flail",
+      "recover"
+     ],
+     "ability": "marvel-scale",
+     "nature": "modest"
+    },
+    {
+     "pokemonId": 760,
+     "level": 50,
+     "moves": [
+      "baby-doll-eyes",
+      "hammer-arm",
+      "take-down",
+      "pain-split"
+     ],
+     "ability": "fluffy",
+     "nature": "adamant"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Bromley",
+    "en": "Guzma",
+    "fr": "Guzma",
+    "es": "Guzmán",
+    "it": "Guzman"
+   },
+   "class": {
+    "en": "Team Skull Boss",
+    "de": "Skull-Boss",
+    "fr": "Boss Team Skull",
+    "es": "Jefe del Team Skull",
+    "it": "Capo Team Skull"
+   },
+   "levelCapId": 26,
+   "team": [
+    {
+     "pokemonId": 768,
+     "level": 41,
+     "moves": [
+      "swords-dance",
+      "razor-shell",
+      "first-impression"
+     ],
+     "ability": "emergency-exit",
+     "nature": "adamant"
+    },
+    {
+     "pokemonId": 168,
+     "level": 40,
+     "moves": [
+      "fell-stinger",
+      "sucker-punch",
+      "shadow-sneak"
+     ],
+     "ability": "swarm",
+     "nature": "adamant"
+    },
+    {
+     "pokemonId": 284,
+     "level": 40,
+     "moves": [
+      "air-slash",
+      "bug-buzz"
+     ],
+     "ability": "intimidate",
+     "nature": "modest"
+    },
+    {
+     "pokemonId": 127,
+     "level": 40,
+     "moves": [
+      "double-hit",
+      "brick-break",
+      "x-scissor"
+     ],
+     "ability": "mold-breaker",
+     "nature": "adamant"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Faba",
+    "de": "Fabian",
+    "fr": "Saubohne",
+    "es": "Fabio",
+    "it": "Vicio"
+   },
+   "class": {
+    "en": "Aether Branch Chief",
+    "de": "Æther-Regionalleiter",
+    "fr": "Directeur d'Æther",
+    "es": "Director Æther",
+    "it": "Capo Filiale Æther"
+   },
+   "levelCapId": 25,
+   "team": [
+    {
+     "pokemonId": 80,
+     "level": 39,
+     "moves": [
+      "yawn",
+      "psychic",
+      "amnesia",
+      "headbutt"
+     ],
+     "ability": "oblivious",
+     "nature": "relaxed"
+    },
+    {
+     "pokemonId": 779,
+     "level": 39,
+     "moves": [
+      "aqua-jet",
+      "crunch",
+      "psychic-fangs"
+     ],
+     "ability": "strong-jaw",
+     "nature": "adamant"
+    },
+    {
+     "pokemonId": 97,
+     "level": 40,
+     "moves": [
+      "psychic",
+      "hypnosis",
+      "disable",
+      "nightmare"
+     ],
+     "ability": "insomnia",
+     "nature": "timid"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Employee",
+    "de": "Personal",
+    "fr": "Employé",
+    "es": "Empleado",
+    "it": "Dipendente"
+   },
+   "class": {
+    "en": "Aether Foundation",
+    "de": "Æther Foundation",
+    "fr": "Fondation Æther",
+    "es": "Fundación Æther",
+    "it": "Fondazione Æther"
+   },
+   "levelCapId": 25,
+   "team": [
+    {
+     "pokemonId": 166,
+     "level": 38,
+     "moves": [
+      "light-screen",
+      "reflect",
+      "bug-buzz",
+      "air-slash"
+     ],
+     "ability": "swarm",
+     "nature": "timid"
+    }
+   ]
+  }
+ ]
+}

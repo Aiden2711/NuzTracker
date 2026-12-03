@@ -1,0 +1,17 @@
+{
+  "id": "heartgold",
+  "sort": 12,
+  "kind": "official",
+  "generation": 4,
+  "dexLimit": 493,
+  "spriteSet": "heartgold-soulsilver",
+  "versionGroup": "heartgold-soulsilver",
+  "trainerSet": "heartgold-soulsilver",
+  "names": {
+    "de": "Goldene Edition HeartGold",
+    "en": "HeartGold",
+    "fr": "Version Or HeartGold",
+    "es": "Edición Oro HeartGold",
+    "it": "Versione Oro HeartGold"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "bug-slash": {
+    "type": "bug",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 75,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Bug Slash"
+    },
+    "flavor": {
+      "en": "High Critical Hit ratio and chance to poison the target."
+    }
+  },
+  "hidden-power-electric": {
+    "type": "electric",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Hidden Power Electric"
+    },
+    "flavor": {
+      "en": "An electric move."
+    }
+  },
+  "hidden-power-grass": {
+    "type": "grass",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Hidden Power Grass"
+    },
+    "flavor": {
+      "en": "A grassy move."
+    }
+  },
+  "hidden-power-ground": {
+    "type": "ground",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Hidden Power Ground"
+    },
+    "flavor": {
+      "en": "A groundy move."
+    }
+  },
+  "shadow-rage": {
+    "type": "ghost",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 15,
+    "accuracy": 100,
+    "pp": 20,
+    "names": {
+      "en": "Shadow Rage"
+    },
+    "flavor": {
+      "en": "Hits three times with double damage every time"
+    }
+  },
+  "ultra-punch": {
+    "type": "dragon",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 100,
+    "accuracy": 95,
+    "pp": 10,
+    "names": {
+      "en": "Ultra-punch"
+    },
+    "flavor": {
+      "en": "This move can Freeze, Burn or Paralize the target."
+    }
+  }
+}

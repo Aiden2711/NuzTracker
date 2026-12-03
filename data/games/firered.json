@@ -1,0 +1,661 @@
+{
+  "key": "firered",
+  "title": "Pokémon FireRed / LeafGreen",
+  "generation": 3,
+  "versions": [
+    "FR",
+    "LG"
+  ],
+  "bosses": [
+    {
+      "id": "brock",
+      "name": "Brock",
+      "title": "Pewter Gym Leader",
+      "badgeIndex": 1,
+      "levelCap": 14,
+      "team": [
+        {
+          "species": "Geodude",
+          "level": 12,
+          "ability": "Rock Head",
+          "item": null,
+          "moves": [
+            "Tackle",
+            "Defense Curl"
+          ]
+        },
+        {
+          "species": "Onix",
+          "level": 14,
+          "ability": "Rock Head",
+          "item": null,
+          "moves": [
+            "Tackle",
+            "Bind",
+            "Rock Tomb"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "misty",
+      "name": "Misty",
+      "title": "Cerulean Gym Leader",
+      "badgeIndex": 2,
+      "levelCap": 21,
+      "team": [
+        {
+          "species": "Staryu",
+          "level": 18,
+          "ability": "Illuminate",
+          "item": null,
+          "moves": [
+            "Tackle",
+            "Harden",
+            "Recover",
+            "Water Pulse"
+          ]
+        },
+        {
+          "species": "Starmie",
+          "level": 21,
+          "ability": "Natural Cure",
+          "item": null,
+          "moves": [
+            "Rapid Spin",
+            "Swift",
+            "Recover",
+            "Water Pulse"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "surge",
+      "name": "Lt. Surge",
+      "title": "Vermilion Gym Leader",
+      "badgeIndex": 3,
+      "levelCap": 24,
+      "team": [
+        {
+          "species": "Voltorb",
+          "level": 21,
+          "ability": "Soundproof",
+          "item": null,
+          "moves": [
+            "Shock Wave",
+            "Tackle",
+            "Screech",
+            "SonicBoom"
+          ]
+        },
+        {
+          "species": "Pikachu",
+          "level": 18,
+          "ability": "Static",
+          "item": null,
+          "moves": [
+            "Shock Wave",
+            "Thunder Wave",
+            "Quick Attack",
+            "Double Team"
+          ]
+        },
+        {
+          "species": "Raichu",
+          "level": 24,
+          "ability": "Static",
+          "item": null,
+          "moves": [
+            "Shock Wave",
+            "Quick Attack",
+            "Thunder Wave",
+            "Double Team"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "erika",
+      "name": "Erika",
+      "title": "Celadon Gym Leader",
+      "badgeIndex": 4,
+      "levelCap": 29,
+      "team": [
+        {
+          "species": "Victreebel",
+          "level": 29,
+          "ability": "Chlorophyll",
+          "item": null,
+          "moves": [
+            "Giga Drain",
+            "Stun Spore",
+            "Acid"
+          ]
+        },
+        {
+          "species": "Tangela",
+          "level": 24,
+          "ability": "Chlorophyll",
+          "item": null,
+          "moves": [
+            "PoisonPowder",
+            "Constrict",
+            "Ingrain",
+            "Giga Drain"
+          ]
+        },
+        {
+          "species": "Vileplume",
+          "level": 29,
+          "ability": "Chlorophyll",
+          "item": null,
+          "moves": [
+            "Sleep Powder",
+            "Acid",
+            "Stun Spore",
+            "Giga Drain"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "giovanni-silph",
+      "name": "Giovanni",
+      "title": "Silph Co. (Team Rocket Boss)",
+      "category": "Evil Team",
+      "badgeIndex": 5,
+      "levelCap": 41,
+      "team": [
+        {
+          "species": "Nidorino",
+          "level": 37,
+          "ability": "Poison Point",
+          "item": null,
+          "moves": [
+            "Horn Attack",
+            "Poison Sting",
+            "Fury Attack"
+          ]
+        },
+        {
+          "species": "Kangaskhan",
+          "level": 35,
+          "ability": "Early Bird",
+          "item": null,
+          "moves": [
+            "Fake Out",
+            "Mega Punch",
+            "Bite"
+          ]
+        },
+        {
+          "species": "Rhyhorn",
+          "level": 37,
+          "ability": "Rock Head",
+          "item": null,
+          "moves": [
+            "Rock Blast",
+            "Take Down",
+            "Stomp"
+          ]
+        },
+        {
+          "species": "Nidoqueen",
+          "level": 41,
+          "ability": "Poison Point",
+          "item": null,
+          "moves": [
+            "Body Slam",
+            "Double Kick",
+            "Poison Sting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "koga",
+      "name": "Koga",
+      "title": "Fuchsia Gym Leader",
+      "badgeIndex": 5,
+      "levelCap": 43,
+      "team": [
+        {
+          "species": "Koffing",
+          "level": 37,
+          "ability": "Levitate",
+          "item": null,
+          "moves": [
+            "Tackle",
+            "Sludge",
+            "Smokescreen",
+            "Selfdestruct"
+          ]
+        },
+        {
+          "species": "Muk",
+          "level": 39,
+          "ability": "Stench",
+          "item": null,
+          "moves": [
+            "Minimize",
+            "Sludge",
+            "Acid Armor",
+            "Toxic"
+          ]
+        },
+        {
+          "species": "Koffing",
+          "level": 37,
+          "ability": "Levitate",
+          "item": null,
+          "moves": [
+            "Tackle",
+            "Sludge",
+            "Smokescreen",
+            "Selfdestruct"
+          ]
+        },
+        {
+          "species": "Weezing",
+          "level": 43,
+          "ability": "Levitate",
+          "item": null,
+          "moves": [
+            "Tackle",
+            "Sludge",
+            "Smokescreen",
+            "Toxic"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "sabrina",
+      "name": "Sabrina",
+      "title": "Saffron Gym Leader",
+      "badgeIndex": 6,
+      "levelCap": 43,
+      "team": [
+        {
+          "species": "Kadabra",
+          "level": 38,
+          "ability": "Synchronize",
+          "item": null,
+          "moves": [
+            "Psybeam",
+            "Reflect",
+            "Future Sight",
+            "Calm Mind"
+          ]
+        },
+        {
+          "species": "Mr. Mime",
+          "level": 37,
+          "ability": "Soundproof",
+          "item": null,
+          "moves": [
+            "Barrier",
+            "Psybeam",
+            "Baton Pass",
+            "Calm Mind"
+          ]
+        },
+        {
+          "species": "Venomoth",
+          "level": 38,
+          "ability": "Shield Dust",
+          "item": null,
+          "moves": [
+            "Psybeam",
+            "Gust",
+            "Leech Life",
+            "Supersonic"
+          ]
+        },
+        {
+          "species": "Alakazam",
+          "level": 43,
+          "ability": "Synchronize",
+          "item": null,
+          "moves": [
+            "Psychic",
+            "Calm Mind",
+            "Reflect",
+            "Recover"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "blaine",
+      "name": "Blaine",
+      "title": "Cinnabar Gym Leader",
+      "badgeIndex": 7,
+      "levelCap": 47,
+      "team": [
+        {
+          "species": "Growlithe",
+          "level": 42,
+          "ability": "Intimidate",
+          "item": null,
+          "moves": [
+            "Bite",
+            "Roar",
+            "Take Down",
+            "Fire Blast"
+          ]
+        },
+        {
+          "species": "Ponyta",
+          "level": 40,
+          "ability": "Flash Fire",
+          "item": null,
+          "moves": [
+            "Stomp",
+            "Bounce",
+            "Fire Spin",
+            "Fire Blast"
+          ]
+        },
+        {
+          "species": "Rapidash",
+          "level": 42,
+          "ability": "Flash Fire",
+          "item": null,
+          "moves": [
+            "Stomp",
+            "Bounce",
+            "Fire Spin",
+            "Fire Blast"
+          ]
+        },
+        {
+          "species": "Arcanine",
+          "level": 47,
+          "ability": "Intimidate",
+          "item": null,
+          "moves": [
+            "Bite",
+            "Roar",
+            "Take Down",
+            "Fire Blast"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "giovanni",
+      "name": "Giovanni",
+      "title": "Viridian Gym Leader",
+      "badgeIndex": 8,
+      "levelCap": 50,
+      "team": [
+        {
+          "species": "Rhyhorn",
+          "level": 45,
+          "ability": "Rock Head",
+          "item": null,
+          "moves": [
+            "Take Down",
+            "Rock Blast",
+            "Earthquake",
+            "Scary Face"
+          ]
+        },
+        {
+          "species": "Dugtrio",
+          "level": 42,
+          "ability": "Arena Trap",
+          "item": null,
+          "moves": [
+            "Slash",
+            "Sand Tomb",
+            "Mud-Slap",
+            "Earthquake"
+          ]
+        },
+        {
+          "species": "Nidoqueen",
+          "level": 44,
+          "ability": "Poison Point",
+          "item": null,
+          "moves": [
+            "Body Slam",
+            "Double Kick",
+            "Poison Sting",
+            "Earthquake"
+          ]
+        },
+        {
+          "species": "Nidoking",
+          "level": 45,
+          "ability": "Poison Point",
+          "item": null,
+          "moves": [
+            "Thrash",
+            "Double Kick",
+            "Shadow Ball",
+            "Earthquake"
+          ]
+        },
+        {
+          "species": "Rhydon",
+          "level": 50,
+          "ability": "Rock Head",
+          "item": null,
+          "moves": [
+            "Take Down",
+            "Rock Blast",
+            "Earthquake",
+            "Scary Face"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "lorelei",
+      "name": "Lorelei",
+      "title": "Elite Four #1 (Ice)",
+      "category": "Elite Four",
+      "badgeIndex": 9,
+      "levelCap": 54,
+      "team": [
+        {
+          "species": "Dewgong",
+          "level": 52,
+          "ability": "Thick Fat",
+          "item": null,
+          "moves": [
+            "Surf",
+            "Ice Beam",
+            "Hail",
+            "Safeguard"
+          ]
+        },
+        {
+          "species": "Cloyster",
+          "level": 51,
+          "ability": "Shell Armor",
+          "item": null,
+          "moves": [
+            "Spikes",
+            "Protect",
+            "Dive",
+            "Hail"
+          ]
+        },
+        {
+          "species": "Slowbro",
+          "level": 52,
+          "ability": "Oblivious",
+          "item": null,
+          "moves": [
+            "Surf",
+            "Ice Beam",
+            "Amnesia",
+            "Yawn"
+          ]
+        },
+        {
+          "species": "Jynx",
+          "level": 54,
+          "ability": "Oblivious",
+          "item": null,
+          "moves": [
+            "Ice Punch",
+            "DoubleSlap",
+            "Lovely Kiss",
+            "Attract"
+          ]
+        },
+        {
+          "species": "Lapras",
+          "level": 54,
+          "ability": "Water Absorb",
+          "item": "Sitrus Berry",
+          "moves": [
+            "Confuse Ray",
+            "Body Slam",
+            "Surf",
+            "Ice Beam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "champion-frlg",
+      "name": "Blue",
+      "title": "Pokémon League Champion",
+      "badgeIndex": 9,
+      "levelCap": 63,
+      "team": [
+        {
+          "species": "Pidgeot",
+          "level": 59,
+          "ability": "Keen Eye",
+          "item": null,
+          "moves": [
+            "Aerial Ace",
+            "FeatherDance",
+            "Sand-Attack",
+            "Whirlwind"
+          ]
+        },
+        {
+          "species": "Alakazam",
+          "level": 57,
+          "ability": "Synchronize",
+          "item": null,
+          "moves": [
+            "Psychic",
+            "Future Sight",
+            "Recover",
+            "Reflect"
+          ]
+        },
+        {
+          "species": "Rhydon",
+          "level": 59,
+          "ability": "Rock Head",
+          "item": null,
+          "moves": [
+            "Take Down",
+            "Earthquake",
+            "Rock Tomb",
+            "Scary Face"
+          ]
+        },
+        {
+          "species": "Gyarados",
+          "level": 58,
+          "ability": "Intimidate",
+          "item": null,
+          "moves": [
+            "Hydro Pump",
+            "Dragon Dance",
+            "Bite",
+            "Hyper Beam"
+          ]
+        },
+        {
+          "species": "Exeggutor",
+          "level": 59,
+          "ability": "Chlorophyll",
+          "item": null,
+          "moves": [
+            "Giga Drain",
+            "Egg Bomb",
+            "Sleep Powder",
+            "Light Screen"
+          ]
+        },
+        {
+          "species": "Charizard",
+          "level": 63,
+          "ability": "Blaze",
+          "item": "Sitrus Berry",
+          "moves": [
+            "Fire Blast",
+            "Aerial Ace",
+            "Slash",
+            "Scary Face"
+          ]
+        }
+      ],
+      "category": "Champion"
+    }
+  ],
+  "guides": [
+    {
+      "category": "HM / MO",
+      "name": "HM01 Cut",
+      "location": "S.S. Anne (Captain)",
+      "notes": "Rub the Captain's back in his cabin on S.S. Anne."
+    },
+    {
+      "category": "HM / MO",
+      "name": "HM02 Fly",
+      "location": "Route 16",
+      "notes": "Use Cut north of Route 16 gate to reach the secret house."
+    },
+    {
+      "category": "HM / MO",
+      "name": "HM03 Surf",
+      "location": "Safari Zone",
+      "notes": "Reach the Secret House in Area 3 of the Safari Zone."
+    },
+    {
+      "category": "HM / MO",
+      "name": "HM04 Strength",
+      "location": "Fuchsia City",
+      "notes": "Give the Gold Teeth from Safari Zone to the Safari Warden."
+    },
+    {
+      "category": "HM / MO",
+      "name": "HM05 Flash",
+      "location": "Route 2 (Oak's Aide)",
+      "notes": "Register 10+ Pokémon in the Pokédex and talk to Prof. Oak's aide."
+    },
+    {
+      "category": "Held Item",
+      "name": "Exp. Share",
+      "location": "Route 15 Gate (2F)",
+      "notes": "Given by Prof. Oak's aide with 50+ Pokémon registered."
+    },
+    {
+      "category": "Held Item",
+      "name": "Leftovers",
+      "location": "Route 12 & Route 16",
+      "notes": "Use Itemfinder on the exact spot where each Snorlax slept."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "unbound",
+  "sort": 35,
+  "kind": "romhack",
+  "generation": 3,
+  "dataGeneration": 8,
+  "dexLimit": 905,
+  "spriteSet": "emerald",
+  "versionGroup": "modern",
+  "speciesData": "unbound",
+  "catchEngine": "cfru",
+  "missingBalls": ["sport"],
+  "trainerSet": "unbound",
+  "regionalForms": true,
+  "names": {
+    "de": "Unbound",
+    "en": "Unbound",
+    "fr": "Unbound",
+    "es": "Unbound",
+    "it": "Unbound"
+  },
+  "source": "Bassel-T/nuzlocke.app@2b4f2ec (unbound)"
+}

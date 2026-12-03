@@ -1,0 +1,150 @@
+{
+  "absorb": {
+    "power": 30
+  },
+  "arm-thrust": {
+    "power": 25
+  },
+  "bulldoze": {
+    "power": 80
+  },
+  "comet-punch": {
+    "power": 25
+  },
+  "cut": {
+    "power": 60,
+    "accuracy": 100,
+    "pp": 20,
+    "type": "grass"
+  },
+  "dark-pulse": {
+    "power": 90
+  },
+  "dig": {
+    "power": 100
+  },
+  "dive": {
+    "power": 100
+  },
+  "energy-ball": {
+    "power": 90
+  },
+  "fire-fang": {
+    "power": 75
+  },
+  "fire-pledge": {
+    "power": 100
+  },
+  "fire-punch": {
+    "power": 80
+  },
+  "flame-wheel": {
+    "power": 75
+  },
+  "fly": {
+    "power": 100,
+    "accuracy": 100,
+    "pp": 10
+  },
+  "freeze-shock": {
+    "power": 180
+  },
+  "glaciate": {
+    "power": 100,
+    "accuracy": 100
+  },
+  "grass-pledge": {
+    "power": 100
+  },
+  "horn-leech": {
+    "power": 90
+  },
+  "ice-burn": {
+    "power": 180
+  },
+  "ice-fang": {
+    "power": 75
+  },
+  "ice-punch": {
+    "power": 80
+  },
+  "icicle-crash": {
+    "power": 90,
+    "accuracy": 100
+  },
+  "incinerate": {
+    "power": 50
+  },
+  "magnet-bomb": {
+    "power": 70
+  },
+  "mega-drain": {
+    "power": 50
+  },
+  "needle-arm": {
+    "power": 90
+  },
+  "night-daze": {
+    "power": 100,
+    "accuracy": 90
+  },
+  "pin-missile": {
+    "power": 25
+  },
+  "power-gem": {
+    "power": 90
+  },
+  "rock-slide": {
+    "power": 80,
+    "accuracy": 95
+  },
+  "shadow-ball": {
+    "power": 90
+  },
+  "shadow-claw": {
+    "power": 80
+  },
+  "shadow-punch": {
+    "power": 70
+  },
+  "shock-wave": {
+    "power": 70
+  },
+  "sky-drop": {
+    "power": 80
+  },
+  "snarl": {
+    "power": 60
+  },
+  "spike-cannon": {
+    "power": 25
+  },
+  "steamroller": {
+    "power": 80
+  },
+  "strength": {
+    "power": 85,
+    "type": "rock"
+  },
+  "struggle-bug": {
+    "power": 50
+  },
+  "thunder-fang": {
+    "power": 75
+  },
+  "thunder-punch": {
+    "power": 80
+  },
+  "twister": {
+    "power": 50
+  },
+  "water-pledge": {
+    "power": 100
+  },
+  "waterfall": {
+    "power": 85
+  },
+  "wing-attack": {
+    "power": 75
+  }
+}

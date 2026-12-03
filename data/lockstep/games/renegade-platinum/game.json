@@ -1,0 +1,20 @@
+{
+  "id": "renegade-platinum",
+  "sort": 40,
+  "kind": "romhack",
+  "generation": 4,
+  "dataGeneration": 6,
+  "dexLimit": 493,
+  "spriteSet": "platinum",
+  "versionGroup": "platinum",
+  "trainerSet": "platinum",
+  "speciesData": "renegade-platinum",
+  "names": {
+    "de": "Renegade Platinum",
+    "en": "Renegade Platinum",
+    "fr": "Renegade Platinum",
+    "es": "Renegade Platinum",
+    "it": "Renegade Platinum"
+  },
+  "source": "Bassel-T/nuzlocke.app@2b4f2ec (renplat)"
+}

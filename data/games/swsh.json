@@ -1,0 +1,570 @@
+{
+  "key": "swsh",
+  "title": "Pokémon Sword / Shield",
+  "generation": 8,
+  "versions": [
+    "SW",
+    "SH"
+  ],
+  "bosses": [
+    {
+      "id": "milo",
+      "name": "Milo",
+      "title": "Turffield Gym Leader",
+      "badgeIndex": 1,
+      "levelCap": 20,
+      "team": [
+        {
+          "species": "Gossifleur",
+          "level": 19,
+          "ability": "Cotton Down",
+          "item": null,
+          "moves": [
+            "Magical Leaf",
+            "Round",
+            "Rapid Spin"
+          ]
+        },
+        {
+          "species": "Eldegoss",
+          "level": 20,
+          "ability": "Cotton Down",
+          "item": null,
+          "moves": [
+            "Magical Leaf",
+            "Leafage",
+            "Round"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "nessa",
+      "name": "Nessa",
+      "title": "Hulbury Gym Leader",
+      "badgeIndex": 2,
+      "levelCap": 24,
+      "team": [
+        {
+          "species": "Goldeen",
+          "level": 22,
+          "ability": "Swift Swim",
+          "item": null,
+          "moves": [
+            "Water Pulse",
+            "Horn Attack",
+            "Agility"
+          ]
+        },
+        {
+          "species": "Arrokuda",
+          "level": 23,
+          "ability": "Swift Swim",
+          "item": null,
+          "moves": [
+            "Aqua Jet",
+            "Bite",
+            "Fury Attack"
+          ]
+        },
+        {
+          "species": "Drednaw",
+          "level": 24,
+          "ability": "Shell Armor",
+          "item": null,
+          "moves": [
+            "Razor Shell",
+            "Bite",
+            "Headbutt",
+            "Water Gun"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "kabu",
+      "name": "Kabu",
+      "title": "Motostoke Gym Leader",
+      "badgeIndex": 3,
+      "levelCap": 27,
+      "team": [
+        {
+          "species": "Ninetales",
+          "level": 25,
+          "ability": "Flash Fire",
+          "item": null,
+          "moves": [
+            "Ember",
+            "Will-O-Wisp",
+            "Quick Attack",
+            "Fire Spin"
+          ]
+        },
+        {
+          "species": "Arcanine",
+          "level": 25,
+          "ability": "Intimidate",
+          "item": null,
+          "moves": [
+            "Flame Wheel",
+            "Bite",
+            "Will-O-Wisp",
+            "Agility"
+          ]
+        },
+        {
+          "species": "Centiskorch",
+          "level": 27,
+          "ability": "Flash Fire",
+          "item": null,
+          "moves": [
+            "Flame Wheel",
+            "Bug Bite",
+            "Coil",
+            "Smokescreen"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "bea",
+      "name": "Bea / Allister",
+      "title": "Stow-on-Side Gym Leader",
+      "badgeIndex": 4,
+      "levelCap": 36,
+      "team": [
+        {
+          "species": "Hitmontop",
+          "level": 34,
+          "ability": "Technician",
+          "item": null,
+          "moves": [
+            "Triple Kick",
+            "Counter",
+            "Revenge",
+            "Quick Attack"
+          ]
+        },
+        {
+          "species": "Pangoro",
+          "level": 34,
+          "ability": "Iron Fist",
+          "item": null,
+          "moves": [
+            "Night Slash",
+            "Circle Throw",
+            "Bullet Punch"
+          ]
+        },
+        {
+          "species": "Sirfetch'd",
+          "level": 35,
+          "ability": "Steadfast",
+          "item": null,
+          "moves": [
+            "Brick Break",
+            "Brutal Swing",
+            "Detect"
+          ]
+        },
+        {
+          "species": "Machamp",
+          "level": 36,
+          "ability": "Guts",
+          "item": null,
+          "moves": [
+            "Revenge",
+            "Knock Off",
+            "Strength",
+            "Scary Face"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "opal",
+      "name": "Opal",
+      "title": "Ballonlea Gym Leader",
+      "badgeIndex": 5,
+      "levelCap": 38,
+      "team": [
+        {
+          "species": "Weezing",
+          "level": 36,
+          "ability": "Neutralizing Gas",
+          "item": null,
+          "moves": [
+            "Strange Steam",
+            "Sludge",
+            "Tackle"
+          ]
+        },
+        {
+          "species": "Mawile",
+          "level": 36,
+          "ability": "Intimidate",
+          "item": null,
+          "moves": [
+            "Draining Kiss",
+            "Crunch",
+            "Iron Defense"
+          ]
+        },
+        {
+          "species": "Togekiss",
+          "level": 37,
+          "ability": "Serene Grace",
+          "item": null,
+          "moves": [
+            "Draining Kiss",
+            "Air Slash",
+            "Ancient Power"
+          ]
+        },
+        {
+          "species": "Alcremie",
+          "level": 38,
+          "ability": "Sweet Veil",
+          "item": null,
+          "moves": [
+            "Dazzling Gleam",
+            "Draining Kiss",
+            "Acid Armor"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "gordie",
+      "name": "Gordie / Melony",
+      "title": "Circhester Gym Leader",
+      "badgeIndex": 6,
+      "levelCap": 42,
+      "team": [
+        {
+          "species": "Barbaracle",
+          "level": 40,
+          "ability": "Tough Claws",
+          "item": null,
+          "moves": [
+            "Razor Shell",
+            "Rock Tomb",
+            "Shell Smash"
+          ]
+        },
+        {
+          "species": "Shuckle",
+          "level": 40,
+          "ability": "Sturdy",
+          "item": null,
+          "moves": [
+            "Power Split",
+            "Rock Tomb",
+            "Stealth Rock"
+          ]
+        },
+        {
+          "species": "Stonjourner",
+          "level": 41,
+          "ability": "Power Spot",
+          "item": null,
+          "moves": [
+            "Rock Slide",
+            "Heavy Slam",
+            "Stomp"
+          ]
+        },
+        {
+          "species": "Coalossal",
+          "level": 42,
+          "ability": "Steam Engine",
+          "item": null,
+          "moves": [
+            "Ancient Power",
+            "Incinerate",
+            "Tar Shot"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "piers",
+      "name": "Piers",
+      "title": "Spikemuth Gym Leader",
+      "badgeIndex": 7,
+      "levelCap": 46,
+      "team": [
+        {
+          "species": "Scrafty",
+          "level": 44,
+          "ability": "Moxie",
+          "item": null,
+          "moves": [
+            "Payback",
+            "Brick Break",
+            "Fake Out"
+          ]
+        },
+        {
+          "species": "Malamar",
+          "level": 45,
+          "ability": "Contrary",
+          "item": null,
+          "moves": [
+            "Foul Play",
+            "Psycho Cut",
+            "Payback"
+          ]
+        },
+        {
+          "species": "Skuntank",
+          "level": 45,
+          "ability": "Aftermath",
+          "item": null,
+          "moves": [
+            "Sucker Punch",
+            "Toxic",
+            "Venoshock"
+          ]
+        },
+        {
+          "species": "Obstagoon",
+          "level": 46,
+          "ability": "Reckless",
+          "item": null,
+          "moves": [
+            "Obstruct",
+            "Night Slash",
+            "Shadow Claw"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "raihan",
+      "name": "Raihan",
+      "title": "Hammerlocke Gym Leader",
+      "badgeIndex": 8,
+      "levelCap": 48,
+      "team": [
+        {
+          "species": "Gigalith",
+          "level": 46,
+          "ability": "Sand Stream",
+          "item": null,
+          "moves": [
+            "Sandstorm",
+            "Stealth Rock",
+            "Rock Blast",
+            "Body Press"
+          ]
+        },
+        {
+          "species": "Flygon",
+          "level": 47,
+          "ability": "Levitate",
+          "item": null,
+          "moves": [
+            "Breaking Swipe",
+            "Steel Wing",
+            "Crunch",
+            "Thunder Punch"
+          ]
+        },
+        {
+          "species": "Sandaconda",
+          "level": 46,
+          "ability": "Sand Spit",
+          "item": null,
+          "moves": [
+            "Protect",
+            "Glare",
+            "Fire Fang",
+            "Earth Power"
+          ]
+        },
+        {
+          "species": "Duraludon",
+          "level": 48,
+          "ability": "Light Metal",
+          "item": null,
+          "moves": [
+            "Breaking Swipe",
+            "Body Press",
+            "Flash Cannon",
+            "Rock Tomb"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "rose",
+      "name": "Chairman Rose",
+      "title": "Energy Plant",
+      "category": "Evil Team",
+      "badgeIndex": 8,
+      "levelCap": 57,
+      "team": [
+        {
+          "species": "Escavalier",
+          "level": 55,
+          "ability": "Swarm",
+          "item": null,
+          "moves": [
+            "Megahorn",
+            "Iron Head",
+            "Drill Run"
+          ]
+        },
+        {
+          "species": "Ferrothorn",
+          "level": 55,
+          "ability": "Iron Barbs",
+          "item": null,
+          "moves": [
+            "Power Whip",
+            "Gyro Ball",
+            "Curse"
+          ]
+        },
+        {
+          "species": "Perrserker",
+          "level": 55,
+          "ability": "Battle Armor",
+          "item": null,
+          "moves": [
+            "Iron Head",
+            "Throat Chop",
+            "Fake Out"
+          ]
+        },
+        {
+          "species": "Klinklang",
+          "level": 56,
+          "ability": "Plus",
+          "item": null,
+          "moves": [
+            "Gear Grind",
+            "Shift Gear",
+            "Wild Charge"
+          ]
+        },
+        {
+          "species": "Copperajah",
+          "level": 57,
+          "ability": "Sheer Force",
+          "item": null,
+          "moves": [
+            "Heavy Slam",
+            "High Horsepower",
+            "Zen Headbutt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leon",
+      "name": "Leon",
+      "title": "Galar Champion",
+      "badgeIndex": 9,
+      "levelCap": 65,
+      "team": [
+        {
+          "species": "Aegislash",
+          "level": 62,
+          "ability": "Stance Change",
+          "item": null,
+          "moves": [
+            "King's Shield",
+            "Shadow Ball",
+            "Sacred Sword",
+            "Flash Cannon"
+          ]
+        },
+        {
+          "species": "Dragapult",
+          "level": 62,
+          "ability": "Clear Body",
+          "item": null,
+          "moves": [
+            "Shadow Ball",
+            "Flamethrower",
+            "Thunderbolt",
+            "Dragon Breath"
+          ]
+        },
+        {
+          "species": "Haxorus",
+          "level": 63,
+          "ability": "Mold Breaker",
+          "item": null,
+          "moves": [
+            "Outrage",
+            "Earthquake",
+            "Iron Tail",
+            "Psycho Cut"
+          ]
+        },
+        {
+          "species": "Seismitoad",
+          "level": 64,
+          "ability": "Swift Swim",
+          "item": null,
+          "moves": [
+            "Liquidation",
+            "Earthquake",
+            "Drain Punch",
+            "Poison Jab"
+          ]
+        },
+        {
+          "species": "Cinderace",
+          "level": 64,
+          "ability": "Blaze",
+          "item": null,
+          "moves": [
+            "Pyro Ball",
+            "Acrobatics",
+            "Feint",
+            "Quick Attack"
+          ]
+        },
+        {
+          "species": "Charizard",
+          "level": 65,
+          "ability": "Blaze",
+          "item": null,
+          "moves": [
+            "Fire Blast",
+            "Air Slash",
+            "Solar Beam",
+            "Ancient Power"
+          ]
+        }
+      ],
+      "category": "Champion"
+    }
+  ],
+  "guides": [
+    {
+      "category": "Key Item",
+      "name": "Rotom Bike (Water Mode)",
+      "location": "Route 9",
+      "notes": "Upgraded by the Macro Cosmos engineer on Route 9."
+    },
+    {
+      "category": "Held Item",
+      "name": "Choice Scarf / Band / Specs",
+      "location": "Hammerlocke / Wild Area",
+      "notes": "Choice Specs in Spikemuth; Choice Band on Route 2 (water); Choice Scarf in Hammerlocke."
+    }
+  ]
+}

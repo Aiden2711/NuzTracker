@@ -1,0 +1,19 @@
+{
+  "id": "sacred-gold",
+  "sort": 41,
+  "kind": "romhack",
+  "generation": 4,
+  "dexLimit": 493,
+  "spriteSet": "heartgold-soulsilver",
+  "versionGroup": "heartgold-soulsilver",
+  "trainerSet": "heartgold-soulsilver",
+  "speciesData": "sacred-gold",
+  "names": {
+    "de": "Sacred Gold",
+    "en": "Sacred Gold",
+    "fr": "Sacred Gold",
+    "es": "Sacred Gold",
+    "it": "Sacred Gold"
+  },
+  "source": "Bassel-T/nuzlocke.app@2b4f2ec (sacredgold)"
+}

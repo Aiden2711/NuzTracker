@@ -1,0 +1,16 @@
+{
+  "storm-surge": {
+    "type": "water",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 5,
+    "names": {
+      "en": "Storm Surge"
+    },
+    "flavor": {
+      "en": "Inflicts more damage if the user's HP is high."
+    }
+  }
+}

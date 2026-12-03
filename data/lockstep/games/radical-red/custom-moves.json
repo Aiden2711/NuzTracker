@@ -1,0 +1,72 @@
+{
+  "aqua-fang": {
+    "type": "water",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "Aqua Fang"
+    },
+    "flavor": {
+      "en": "The user bites the foe with aquatic force."
+    }
+  },
+  "dark-hole": {
+    "type": "dark",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 5,
+    "names": {
+      "en": "Dark Hole"
+    },
+    "flavor": {
+      "en": "The user sends the foe to the shadow realm. It may cause sleep."
+    }
+  },
+  "draco-barrage": {
+    "type": "dragon",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 5,
+    "names": {
+      "en": "Draco Barrage"
+    },
+    "flavor": {
+      "en": "This attack beats beats fairy immunities but hurts the user. Changes split based off which is stronger."
+    }
+  },
+  "sonic-slash": {
+    "type": "flying",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 1,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "Sonic Slash"
+    },
+    "flavor": {
+      "en": "The user attacks with a swift slash that becomes stronger the faster the user is."
+    }
+  },
+  "soul-robbery": {
+    "type": "psychic",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 5,
+    "names": {
+      "en": "Soul Robbery"
+    },
+    "flavor": {
+      "en": "The user consumes the target's soul, stealing the target's stat boosts, and then attacks."
+    }
+  }
+}

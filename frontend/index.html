@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#0f3d30" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NuzTracker</title>
+    <script>
+      (function () {
+        try {
+          if (location.pathname.indexOf('/overlay/') === 0) {
+            document.documentElement.classList.add('overlay-transparent');
+            return;
+          }
+          var sh = ['green', 'red', 'blue', 'yellow'];
+          var c = JSON.parse(localStorage.getItem('nuztracker:shellColor') || 'null');
+          if (c && c !== 'green' && sh.indexOf(c) >= 0) document.documentElement.setAttribute('data-shell', c);
+          var steps = ['87.5%', '93.75%', '100%', '112.5%', '125%'];
+          var sc = JSON.parse(localStorage.getItem('nuztracker:uiScale') || 'null');
+          if (typeof sc === 'number' && steps[sc]) document.documentElement.style.fontSize = steps[sc];
+          var tm = JSON.parse(localStorage.getItem('nuztracker:theme') || '"dark"');
+          var dark = tm === 'dark' || (tm === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.classList.toggle('dark', dark);
+          document.documentElement.classList.toggle('light', !dark);
+          var lg = localStorage.getItem('nuztracker:lang');
+          if (lg) document.documentElement.lang = lg;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,562 @@
+[
+  {
+    "from": 64,
+    "to": 65,
+    "comment": "Kadabra -> Alakazam",
+    "method": {
+      "kind": "item",
+      "item": "link-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 67,
+    "to": 68,
+    "comment": "Machoke -> Machamp",
+    "method": {
+      "kind": "item",
+      "item": "link-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 75,
+    "to": 76,
+    "comment": "Graveler -> Golem",
+    "method": {
+      "kind": "item",
+      "item": "link-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 84,
+    "to": 85,
+    "comment": "Doduo -> Dodrio",
+    "method": {
+      "kind": "levelHeld",
+      "item": "mining-kit",
+      "time": "day"
+    },
+    "category": "game"
+  },
+  {
+    "from": 93,
+    "to": 94,
+    "comment": "Haunter -> Gengar",
+    "method": {
+      "kind": "item",
+      "item": "link-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 236,
+    "to": 106,
+    "comment": "Tyrogue -> Hitmonlee",
+    "method": {
+      "kind": "level",
+      "level": 25
+    },
+    "category": "game"
+  },
+  {
+    "from": 236,
+    "to": 107,
+    "comment": "Tyrogue -> Hitmonchan",
+    "method": {
+      "kind": "level",
+      "level": 25
+    },
+    "category": "game"
+  },
+  {
+    "from": 148,
+    "to": 149,
+    "comment": "Dragonair -> Dragonite",
+    "method": {
+      "kind": "level",
+      "level": 50
+    },
+    "category": "game"
+  },
+  {
+    "from": 61,
+    "to": 186,
+    "comment": "Poliwhirl -> Politoed",
+    "method": {
+      "kind": "item",
+      "item": "link-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 133,
+    "to": 197,
+    "comment": "Eevee -> Umbreon",
+    "method": {
+      "kind": "item",
+      "item": "moon-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 79,
+    "to": 199,
+    "comment": "Slowpoke -> Slowking",
+    "method": {
+      "kind": "item",
+      "item": "link-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 123,
+    "to": 212,
+    "comment": "Scyther -> Scizor",
+    "method": {
+      "kind": "item",
+      "item": "link-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 117,
+    "to": 230,
+    "comment": "Seadra -> Kingdra",
+    "method": {
+      "kind": "item",
+      "item": "link-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 137,
+    "to": 233,
+    "comment": "Porygon -> Porygon2",
+    "method": {
+      "kind": "item",
+      "item": "link-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 236,
+    "to": 237,
+    "comment": "Tyrogue -> Hitmontop",
+    "method": {
+      "kind": "level",
+      "level": 25
+    },
+    "category": "game"
+  },
+  {
+    "from": 247,
+    "to": 248,
+    "comment": "Pupitar -> Tyranitar",
+    "method": {
+      "kind": "level",
+      "level": 50
+    },
+    "category": "game"
+  },
+  {
+    "from": 215,
+    "to": 461,
+    "comment": "Sneasel -> Weavile",
+    "method": {
+      "kind": "item",
+      "item": "razor-claw"
+    },
+    "category": "game"
+  },
+  {
+    "from": 82,
+    "to": 462,
+    "comment": "Magneton -> Magnezone",
+    "method": {
+      "kind": "item",
+      "item": "thunder-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 112,
+    "to": 464,
+    "comment": "Rhydon -> Rhyperior",
+    "method": {
+      "kind": "item",
+      "item": "link-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 114,
+    "to": 465,
+    "comment": "Tangela -> Tangrowth",
+    "method": {
+      "kind": "level",
+      "level": 30
+    },
+    "category": "game"
+  },
+  {
+    "from": 207,
+    "to": 472,
+    "comment": "Gligar -> Gliscor",
+    "method": {
+      "kind": "item",
+      "item": "razor-fang"
+    },
+    "category": "game"
+  },
+  {
+    "from": 233,
+    "to": 474,
+    "comment": "Porygon2 -> Porygon-Z",
+    "method": {
+      "kind": "item",
+      "item": "link-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 281,
+    "to": 475,
+    "comment": "Kirlia -> Gallade",
+    "method": {
+      "kind": "levelParty",
+      "species": "dewgong"
+    },
+    "category": "game"
+  },
+  {
+    "from": 361,
+    "to": 478,
+    "comment": "Snorunt -> Froslass",
+    "method": {
+      "kind": "level",
+      "level": 87
+    },
+    "category": "game"
+  },
+  {
+    "from": 578,
+    "to": 579,
+    "comment": "Duosion -> Reuniclus",
+    "method": {
+      "kind": "happiness",
+      "time": "day"
+    },
+    "category": "game"
+  },
+  {
+    "from": 624,
+    "to": 625,
+    "comment": "Pawniard -> Bisharp",
+    "method": {
+      "kind": "level",
+      "level": 50
+    },
+    "category": "game"
+  },
+  {
+    "from": 636,
+    "to": 637,
+    "comment": "Larvesta -> Volcarona",
+    "method": {
+      "kind": "level",
+      "level": 50
+    },
+    "category": "game"
+  },
+  {
+    "from": 885,
+    "to": 886,
+    "comment": "Dreepy -> Drakloak",
+    "method": {
+      "kind": "level",
+      "level": 35
+    },
+    "category": "game"
+  },
+  {
+    "from": 886,
+    "to": 887,
+    "comment": "Drakloak -> Dragapult",
+    "method": {
+      "kind": "level",
+      "level": 50
+    },
+    "category": "game"
+  },
+  {
+    "from": 14,
+    "to": 20033,
+    "comment": "Kakuna -> Drilladin",
+    "category": "game",
+    "method": {
+      "kind": "happiness"
+    }
+  },
+  {
+    "from": 83,
+    "to": 20038,
+    "comment": "Farfetch’d -> Mallar'ki",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 28
+    }
+  },
+  {
+    "from": 84,
+    "to": 20042,
+    "comment": "Doduo -> Dodrio (Hoennian Form)",
+    "category": "game",
+    "method": {
+      "kind": "levelHeld",
+      "item": "mining-kit",
+      "time": "day"
+    }
+  },
+  {
+    "from": 95,
+    "to": 208,
+    "comment": "Onix -> Steelix",
+    "category": "game",
+    "method": {
+      "kind": "item",
+      "item": "link-stone"
+    }
+  },
+  {
+    "from": 125,
+    "to": 466,
+    "comment": "Electabuzz -> Electivire",
+    "category": "game",
+    "method": {
+      "kind": "item",
+      "item": "thunder-stone"
+    }
+  },
+  {
+    "from": 126,
+    "to": 467,
+    "comment": "Magmar -> Magmortar",
+    "category": "game",
+    "method": {
+      "kind": "item",
+      "item": "fire-stone"
+    }
+  },
+  {
+    "from": 170,
+    "to": 171,
+    "comment": "Chinchou -> Lanturn",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 27
+    }
+  },
+  {
+    "from": 356,
+    "to": 477,
+    "comment": "Dusclops -> Dusknoir",
+    "category": "game",
+    "method": {
+      "kind": "item",
+      "item": "dusk-stone"
+    }
+  },
+  {
+    "from": 366,
+    "to": 367,
+    "comment": "Clamperl -> Huntail",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 40
+    }
+  },
+  {
+    "from": 366,
+    "to": 368,
+    "comment": "Clamperl -> Gorebyss",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 40
+    }
+  },
+  {
+    "from": 20030,
+    "to": 20031,
+    "comment": "Venonat (Hoennian Form) -> Muramoth",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 31
+    }
+  },
+  {
+    "from": 20030,
+    "to": 20032,
+    "comment": "Venonat (Hoennian Form) -> Lucemoth",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 31
+    }
+  },
+  {
+    "from": 20034,
+    "to": 20035,
+    "comment": "Dunsparce (Hoennian Form) -> Drasparath",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 40
+    }
+  },
+  {
+    "from": 20036,
+    "to": 20037,
+    "comment": "Mareanie (Hoennian Form) -> Toxapex (Hoennian Form)",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 38
+    }
+  },
+  {
+    "from": 20040,
+    "to": 20041,
+    "comment": "Teddiursa (Hoennian Form) -> Ursaring (Hoennian Form)",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "from": 20044,
+    "to": 20045,
+    "comment": "Tynamo (Hoennian Form) -> Eelektrik (Hoennian Form)",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 39
+    }
+  },
+  {
+    "from": 20050,
+    "to": 20051,
+    "comment": "Tangela (Hoennian Form) -> Tangrowth (Hoennian Form)",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "from": 20052,
+    "to": 20053,
+    "comment": "Pawniard (Hoennian Form) -> Bisharp (Hoennian Form)",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 50
+    }
+  },
+  {
+    "from": 20054,
+    "to": 20055,
+    "comment": "Solosis (Hoennian Form) -> Duosion (Hoennian Form)",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 32
+    }
+  },
+  {
+    "from": 20055,
+    "to": 20056,
+    "comment": "Duosion (Hoennian Form) -> Reuniclus (Hoennian Form)",
+    "category": "game",
+    "method": {
+      "kind": "happiness",
+      "time": "day"
+    }
+  },
+  {
+    "from": 20057,
+    "to": 20058,
+    "comment": "Goomy (Hoennian Form) -> Goolossal",
+    "category": "game",
+    "method": {
+      "kind": "happiness"
+    }
+  },
+  {
+    "from": 20061,
+    "to": 20062,
+    "comment": "Onix (Hoennian Form) -> Chrysalix",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 48
+    }
+  },
+  {
+    "from": 20063,
+    "to": 20064,
+    "comment": "Tentacool (Hoennian Form) -> Tentacruel (Hoennian Form)",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "from": 20065,
+    "to": 20066,
+    "comment": "Seel (Hoennian Form) -> Dewgong (Hoennian Form)",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 34
+    }
+  },
+  {
+    "from": 20067,
+    "to": 20068,
+    "comment": "Chinchou (Hoennian Form) -> Lanturn (Hoennian Form)",
+    "category": "game",
+    "method": {
+      "kind": "item",
+      "item": "dusk-stone"
+    }
+  },
+  {
+    "from": 20072,
+    "to": 20073,
+    "comment": "Dreepy (Hoennian Form) -> Drakloak (Hoennian Form)",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 35
+    }
+  },
+  {
+    "from": 20073,
+    "to": 20074,
+    "comment": "Drakloak (Hoennian Form) -> Dragapult (Hoennian Form)",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 50
+    }
+  }
+]

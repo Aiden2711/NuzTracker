@@ -1,0 +1,620 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Starter",
+      "en": "Starter",
+      "fr": "Starter",
+      "es": "Starter",
+      "it": "Starter"
+    },
+    "type": "static"
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Route 1",
+      "en": "Route 1",
+      "fr": "Route 1",
+      "es": "Route 1",
+      "it": "Route 1"
+    },
+    "type": "route"
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Viridian City",
+      "en": "Viridian City",
+      "fr": "Viridian City",
+      "es": "Viridian City",
+      "it": "Viridian City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Pallet Town",
+      "en": "Pallet Town",
+      "fr": "Pallet Town",
+      "es": "Pallet Town",
+      "it": "Pallet Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Route 22",
+      "en": "Route 22",
+      "fr": "Route 22",
+      "es": "Route 22",
+      "it": "Route 22"
+    },
+    "type": "route"
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Route 2",
+      "en": "Route 2",
+      "fr": "Route 2",
+      "es": "Route 2",
+      "it": "Route 2"
+    },
+    "type": "route"
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Viridian Forest",
+      "en": "Viridian Forest",
+      "fr": "Viridian Forest",
+      "es": "Viridian Forest",
+      "it": "Viridian Forest"
+    },
+    "type": "route"
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Pewter City",
+      "en": "Pewter City",
+      "fr": "Pewter City",
+      "es": "Pewter City",
+      "it": "Pewter City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Route 3",
+      "en": "Route 3",
+      "fr": "Route 3",
+      "es": "Route 3",
+      "it": "Route 3"
+    },
+    "type": "route"
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Route 4",
+      "en": "Route 4",
+      "fr": "Route 4",
+      "es": "Route 4",
+      "it": "Route 4"
+    },
+    "type": "route"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Mt. Moon",
+      "en": "Mt. Moon",
+      "fr": "Mt. Moon",
+      "es": "Mt. Moon",
+      "it": "Mt. Moon"
+    },
+    "type": "route"
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Route 24",
+      "en": "Route 24",
+      "fr": "Route 24",
+      "es": "Route 24",
+      "it": "Route 24"
+    },
+    "type": "route"
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Route 25",
+      "en": "Route 25",
+      "fr": "Route 25",
+      "es": "Route 25",
+      "it": "Route 25"
+    },
+    "type": "route"
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Cerulean City",
+      "en": "Cerulean City",
+      "fr": "Cerulean City",
+      "es": "Cerulean City",
+      "it": "Cerulean City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Route 5",
+      "en": "Route 5",
+      "fr": "Route 5",
+      "es": "Route 5",
+      "it": "Route 5"
+    },
+    "type": "route"
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Route 6",
+      "en": "Route 6",
+      "fr": "Route 6",
+      "es": "Route 6",
+      "it": "Route 6"
+    },
+    "type": "route"
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Vermilion City",
+      "en": "Vermilion City",
+      "fr": "Vermilion City",
+      "es": "Vermilion City",
+      "it": "Vermilion City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Diglett's Cave",
+      "en": "Diglett's Cave",
+      "fr": "Diglett's Cave",
+      "es": "Diglett's Cave",
+      "it": "Diglett's Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "S.S. Anne",
+      "en": "S.S. Anne",
+      "fr": "S.S. Anne",
+      "es": "S.S. Anne",
+      "it": "S.S. Anne"
+    },
+    "type": "route"
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Route 11",
+      "en": "Route 11",
+      "fr": "Route 11",
+      "es": "Route 11",
+      "it": "Route 11"
+    },
+    "type": "route"
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Route 9",
+      "en": "Route 9",
+      "fr": "Route 9",
+      "es": "Route 9",
+      "it": "Route 9"
+    },
+    "type": "route"
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Rock Tunnel",
+      "en": "Rock Tunnel",
+      "fr": "Rock Tunnel",
+      "es": "Rock Tunnel",
+      "it": "Rock Tunnel"
+    },
+    "type": "route"
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Route 10",
+      "en": "Route 10",
+      "fr": "Route 10",
+      "es": "Route 10",
+      "it": "Route 10"
+    },
+    "type": "route"
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Pokémon Tower",
+      "en": "Pokémon Tower",
+      "fr": "Pokémon Tower",
+      "es": "Pokémon Tower",
+      "it": "Pokémon Tower"
+    },
+    "type": "route"
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Route 12",
+      "en": "Route 12",
+      "fr": "Route 12",
+      "es": "Route 12",
+      "it": "Route 12"
+    },
+    "type": "route"
+  },
+  {
+    "id": 55,
+    "names": {
+      "de": "Snorlax Route 12",
+      "en": "Snorlax Route 12",
+      "fr": "Snorlax Route 12",
+      "es": "Snorlax Route 12",
+      "it": "Snorlax Route 12"
+    },
+    "type": "static"
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "Route 8",
+      "en": "Route 8",
+      "fr": "Route 8",
+      "es": "Route 8",
+      "it": "Route 8"
+    },
+    "type": "route"
+  },
+  {
+    "id": 27,
+    "names": {
+      "de": "Route 7",
+      "en": "Route 7",
+      "fr": "Route 7",
+      "es": "Route 7",
+      "it": "Route 7"
+    },
+    "type": "route"
+  },
+  {
+    "id": 28,
+    "names": {
+      "de": "Celadon City",
+      "en": "Celadon City",
+      "fr": "Celadon City",
+      "es": "Celadon City",
+      "it": "Celadon City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 57,
+    "names": {
+      "de": "Eevee Celadon City",
+      "en": "Eevee Celadon City",
+      "fr": "Eevee Celadon City",
+      "es": "Eevee Celadon City",
+      "it": "Eevee Celadon City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 29,
+    "names": {
+      "de": "Lapras Saffron City",
+      "en": "Lapras Saffron City",
+      "fr": "Lapras Saffron City",
+      "es": "Lapras Saffron City",
+      "it": "Lapras Saffron City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 30,
+    "names": {
+      "de": "Route 16",
+      "en": "Route 16",
+      "fr": "Route 16",
+      "es": "Route 16",
+      "it": "Route 16"
+    },
+    "type": "route"
+  },
+  {
+    "id": 56,
+    "names": {
+      "de": "Snorlax Route 16",
+      "en": "Snorlax Route 16",
+      "fr": "Snorlax Route 16",
+      "es": "Snorlax Route 16",
+      "it": "Snorlax Route 16"
+    },
+    "type": "static"
+  },
+  {
+    "id": 31,
+    "names": {
+      "de": "Route 17",
+      "en": "Route 17",
+      "fr": "Route 17",
+      "es": "Route 17",
+      "it": "Route 17"
+    },
+    "type": "route"
+  },
+  {
+    "id": 32,
+    "names": {
+      "de": "Route 18",
+      "en": "Route 18",
+      "fr": "Route 18",
+      "es": "Route 18",
+      "it": "Route 18"
+    },
+    "type": "route"
+  },
+  {
+    "id": 33,
+    "names": {
+      "de": "Fuchsia City",
+      "en": "Fuchsia City",
+      "fr": "Fuchsia City",
+      "es": "Fuchsia City",
+      "it": "Fuchsia City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 34,
+    "names": {
+      "de": "Safari Zone",
+      "en": "Safari Zone",
+      "fr": "Safari Zone",
+      "es": "Safari Zone",
+      "it": "Safari Zone"
+    },
+    "type": "route"
+  },
+  {
+    "id": 35,
+    "names": {
+      "de": "Route 15",
+      "en": "Route 15",
+      "fr": "Route 15",
+      "es": "Route 15",
+      "it": "Route 15"
+    },
+    "type": "route"
+  },
+  {
+    "id": 36,
+    "names": {
+      "de": "Route 14",
+      "en": "Route 14",
+      "fr": "Route 14",
+      "es": "Route 14",
+      "it": "Route 14"
+    },
+    "type": "route"
+  },
+  {
+    "id": 37,
+    "names": {
+      "de": "Route 13",
+      "en": "Route 13",
+      "fr": "Route 13",
+      "es": "Route 13",
+      "it": "Route 13"
+    },
+    "type": "route"
+  },
+  {
+    "id": 38,
+    "names": {
+      "de": "Power Plant",
+      "en": "Power Plant",
+      "fr": "Power Plant",
+      "es": "Power Plant",
+      "it": "Power Plant"
+    },
+    "type": "route"
+  },
+  {
+    "id": 58,
+    "names": {
+      "de": "Zapdos Power Plant",
+      "en": "Zapdos Power Plant",
+      "fr": "Zapdos Power Plant",
+      "es": "Zapdos Power Plant",
+      "it": "Zapdos Power Plant"
+    },
+    "type": "static"
+  },
+  {
+    "id": 39,
+    "names": {
+      "de": "Route 19",
+      "en": "Route 19",
+      "fr": "Route 19",
+      "es": "Route 19",
+      "it": "Route 19"
+    },
+    "type": "route"
+  },
+  {
+    "id": 40,
+    "names": {
+      "de": "Route 20",
+      "en": "Route 20",
+      "fr": "Route 20",
+      "es": "Route 20",
+      "it": "Route 20"
+    },
+    "type": "route"
+  },
+  {
+    "id": 41,
+    "names": {
+      "de": "Seafoam Islands",
+      "en": "Seafoam Islands",
+      "fr": "Seafoam Islands",
+      "es": "Seafoam Islands",
+      "it": "Seafoam Islands"
+    },
+    "type": "route"
+  },
+  {
+    "id": 59,
+    "names": {
+      "de": "Articuno Seafoam Islands",
+      "en": "Articuno Seafoam Islands",
+      "fr": "Articuno Seafoam Islands",
+      "es": "Articuno Seafoam Islands",
+      "it": "Articuno Seafoam Islands"
+    },
+    "type": "static"
+  },
+  {
+    "id": 42,
+    "names": {
+      "de": "Cinnabar Island",
+      "en": "Cinnabar Island",
+      "fr": "Cinnabar Island",
+      "es": "Cinnabar Island",
+      "it": "Cinnabar Island"
+    },
+    "type": "route"
+  },
+  {
+    "id": 43,
+    "names": {
+      "de": "Pokémon Mansion",
+      "en": "Pokémon Mansion",
+      "fr": "Pokémon Mansion",
+      "es": "Pokémon Mansion",
+      "it": "Pokémon Mansion"
+    },
+    "type": "route"
+  },
+  {
+    "id": 44,
+    "names": {
+      "de": "Route 21",
+      "en": "Route 21",
+      "fr": "Route 21",
+      "es": "Route 21",
+      "it": "Route 21"
+    },
+    "type": "route"
+  },
+  {
+    "id": 45,
+    "names": {
+      "de": "Route 23",
+      "en": "Route 23",
+      "fr": "Route 23",
+      "es": "Route 23",
+      "it": "Route 23"
+    },
+    "type": "route"
+  },
+  {
+    "id": 46,
+    "names": {
+      "de": "Victory Road",
+      "en": "Victory Road",
+      "fr": "Victory Road",
+      "es": "Victory Road",
+      "it": "Victory Road"
+    },
+    "type": "route"
+  },
+  {
+    "id": 60,
+    "names": {
+      "de": "Moltres Victory Road",
+      "en": "Moltres Victory Road",
+      "fr": "Moltres Victory Road",
+      "es": "Moltres Victory Road",
+      "it": "Moltres Victory Road"
+    },
+    "type": "static"
+  },
+  {
+    "id": 49,
+    "names": {
+      "de": "Treasure Beach",
+      "en": "Treasure Beach",
+      "fr": "Treasure Beach",
+      "es": "Treasure Beach",
+      "it": "Treasure Beach"
+    },
+    "type": "route"
+  },
+  {
+    "id": 53,
+    "names": {
+      "de": "Kindle Road",
+      "en": "Kindle Road",
+      "fr": "Kindle Road",
+      "es": "Kindle Road",
+      "it": "Kindle Road"
+    },
+    "type": "route"
+  },
+  {
+    "id": 54,
+    "names": {
+      "de": "Cerulean Cave",
+      "en": "Cerulean Cave",
+      "fr": "Cerulean Cave",
+      "es": "Cerulean Cave",
+      "it": "Cerulean Cave"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 61,
+    "names": {
+      "de": "Mewtwo Cerulean Cave",
+      "en": "Mewtwo Cerulean Cave",
+      "fr": "Mewtwo Cerulean Cave",
+      "es": "Mewtwo Cerulean Cave",
+      "it": "Mewtwo Cerulean Cave"
+    },
+    "type": "static",
+    "postgame": true
+  }
+]

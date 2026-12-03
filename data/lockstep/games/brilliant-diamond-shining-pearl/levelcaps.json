@@ -1,0 +1,544 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Barry",
+      "en": "Barry",
+      "fr": "René",
+      "es": "Israel",
+      "it": "Barry"
+    },
+    "location": {
+      "de": "Route 203",
+      "en": "Route 203",
+      "fr": "Route 203",
+      "es": "Ruta 203",
+      "it": "Percorso 203"
+    },
+    "badge": null,
+    "max_level": 9
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Veit",
+      "en": "Roark",
+      "fr": "Pierrick",
+      "es": "Roco",
+      "it": "Roark"
+    },
+    "location": {
+      "de": "Erzelingen",
+      "en": "Oreburgh City",
+      "fr": "Charbourg",
+      "es": "Ciudad Pirita",
+      "it": "Mineropoli"
+    },
+    "badge": {
+      "de": "Kohleorden",
+      "en": "Coal Badge",
+      "fr": "Badge Charbon",
+      "es": "Medalla Lignito",
+      "it": "Medaglia Carbone"
+    },
+    "max_level": 14
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Mars",
+      "en": "Mars",
+      "fr": "Mars",
+      "es": "Mars",
+      "it": "Mars"
+    },
+    "location": {
+      "de": "Windkraftwerk",
+      "en": "Valley Windoworks",
+      "fr": "Parc Éolien",
+      "es": "Valle Eólico",
+      "it": "Impianto Turbine"
+    },
+    "badge": null,
+    "max_level": 16
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Silvana",
+      "en": "Gardenia",
+      "fr": "Flo",
+      "es": "Gardenia",
+      "it": "Gardenia"
+    },
+    "location": {
+      "de": "Ewigenau",
+      "en": "Eterna City",
+      "fr": "Vestigion",
+      "es": "Ciudad Vetusta",
+      "it": "Evopoli"
+    },
+    "badge": {
+      "de": "Waldorden",
+      "en": "Forest Badge",
+      "fr": "Badge Forêt",
+      "es": "Medalla Bosque",
+      "it": "Medaglia Bosco"
+    },
+    "max_level": 22
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Jupiter",
+      "en": "Jupiter",
+      "fr": "Jupiter",
+      "es": "Jupiter",
+      "it": "Jupiter"
+    },
+    "location": {
+      "de": "Galaktik-Gebäude von Ewigenau",
+      "en": "Eterna Building",
+      "fr": "Bâtiment de Vestigion de la Team Galaxie",
+      "es": "Edificio del Equipo Galaxia en Ciudad Vetusta",
+      "it": "Edificio del Team Galassia di Evopoli"
+    },
+    "badge": null,
+    "max_level": 20
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Barry",
+      "en": "Barry",
+      "fr": "René",
+      "es": "Israel",
+      "it": "Barry"
+    },
+    "location": {
+      "de": "Herzhofen",
+      "en": "Hearthome City",
+      "fr": "Unionpolis",
+      "es": "Ciudad Corazón",
+      "it": "Cuoripoli"
+    },
+    "badge": null,
+    "max_level": 21
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Hilda",
+      "en": "Maylene",
+      "fr": "Mélina",
+      "es": "Brega",
+      "it": "Maylene"
+    },
+    "location": {
+      "de": "Schleiede",
+      "en": "Veilstone City",
+      "fr": "Voilaroc",
+      "es": "Ciudad Rocavelo",
+      "it": "Rupepoli"
+    },
+    "badge": {
+      "de": "Bergorden",
+      "en": "Cobble Badge",
+      "fr": "Badge Pavé",
+      "es": "Medalla Adoquín",
+      "it": "Medaglia Ciottolo"
+    },
+    "max_level": 30
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Marinus",
+      "en": "Crasher Wake",
+      "fr": "Lovis",
+      "es": "Mananti",
+      "it": "Crasher Wake"
+    },
+    "location": {
+      "de": "Weideburg",
+      "en": "Pastoria City",
+      "fr": "Verchamps",
+      "es": "Ciudad Pradera",
+      "it": "Pratopoli"
+    },
+    "badge": {
+      "de": "Fennorden",
+      "en": "Fen Badge",
+      "fr": "Badge Palustre",
+      "es": "Medalla Ciénaga",
+      "it": "Medaglia Acquitrino"
+    },
+    "max_level": 30
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Barry",
+      "en": "Barry",
+      "fr": "René",
+      "es": "Israel",
+      "it": "Barry"
+    },
+    "location": {
+      "de": "Weideburg",
+      "en": "Pastoria City",
+      "fr": "Verchamps",
+      "es": "Ciudad Pradera",
+      "it": "Pratopoli"
+    },
+    "badge": null,
+    "max_level": 31
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Lamina",
+      "en": "Fantina",
+      "fr": "Kiméra",
+      "es": "Fantina",
+      "it": "Fantina"
+    },
+    "location": {
+      "de": "Herzhofen",
+      "en": "Hearthome City",
+      "fr": "Unionpolis",
+      "es": "Ciudad Corazón",
+      "it": "Cuoripoli"
+    },
+    "badge": {
+      "de": "Reliktorden",
+      "en": "Relic Badge",
+      "fr": "Badge Fantôme",
+      "es": "Medalla Reliquia",
+      "it": "Medaglia Vestigia"
+    },
+    "max_level": 36
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Barry",
+      "en": "Barry",
+      "fr": "René",
+      "es": "Israel",
+      "it": "Barry"
+    },
+    "location": {
+      "de": "Fleetburg",
+      "en": "Canalave City",
+      "fr": "Joliberges",
+      "es": "Ciudad Canal",
+      "it": "Canalipoli"
+    },
+    "badge": null,
+    "max_level": 37
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Adam",
+      "en": "Byron",
+      "fr": "Charles",
+      "es": "Acerón",
+      "it": "Byron"
+    },
+    "location": {
+      "de": "Fleetburg",
+      "en": "Canalave City",
+      "fr": "Joliberges",
+      "es": "Ciudad Canal",
+      "it": "Canalipoli"
+    },
+    "badge": {
+      "de": "Minenorden",
+      "en": "Mine Badge",
+      "fr": "Badge Mine",
+      "es": "Medalla Mina",
+      "it": "Medaglia Cava"
+    },
+    "max_level": 39
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Saturn",
+      "en": "Saturn",
+      "fr": "Saturn",
+      "es": "Saturn",
+      "it": "Saturn"
+    },
+    "location": {
+      "de": "Kühnheitsgrotte",
+      "en": "Valor Cavern",
+      "fr": "Caverne Courage",
+      "es": "Caverna Valor",
+      "it": "Grotta Valore"
+    },
+    "badge": null,
+    "max_level": 37
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Mars",
+      "en": "Mars",
+      "fr": "Mars",
+      "es": "Mars",
+      "it": "Mars"
+    },
+    "location": {
+      "de": "See der Wahrheit",
+      "en": "Lake Verity",
+      "fr": "Lac Vérité",
+      "es": "Lago Veraz",
+      "it": "Lago Verità"
+    },
+    "badge": null,
+    "max_level": 39
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Frida",
+      "en": "Candice",
+      "fr": "Gladys",
+      "es": "Inverna",
+      "it": "Candice"
+    },
+    "location": {
+      "de": "Blizzach",
+      "en": "Snowpoint City",
+      "fr": "Frimapic",
+      "es": "Ciudad Puntaneva",
+      "it": "Nevepoli"
+    },
+    "badge": {
+      "de": "Firnorden",
+      "en": "Icicle Badge",
+      "fr": "Badge Glaçon",
+      "es": "Medalla Carámbano",
+      "it": "Medaglia Ghiacciolo"
+    },
+    "max_level": 42
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Zyrus",
+      "en": "Cyrus",
+      "fr": "Hélio",
+      "es": "Helio",
+      "it": "Cyrus"
+    },
+    "location": {
+      "de": "Galaktik-Gebäude von Schleiede",
+      "en": "Galactic HQ",
+      "fr": "Centre Galaxie de Voilaroc",
+      "es": "Edificio del Equipo Galaxia en Ciudad Rocavelo",
+      "it": "Sede Galassia"
+    },
+    "badge": null,
+    "max_level": 43
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Saturn",
+      "en": "Saturn",
+      "fr": "Saturn",
+      "es": "Saturn",
+      "it": "Saturn"
+    },
+    "location": {
+      "de": "Galaktik-Gebäude von Schleiede",
+      "en": "Galactic HQ",
+      "fr": "Centre Galaxie de Voilaroc",
+      "es": "Edificio del Equipo Galaxia en Ciudad Rocavelo",
+      "it": "Sede Galassia"
+    },
+    "badge": null,
+    "max_level": 40
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Mars & Jupiter",
+      "en": "Mars & Jupiter",
+      "fr": "Mars & Jupiter",
+      "es": "Mars & Jupiter",
+      "it": "Mars & Jupiter"
+    },
+    "location": {
+      "de": "Speersäule",
+      "en": "Spear Pillar",
+      "fr": "Colonnes Lances",
+      "es": "Columna Lanza",
+      "it": "Vetta Lancia"
+    },
+    "badge": null,
+    "max_level": 46
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Zyrus",
+      "en": "Cyrus",
+      "fr": "Hélio",
+      "es": "Helio",
+      "it": "Cyrus"
+    },
+    "location": {
+      "de": "Speersäule",
+      "en": "Spear Pillar",
+      "fr": "Colonnes Lances",
+      "es": "Columna Lanza",
+      "it": "Vetta Lancia"
+    },
+    "badge": null,
+    "max_level": 48
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Volkner",
+      "en": "Volkner",
+      "fr": "Tanguy",
+      "es": "Lectro",
+      "it": "Volkner"
+    },
+    "location": {
+      "de": "Sonnewik",
+      "en": "Sunyshore City",
+      "fr": "Rivamar",
+      "es": "Ciudad Marina",
+      "it": "Arenipoli"
+    },
+    "badge": {
+      "de": "Lichtorden",
+      "en": "Beacon Badge",
+      "fr": "Badge Phare",
+      "es": "Medalla Faro",
+      "it": "Medaglia Faro"
+    },
+    "max_level": 49
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Barry",
+      "en": "Barry",
+      "fr": "René",
+      "es": "Israel",
+      "it": "Barry"
+    },
+    "location": {
+      "de": "Siegesstraße",
+      "en": "Victory Road",
+      "fr": "Route Victoire",
+      "es": "Calle Victoria",
+      "it": "Via Vittoria"
+    },
+    "badge": null,
+    "max_level": 55
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Herbaro",
+      "en": "Aaron",
+      "fr": "Aaron",
+      "es": "Alecrán",
+      "it": "Aaron"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Conseil 4",
+      "es": "Alto Mando",
+      "it": "Superquattro"
+    },
+    "badge": null,
+    "max_level": 57
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Teresa",
+      "en": "Bertha",
+      "fr": "Terry",
+      "es": "Gaia",
+      "it": "Bertha"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Conseil 4",
+      "es": "Alto Mando",
+      "it": "Superquattro"
+    },
+    "badge": null,
+    "max_level": 59
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Ignaz",
+      "en": "Flint",
+      "fr": "Adrien",
+      "es": "Fausto",
+      "it": "Flint"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Conseil 4",
+      "es": "Alto Mando",
+      "it": "Superquattro"
+    },
+    "badge": null,
+    "max_level": 61
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Lucian",
+      "en": "Lucian",
+      "fr": "Lucio",
+      "es": "Delos",
+      "it": "Lucian"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Conseil 4",
+      "es": "Alto Mando",
+      "it": "Superquattro"
+    },
+    "badge": null,
+    "max_level": 63
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "Cynthia",
+      "en": "Cynthia",
+      "fr": "Cynthia",
+      "es": "Cintia",
+      "it": "Camilla"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Conseil 4",
+      "es": "Alto Mando",
+      "it": "Superquattro"
+    },
+    "badge": null,
+    "max_level": 66
+  }
+]

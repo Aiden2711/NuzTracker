@@ -1,0 +1,527 @@
+{
+  "key": "bw2",
+  "title": "Pokémon Black 2 / White 2",
+  "generation": 5,
+  "versions": [
+    "B2",
+    "W2"
+  ],
+  "bosses": [
+    {
+      "id": "cheren",
+      "name": "Cheren",
+      "title": "Aspertia Gym Leader",
+      "badgeIndex": 1,
+      "levelCap": 13,
+      "team": [
+        {
+          "species": "Patrat",
+          "level": 11,
+          "ability": "Run Away",
+          "item": null,
+          "moves": [
+            "Tackle",
+            "Bite",
+            "Work Up"
+          ]
+        },
+        {
+          "species": "Lillipup",
+          "level": 13,
+          "ability": "Vital Spirit",
+          "item": null,
+          "moves": [
+            "Tackle",
+            "Bite",
+            "Work Up"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "roxie",
+      "name": "Roxie",
+      "title": "Virbank Gym Leader",
+      "badgeIndex": 2,
+      "levelCap": 18,
+      "team": [
+        {
+          "species": "Koffing",
+          "level": 16,
+          "ability": "Levitate",
+          "item": null,
+          "moves": [
+            "Assurance",
+            "Smog",
+            "Clear Smog"
+          ]
+        },
+        {
+          "species": "Whirlipede",
+          "level": 18,
+          "ability": "Poison Point",
+          "item": null,
+          "moves": [
+            "Venoshock",
+            "Pursuit",
+            "Poison Sting",
+            "Protect"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "burgh",
+      "name": "Burgh",
+      "title": "Castelia Gym Leader",
+      "badgeIndex": 3,
+      "levelCap": 24,
+      "team": [
+        {
+          "species": "Swadloon",
+          "level": 22,
+          "ability": "Leaf Guard",
+          "item": null,
+          "moves": [
+            "Struggle Bug",
+            "Razor Leaf",
+            "Protect"
+          ]
+        },
+        {
+          "species": "Dwebble",
+          "level": 22,
+          "ability": "Sturdy",
+          "item": null,
+          "moves": [
+            "Struggle Bug",
+            "Rock Blast",
+            "Faint Attack"
+          ]
+        },
+        {
+          "species": "Leavanny",
+          "level": 24,
+          "ability": "Swarm",
+          "item": "Sitrus Berry",
+          "moves": [
+            "Struggle Bug",
+            "Razor Leaf",
+            "Cut",
+            "String Shot"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "elesa",
+      "name": "Elesa",
+      "title": "Nimbasa Gym Leader",
+      "badgeIndex": 4,
+      "levelCap": 30,
+      "team": [
+        {
+          "species": "Emolga",
+          "level": 28,
+          "ability": "Static",
+          "item": null,
+          "moves": [
+            "Volt Switch",
+            "Pursuit",
+            "Quick Attack",
+            "Electro Ball"
+          ]
+        },
+        {
+          "species": "Flaaffy",
+          "level": 28,
+          "ability": "Static",
+          "item": null,
+          "moves": [
+            "Volt Switch",
+            "Take Down",
+            "Electro Ball",
+            "Thunder Wave"
+          ]
+        },
+        {
+          "species": "Zebstrika",
+          "level": 30,
+          "ability": "Motor Drive",
+          "item": "Sitrus Berry",
+          "moves": [
+            "Volt Switch",
+            "Flame Charge",
+            "Quick Attack",
+            "Pursuit"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "clay",
+      "name": "Clay",
+      "title": "Driftveil Gym Leader",
+      "badgeIndex": 5,
+      "levelCap": 33,
+      "team": [
+        {
+          "species": "Krokorok",
+          "level": 31,
+          "ability": "Intimidate",
+          "item": null,
+          "moves": [
+            "Bulldoze",
+            "Crunch",
+            "Swagger",
+            "Torment"
+          ]
+        },
+        {
+          "species": "Sandslash",
+          "level": 31,
+          "ability": "Sand Veil",
+          "item": null,
+          "moves": [
+            "Bulldoze",
+            "Crush Claw",
+            "Rapid Spin",
+            "Rollout"
+          ]
+        },
+        {
+          "species": "Excadrill",
+          "level": 33,
+          "ability": "Sand Force",
+          "item": "Sitrus Berry",
+          "moves": [
+            "Bulldoze",
+            "Rock Slide",
+            "Slash",
+            "Metal Claw"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "skyla",
+      "name": "Skyla",
+      "title": "Mistralton Gym Leader",
+      "badgeIndex": 6,
+      "levelCap": 39,
+      "team": [
+        {
+          "species": "Swoobat",
+          "level": 37,
+          "ability": "Unaware",
+          "item": null,
+          "moves": [
+            "Acrobatics",
+            "Heart Stamp",
+            "Attract",
+            "Amnesia"
+          ]
+        },
+        {
+          "species": "Skarmory",
+          "level": 37,
+          "ability": "Sturdy",
+          "item": null,
+          "moves": [
+            "Steel Wing",
+            "Air Cutter",
+            "Agility",
+            "Spikes"
+          ]
+        },
+        {
+          "species": "Swanna",
+          "level": 39,
+          "ability": "Keen Eye",
+          "item": "Sitrus Berry",
+          "moves": [
+            "BubbleBeam",
+            "Air Slash",
+            "FeatherDance",
+            "Roost"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "drayden",
+      "name": "Drayden",
+      "title": "Opelucid Gym Leader",
+      "badgeIndex": 7,
+      "levelCap": 48,
+      "team": [
+        {
+          "species": "Druddigon",
+          "level": 46,
+          "ability": "Sheer Force",
+          "item": null,
+          "moves": [
+            "Dragon Tail",
+            "Crunch",
+            "Revenge",
+            "Slash"
+          ]
+        },
+        {
+          "species": "Flygon",
+          "level": 46,
+          "ability": "Levitate",
+          "item": null,
+          "moves": [
+            "Dragon Tail",
+            "Earth Power",
+            "Rock Slide",
+            "Crunch"
+          ]
+        },
+        {
+          "species": "Haxorus",
+          "level": 48,
+          "ability": "Mold Breaker",
+          "item": "Sitrus Berry",
+          "moves": [
+            "Dragon Tail",
+            "Slash",
+            "Assurance",
+            "Dragon Dance"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "marlon",
+      "name": "Marlon",
+      "title": "Humilau Gym Leader",
+      "badgeIndex": 8,
+      "levelCap": 51,
+      "team": [
+        {
+          "species": "Carracosta",
+          "level": 49,
+          "ability": "Sturdy",
+          "item": null,
+          "moves": [
+            "Scald",
+            "Smack Down",
+            "Crunch",
+            "Shell Smash"
+          ]
+        },
+        {
+          "species": "Wailord",
+          "level": 49,
+          "ability": "Water Veil",
+          "item": null,
+          "moves": [
+            "Scald",
+            "Bounce",
+            "Amnesia",
+            "Rollout"
+          ]
+        },
+        {
+          "species": "Jellicent",
+          "level": 51,
+          "ability": "Cursed Body",
+          "item": "Sitrus Berry",
+          "moves": [
+            "Scald",
+            "Ominous Wind",
+            "Recover",
+            "Brine"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "ghetsis-bw2",
+      "name": "Ghetsis",
+      "title": "Giant Chasm (Team Plasma Boss)",
+      "category": "Evil Team",
+      "badgeIndex": 8,
+      "levelCap": 52,
+      "team": [
+        {
+          "species": "Cofagrigus",
+          "level": 50,
+          "ability": "Mummy",
+          "item": null,
+          "moves": [
+            "Shadow Ball",
+            "Psychic",
+            "Toxic",
+            "Protect"
+          ]
+        },
+        {
+          "species": "Seismitoad",
+          "level": 50,
+          "ability": "Poison Touch",
+          "item": null,
+          "moves": [
+            "Muddy Water",
+            "Earthquake",
+            "Drain Punch"
+          ]
+        },
+        {
+          "species": "Drapion",
+          "level": 50,
+          "ability": "Sniper",
+          "item": null,
+          "moves": [
+            "Night Slash",
+            "X-Scissor",
+            "Cross Poison",
+            "Earthquake"
+          ]
+        },
+        {
+          "species": "Hydreigon",
+          "level": 52,
+          "ability": "Levitate",
+          "item": "Life Orb",
+          "moves": [
+            "Dragon Rush",
+            "Crunch",
+            "Rock Slide",
+            "Frustration"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iris",
+      "name": "Iris",
+      "title": "Pokémon League Champion",
+      "badgeIndex": 9,
+      "levelCap": 59,
+      "team": [
+        {
+          "species": "Hydreigon",
+          "level": 57,
+          "ability": "Levitate",
+          "item": null,
+          "moves": [
+            "Dragon Pulse",
+            "Flamethrower",
+            "Charge Beam",
+            "Surf"
+          ]
+        },
+        {
+          "species": "Druddigon",
+          "level": 57,
+          "ability": "Sheer Force",
+          "item": null,
+          "moves": [
+            "Outrage",
+            "Rock Slide",
+            "Focus Blast",
+            "Flamethrower"
+          ]
+        },
+        {
+          "species": "Aggron",
+          "level": 57,
+          "ability": "Rock Head",
+          "item": null,
+          "moves": [
+            "Rock Slide",
+            "Earthquake",
+            "Double-Edge",
+            "Autotomize"
+          ]
+        },
+        {
+          "species": "Archeops",
+          "level": 57,
+          "ability": "Defeatist",
+          "item": null,
+          "moves": [
+            "Acrobatics",
+            "Rock Slide",
+            "Dragon Claw",
+            "Endeavor"
+          ]
+        },
+        {
+          "species": "Lapras",
+          "level": 57,
+          "ability": "Water Absorb",
+          "item": null,
+          "moves": [
+            "Surf",
+            "Ice Beam",
+            "Thunderbolt",
+            "Sing"
+          ]
+        },
+        {
+          "species": "Haxorus",
+          "level": 59,
+          "ability": "Mold Breaker",
+          "item": "Focus Sash",
+          "moves": [
+            "Dual Chop",
+            "Earthquake",
+            "X-Scissor",
+            "Dragon Dance"
+          ]
+        }
+      ],
+      "category": "Champion"
+    }
+  ],
+  "guides": [
+    {
+      "category": "HM / MO",
+      "name": "HM01 Cut",
+      "location": "Virbank Complex",
+      "notes": "Given by Roxie after defeating her."
+    },
+    {
+      "category": "HM / MO",
+      "name": "HM02 Fly",
+      "location": "Route 5",
+      "notes": "Given by Bianca near the Driftveil Drawbridge."
+    },
+    {
+      "category": "HM / MO",
+      "name": "HM03 Surf",
+      "location": "Route 6",
+      "notes": "Given by Cheren outside the Season Research Lab."
+    },
+    {
+      "category": "HM / MO",
+      "name": "HM04 Strength",
+      "location": "Nimbasa City",
+      "notes": "Found inside the Battle Subway Gear Station / Route 16."
+    },
+    {
+      "category": "HM / MO",
+      "name": "HM05 Waterfall",
+      "location": "Victory Road",
+      "notes": "Given by N inside Victory Road."
+    },
+    {
+      "category": "Held Item",
+      "name": "Exp. Share",
+      "location": "Castelia City (Battle Company)",
+      "notes": "Defeat the janitor on 55F of Battle Company."
+    }
+  ]
+}

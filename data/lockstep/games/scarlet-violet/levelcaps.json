@@ -1,0 +1,658 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Nemila",
+      "en": "Nemona",
+      "fr": "Menzi",
+      "es": "Mencía",
+      "it": "Nemi"
+    },
+    "location": {
+      "de": "Cucharico-Pfad",
+      "en": "Poco Path",
+      "fr": "Route de Cuchalaga",
+      "es": "Sendero de Cahíz",
+      "it": "Sentiero di Dosilla"
+    },
+    "badge": null,
+    "max_level": 5
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Nemila",
+      "en": "Nemona",
+      "fr": "Menzi",
+      "es": "Mencía",
+      "it": "Nemi"
+    },
+    "location": {
+      "de": "Mesalona City",
+      "en": "Mesagoza",
+      "fr": "Mesaledo",
+      "es": "Ciudad Meseta",
+      "it": "Mesapoli"
+    },
+    "badge": null,
+    "max_level": 9
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Ronah",
+      "en": "Katy",
+      "fr": "Éra",
+      "es": "Araceli",
+      "it": "Aceria"
+    },
+    "location": {
+      "de": "Moldrid",
+      "en": "Cortondo",
+      "fr": "Sevaro",
+      "es": "Pueblo Pirotín",
+      "it": "Moldulcia"
+    },
+    "badge": {
+      "de": "Käfer-Arenaorden",
+      "en": "Gym Badge (Bug)",
+      "fr": "Badge d’Arène Insecte",
+      "es": "Medalla de Gimnasio Bicho",
+      "it": "Medaglia Palestra Coleottero"
+    },
+    "max_level": 15
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Stony Cliff Titan",
+      "en": "Stony Cliff Titan",
+      "fr": "Stony Cliff Titan",
+      "es": "Stony Cliff Titan",
+      "it": "Stony Cliff Titan"
+    },
+    "location": {
+      "de": "Südliche Zone 3",
+      "en": "South Province (Area Three)",
+      "fr": "Zone Sud nº 3",
+      "es": "Área 3 (Sur)",
+      "it": "Area 3 Sud"
+    },
+    "badge": null,
+    "max_level": 16
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Colzo",
+      "en": "Brassius",
+      "fr": "Colza",
+      "es": "Brais",
+      "it": "Brassius"
+    },
+    "location": {
+      "de": "Bolardin",
+      "en": "Artazon",
+      "fr": "Cuencia",
+      "es": "Pueblo Altamía",
+      "it": "Los Tazones"
+    },
+    "badge": {
+      "de": "Pflanzen-Arenaorden",
+      "en": "Gym Badge (Grass)",
+      "fr": "Badge d’Arène Plante",
+      "es": "Medalla de Gimnasio Planta",
+      "it": "Medaglia Palestra Erba"
+    },
+    "max_level": 17
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Open Sky Titan",
+      "en": "Open Sky Titan",
+      "fr": "Open Sky Titan",
+      "es": "Open Sky Titan",
+      "it": "Open Sky Titan"
+    },
+    "location": {
+      "de": "Westliche Zone 1",
+      "en": "West Province (Area One)",
+      "fr": "Zone Ouest nº 1",
+      "es": "Área 1 (Oeste)",
+      "it": "Area 1 Ovest"
+    },
+    "badge": null,
+    "max_level": 20
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Pinio",
+      "en": "Giacomo",
+      "fr": "Brome",
+      "es": "Anán",
+      "it": "Romelio"
+    },
+    "location": {
+      "de": "Team Star Unlicht",
+      "en": "Team Star Dark",
+      "fr": "Team Star Ténèbres",
+      "es": "Team Star Siniestro",
+      "it": "Team Star Buio"
+    },
+    "badge": null,
+    "max_level": 21
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Nemila",
+      "en": "Nemona",
+      "fr": "Menzi",
+      "es": "Mencía",
+      "it": "Nemi"
+    },
+    "location": {
+      "de": "Fermanca City",
+      "en": "Levincia",
+      "fr": "Levalendura",
+      "es": "Ciudad Leudal",
+      "it": "Leudapoli"
+    },
+    "badge": null,
+    "max_level": 22
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Enigmara",
+      "en": "Iono",
+      "fr": "Mashynn",
+      "es": "e-Nigma",
+      "it": "Kissara"
+    },
+    "location": {
+      "de": "Fermanca City",
+      "en": "Levincia",
+      "fr": "Levalendura",
+      "es": "Ciudad Leudal",
+      "it": "Leudapoli"
+    },
+    "badge": {
+      "de": "Elektro-Arenaorden",
+      "en": "Gym Badge (Electric)",
+      "fr": "Badge d’Arène Électrik",
+      "es": "Medalla de Gimnasio Eléctrico",
+      "it": "Medaglia Palestra Elettro"
+    },
+    "max_level": 24
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Irsa",
+      "en": "Mela",
+      "fr": "Meloco",
+      "es": "Melo",
+      "it": "Pruna"
+    },
+    "location": {
+      "de": "Team Star Feuer",
+      "en": "Team Star Fire",
+      "fr": "Team Star Feu",
+      "es": "Team Star Fuego",
+      "it": "Team Star Fuoco"
+    },
+    "badge": null,
+    "max_level": 27
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Lurking Steel Titan",
+      "en": "Lurking Steel Titan",
+      "fr": "Lurking Steel Titan",
+      "es": "Lurking Steel Titan",
+      "it": "Lurking Steel Titan"
+    },
+    "location": {
+      "de": "Östliche Zone 3",
+      "en": "East Province (Area Three)",
+      "fr": "Zone Est nº 3",
+      "es": "Área 3 (Este)",
+      "it": "Area 3 Est"
+    },
+    "badge": null,
+    "max_level": 29
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Kombu",
+      "en": "Kofu",
+      "fr": "Kombu",
+      "es": "Fuco",
+      "it": "Algaro"
+    },
+    "location": {
+      "de": "Garrafosa City",
+      "en": "Cascarrafa",
+      "fr": "Jarramanca",
+      "es": "Ciudad Cántara",
+      "it": "Garrafopoli"
+    },
+    "badge": {
+      "de": "Wasser-Arenaorden",
+      "en": "Gym Badge (Water)",
+      "fr": "Badge d’Arène Eau",
+      "es": "Medalla de Gimnasio Agua",
+      "it": "Medaglia Palestra Acqua"
+    },
+    "max_level": 30
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Shugi",
+      "en": "Atticus",
+      "fr": "Erio",
+      "es": "Henzo",
+      "it": "Henzo"
+    },
+    "location": {
+      "de": "Team Star Gift",
+      "en": "Team Star Poison",
+      "fr": "Team Star Poison",
+      "es": "Team Star Veneno",
+      "it": "Team Star Veleno"
+    },
+    "badge": null,
+    "max_level": 33
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Nemila",
+      "en": "Nemona",
+      "fr": "Menzi",
+      "es": "Mencía",
+      "it": "Nemi"
+    },
+    "location": {
+      "de": "Mesclarra",
+      "en": "Medali",
+      "fr": "Mezclamora",
+      "es": "Pueblo Mestura",
+      "it": "Mesturia"
+    },
+    "badge": null,
+    "max_level": 37
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Aoki",
+      "en": "Larry",
+      "fr": "Okuba",
+      "es": "Laureano",
+      "it": "Ubaldo"
+    },
+    "location": {
+      "de": "Mesclarra",
+      "en": "Medali",
+      "fr": "Mezclamora",
+      "es": "Pueblo Mestura",
+      "it": "Mesturia"
+    },
+    "badge": {
+      "de": "Normal-Arenaorden",
+      "en": "Gym Badge (Normal)",
+      "fr": "Badge d’Arène Normal",
+      "es": "Medalla de Gimnasio Normal",
+      "it": "Medaglia Palestra Normale"
+    },
+    "max_level": 36
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Etta",
+      "en": "Ryme",
+      "fr": "Laïm",
+      "es": "Lima",
+      "it": "Lima"
+    },
+    "location": {
+      "de": "Frigomonta",
+      "en": "Montenevera",
+      "fr": "Frigao",
+      "es": "Pueblo Hozkailu",
+      "it": "Neveria"
+    },
+    "badge": {
+      "de": "Geister-Arenaorden",
+      "en": "Gym Badge (Ghost)",
+      "fr": "Badge d’Arène Spectre",
+      "es": "Medalla de Gimnasio Fantasma",
+      "it": "Medaglia Palestra Spettro"
+    },
+    "max_level": 42
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Quaking Earth Titan",
+      "en": "Quaking Earth Titan",
+      "fr": "Quaking Earth Titan",
+      "es": "Quaking Earth Titan",
+      "it": "Quaking Earth Titan"
+    },
+    "location": {
+      "de": "Brutzelwüste",
+      "en": "Asado Desert",
+      "fr": "Désert Rôtissable",
+      "es": "Desierto Rostiz",
+      "it": "Deserto Alasar"
+    },
+    "badge": null,
+    "max_level": 45
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Nemila",
+      "en": "Nemona",
+      "fr": "Menzi",
+      "es": "Mencía",
+      "it": "Nemi"
+    },
+    "location": {
+      "de": "Asarilla",
+      "en": "Alfornada",
+      "fr": "Alforneira",
+      "es": "Pueblo Alforno",
+      "it": "Las Brasas"
+    },
+    "badge": null,
+    "max_level": 43
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Tulia",
+      "en": "Tulip",
+      "fr": "Tully",
+      "es": "Tuli",
+      "it": "Tulipa"
+    },
+    "location": {
+      "de": "Asarilla",
+      "en": "Alfornada",
+      "fr": "Alforneira",
+      "es": "Pueblo Alforno",
+      "it": "Las Brasas"
+    },
+    "badge": {
+      "de": "Psycho-Arenaorden",
+      "en": "Gym Badge (Psychic)",
+      "fr": "Badge d’Arène Psy",
+      "es": "Medalla de Gimnasio Psíquico",
+      "it": "Medaglia Palestra Psico"
+    },
+    "max_level": 45
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Grusha",
+      "en": "Grusha",
+      "fr": "Grusha",
+      "es": "Grusha",
+      "it": "Grusha"
+    },
+    "location": {
+      "de": "Montanata",
+      "en": "Glaseado City",
+      "fr": "Mont Nappé",
+      "es": "Sierra Napada",
+      "it": "Sierra Napada"
+    },
+    "badge": {
+      "de": "Eis-Arenaorden",
+      "en": "Gym Badge (Ice)",
+      "fr": "Badge d’Arène Glace",
+      "es": "Medalla de Gimnasio Hielo",
+      "it": "Medaglia Palestra Ghiaccio"
+    },
+    "max_level": 48
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Otis",
+      "en": "Ortega",
+      "fr": "Ortiga",
+      "es": "Gus",
+      "it": "Ortiz"
+    },
+    "location": {
+      "de": "Team Star Fee",
+      "en": "Team Star Fairy",
+      "fr": "Team Star Fée",
+      "es": "Team Star Hada",
+      "it": "Team Star Folletto"
+    },
+    "badge": null,
+    "max_level": 51
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "False Dragon Titan",
+      "en": "False Dragon Titan",
+      "fr": "False Dragon Titan",
+      "es": "False Dragon Titan",
+      "it": "False Dragon Titan"
+    },
+    "location": {
+      "de": "Caldero-See",
+      "en": "Casseroya Lake",
+      "fr": "Lac Asrol",
+      "es": "Lago Cazola",
+      "it": "Lago Gran Caldero"
+    },
+    "badge": null,
+    "max_level": 57
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Rioba",
+      "en": "Eri",
+      "fr": "Nèflie",
+      "es": "Erin",
+      "it": "Nespera"
+    },
+    "location": {
+      "de": "Team Star Kampf",
+      "en": "Team Star Fighting",
+      "fr": "Team Star Combat",
+      "es": "Team Star Lucha",
+      "it": "Team Star Lotta"
+    },
+    "badge": null,
+    "max_level": 56
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Cay",
+      "en": "Rika",
+      "fr": "Cayenn",
+      "es": "Cayena",
+      "it": "Capsi"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Conseil 4",
+      "es": "Alto Mando",
+      "it": "Superquattro"
+    },
+    "badge": null,
+    "max_level": 58
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Poppy",
+      "en": "Poppy",
+      "fr": "Popi",
+      "es": "Pola",
+      "it": "Verina"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Conseil 4",
+      "es": "Alto Mando",
+      "it": "Superquattro"
+    },
+    "badge": null,
+    "max_level": 58
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "Aoki",
+      "en": "Larry",
+      "fr": "Okuba",
+      "es": "Laureano",
+      "it": "Ubaldo"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Conseil 4",
+      "es": "Alto Mando",
+      "it": "Superquattro"
+    },
+    "badge": null,
+    "max_level": 60
+  },
+  {
+    "id": 27,
+    "names": {
+      "de": "Sinius",
+      "en": "Hassel",
+      "fr": "Hassa",
+      "es": "Hesperio",
+      "it": "Oranzio"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Conseil 4",
+      "es": "Alto Mando",
+      "it": "Superquattro"
+    },
+    "badge": null,
+    "max_level": 61
+  },
+  {
+    "id": 28,
+    "names": {
+      "de": "Sagaria",
+      "en": "Geeta",
+      "fr": "Alisma",
+      "es": "Ságita",
+      "it": "Alisma"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Conseil 4",
+      "es": "Alto Mando",
+      "it": "Superquattro"
+    },
+    "badge": null,
+    "max_level": 62
+  },
+  {
+    "id": 29,
+    "names": {
+      "de": "Pepper",
+      "en": "Arven",
+      "fr": "Pepper",
+      "es": "Damián",
+      "it": "Pepe"
+    },
+    "location": {
+      "de": "Cucharico-Pfad Leuchtturm",
+      "en": "Poco Path Lighthouse",
+      "fr": "Route de Cuchalaga Phare",
+      "es": "Sendero de Cahíz Faro",
+      "it": "Sentiero di Dosilla Faro"
+    },
+    "badge": null,
+    "max_level": 63
+  },
+  {
+    "id": 30,
+    "names": {
+      "de": "Clavel",
+      "en": "Clive",
+      "fr": "Clavel",
+      "es": "Clavel",
+      "it": "Clavel"
+    },
+    "location": {
+      "de": "Mesalona City",
+      "en": "Mesagoza",
+      "fr": "Mesaledo",
+      "es": "Ciudad Meseta",
+      "it": "Mesapoli"
+    },
+    "badge": null,
+    "max_level": 61
+  },
+  {
+    "id": 31,
+    "names": {
+      "de": "Cosima",
+      "en": "Penny",
+      "fr": "Pania",
+      "es": "Noa",
+      "it": "Penny"
+    },
+    "location": {
+      "de": "Mesalona City",
+      "en": "Mesagoza",
+      "fr": "Mesaledo",
+      "es": "Ciudad Meseta",
+      "it": "Mesapoli"
+    },
+    "badge": null,
+    "max_level": 63
+  },
+  {
+    "id": 32,
+    "names": {
+      "de": "Nemila",
+      "en": "Nemona",
+      "fr": "Menzi",
+      "es": "Mencía",
+      "it": "Nemi"
+    },
+    "location": {
+      "de": "Mesalona City",
+      "en": "Mesagoza",
+      "fr": "Mesaledo",
+      "es": "Ciudad Meseta",
+      "it": "Mesapoli"
+    },
+    "badge": null,
+    "max_level": 66
+  }
+]

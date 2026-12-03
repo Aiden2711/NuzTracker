@@ -1,0 +1,1103 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Twinleaf Town",
+      "en": "Twinleaf Town",
+      "fr": "Twinleaf Town",
+      "es": "Twinleaf Town",
+      "it": "Twinleaf Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Starter",
+      "en": "Starter",
+      "fr": "Starter",
+      "es": "Starter",
+      "it": "Starter"
+    },
+    "type": "static"
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Verity Lakefront",
+      "en": "Verity Lakefront",
+      "fr": "Verity Lakefront",
+      "es": "Verity Lakefront",
+      "it": "Verity Lakefront"
+    },
+    "type": "route"
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Lake Verity",
+      "en": "Lake Verity",
+      "fr": "Lake Verity",
+      "es": "Lake Verity",
+      "it": "Lake Verity"
+    },
+    "type": "route"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Sandgem Town",
+      "en": "Sandgem Town",
+      "fr": "Sandgem Town",
+      "es": "Sandgem Town",
+      "it": "Sandgem Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Route 219",
+      "en": "Route 219",
+      "fr": "Route 219",
+      "es": "Route 219",
+      "it": "Route 219"
+    },
+    "type": "route"
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Route 202",
+      "en": "Route 202",
+      "fr": "Route 202",
+      "es": "Route 202",
+      "it": "Route 202"
+    },
+    "type": "route"
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Poketch Company",
+      "en": "Poketch Company",
+      "fr": "Poketch Company",
+      "es": "Poketch Company",
+      "it": "Poketch Company"
+    },
+    "type": "static"
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Route 204",
+      "en": "Route 204",
+      "fr": "Route 204",
+      "es": "Route 204",
+      "it": "Route 204"
+    },
+    "type": "route"
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Ravaged Path",
+      "en": "Ravaged Path",
+      "fr": "Ravaged Path",
+      "es": "Ravaged Path",
+      "it": "Ravaged Path"
+    },
+    "type": "route"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Route 218",
+      "en": "Route 218",
+      "fr": "Route 218",
+      "es": "Route 218",
+      "it": "Route 218"
+    },
+    "type": "route"
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Route 203",
+      "en": "Route 203",
+      "fr": "Route 203",
+      "es": "Route 203",
+      "it": "Route 203"
+    },
+    "type": "route"
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Oreburgh Gate",
+      "en": "Oreburgh Gate",
+      "fr": "Oreburgh Gate",
+      "es": "Oreburgh Gate",
+      "it": "Oreburgh Gate"
+    },
+    "type": "route"
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Oreburgh City",
+      "en": "Oreburgh City",
+      "fr": "Oreburgh City",
+      "es": "Oreburgh City",
+      "it": "Oreburgh City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Route 207",
+      "en": "Route 207",
+      "fr": "Route 207",
+      "es": "Route 207",
+      "it": "Route 207"
+    },
+    "type": "route"
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Oreburgh Mine",
+      "en": "Oreburgh Mine",
+      "fr": "Oreburgh Mine",
+      "es": "Oreburgh Mine",
+      "it": "Oreburgh Mine"
+    },
+    "type": "route"
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Jubilife City",
+      "en": "Jubilife City",
+      "fr": "Jubilife City",
+      "es": "Jubilife City",
+      "it": "Jubilife City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Floaroma Town",
+      "en": "Floaroma Town",
+      "fr": "Floaroma Town",
+      "es": "Floaroma Town",
+      "it": "Floaroma Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Floaroma Meadow",
+      "en": "Floaroma Meadow",
+      "fr": "Floaroma Meadow",
+      "es": "Floaroma Meadow",
+      "it": "Floaroma Meadow"
+    },
+    "type": "route"
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Valley Windworks",
+      "en": "Valley Windworks",
+      "fr": "Valley Windworks",
+      "es": "Valley Windworks",
+      "it": "Valley Windworks"
+    },
+    "type": "route"
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Route 205",
+      "en": "Route 205",
+      "fr": "Route 205",
+      "es": "Route 205",
+      "it": "Route 205"
+    },
+    "type": "route"
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Eterna Forest",
+      "en": "Eterna Forest",
+      "fr": "Eterna Forest",
+      "es": "Eterna Forest",
+      "it": "Eterna Forest"
+    },
+    "type": "route"
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Eterna City",
+      "en": "Eterna City",
+      "fr": "Eterna City",
+      "es": "Eterna City",
+      "it": "Eterna City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Route 211",
+      "en": "Route 211",
+      "fr": "Route 211",
+      "es": "Route 211",
+      "it": "Route 211"
+    },
+    "type": "route"
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Cynthia Egg",
+      "en": "Cynthia Egg",
+      "fr": "Cynthia Egg",
+      "es": "Cynthia Egg",
+      "it": "Cynthia Egg"
+    },
+    "type": "static"
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "Route 206",
+      "en": "Route 206",
+      "fr": "Route 206",
+      "es": "Route 206",
+      "it": "Route 206"
+    },
+    "type": "route"
+  },
+  {
+    "id": 27,
+    "names": {
+      "de": "Mt. Coronet",
+      "en": "Mt. Coronet",
+      "fr": "Mt. Coronet",
+      "es": "Mt. Coronet",
+      "it": "Mt. Coronet"
+    },
+    "type": "route"
+  },
+  {
+    "id": 28,
+    "names": {
+      "de": "Route 208",
+      "en": "Route 208",
+      "fr": "Route 208",
+      "es": "Route 208",
+      "it": "Route 208"
+    },
+    "type": "route"
+  },
+  {
+    "id": 29,
+    "names": {
+      "de": "Hearthome City",
+      "en": "Hearthome City",
+      "fr": "Hearthome City",
+      "es": "Hearthome City",
+      "it": "Hearthome City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 30,
+    "names": {
+      "de": "Amity Square",
+      "en": "Amity Square",
+      "fr": "Amity Square",
+      "es": "Amity Square",
+      "it": "Amity Square"
+    },
+    "type": "route"
+  },
+  {
+    "id": 31,
+    "names": {
+      "de": "Route 209",
+      "en": "Route 209",
+      "fr": "Route 209",
+      "es": "Route 209",
+      "it": "Route 209"
+    },
+    "type": "route"
+  },
+  {
+    "id": 32,
+    "names": {
+      "de": "Solaceon Town",
+      "en": "Solaceon Town",
+      "fr": "Solaceon Town",
+      "es": "Solaceon Town",
+      "it": "Solaceon Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 33,
+    "names": {
+      "de": "Farm Egg",
+      "en": "Farm Egg",
+      "fr": "Farm Egg",
+      "es": "Farm Egg",
+      "it": "Farm Egg"
+    },
+    "type": "static"
+  },
+  {
+    "id": 34,
+    "names": {
+      "de": "Solaceon Ruins",
+      "en": "Solaceon Ruins",
+      "fr": "Solaceon Ruins",
+      "es": "Solaceon Ruins",
+      "it": "Solaceon Ruins"
+    },
+    "type": "route"
+  },
+  {
+    "id": 35,
+    "names": {
+      "de": "Route 210",
+      "en": "Route 210",
+      "fr": "Route 210",
+      "es": "Route 210",
+      "it": "Route 210"
+    },
+    "type": "route"
+  },
+  {
+    "id": 36,
+    "names": {
+      "de": "Route 215",
+      "en": "Route 215",
+      "fr": "Route 215",
+      "es": "Route 215",
+      "it": "Route 215"
+    },
+    "type": "route"
+  },
+  {
+    "id": 37,
+    "names": {
+      "de": "Veilstone City",
+      "en": "Veilstone City",
+      "fr": "Veilstone City",
+      "es": "Veilstone City",
+      "it": "Veilstone City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 38,
+    "names": {
+      "de": "Veilstone Department Store",
+      "en": "Veilstone Department Store",
+      "fr": "Veilstone Department Store",
+      "es": "Veilstone Department Store",
+      "it": "Veilstone Department Store"
+    },
+    "type": "static"
+  },
+  {
+    "id": 39,
+    "names": {
+      "de": "Sinister Egg",
+      "en": "Sinister Egg",
+      "fr": "Sinister Egg",
+      "es": "Sinister Egg",
+      "it": "Sinister Egg"
+    },
+    "type": "static"
+  },
+  {
+    "id": 40,
+    "names": {
+      "de": "Route 214",
+      "en": "Route 214",
+      "fr": "Route 214",
+      "es": "Route 214",
+      "it": "Route 214"
+    },
+    "type": "route"
+  },
+  {
+    "id": 41,
+    "names": {
+      "de": "Maniac Tunnel",
+      "en": "Maniac Tunnel",
+      "fr": "Maniac Tunnel",
+      "es": "Maniac Tunnel",
+      "it": "Maniac Tunnel"
+    },
+    "type": "route"
+  },
+  {
+    "id": 42,
+    "names": {
+      "de": "Valor Lakefront",
+      "en": "Valor Lakefront",
+      "fr": "Valor Lakefront",
+      "es": "Valor Lakefront",
+      "it": "Valor Lakefront"
+    },
+    "type": "route"
+  },
+  {
+    "id": 43,
+    "names": {
+      "de": "Restaurant",
+      "en": "Restaurant",
+      "fr": "Restaurant",
+      "es": "Restaurant",
+      "it": "Restaurant"
+    },
+    "type": "route"
+  },
+  {
+    "id": 44,
+    "names": {
+      "de": "Restaurant Egg",
+      "en": "Restaurant Egg",
+      "fr": "Restaurant Egg",
+      "es": "Restaurant Egg",
+      "it": "Restaurant Egg"
+    },
+    "type": "static"
+  },
+  {
+    "id": 45,
+    "names": {
+      "de": "Route 213",
+      "en": "Route 213",
+      "fr": "Route 213",
+      "es": "Route 213",
+      "it": "Route 213"
+    },
+    "type": "route"
+  },
+  {
+    "id": 46,
+    "names": {
+      "de": "Pastoria City",
+      "en": "Pastoria City",
+      "fr": "Pastoria City",
+      "es": "Pastoria City",
+      "it": "Pastoria City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 47,
+    "names": {
+      "de": "Great Marsh",
+      "en": "Great Marsh",
+      "fr": "Great Marsh",
+      "es": "Great Marsh",
+      "it": "Great Marsh"
+    },
+    "type": "route"
+  },
+  {
+    "id": 48,
+    "names": {
+      "de": "Pokémon Mansion",
+      "en": "Pokémon Mansion",
+      "fr": "Pokémon Mansion",
+      "es": "Pokémon Mansion",
+      "it": "Pokémon Mansion"
+    },
+    "type": "route"
+  },
+  {
+    "id": 49,
+    "names": {
+      "de": "Fancy Egg",
+      "en": "Fancy Egg",
+      "fr": "Fancy Egg",
+      "es": "Fancy Egg",
+      "it": "Fancy Egg"
+    },
+    "type": "static"
+  },
+  {
+    "id": 50,
+    "names": {
+      "de": "Fuego Ironworks",
+      "en": "Fuego Ironworks",
+      "fr": "Fuego Ironworks",
+      "es": "Fuego Ironworks",
+      "it": "Fuego Ironworks"
+    },
+    "type": "route"
+  },
+  {
+    "id": 51,
+    "names": {
+      "de": "Clamberclaw Cliffs",
+      "en": "Clamberclaw Cliffs",
+      "fr": "Clamberclaw Cliffs",
+      "es": "Clamberclaw Cliffs",
+      "it": "Clamberclaw Cliffs"
+    },
+    "type": "route"
+  },
+  {
+    "id": 52,
+    "names": {
+      "de": "Celestic Town",
+      "en": "Celestic Town",
+      "fr": "Celestic Town",
+      "es": "Celestic Town",
+      "it": "Celestic Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 53,
+    "names": {
+      "de": "Canalave City",
+      "en": "Canalave City",
+      "fr": "Canalave City",
+      "es": "Canalave City",
+      "it": "Canalave City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 54,
+    "names": {
+      "de": "Canalave Library",
+      "en": "Canalave Library",
+      "fr": "Canalave Library",
+      "es": "Canalave Library",
+      "it": "Canalave Library"
+    },
+    "type": "static"
+  },
+  {
+    "id": 55,
+    "names": {
+      "de": "Riley Egg",
+      "en": "Riley Egg",
+      "fr": "Riley Egg",
+      "es": "Riley Egg",
+      "it": "Riley Egg"
+    },
+    "type": "static"
+  },
+  {
+    "id": 56,
+    "names": {
+      "de": "Iron Island",
+      "en": "Iron Island",
+      "fr": "Iron Island",
+      "es": "Iron Island",
+      "it": "Iron Island"
+    },
+    "type": "route"
+  },
+  {
+    "id": 57,
+    "names": {
+      "de": "Underground",
+      "en": "Underground",
+      "fr": "Underground",
+      "es": "Underground",
+      "it": "Underground"
+    },
+    "type": "route"
+  },
+  {
+    "id": 58,
+    "names": {
+      "de": "Oreburgh Museum",
+      "en": "Oreburgh Museum",
+      "fr": "Oreburgh Museum",
+      "es": "Oreburgh Museum",
+      "it": "Oreburgh Museum"
+    },
+    "type": "static"
+  },
+  {
+    "id": 59,
+    "names": {
+      "de": "Wayward Cave",
+      "en": "Wayward Cave",
+      "fr": "Wayward Cave",
+      "es": "Wayward Cave",
+      "it": "Wayward Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 60,
+    "names": {
+      "de": "Old Chateau",
+      "en": "Old Chateau",
+      "fr": "Old Chateau",
+      "es": "Old Chateau",
+      "it": "Old Chateau"
+    },
+    "type": "route"
+  },
+  {
+    "id": 61,
+    "names": {
+      "de": "Rotom's Room",
+      "en": "Rotom's Room",
+      "fr": "Rotom's Room",
+      "es": "Rotom's Room",
+      "it": "Rotom's Room"
+    },
+    "type": "static"
+  },
+  {
+    "id": 62,
+    "names": {
+      "de": "Lost Tower",
+      "en": "Lost Tower",
+      "fr": "Lost Tower",
+      "es": "Lost Tower",
+      "it": "Lost Tower"
+    },
+    "type": "route"
+  },
+  {
+    "id": 63,
+    "names": {
+      "de": "Lake Valor",
+      "en": "Lake Valor",
+      "fr": "Lake Valor",
+      "es": "Lake Valor",
+      "it": "Lake Valor"
+    },
+    "type": "route"
+  },
+  {
+    "id": 64,
+    "names": {
+      "de": "Route 216",
+      "en": "Route 216",
+      "fr": "Route 216",
+      "es": "Route 216",
+      "it": "Route 216"
+    },
+    "type": "route"
+  },
+  {
+    "id": 65,
+    "names": {
+      "de": "Route 217",
+      "en": "Route 217",
+      "fr": "Route 217",
+      "es": "Route 217",
+      "it": "Route 217"
+    },
+    "type": "route"
+  },
+  {
+    "id": 66,
+    "names": {
+      "de": "Acuity Lakefront",
+      "en": "Acuity Lakefront",
+      "fr": "Acuity Lakefront",
+      "es": "Acuity Lakefront",
+      "it": "Acuity Lakefront"
+    },
+    "type": "route"
+  },
+  {
+    "id": 67,
+    "names": {
+      "de": "Snowpoint City",
+      "en": "Snowpoint City",
+      "fr": "Snowpoint City",
+      "es": "Snowpoint City",
+      "it": "Snowpoint City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 68,
+    "names": {
+      "de": "Snowpoint Temple",
+      "en": "Snowpoint Temple",
+      "fr": "Snowpoint Temple",
+      "es": "Snowpoint Temple",
+      "it": "Snowpoint Temple"
+    },
+    "type": "route"
+  },
+  {
+    "id": 69,
+    "names": {
+      "de": "Route 225",
+      "en": "Route 225",
+      "fr": "Route 225",
+      "es": "Route 225",
+      "it": "Route 225"
+    },
+    "type": "route"
+  },
+  {
+    "id": 70,
+    "names": {
+      "de": "Route 227",
+      "en": "Route 227",
+      "fr": "Route 227",
+      "es": "Route 227",
+      "it": "Route 227"
+    },
+    "type": "route"
+  },
+  {
+    "id": 71,
+    "names": {
+      "de": "Route 228",
+      "en": "Route 228",
+      "fr": "Route 228",
+      "es": "Route 228",
+      "it": "Route 228"
+    },
+    "type": "route"
+  },
+  {
+    "id": 72,
+    "names": {
+      "de": "Route 229",
+      "en": "Route 229",
+      "fr": "Route 229",
+      "es": "Route 229",
+      "it": "Route 229"
+    },
+    "type": "route"
+  },
+  {
+    "id": 73,
+    "names": {
+      "de": "Resort Area",
+      "en": "Resort Area",
+      "fr": "Resort Area",
+      "es": "Resort Area",
+      "it": "Resort Area"
+    },
+    "type": "route"
+  },
+  {
+    "id": 74,
+    "names": {
+      "de": "Route 226",
+      "en": "Route 226",
+      "fr": "Route 226",
+      "es": "Route 226",
+      "it": "Route 226"
+    },
+    "type": "route"
+  },
+  {
+    "id": 75,
+    "names": {
+      "de": "Route 230",
+      "en": "Route 230",
+      "fr": "Route 230",
+      "es": "Route 230",
+      "it": "Route 230"
+    },
+    "type": "route"
+  },
+  {
+    "id": 76,
+    "names": {
+      "de": "Stark Mountain",
+      "en": "Stark Mountain",
+      "fr": "Stark Mountain",
+      "es": "Stark Mountain",
+      "it": "Stark Mountain"
+    },
+    "type": "route"
+  },
+  {
+    "id": 77,
+    "names": {
+      "de": "Route 222",
+      "en": "Route 222",
+      "fr": "Route 222",
+      "es": "Route 222",
+      "it": "Route 222"
+    },
+    "type": "route"
+  },
+  {
+    "id": 78,
+    "names": {
+      "de": "Lake Acuity",
+      "en": "Lake Acuity",
+      "fr": "Lake Acuity",
+      "es": "Lake Acuity",
+      "it": "Lake Acuity"
+    },
+    "type": "route"
+  },
+  {
+    "id": 79,
+    "names": {
+      "de": "Sunyshore City",
+      "en": "Sunyshore City",
+      "fr": "Sunyshore City",
+      "es": "Sunyshore City",
+      "it": "Sunyshore City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 80,
+    "names": {
+      "de": "Contest Hall",
+      "en": "Contest Hall",
+      "fr": "Contest Hall",
+      "es": "Contest Hall",
+      "it": "Contest Hall"
+    },
+    "type": "static"
+  },
+  {
+    "id": 81,
+    "names": {
+      "de": "Route 223",
+      "en": "Route 223",
+      "fr": "Route 223",
+      "es": "Route 223",
+      "it": "Route 223"
+    },
+    "type": "route"
+  },
+  {
+    "id": 82,
+    "names": {
+      "de": "Route 212",
+      "en": "Route 212",
+      "fr": "Route 212",
+      "es": "Route 212",
+      "it": "Route 212"
+    },
+    "type": "route"
+  },
+  {
+    "id": 83,
+    "names": {
+      "de": "Route 220",
+      "en": "Route 220",
+      "fr": "Route 220",
+      "es": "Route 220",
+      "it": "Route 220"
+    },
+    "type": "route"
+  },
+  {
+    "id": 84,
+    "names": {
+      "de": "Route 221",
+      "en": "Route 221",
+      "fr": "Route 221",
+      "es": "Route 221",
+      "it": "Route 221"
+    },
+    "type": "route"
+  },
+  {
+    "id": 85,
+    "names": {
+      "de": "Coronet Highlands",
+      "en": "Coronet Highlands",
+      "fr": "Coronet Highlands",
+      "es": "Coronet Highlands",
+      "it": "Coronet Highlands"
+    },
+    "type": "route"
+  },
+  {
+    "id": 86,
+    "names": {
+      "de": "Celestica Ruins",
+      "en": "Celestica Ruins",
+      "fr": "Celestica Ruins",
+      "es": "Celestica Ruins",
+      "it": "Celestica Ruins"
+    },
+    "type": "route"
+  },
+  {
+    "id": 87,
+    "names": {
+      "de": "Distortion World Area 1",
+      "en": "Distortion World Area 1",
+      "fr": "Distortion World Area 1",
+      "es": "Distortion World Area 1",
+      "it": "Distortion World Area 1"
+    },
+    "type": "route"
+  },
+  {
+    "id": 88,
+    "names": {
+      "de": "Distortion World Area 2",
+      "en": "Distortion World Area 2",
+      "fr": "Distortion World Area 2",
+      "es": "Distortion World Area 2",
+      "it": "Distortion World Area 2"
+    },
+    "type": "route"
+  },
+  {
+    "id": 89,
+    "names": {
+      "de": "Distortion World Area 3",
+      "en": "Distortion World Area 3",
+      "fr": "Distortion World Area 3",
+      "es": "Distortion World Area 3",
+      "it": "Distortion World Area 3"
+    },
+    "type": "route"
+  },
+  {
+    "id": 90,
+    "names": {
+      "de": "Sendoff Spring",
+      "en": "Sendoff Spring",
+      "fr": "Sendoff Spring",
+      "es": "Sendoff Spring",
+      "it": "Sendoff Spring"
+    },
+    "type": "route"
+  },
+  {
+    "id": 91,
+    "names": {
+      "de": "Turnback Cave",
+      "en": "Turnback Cave",
+      "fr": "Turnback Cave",
+      "es": "Turnback Cave",
+      "it": "Turnback Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 92,
+    "names": {
+      "de": "Verity Cavern",
+      "en": "Verity Cavern",
+      "fr": "Verity Cavern",
+      "es": "Verity Cavern",
+      "it": "Verity Cavern"
+    },
+    "type": "route"
+  },
+  {
+    "id": 93,
+    "names": {
+      "de": "Valor Cavern",
+      "en": "Valor Cavern",
+      "fr": "Valor Cavern",
+      "es": "Valor Cavern",
+      "it": "Valor Cavern"
+    },
+    "type": "static"
+  },
+  {
+    "id": 94,
+    "names": {
+      "de": "Acuity Cavern",
+      "en": "Acuity Cavern",
+      "fr": "Acuity Cavern",
+      "es": "Acuity Cavern",
+      "it": "Acuity Cavern"
+    },
+    "type": "static"
+  },
+  {
+    "id": 95,
+    "names": {
+      "de": "Rock Peak Ruins",
+      "en": "Rock Peak Ruins",
+      "fr": "Rock Peak Ruins",
+      "es": "Rock Peak Ruins",
+      "it": "Rock Peak Ruins"
+    },
+    "type": "static"
+  },
+  {
+    "id": 96,
+    "names": {
+      "de": "Iceberg Ruins",
+      "en": "Iceberg Ruins",
+      "fr": "Iceberg Ruins",
+      "es": "Iceberg Ruins",
+      "it": "Iceberg Ruins"
+    },
+    "type": "static"
+  },
+  {
+    "id": 97,
+    "names": {
+      "de": "Iron Ruins",
+      "en": "Iron Ruins",
+      "fr": "Iron Ruins",
+      "es": "Iron Ruins",
+      "it": "Iron Ruins"
+    },
+    "type": "static"
+  },
+  {
+    "id": 98,
+    "names": {
+      "de": "Victory Road",
+      "en": "Victory Road",
+      "fr": "Victory Road",
+      "es": "Victory Road",
+      "it": "Victory Road"
+    },
+    "type": "route"
+  },
+  {
+    "id": 99,
+    "names": {
+      "de": "Pokémon League",
+      "en": "Pokémon League",
+      "fr": "Pokémon League",
+      "es": "Pokémon League",
+      "it": "Pokémon League"
+    },
+    "type": "route"
+  },
+  {
+    "id": 100,
+    "names": {
+      "de": "Route 224",
+      "en": "Route 224",
+      "fr": "Route 224",
+      "es": "Route 224",
+      "it": "Route 224"
+    },
+    "type": "route",
+    "postgame": true
+  }
+]

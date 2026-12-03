@@ -1,0 +1,30 @@
+{
+  "leech-fang": {
+    "type": "bug",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "Leech Fang"
+    },
+    "flavor": {
+      "en": "An attack that absorbs half the damage it inflicted to restore HP."
+    }
+  },
+  "metal-bash": {
+    "type": "steel",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 35,
+    "names": {
+      "en": "Metal Bash"
+    },
+    "flavor": {
+      "en": "A physical attack in which the user charges, full body, into the foe."
+    }
+  }
+}

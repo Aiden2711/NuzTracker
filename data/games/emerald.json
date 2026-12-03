@@ -1,0 +1,226 @@
+{
+  "key": "emerald",
+  "title": "Pokémon Emerald",
+  "generation": 3,
+  "versions": ["E"],
+  "guides": [
+    { "category": "HM / MO", "name": "HM01 Cut", "location": "Rustboro City", "notes": "Inside the Cutter's House next to the Pokémon Center." },
+    { "category": "HM / MO", "name": "HM02 Fly", "location": "Route 119", "notes": "Given by Rival after defeating them north of the Weather Institute." },
+    { "category": "HM / MO", "name": "HM03 Surf", "location": "Petalburg City", "notes": "Given by Wally's dad after defeating Norman." },
+    { "category": "HM / MO", "name": "HM04 Strength", "location": "Rusturf Tunnel", "notes": "Break the boulders with Rock Smash to reunite the couple." },
+    { "category": "HM / MO", "name": "HM05 Flash", "location": "Granite Cave (1F)", "notes": "Given by the Hiker near the cave entrance." },
+    { "category": "HM / MO", "name": "HM06 Rock Smash", "location": "Mauville City", "notes": "Inside the house southeast of the Poké Mart." },
+    { "category": "HM / MO", "name": "HM07 Waterfall", "location": "Sootopolis City", "notes": "Given by Wallace at the Cave of Origin entrance." },
+    { "category": "HM / MO", "name": "HM08 Dive", "location": "Mossdeep City", "notes": "Given by Steven in his house after clearing the Space Center." },
+    { "category": "Held Item", "name": "Exp. Share", "location": "Devon Corp (Rustboro)", "notes": "Given by Mr. Stone after delivering the Letter to Steven in Granite Cave." },
+    { "category": "Held Item", "name": "Leftovers", "location": "S.S. Tidal", "notes": "Found in the trash can in the lower deck of the S.S. Tidal." }
+  ],
+  "bosses": [
+    {
+      "id": "roxanne",
+      "name": "Roxanne",
+      "title": "Rustboro Gym Leader",
+      "badgeIndex": 1,
+      "levelCap": 15,
+      "team": [
+        { "species": "Geodude", "level": 12, "ability": "Rock Head", "item": null, "moves": ["Tackle", "Defense Curl", "Rock Throw"] },
+        { "species": "Geodude", "level": 12, "ability": "Rock Head", "item": null, "moves": ["Tackle", "Defense Curl", "Rock Throw"] },
+        { "species": "Nosepass", "level": 15, "ability": "Sturdy", "item": "Oran Berry", "moves": ["Block", "Harden", "Tackle", "Rock Tomb"] }
+      ]
+    },
+    {
+      "id": "brawly",
+      "name": "Brawly",
+      "title": "Dewford Gym Leader",
+      "badgeIndex": 2,
+      "levelCap": 19,
+      "team": [
+        { "species": "Machop", "level": 16, "ability": "Guts", "item": null, "moves": ["Karate Chop", "Low Kick", "Seismic Toss", "Bulk Up"] },
+        { "species": "Meditite", "level": 16, "ability": "Pure Power", "item": null, "moves": ["Focus Punch", "Light Screen", "Reflect", "Bulk Up"] },
+        { "species": "Makuhita", "level": 19, "ability": "Thick Fat", "item": "Sitrus Berry", "moves": ["Arm Thrust", "Vital Throw", "Reversal", "Bulk Up"] }
+      ]
+    },
+    {
+      "id": "wattson",
+      "name": "Wattson",
+      "title": "Mauville Gym Leader",
+      "badgeIndex": 3,
+      "levelCap": 24,
+      "team": [
+        { "species": "Voltorb", "level": 20, "ability": "Static", "item": null, "moves": ["Rollout", "Spark", "Selfdestruct", "Shock Wave"] },
+        { "species": "Electrike", "level": 20, "ability": "Static", "item": null, "moves": ["Quick Attack", "Leer", "Howl", "Shock Wave"] },
+        { "species": "Magneton", "level": 22, "ability": "Sturdy", "item": null, "moves": ["Supersonic", "SonicBoom", "Thunder Wave", "Shock Wave"] },
+        { "species": "Manectric", "level": 24, "ability": "Static", "item": "Sitrus Berry", "moves": ["Quick Attack", "Thunder Wave", "Howl", "Shock Wave"] }
+      ]
+    },
+    {
+      "id": "flannery",
+      "name": "Flannery",
+      "title": "Lavaridge Gym Leader",
+      "badgeIndex": 4,
+      "levelCap": 29,
+      "team": [
+        { "species": "Numel", "level": 24, "ability": "Oblivious", "item": null, "moves": ["Overheat", "Take Down", "Magnitude", "Sunny Day"] },
+        { "species": "Slugma", "level": 24, "ability": "Magma Armor", "item": null, "moves": ["Overheat", "Smog", "Light Screen", "Sunny Day"] },
+        { "species": "Camerupt", "level": 26, "ability": "Magma Armor", "item": null, "moves": ["Overheat", "Tackle", "Sunny Day", "Attract"] },
+        { "species": "Torkoal", "level": 29, "ability": "White Smoke", "item": "White Herb", "moves": ["Overheat", "Body Slam", "Flail", "Attract"] }
+      ]
+    },
+    {
+      "id": "norman",
+      "name": "Norman",
+      "title": "Petalburg Gym Leader",
+      "badgeIndex": 5,
+      "levelCap": 31,
+      "team": [
+        { "species": "Spinda", "level": 27, "ability": "Own Tempo", "item": null, "moves": ["Teeter Dance", "Psybeam", "Facade", "Encore"] },
+        { "species": "Vigoroth", "level": 27, "ability": "Vital Spirit", "item": null, "moves": ["Slash", "Faint Attack", "Facade", "Encore"] },
+        { "species": "Linoone", "level": 29, "ability": "Pickup", "item": null, "moves": ["Slash", "Belly Drum", "Headbutt", "Facade"] },
+        { "species": "Slaking", "level": 31, "ability": "Truant", "item": "Sitrus Berry", "moves": ["Counter", "Yawn", "Faint Attack", "Facade"] }
+      ]
+    },
+    {
+      "id": "winona",
+      "name": "Winona",
+      "title": "Fortree Gym Leader",
+      "badgeIndex": 6,
+      "levelCap": 33,
+      "team": [
+        { "species": "Swablu", "level": 29, "ability": "Natural Cure", "item": null, "moves": ["Perish Song", "Mirror Move", "Safeguard", "Aerial Ace"] },
+        { "species": "Tropius", "level": 29, "ability": "Chlorophyll", "item": null, "moves": ["Sunny Day", "Aerial Ace", "SolarBeam", "Synthesis"] },
+        { "species": "Pelipper", "level": 30, "ability": "Keen Eye", "item": null, "moves": ["Water Gun", "Supersonic", "Protect", "Aerial Ace"] },
+        { "species": "Skarmory", "level": 31, "ability": "Keen Eye", "item": null, "moves": ["Sand-Attack", "Fury Attack", "Steel Wing", "Aerial Ace"] },
+        { "species": "Altaria", "level": 33, "ability": "Natural Cure", "item": "Oran Berry", "moves": ["Earthquake", "DragonBreath", "Dragon Dance", "Aerial Ace"] }
+      ]
+    },
+    {
+      "id": "tate-liza",
+      "name": "Tate & Liza",
+      "title": "Mossdeep Gym Leaders",
+      "badgeIndex": 7,
+      "levelCap": 42,
+      "team": [
+        { "species": "Claydol", "level": 41, "ability": "Levitate", "item": null, "moves": ["Earthquake", "AncientPower", "Psychic", "Light Screen"] },
+        { "species": "Xatu", "level": 41, "ability": "Synchronize", "item": null, "moves": ["Psychic", "Sunny Day", "Confuse Ray", "Calm Mind"] },
+        { "species": "Lunatone", "level": 42, "ability": "Levitate", "item": "Sitrus Berry", "moves": ["Light Screen", "Psychic", "Hypnosis", "Calm Mind"] },
+        { "species": "Solrock", "level": 42, "ability": "Levitate", "item": "Sitrus Berry", "moves": ["Sunny Day", "SolarBeam", "Psychic", "Flamethrower"] }
+      ]
+    },
+    {
+      "id": "juan",
+      "name": "Juan",
+      "title": "Sootopolis Gym Leader",
+      "badgeIndex": 8,
+      "levelCap": 46,
+      "team": [
+        { "species": "Luvdisc", "level": 41, "ability": "Swift Swim", "item": null, "moves": ["Water Pulse", "Attract", "Sweet Kiss", "Flail"] },
+        { "species": "Whiscash", "level": 41, "ability": "Oblivious", "item": null, "moves": ["Rain Dance", "Water Pulse", "Amnesia", "Earthquake"] },
+        { "species": "Sealeo", "level": 43, "ability": "Thick Fat", "item": null, "moves": ["Encore", "Body Slam", "Aurora Beam", "Water Pulse"] },
+        { "species": "Crawdaunt", "level": 43, "ability": "Hyper Cutter", "item": null, "moves": ["Water Pulse", "Crabhammer", "Taunt", "Leer"] },
+        { "species": "Kingdra", "level": 46, "ability": "Swift Swim", "item": "Chesto Berry", "moves": ["Water Pulse", "Double Team", "Ice Beam", "Rest"] }
+      ]
+    },
+    {
+      "id": "maxie-chimney",
+      "name": "Maxie",
+      "title": "Mt. Chimney (Team Magma Leader)",
+      "category": "Evil Team",
+      "badgeIndex": 3,
+      "levelCap": 25,
+      "team": [
+        { "species": "Mightyena", "level": 24, "ability": "Intimidate", "item": null, "moves": ["Bite", "Swagger", "Roar", "Sand-Attack"] },
+        { "species": "Zubat", "level": 24, "ability": "Inner Focus", "item": null, "moves": ["Bite", "Wing Attack", "Confuse Ray", "Mean Look"] },
+        { "species": "Camerupt", "level": 25, "ability": "Magma Armor", "item": null, "moves": ["Ember", "Magnitude", "Focus Energy", "Tackle"] }
+      ]
+    },
+    {
+      "id": "archie-seafloor",
+      "name": "Archie",
+      "title": "Seafloor Cavern (Team Aqua Leader)",
+      "category": "Evil Team",
+      "badgeIndex": 7,
+      "levelCap": 43,
+      "team": [
+        { "species": "Mightyena", "level": 41, "ability": "Intimidate", "item": null, "moves": ["Crunch", "Take Down", "Swagger", "Scary Face"] },
+        { "species": "Crobat", "level": 41, "ability": "Inner Focus", "item": null, "moves": ["Wing Attack", "Bite", "Confuse Ray", "Air Cutter"] },
+        { "species": "Sharpedo", "level": 43, "ability": "Rough Skin", "item": null, "moves": ["Slash", "Surf", "Skull Bash", "Swagger"] }
+      ]
+    },
+    {
+      "id": "sidney-e4",
+      "name": "Sidney",
+      "title": "Elite Four #1 (Dark)",
+      "category": "Elite Four",
+      "badgeIndex": 9,
+      "levelCap": 49,
+      "team": [
+        { "species": "Mightyena", "level": 46, "ability": "Intimidate", "item": null, "moves": ["Crunch", "Double-Edge", "Sand-Attack", "Roar"] },
+        { "species": "Shiftry", "level": 48, "ability": "Chlorophyll", "item": null, "moves": ["Extrasensory", "Double Team", "Swagger", "Torment"] },
+        { "species": "Cacturne", "level": 46, "ability": "Sand Veil", "item": null, "moves": ["Needle Arm", "Faint Attack", "Leech Seed", "Cotton Spore"] },
+        { "species": "Crawdaunt", "level": 48, "ability": "Hyper Cutter", "item": null, "moves": ["Surf", "Swords Dance", "Strength", "Facade"] },
+        { "species": "Absol", "level": 49, "ability": "Pressure", "item": "Sitrus Berry", "moves": ["Aerial Ace", "Rock Slide", "Swords Dance", "Slash"] }
+      ]
+    },
+    {
+      "id": "phoebe-e4",
+      "name": "Phoebe",
+      "title": "Elite Four #2 (Ghost)",
+      "category": "Elite Four",
+      "badgeIndex": 9,
+      "levelCap": 51,
+      "team": [
+        { "species": "Dusclops", "level": 48, "ability": "Pressure", "item": null, "moves": ["Shadow Punch", "Confuse Ray", "Curse", "Protect"] },
+        { "species": "Banette", "level": 49, "ability": "Insomnia", "item": null, "moves": ["Shadow Ball", "Grudge", "Will-O-Wisp", "Faint Attack"] },
+        { "species": "Sableye", "level": 50, "ability": "Keen Eye", "item": null, "moves": ["Shadow Ball", "Double Team", "Night Shade", "Faint Attack"] },
+        { "species": "Banette", "level": 49, "ability": "Insomnia", "item": null, "moves": ["Shadow Ball", "Psychic", "Thunderbolt", "Facade"] },
+        { "species": "Dusclops", "level": 51, "ability": "Pressure", "item": "Sitrus Berry", "moves": ["Ice Beam", "Rock Slide", "Shadow Ball", "Earthquake"] }
+      ]
+    },
+    {
+      "id": "glacia-e4",
+      "name": "Glacia",
+      "title": "Elite Four #3 (Ice)",
+      "category": "Elite Four",
+      "badgeIndex": 9,
+      "levelCap": 53,
+      "team": [
+        { "species": "Sealeo", "level": 50, "ability": "Thick Fat", "item": null, "moves": ["Encore", "Body Slam", "Hail", "Ice Ball"] },
+        { "species": "Glalie", "level": 50, "ability": "Inner Focus", "item": null, "moves": ["Light Screen", "Crunch", "Icy Wind", "Ice Beam"] },
+        { "species": "Sealeo", "level": 52, "ability": "Thick Fat", "item": null, "moves": ["Attract", "Double-Edge", "Hail", "Blizzard"] },
+        { "species": "Glalie", "level": 52, "ability": "Inner Focus", "item": null, "moves": ["Shadow Ball", "Explosion", "Hail", "Ice Beam"] },
+        { "species": "Walrein", "level": 53, "ability": "Thick Fat", "item": "Sitrus Berry", "moves": ["Surf", "Body Slam", "Ice Beam", "Sheer Cold"] }
+      ]
+    },
+    {
+      "id": "drake-e4",
+      "name": "Drake",
+      "title": "Elite Four #4 (Dragon)",
+      "category": "Elite Four",
+      "badgeIndex": 9,
+      "levelCap": 55,
+      "team": [
+        { "species": "Shelgon", "level": 52, "ability": "Rock Head", "item": null, "moves": ["Rock Tomb", "Dragon Claw", "Protect", "Double-Edge"] },
+        { "species": "Altaria", "level": 54, "ability": "Natural Cure", "item": null, "moves": ["Double-Edge", "DragonBreath", "Dragon Dance", "Aerial Ace"] },
+        { "species": "Kingdra", "level": 53, "ability": "Swift Swim", "item": null, "moves": ["Smokescreen", "Dragon Dance", "Surf", "Body Slam"] },
+        { "species": "Flygon", "level": 53, "ability": "Levitate", "item": null, "moves": ["Flamethrower", "Crunch", "DragonBreath", "Earthquake"] },
+        { "species": "Salamence", "level": 55, "ability": "Intimidate", "item": "Sitrus Berry", "moves": ["Flamethrower", "Dragon Claw", "Rock Slide", "Crunch"] }
+      ]
+    },
+    {
+      "id": "wallace",
+      "name": "Wallace",
+      "title": "Pokémon League Champion",
+      "category": "Champion",
+      "badgeIndex": 9,
+      "levelCap": 58,
+      "team": [
+        { "species": "Wailord", "level": 57, "ability": "Water Veil", "item": null, "moves": ["Rain Dance", "Water Spout", "Double-Edge", "Blizzard"] },
+        { "species": "Tentacruel", "level": 55, "ability": "Clear Body", "item": null, "moves": ["Toxic", "Hydro Pump", "Sludge Bomb", "Ice Beam"] },
+        { "species": "Ludicolo", "level": 56, "ability": "Swift Swim", "item": null, "moves": ["Giga Drain", "Surf", "Leech Seed", "Double Team"] },
+        { "species": "Whiscash", "level": 56, "ability": "Oblivious", "item": null, "moves": ["Earthquake", "Surf", "Amnesia", "Hyper Beam"] },
+        { "species": "Gyarados", "level": 56, "ability": "Intimidate", "item": null, "moves": ["Dragon Dance", "Earthquake", "Hyper Beam", "Surf"] },
+        { "species": "Milotic", "level": 58, "ability": "Marvel Scale", "item": "Sitrus Berry", "moves": ["Recover", "Surf", "Ice Beam", "Toxic"] }
+      ]
+    }
+  ]
+}

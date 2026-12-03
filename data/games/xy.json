@@ -1,0 +1,519 @@
+{
+  "key": "xy",
+  "title": "Pokémon X / Y",
+  "generation": 6,
+  "versions": [
+    "X",
+    "Y"
+  ],
+  "bosses": [
+    {
+      "id": "viola",
+      "name": "Viola",
+      "title": "Santalune Gym Leader",
+      "badgeIndex": 1,
+      "levelCap": 12,
+      "team": [
+        {
+          "species": "Surskit",
+          "level": 10,
+          "ability": "Swift Swim",
+          "item": null,
+          "moves": [
+            "Bubble",
+            "Quick Attack",
+            "Water Sport"
+          ]
+        },
+        {
+          "species": "Vivillon",
+          "level": 12,
+          "ability": "Compound Eyes",
+          "item": null,
+          "moves": [
+            "Tackle",
+            "Harden",
+            "Infestation"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "grant",
+      "name": "Grant",
+      "title": "Cyllage Gym Leader",
+      "badgeIndex": 2,
+      "levelCap": 25,
+      "team": [
+        {
+          "species": "Amaura",
+          "level": 25,
+          "ability": "Refrigerate",
+          "item": null,
+          "moves": [
+            "Take Down",
+            "Aurora Beam",
+            "Rock Tomb",
+            "Thunder Wave"
+          ]
+        },
+        {
+          "species": "Tyrunt",
+          "level": 25,
+          "ability": "Strong Jaw",
+          "item": null,
+          "moves": [
+            "Bite",
+            "Stomp",
+            "Rock Tomb",
+            "Charm"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "korrina",
+      "name": "Korrina",
+      "title": "Shalour Gym Leader",
+      "badgeIndex": 3,
+      "levelCap": 32,
+      "team": [
+        {
+          "species": "Mienfoo",
+          "level": 29,
+          "ability": "Inner Focus",
+          "item": null,
+          "moves": [
+            "Fake Out",
+            "Power-Up Punch",
+            "Double Slap"
+          ]
+        },
+        {
+          "species": "Machoke",
+          "level": 28,
+          "ability": "Guts",
+          "item": null,
+          "moves": [
+            "Power-Up Punch",
+            "Leer",
+            "Rock Tomb"
+          ]
+        },
+        {
+          "species": "Hawlucha",
+          "level": 32,
+          "ability": "Unburden",
+          "item": null,
+          "moves": [
+            "Flying Press",
+            "Hone Claws",
+            "Power-Up Punch",
+            "Encore"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "ramos",
+      "name": "Ramos",
+      "title": "Coumarine Gym Leader",
+      "badgeIndex": 4,
+      "levelCap": 34,
+      "team": [
+        {
+          "species": "Jumpluff",
+          "level": 30,
+          "ability": "Chlorophyll",
+          "item": null,
+          "moves": [
+            "Acrobatics",
+            "Grass Knot",
+            "Leech Seed"
+          ]
+        },
+        {
+          "species": "Weepinbell",
+          "level": 31,
+          "ability": "Chlorophyll",
+          "item": null,
+          "moves": [
+            "Grass Knot",
+            "Acid",
+            "Gastro Acid"
+          ]
+        },
+        {
+          "species": "Gogoat",
+          "level": 34,
+          "ability": "Sap Sipper",
+          "item": null,
+          "moves": [
+            "Grass Knot",
+            "Bulldoze",
+            "Take Down"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "clemont",
+      "name": "Clemont",
+      "title": "Lumiose Gym Leader",
+      "badgeIndex": 5,
+      "levelCap": 37,
+      "team": [
+        {
+          "species": "Emolga",
+          "level": 35,
+          "ability": "Static",
+          "item": null,
+          "moves": [
+            "Volt Switch",
+            "Quick Attack",
+            "Aerial Ace"
+          ]
+        },
+        {
+          "species": "Magneton",
+          "level": 35,
+          "ability": "Sturdy",
+          "item": null,
+          "moves": [
+            "Electric Terrain",
+            "Mirror Shot",
+            "Thunderbolt"
+          ]
+        },
+        {
+          "species": "Heliolisk",
+          "level": 37,
+          "ability": "Dry Skin",
+          "item": null,
+          "moves": [
+            "Quick Attack",
+            "Thunderbolt",
+            "Grass Knot",
+            "Bulldoze"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "valerie",
+      "name": "Valerie",
+      "title": "Laverre Gym Leader",
+      "badgeIndex": 6,
+      "levelCap": 42,
+      "team": [
+        {
+          "species": "Mawile",
+          "level": 38,
+          "ability": "Hyper Cutter",
+          "item": null,
+          "moves": [
+            "Feint Attack",
+            "Crunch",
+            "Iron Defense"
+          ]
+        },
+        {
+          "species": "Mr. Mime",
+          "level": 39,
+          "ability": "Filter",
+          "item": null,
+          "moves": [
+            "Dazzling Gleam",
+            "Psychic",
+            "Reflect",
+            "Light Screen"
+          ]
+        },
+        {
+          "species": "Sylveon",
+          "level": 42,
+          "ability": "Cute Charm",
+          "item": null,
+          "moves": [
+            "Dazzling Gleam",
+            "Quick Attack",
+            "Swift",
+            "Charm"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "olympia",
+      "name": "Olympia",
+      "title": "Anistar Gym Leader",
+      "badgeIndex": 7,
+      "levelCap": 48,
+      "team": [
+        {
+          "species": "Sigilyph",
+          "level": 44,
+          "ability": "Wonder Skin",
+          "item": null,
+          "moves": [
+            "Psychic",
+            "Air Slash",
+            "Reflect",
+            "Light Screen"
+          ]
+        },
+        {
+          "species": "Slowking",
+          "level": 45,
+          "ability": "Oblivious",
+          "item": null,
+          "moves": [
+            "Psychic",
+            "Power Gem",
+            "Yawn",
+            "Calm Mind"
+          ]
+        },
+        {
+          "species": "Meowstic",
+          "level": 48,
+          "ability": "Keen Eye",
+          "item": null,
+          "moves": [
+            "Psychic",
+            "Shadow Ball",
+            "Fake Out",
+            "Calm Mind"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "lysandre-hq",
+      "name": "Lysandre",
+      "title": "Team Flare Secret HQ",
+      "category": "Evil Team",
+      "badgeIndex": 7,
+      "levelCap": 53,
+      "team": [
+        {
+          "species": "Mienshao",
+          "level": 49,
+          "ability": "Reckless",
+          "item": null,
+          "moves": [
+            "High Jump Kick",
+            "Swords Dance",
+            "Acrobatics"
+          ]
+        },
+        {
+          "species": "Pyroar",
+          "level": 49,
+          "ability": "Unnerve",
+          "item": null,
+          "moves": [
+            "Hyper Voice",
+            "Fire Blast",
+            "Dark Pulse"
+          ]
+        },
+        {
+          "species": "Honchkrow",
+          "level": 51,
+          "ability": "Super Luck",
+          "item": null,
+          "moves": [
+            "Night Slash",
+            "Aerial Ace",
+            "Steel Wing"
+          ]
+        },
+        {
+          "species": "Gyarados",
+          "level": 53,
+          "ability": "Intimidate",
+          "item": "Gyaradosite",
+          "moves": [
+            "Aqua Tail",
+            "Earthquake",
+            "Outrage",
+            "Iron Head"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wulfric",
+      "name": "Wulfric",
+      "title": "Snowbelle Gym Leader",
+      "badgeIndex": 8,
+      "levelCap": 59,
+      "team": [
+        {
+          "species": "Abomasnow",
+          "level": 56,
+          "ability": "Snow Warning",
+          "item": null,
+          "moves": [
+            "Ice Beam",
+            "Energy Ball",
+            "Ice Shard"
+          ]
+        },
+        {
+          "species": "Cryogonal",
+          "level": 55,
+          "ability": "Levitate",
+          "item": null,
+          "moves": [
+            "Ice Beam",
+            "Flash Cannon",
+            "Confuse Ray",
+            "Hail"
+          ]
+        },
+        {
+          "species": "Avalugg",
+          "level": 59,
+          "ability": "Ice Body",
+          "item": null,
+          "moves": [
+            "Avalanche",
+            "Crunch",
+            "Curse",
+            "Gyro Ball"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "diantha",
+      "name": "Diantha",
+      "title": "Pokémon League Champion",
+      "badgeIndex": 9,
+      "levelCap": 68,
+      "team": [
+        {
+          "species": "Hawlucha",
+          "level": 64,
+          "ability": "Limber",
+          "item": null,
+          "moves": [
+            "Flying Press",
+            "Swords Dance",
+            "X-Scissor",
+            "Poison Jab"
+          ]
+        },
+        {
+          "species": "Tyrantrum",
+          "level": 65,
+          "ability": "Strong Jaw",
+          "item": null,
+          "moves": [
+            "Head Smash",
+            "Dragon Claw",
+            "Earthquake",
+            "Crunch"
+          ]
+        },
+        {
+          "species": "Aurorus",
+          "level": 65,
+          "ability": "Refrigerate",
+          "item": null,
+          "moves": [
+            "Thunder",
+            "Blizzard",
+            "Reflect",
+            "Light Screen"
+          ]
+        },
+        {
+          "species": "Gourgeist",
+          "level": 65,
+          "ability": "Pickup",
+          "item": null,
+          "moves": [
+            "Trick-or-Treat",
+            "Phantom Force",
+            "Seed Bomb",
+            "Shadow Sneak"
+          ]
+        },
+        {
+          "species": "Goodra",
+          "level": 66,
+          "ability": "Sap Sipper",
+          "item": null,
+          "moves": [
+            "Dragon Pulse",
+            "Muddy Water",
+            "Fire Blast",
+            "Focus Blast"
+          ]
+        },
+        {
+          "species": "Gardevoir",
+          "level": 68,
+          "ability": "Synchronize",
+          "item": "Gardevoirite",
+          "moves": [
+            "Moonblast",
+            "Psychic",
+            "Shadow Ball",
+            "Thunderbolt"
+          ]
+        }
+      ],
+      "category": "Champion"
+    }
+  ],
+  "guides": [
+    {
+      "category": "HM / MO",
+      "name": "HM01 Cut",
+      "location": "Parfum Palace",
+      "notes": "Found in the west maze of Parfum Palace garden."
+    },
+    {
+      "category": "HM / MO",
+      "name": "HM02 Fly",
+      "location": "Coumarine City",
+      "notes": "Given by Prof. Sycamore at the monorail station."
+    },
+    {
+      "category": "HM / MO",
+      "name": "HM03 Surf",
+      "location": "Shalour City",
+      "notes": "Given by Calem/Serena outside the Tower of Mastery."
+    },
+    {
+      "category": "HM / MO",
+      "name": "HM04 Strength",
+      "location": "Cyllage City",
+      "notes": "Given by Grant outside the Cyllage Gym."
+    },
+    {
+      "category": "HM / MO",
+      "name": "HM05 Waterfall",
+      "location": "Route 19",
+      "notes": "Given by Shauna after the rival gauntlet."
+    },
+    {
+      "category": "Key Item",
+      "name": "Exp. Share",
+      "location": "Santalune City",
+      "notes": "Given by Alexa at the Route 4 gate after beating Viola."
+    }
+  ]
+}

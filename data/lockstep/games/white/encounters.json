@@ -1,0 +1,7902 @@
+{
+ "1": [
+  {
+   "method": "gift",
+   "pokemonId": 495,
+   "minLevel": 5,
+   "maxLevel": 5
+  },
+  {
+   "method": "gift",
+   "pokemonId": 498,
+   "minLevel": 5,
+   "maxLevel": 5
+  },
+  {
+   "method": "gift",
+   "pokemonId": 501,
+   "minLevel": 5,
+   "maxLevel": 5
+  }
+ ],
+ "2": [
+  {
+   "method": "walk",
+   "pokemonId": 504,
+   "minLevel": 2,
+   "maxLevel": 4,
+   "chance": 50
+  },
+  {
+   "method": "walk",
+   "pokemonId": 506,
+   "minLevel": 2,
+   "maxLevel": 4,
+   "chance": 50
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 507,
+   "minLevel": 32,
+   "maxLevel": 34,
+   "chance": 39
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 505,
+   "minLevel": 32,
+   "maxLevel": 35,
+   "chance": 36
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 559,
+   "minLevel": 32,
+   "maxLevel": 35,
+   "chance": 25
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 2,
+   "maxLevel": 4,
+   "chance": 100
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 550,
+   "minLevel": 5,
+   "maxLevel": 20,
+   "chance": 100
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 349,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 5
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 550,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 55
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 349,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 350,
+   "minLevel": 45,
+   "maxLevel": 70,
+   "chance": 5
+  }
+ ],
+ "4": [
+  {
+   "method": "walk",
+   "pokemonId": 504,
+   "minLevel": 4,
+   "maxLevel": 7,
+   "chance": 40
+  },
+  {
+   "method": "walk",
+   "pokemonId": 506,
+   "minLevel": 4,
+   "maxLevel": 7,
+   "chance": 40
+  },
+  {
+   "method": "walk",
+   "pokemonId": 509,
+   "minLevel": 4,
+   "maxLevel": 5,
+   "chance": 20
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 4,
+   "maxLevel": 7,
+   "chance": 100
+  }
+ ],
+ "5": [
+  {
+   "method": "walk",
+   "pokemonId": 504,
+   "minLevel": 8,
+   "maxLevel": 11,
+   "chance": 40,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 509,
+   "minLevel": 8,
+   "maxLevel": 11,
+   "chance": 40,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 517,
+   "minLevel": 8,
+   "maxLevel": 10,
+   "chance": 20,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 505,
+   "minLevel": 47,
+   "maxLevel": 47,
+   "chance": 20,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 510,
+   "minLevel": 47,
+   "maxLevel": 47,
+   "chance": 20,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 20,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 10,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 49,
+   "minLevel": 48,
+   "maxLevel": 50,
+   "chance": 10,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 166,
+   "minLevel": 49,
+   "maxLevel": 49,
+   "chance": 10,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 168,
+   "minLevel": 49,
+   "maxLevel": 49,
+   "chance": 10,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 402,
+   "minLevel": 48,
+   "maxLevel": 50,
+   "chance": 10,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 517,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 10,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 8,
+   "maxLevel": 11,
+   "chance": 95,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 518,
+   "minLevel": 11,
+   "maxLevel": 11,
+   "chance": 5,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 20,
+   "minLevel": 47,
+   "maxLevel": 50,
+   "chance": 35,
+   "area": {
+    "en": "B1F"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 402,
+   "minLevel": 47,
+   "maxLevel": 50,
+   "chance": 35,
+   "area": {
+    "en": "B1F"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 517,
+   "minLevel": 48,
+   "maxLevel": 49,
+   "chance": 20,
+   "area": {
+    "en": "B1F"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 166,
+   "minLevel": 49,
+   "maxLevel": 49,
+   "chance": 5,
+   "area": {
+    "en": "B1F"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 168,
+   "minLevel": 49,
+   "maxLevel": 49,
+   "chance": 5,
+   "area": {
+    "en": "B1F"
+   }
+  }
+ ],
+ "6": [
+  {
+   "method": "gift",
+   "pokemonId": 511,
+   "minLevel": 10,
+   "maxLevel": 10,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "gift",
+   "pokemonId": 513,
+   "minLevel": 10,
+   "maxLevel": 10,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "gift",
+   "pokemonId": 515,
+   "minLevel": 10,
+   "maxLevel": 10,
+   "area": {
+    "en": "Area"
+   }
+  }
+ ],
+ "7": [
+  {
+   "method": "rippling-surf",
+   "pokemonId": 550,
+   "minLevel": 5,
+   "maxLevel": 20,
+   "chance": 100
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 118,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 60
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 118,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 550,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 119,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 20
+  }
+ ],
+ "8": [
+  {
+   "method": "walk",
+   "pokemonId": 519,
+   "minLevel": 8,
+   "maxLevel": 11,
+   "chance": 40
+  },
+  {
+   "method": "walk",
+   "pokemonId": 504,
+   "minLevel": 8,
+   "maxLevel": 8,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 522,
+   "minLevel": 8,
+   "maxLevel": 11,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 506,
+   "minLevel": 9,
+   "maxLevel": 9,
+   "chance": 10
+  },
+  {
+   "method": "walk",
+   "pokemonId": 509,
+   "minLevel": 9,
+   "maxLevel": 9,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 519,
+   "minLevel": 10,
+   "maxLevel": 13,
+   "chance": 40
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 504,
+   "minLevel": 10,
+   "maxLevel": 10,
+   "chance": 20
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 522,
+   "minLevel": 10,
+   "maxLevel": 13,
+   "chance": 20
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 506,
+   "minLevel": 11,
+   "maxLevel": 11,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 509,
+   "minLevel": 11,
+   "maxLevel": 11,
+   "chance": 10
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 8,
+   "maxLevel": 11,
+   "chance": 100
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 550,
+   "minLevel": 5,
+   "maxLevel": 20,
+   "chance": 100
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 118,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 60
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 118,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 550,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 119,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 20
+  }
+ ],
+ "9": [
+  {
+   "method": "walk",
+   "pokemonId": 524,
+   "minLevel": 10,
+   "maxLevel": 13,
+   "chance": 50
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 10,
+   "maxLevel": 13,
+   "chance": 50
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 529,
+   "minLevel": 10,
+   "maxLevel": 13,
+   "chance": 100
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 550,
+   "minLevel": 5,
+   "maxLevel": 20,
+   "chance": 100
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 60,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 45
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 61,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 15
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 61,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 55
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 550,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 62,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 5
+  }
+ ],
+ "10": [
+  {
+   "method": "trade",
+   "pokemonId": 546,
+   "minLevel": 15,
+   "maxLevel": 15,
+   "area": {
+    "en": "Dyes House"
+   }
+  }
+ ],
+ "11": [
+  {
+   "method": "gift",
+   "pokemonId": 138,
+   "minLevel": 25,
+   "maxLevel": 25,
+   "area": {
+    "en": "Nacrene Museum"
+   }
+  },
+  {
+   "method": "gift",
+   "pokemonId": 140,
+   "minLevel": 25,
+   "maxLevel": 25,
+   "area": {
+    "en": "Nacrene Museum"
+   }
+  },
+  {
+   "method": "gift",
+   "pokemonId": 142,
+   "minLevel": 25,
+   "maxLevel": 25,
+   "area": {
+    "en": "Nacrene Museum"
+   }
+  },
+  {
+   "method": "gift",
+   "pokemonId": 345,
+   "minLevel": 25,
+   "maxLevel": 25,
+   "area": {
+    "en": "Nacrene Museum"
+   }
+  },
+  {
+   "method": "gift",
+   "pokemonId": 347,
+   "minLevel": 25,
+   "maxLevel": 25,
+   "area": {
+    "en": "Nacrene Museum"
+   }
+  },
+  {
+   "method": "gift",
+   "pokemonId": 408,
+   "minLevel": 25,
+   "maxLevel": 25,
+   "area": {
+    "en": "Nacrene Museum"
+   }
+  },
+  {
+   "method": "gift",
+   "pokemonId": 410,
+   "minLevel": 25,
+   "maxLevel": 25,
+   "area": {
+    "en": "Nacrene Museum"
+   }
+  },
+  {
+   "method": "gift",
+   "pokemonId": 564,
+   "minLevel": 25,
+   "maxLevel": 25,
+   "area": {
+    "en": "Nacrene Museum"
+   }
+  },
+  {
+   "method": "gift",
+   "pokemonId": 566,
+   "minLevel": 25,
+   "maxLevel": 25,
+   "area": {
+    "en": "Nacrene Museum"
+   }
+  }
+ ],
+ "12": [
+  {
+   "method": "walk",
+   "pokemonId": 535,
+   "minLevel": 12,
+   "maxLevel": 15,
+   "chance": 40,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 519,
+   "minLevel": 12,
+   "maxLevel": 13,
+   "chance": 30,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 532,
+   "minLevel": 13,
+   "maxLevel": 14,
+   "chance": 20,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 538,
+   "minLevel": 12,
+   "maxLevel": 15,
+   "chance": 10,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 535,
+   "minLevel": 14,
+   "maxLevel": 17,
+   "chance": 40,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 519,
+   "minLevel": 14,
+   "maxLevel": 15,
+   "chance": 30,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 532,
+   "minLevel": 15,
+   "maxLevel": 16,
+   "chance": 20,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 538,
+   "minLevel": 14,
+   "maxLevel": 17,
+   "chance": 10,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 12,
+   "maxLevel": 15,
+   "chance": 95,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 539,
+   "minLevel": 15,
+   "maxLevel": 15,
+   "chance": 5,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 540,
+   "minLevel": 14,
+   "maxLevel": 17,
+   "chance": 35,
+   "area": {
+    "en": "Inside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 548,
+   "minLevel": 14,
+   "maxLevel": 17,
+   "chance": 35,
+   "area": {
+    "en": "Inside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 519,
+   "minLevel": 15,
+   "maxLevel": 16,
+   "chance": 15,
+   "area": {
+    "en": "Inside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 543,
+   "minLevel": 15,
+   "maxLevel": 16,
+   "chance": 15,
+   "area": {
+    "en": "Inside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 541,
+   "minLevel": 22,
+   "maxLevel": 25,
+   "chance": 35,
+   "area": {
+    "en": "Inside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 548,
+   "minLevel": 22,
+   "maxLevel": 25,
+   "chance": 35,
+   "area": {
+    "en": "Inside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 520,
+   "minLevel": 23,
+   "maxLevel": 24,
+   "chance": 15,
+   "area": {
+    "en": "Inside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 544,
+   "minLevel": 23,
+   "maxLevel": 24,
+   "chance": 15,
+   "area": {
+    "en": "Inside"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 14,
+   "maxLevel": 17,
+   "chance": 65,
+   "area": {
+    "en": "Inside"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 511,
+   "minLevel": 15,
+   "maxLevel": 15,
+   "chance": 10,
+   "area": {
+    "en": "Inside"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 513,
+   "minLevel": 15,
+   "maxLevel": 15,
+   "chance": 10,
+   "area": {
+    "en": "Inside"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 515,
+   "minLevel": 15,
+   "maxLevel": 15,
+   "chance": 10,
+   "area": {
+    "en": "Inside"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 549,
+   "minLevel": 17,
+   "maxLevel": 17,
+   "chance": 5,
+   "area": {
+    "en": "Inside"
+   }
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 550,
+   "minLevel": 5,
+   "maxLevel": 20,
+   "chance": 100,
+   "area": {
+    "en": "Inside"
+   }
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 118,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 60,
+   "area": {
+    "en": "Inside"
+   }
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 118,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40,
+   "area": {
+    "en": "Inside"
+   }
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 550,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40,
+   "area": {
+    "en": "Inside"
+   }
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 119,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 20,
+   "area": {
+    "en": "Inside"
+   }
+  }
+ ],
+ "13": [
+  {
+   "method": "static",
+   "pokemonId": 640,
+   "minLevel": 42,
+   "maxLevel": 42,
+   "area": {
+    "en": "Rumination Field"
+   }
+  }
+ ],
+ "14": [
+  {
+   "method": "gift",
+   "pokemonId": 570,
+   "minLevel": 10,
+   "maxLevel": 10
+  }
+ ],
+ "15": [
+  {
+   "method": "walk",
+   "pokemonId": 551,
+   "minLevel": 15,
+   "maxLevel": 18,
+   "chance": 40
+  },
+  {
+   "method": "walk",
+   "pokemonId": 554,
+   "minLevel": 15,
+   "maxLevel": 18,
+   "chance": 40
+  },
+  {
+   "method": "walk",
+   "pokemonId": 559,
+   "minLevel": 16,
+   "maxLevel": 17,
+   "chance": 20
+  },
+  {
+   "method": "surf",
+   "pokemonId": 592,
+   "minLevel": 5,
+   "maxLevel": 15,
+   "chance": 100
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 594,
+   "minLevel": 5,
+   "maxLevel": 20,
+   "chance": 95
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 593,
+   "minLevel": 5,
+   "maxLevel": 20,
+   "chance": 5
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 98,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 55
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 366,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 40
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 370,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 5
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 369,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 370,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 99,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 15
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 368,
+   "minLevel": 45,
+   "maxLevel": 70,
+   "chance": 5
+  }
+ ],
+ "16": [
+  {
+   "method": "walk",
+   "pokemonId": 551,
+   "minLevel": 19,
+   "maxLevel": 22,
+   "chance": 40,
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 554,
+   "minLevel": 19,
+   "maxLevel": 20,
+   "chance": 30,
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 556,
+   "minLevel": 20,
+   "maxLevel": 20,
+   "chance": 10,
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 557,
+   "minLevel": 20,
+   "maxLevel": 22,
+   "chance": 10,
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 559,
+   "minLevel": 20,
+   "maxLevel": 20,
+   "chance": 10,
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 551,
+   "minLevel": 19,
+   "maxLevel": 22,
+   "chance": 40,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 554,
+   "minLevel": 19,
+   "maxLevel": 20,
+   "chance": 30,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 556,
+   "minLevel": 20,
+   "maxLevel": 20,
+   "chance": 10,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 557,
+   "minLevel": 20,
+   "maxLevel": 22,
+   "chance": 10,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 561,
+   "minLevel": 20,
+   "maxLevel": 20,
+   "chance": 10,
+   "area": {
+    "en": "Area"
+   }
+  }
+ ],
+ "17": [
+  {
+   "method": "walk",
+   "pokemonId": 551,
+   "minLevel": 19,
+   "maxLevel": 22,
+   "chance": 50,
+   "area": {
+    "en": "A"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 562,
+   "minLevel": 19,
+   "maxLevel": 22,
+   "chance": 50,
+   "area": {
+    "en": "A"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 552,
+   "minLevel": 34,
+   "maxLevel": 37,
+   "chance": 50,
+   "area": {
+    "en": "B"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 563,
+   "minLevel": 34,
+   "maxLevel": 37,
+   "chance": 50,
+   "area": {
+    "en": "B"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 552,
+   "minLevel": 47,
+   "maxLevel": 50,
+   "chance": 35,
+   "area": {
+    "en": "C"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 28,
+   "minLevel": 47,
+   "maxLevel": 49,
+   "chance": 30,
+   "area": {
+    "en": "C"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 563,
+   "minLevel": 48,
+   "maxLevel": 50,
+   "chance": 20,
+   "area": {
+    "en": "C"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 95,
+   "minLevel": 48,
+   "maxLevel": 49,
+   "chance": 15,
+   "area": {
+    "en": "C"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 344,
+   "minLevel": 47,
+   "maxLevel": 50,
+   "chance": 100,
+   "area": {
+    "en": "D"
+   }
+  }
+ ],
+ "18": [
+  {
+   "method": "walk",
+   "pokemonId": 572,
+   "minLevel": 19,
+   "maxLevel": 22,
+   "chance": 30
+  },
+  {
+   "method": "walk",
+   "pokemonId": 577,
+   "minLevel": 19,
+   "maxLevel": 22,
+   "chance": 30
+  },
+  {
+   "method": "walk",
+   "pokemonId": 510,
+   "minLevel": 20,
+   "maxLevel": 22,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 568,
+   "minLevel": 19,
+   "maxLevel": 21,
+   "chance": 20
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 572,
+   "minLevel": 22,
+   "maxLevel": 25,
+   "chance": 30
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 577,
+   "minLevel": 22,
+   "maxLevel": 25,
+   "chance": 30
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 510,
+   "minLevel": 23,
+   "maxLevel": 25,
+   "chance": 20
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 568,
+   "minLevel": 22,
+   "maxLevel": 24,
+   "chance": 20
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 19,
+   "maxLevel": 22,
+   "chance": 85
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 587,
+   "minLevel": 20,
+   "maxLevel": 20,
+   "chance": 10
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 573,
+   "minLevel": 22,
+   "maxLevel": 22,
+   "chance": 5
+  }
+ ],
+ "19": [
+  {
+   "method": "walk",
+   "pokemonId": 541,
+   "minLevel": 20,
+   "maxLevel": 22,
+   "chance": 35
+  },
+  {
+   "method": "walk",
+   "pokemonId": 548,
+   "minLevel": 19,
+   "maxLevel": 22,
+   "chance": 35
+  },
+  {
+   "method": "walk",
+   "pokemonId": 520,
+   "minLevel": 21,
+   "maxLevel": 22,
+   "chance": 15
+  },
+  {
+   "method": "walk",
+   "pokemonId": 543,
+   "minLevel": 20,
+   "maxLevel": 21,
+   "chance": 15
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 541,
+   "minLevel": 23,
+   "maxLevel": 25,
+   "chance": 35
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 548,
+   "minLevel": 22,
+   "maxLevel": 25,
+   "chance": 35
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 520,
+   "minLevel": 24,
+   "maxLevel": 25,
+   "chance": 15
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 543,
+   "minLevel": 23,
+   "maxLevel": 24,
+   "chance": 15
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 19,
+   "maxLevel": 21,
+   "chance": 45
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 511,
+   "minLevel": 20,
+   "maxLevel": 20,
+   "chance": 10
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 513,
+   "minLevel": 20,
+   "maxLevel": 20,
+   "chance": 10
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 515,
+   "minLevel": 20,
+   "maxLevel": 20,
+   "chance": 10
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 587,
+   "minLevel": 20,
+   "maxLevel": 20,
+   "chance": 10
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 521,
+   "minLevel": 22,
+   "maxLevel": 22,
+   "chance": 5
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 542,
+   "minLevel": 22,
+   "maxLevel": 22,
+   "chance": 5
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 549,
+   "minLevel": 22,
+   "maxLevel": 22,
+   "chance": 5
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 550,
+   "minLevel": 5,
+   "maxLevel": 20,
+   "chance": 100
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 118,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 60
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 118,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 60
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 550,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "static",
+   "pokemonId": 571,
+   "minLevel": 25,
+   "maxLevel": 25
+  }
+ ],
+ "20": [
+  {
+   "method": "walk",
+   "pokemonId": 572,
+   "minLevel": 19,
+   "maxLevel": 22,
+   "chance": 30
+  },
+  {
+   "method": "walk",
+   "pokemonId": 577,
+   "minLevel": 19,
+   "maxLevel": 22,
+   "chance": 30
+  },
+  {
+   "method": "walk",
+   "pokemonId": 510,
+   "minLevel": 20,
+   "maxLevel": 22,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 568,
+   "minLevel": 19,
+   "maxLevel": 21,
+   "chance": 20
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 572,
+   "minLevel": 22,
+   "maxLevel": 25,
+   "chance": 30
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 577,
+   "minLevel": 22,
+   "maxLevel": 25,
+   "chance": 30
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 510,
+   "minLevel": 23,
+   "maxLevel": 25,
+   "chance": 20
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 568,
+   "minLevel": 22,
+   "maxLevel": 24,
+   "chance": 20
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 19,
+   "maxLevel": 22,
+   "chance": 85
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 587,
+   "minLevel": 20,
+   "maxLevel": 20,
+   "chance": 10
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 573,
+   "minLevel": 22,
+   "maxLevel": 22,
+   "chance": 5
+  }
+ ],
+ "21": [
+  {
+   "method": "rustling",
+   "pokemonId": 580,
+   "minLevel": 22,
+   "maxLevel": 25,
+   "chance": 100
+  }
+ ],
+ "22": [
+  {
+   "method": "surf",
+   "pokemonId": 592,
+   "minLevel": 10,
+   "maxLevel": 25,
+   "chance": 100
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 594,
+   "minLevel": 10,
+   "maxLevel": 30,
+   "chance": 95
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 593,
+   "minLevel": 10,
+   "maxLevel": 30,
+   "chance": 5
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 98,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 55
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 170,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 40
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 370,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 5
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 170,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 370,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 99,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 15
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 171,
+   "minLevel": 45,
+   "maxLevel": 70,
+   "chance": 5
+  }
+ ],
+ "23": [
+  {
+   "method": "walk",
+   "pokemonId": 507,
+   "minLevel": 21,
+   "maxLevel": 23,
+   "chance": 35
+  },
+  {
+   "method": "walk",
+   "pokemonId": 582,
+   "minLevel": 20,
+   "maxLevel": 23,
+   "chance": 30
+  },
+  {
+   "method": "walk",
+   "pokemonId": 572,
+   "minLevel": 20,
+   "maxLevel": 20,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 532,
+   "minLevel": 21,
+   "maxLevel": 22,
+   "chance": 15
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 507,
+   "minLevel": 25,
+   "maxLevel": 27,
+   "chance": 35
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 582,
+   "minLevel": 24,
+   "maxLevel": 27,
+   "chance": 30
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 572,
+   "minLevel": 24,
+   "maxLevel": 24,
+   "chance": 20
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 532,
+   "minLevel": 25,
+   "maxLevel": 26,
+   "chance": 15
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 20,
+   "maxLevel": 23,
+   "chance": 90
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 508,
+   "minLevel": 23,
+   "maxLevel": 23,
+   "chance": 5
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 573,
+   "minLevel": 23,
+   "maxLevel": 23,
+   "chance": 5
+  }
+ ],
+ "24": [
+  {
+   "method": "walk",
+   "pokemonId": 585,
+   "minLevel": 22,
+   "maxLevel": 24,
+   "chance": 35
+  },
+  {
+   "method": "walk",
+   "pokemonId": 588,
+   "minLevel": 22,
+   "maxLevel": 24,
+   "chance": 25
+  },
+  {
+   "method": "walk",
+   "pokemonId": 520,
+   "minLevel": 23,
+   "maxLevel": 25,
+   "chance": 15,
+   "season": "spring"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 520,
+   "minLevel": 23,
+   "maxLevel": 25,
+   "chance": 15,
+   "season": "summer"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 520,
+   "minLevel": 23,
+   "maxLevel": 25,
+   "chance": 15,
+   "season": "autumn"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 582,
+   "minLevel": 23,
+   "maxLevel": 25,
+   "chance": 15,
+   "season": "winter"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 590,
+   "minLevel": 23,
+   "maxLevel": 25,
+   "chance": 15
+  },
+  {
+   "method": "walk",
+   "pokemonId": 541,
+   "minLevel": 23,
+   "maxLevel": 23,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 585,
+   "minLevel": 26,
+   "maxLevel": 28,
+   "chance": 35
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 588,
+   "minLevel": 26,
+   "maxLevel": 28,
+   "chance": 25
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 520,
+   "minLevel": 27,
+   "maxLevel": 29,
+   "chance": 15,
+   "season": "spring"
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 520,
+   "minLevel": 27,
+   "maxLevel": 29,
+   "chance": 15,
+   "season": "summer"
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 520,
+   "minLevel": 27,
+   "maxLevel": 29,
+   "chance": 15,
+   "season": "autumn"
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 582,
+   "minLevel": 27,
+   "maxLevel": 29,
+   "chance": 15,
+   "season": "winter"
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 590,
+   "minLevel": 27,
+   "maxLevel": 29,
+   "chance": 15
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 541,
+   "minLevel": 27,
+   "maxLevel": 27,
+   "chance": 10
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 22,
+   "maxLevel": 25,
+   "chance": 70
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 587,
+   "minLevel": 23,
+   "maxLevel": 25,
+   "chance": 20
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 521,
+   "minLevel": 25,
+   "maxLevel": 25,
+   "chance": 5,
+   "season": "spring"
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 521,
+   "minLevel": 25,
+   "maxLevel": 25,
+   "chance": 5,
+   "season": "summer"
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 521,
+   "minLevel": 25,
+   "maxLevel": 25,
+   "chance": 5,
+   "season": "autumn"
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 25,
+   "maxLevel": 25,
+   "chance": 5,
+   "season": "winter"
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 542,
+   "minLevel": 25,
+   "maxLevel": 25,
+   "chance": 5
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 550,
+   "minLevel": 10,
+   "maxLevel": 30,
+   "chance": 100
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 60,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 45
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 61,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 15
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 61,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 55
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 550,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 186,
+   "minLevel": 45,
+   "maxLevel": 70,
+   "chance": 5
+  },
+  {
+   "method": "static",
+   "pokemonId": 590,
+   "minLevel": 20,
+   "maxLevel": 20
+  }
+ ],
+ "25": [
+  {
+   "method": "walk",
+   "pokemonId": 595,
+   "minLevel": 24,
+   "maxLevel": 27,
+   "chance": 39,
+   "area": {
+    "en": "1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 599,
+   "minLevel": 25,
+   "maxLevel": 27,
+   "chance": 29,
+   "area": {
+    "en": "1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 597,
+   "minLevel": 24,
+   "maxLevel": 25,
+   "chance": 20,
+   "area": {
+    "en": "1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 24,
+   "maxLevel": 24,
+   "chance": 10,
+   "area": {
+    "en": "1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 602,
+   "minLevel": 27,
+   "maxLevel": 27,
+   "chance": 2,
+   "area": {
+    "en": "1F"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 529,
+   "minLevel": 24,
+   "maxLevel": 27,
+   "chance": 100,
+   "area": {
+    "en": "1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 595,
+   "minLevel": 24,
+   "maxLevel": 27,
+   "chance": 39,
+   "area": {
+    "en": "B1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 599,
+   "minLevel": 25,
+   "maxLevel": 27,
+   "chance": 29,
+   "area": {
+    "en": "B1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 597,
+   "minLevel": 25,
+   "maxLevel": 26,
+   "chance": 20,
+   "area": {
+    "en": "B1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 24,
+   "maxLevel": 24,
+   "chance": 10,
+   "area": {
+    "en": "B1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 602,
+   "minLevel": 27,
+   "maxLevel": 27,
+   "chance": 2,
+   "area": {
+    "en": "B1F"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 529,
+   "minLevel": 24,
+   "maxLevel": 27,
+   "chance": 100,
+   "area": {
+    "en": "B1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 595,
+   "minLevel": 24,
+   "maxLevel": 27,
+   "chance": 36,
+   "area": {
+    "en": "B2F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 599,
+   "minLevel": 25,
+   "maxLevel": 27,
+   "chance": 26,
+   "area": {
+    "en": "B2F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 597,
+   "minLevel": 26,
+   "maxLevel": 27,
+   "chance": 20,
+   "area": {
+    "en": "B2F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 24,
+   "maxLevel": 24,
+   "chance": 10,
+   "area": {
+    "en": "B2F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 602,
+   "minLevel": 27,
+   "maxLevel": 27,
+   "chance": 8,
+   "area": {
+    "en": "B2F"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 529,
+   "minLevel": 24,
+   "maxLevel": 27,
+   "chance": 100,
+   "area": {
+    "en": "B2F"
+   }
+  }
+ ],
+ "26": [
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 28,
+   "maxLevel": 31,
+   "chance": 50
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 28,
+   "maxLevel": 30,
+   "chance": 30
+  },
+  {
+   "method": "walk",
+   "pokemonId": 610,
+   "minLevel": 30,
+   "maxLevel": 31,
+   "chance": 20
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 529,
+   "minLevel": 28,
+   "maxLevel": 31,
+   "chance": 100
+  }
+ ],
+ "27": [
+  {
+   "method": "static",
+   "pokemonId": 638,
+   "minLevel": 42,
+   "maxLevel": 42
+  }
+ ],
+ "28": [
+  {
+   "method": "walk",
+   "pokemonId": 520,
+   "minLevel": 26,
+   "maxLevel": 28,
+   "chance": 30,
+   "season": "spring"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 520,
+   "minLevel": 26,
+   "maxLevel": 28,
+   "chance": 30,
+   "season": "summer"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 520,
+   "minLevel": 26,
+   "maxLevel": 28,
+   "chance": 30,
+   "season": "autumn"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 613,
+   "minLevel": 26,
+   "maxLevel": 28,
+   "chance": 30,
+   "season": "winter"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 505,
+   "minLevel": 27,
+   "maxLevel": 29,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 523,
+   "minLevel": 27,
+   "maxLevel": 29,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 585,
+   "minLevel": 26,
+   "maxLevel": 26,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 590,
+   "minLevel": 27,
+   "maxLevel": 29,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 520,
+   "minLevel": 30,
+   "maxLevel": 32,
+   "chance": 30,
+   "season": "spring"
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 520,
+   "minLevel": 30,
+   "maxLevel": 32,
+   "chance": 30,
+   "season": "summer"
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 520,
+   "minLevel": 30,
+   "maxLevel": 32,
+   "chance": 30,
+   "season": "autumn"
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 613,
+   "minLevel": 30,
+   "maxLevel": 32,
+   "chance": 30,
+   "season": "winter"
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 505,
+   "minLevel": 31,
+   "maxLevel": 33,
+   "chance": 20
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 523,
+   "minLevel": 31,
+   "maxLevel": 33,
+   "chance": 20
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 585,
+   "minLevel": 30,
+   "maxLevel": 30,
+   "chance": 20
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 590,
+   "minLevel": 31,
+   "maxLevel": 33,
+   "chance": 10
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 26,
+   "maxLevel": 29,
+   "chance": 85
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 587,
+   "minLevel": 27,
+   "maxLevel": 27,
+   "chance": 10
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 521,
+   "minLevel": 29,
+   "maxLevel": 29,
+   "chance": 5,
+   "season": "spring"
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 521,
+   "minLevel": 29,
+   "maxLevel": 29,
+   "chance": 5,
+   "season": "summer"
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 521,
+   "minLevel": 29,
+   "maxLevel": 29,
+   "chance": 5,
+   "season": "autumn"
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 29,
+   "maxLevel": 29,
+   "chance": 5,
+   "season": "winter"
+  },
+  {
+   "method": "trade",
+   "pokemonId": 587,
+   "minLevel": 30,
+   "maxLevel": 30
+  }
+ ],
+ "29": [
+  {
+   "method": "walk",
+   "pokemonId": 607,
+   "minLevel": 26,
+   "maxLevel": 29,
+   "chance": 100,
+   "area": {
+    "en": "2F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 607,
+   "minLevel": 26,
+   "maxLevel": 29,
+   "chance": 85,
+   "area": {
+    "en": "3F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 605,
+   "minLevel": 26,
+   "maxLevel": 28,
+   "chance": 15,
+   "area": {
+    "en": "3F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 607,
+   "minLevel": 26,
+   "maxLevel": 29,
+   "chance": 70,
+   "area": {
+    "en": "4F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 605,
+   "minLevel": 26,
+   "maxLevel": 29,
+   "chance": 30,
+   "area": {
+    "en": "4F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 605,
+   "minLevel": 26,
+   "maxLevel": 29,
+   "chance": 50,
+   "area": {
+    "en": "5F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 607,
+   "minLevel": 26,
+   "maxLevel": 29,
+   "chance": 50,
+   "area": {
+    "en": "5F"
+   }
+  }
+ ],
+ "30": [
+  {
+   "method": "walk",
+   "pokemonId": 613,
+   "minLevel": 28,
+   "maxLevel": 31,
+   "chance": 45,
+   "season": "winter"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 28,
+   "maxLevel": 31,
+   "chance": 39,
+   "season": "spring"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 28,
+   "maxLevel": 31,
+   "chance": 39,
+   "season": "autumn"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 28,
+   "maxLevel": 31,
+   "chance": 35,
+   "season": "summer"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 533,
+   "minLevel": 28,
+   "maxLevel": 30,
+   "chance": 30,
+   "season": "spring"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 533,
+   "minLevel": 28,
+   "maxLevel": 30,
+   "chance": 30,
+   "season": "summer"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 533,
+   "minLevel": 28,
+   "maxLevel": 30,
+   "chance": 30,
+   "season": "autumn"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 29,
+   "maxLevel": 29,
+   "chance": 20,
+   "season": "winter"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 28,
+   "maxLevel": 31,
+   "chance": 20,
+   "season": "summer"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 30,
+   "maxLevel": 30,
+   "chance": 10
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 29,
+   "maxLevel": 31,
+   "chance": 10,
+   "season": "spring"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 29,
+   "maxLevel": 31,
+   "chance": 10,
+   "season": "autumn"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 28,
+   "maxLevel": 30,
+   "chance": 10,
+   "season": "winter"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 533,
+   "minLevel": 29,
+   "maxLevel": 29,
+   "chance": 10,
+   "season": "winter"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 613,
+   "minLevel": 28,
+   "maxLevel": 28,
+   "chance": 10,
+   "season": "spring"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 613,
+   "minLevel": 28,
+   "maxLevel": 28,
+   "chance": 10,
+   "season": "autumn"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 615,
+   "minLevel": 31,
+   "maxLevel": 31,
+   "chance": 5,
+   "season": "winter"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 613,
+   "minLevel": 28,
+   "maxLevel": 28,
+   "chance": 4,
+   "season": "summer"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 615,
+   "minLevel": 31,
+   "maxLevel": 31,
+   "chance": 1,
+   "season": "spring"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 615,
+   "minLevel": 28,
+   "maxLevel": 28,
+   "chance": 1,
+   "season": "summer"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 615,
+   "minLevel": 31,
+   "maxLevel": 31,
+   "chance": 1,
+   "season": "autumn"
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 529,
+   "minLevel": 28,
+   "maxLevel": 31,
+   "chance": 100
+  }
+ ],
+ "31": [
+  {
+   "method": "walk",
+   "pokemonId": 536,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 40,
+   "season": "spring"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 536,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 40,
+   "season": "summer"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 536,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 40,
+   "season": "autumn"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 616,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 40,
+   "season": "spring"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 616,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 40,
+   "season": "summer"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 616,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 40,
+   "season": "autumn"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 618,
+   "minLevel": 31,
+   "maxLevel": 32,
+   "chance": 20,
+   "season": "spring"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 618,
+   "minLevel": 31,
+   "maxLevel": 32,
+   "chance": 20,
+   "season": "summer"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 618,
+   "minLevel": 31,
+   "maxLevel": 32,
+   "chance": 20,
+   "season": "autumn"
+  },
+  {
+   "method": "surf",
+   "pokemonId": 618,
+   "minLevel": 15,
+   "maxLevel": 35,
+   "chance": 100
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 618,
+   "minLevel": 15,
+   "maxLevel": 40,
+   "chance": 95
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 537,
+   "minLevel": 15,
+   "maxLevel": 40,
+   "chance": 5
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 339,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 60
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 618,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 339,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 618,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 340,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 20
+  }
+ ],
+ "32": [
+  {
+   "method": "walk",
+   "pokemonId": 520,
+   "minLevel": 30,
+   "maxLevel": 32,
+   "chance": 30,
+   "season": "spring",
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 520,
+   "minLevel": 30,
+   "maxLevel": 32,
+   "chance": 30,
+   "season": "summer",
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 520,
+   "minLevel": 30,
+   "maxLevel": 32,
+   "chance": 30,
+   "season": "autumn",
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 582,
+   "minLevel": 31,
+   "maxLevel": 33,
+   "chance": 30,
+   "season": "winter",
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 619,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 30,
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 585,
+   "minLevel": 31,
+   "maxLevel": 31,
+   "chance": 20,
+   "season": "spring",
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 585,
+   "minLevel": 31,
+   "maxLevel": 31,
+   "chance": 20,
+   "season": "summer",
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 585,
+   "minLevel": 31,
+   "maxLevel": 31,
+   "chance": 20,
+   "season": "autumn",
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 585,
+   "minLevel": 30,
+   "maxLevel": 30,
+   "chance": 20,
+   "season": "winter",
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 585,
+   "minLevel": 32,
+   "maxLevel": 32,
+   "chance": 10,
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 613,
+   "minLevel": 33,
+   "maxLevel": 33,
+   "chance": 10,
+   "season": "winter",
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 621,
+   "minLevel": 31,
+   "maxLevel": 33,
+   "chance": 10,
+   "season": "spring",
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 621,
+   "minLevel": 31,
+   "maxLevel": 33,
+   "chance": 10,
+   "season": "summer",
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 621,
+   "minLevel": 31,
+   "maxLevel": 33,
+   "chance": 10,
+   "season": "autumn",
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 583,
+   "minLevel": 35,
+   "maxLevel": 37,
+   "chance": 30,
+   "season": "winter",
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 586,
+   "minLevel": 34,
+   "maxLevel": 36,
+   "chance": 30,
+   "season": "winter",
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 619,
+   "minLevel": 34,
+   "maxLevel": 37,
+   "chance": 30,
+   "season": "winter",
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 614,
+   "minLevel": 37,
+   "maxLevel": 37,
+   "chance": 10,
+   "season": "winter",
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 85,
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 587,
+   "minLevel": 31,
+   "maxLevel": 31,
+   "chance": 10,
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 521,
+   "minLevel": 33,
+   "maxLevel": 33,
+   "chance": 5,
+   "season": "spring",
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 521,
+   "minLevel": 33,
+   "maxLevel": 33,
+   "chance": 5,
+   "season": "summer",
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 521,
+   "minLevel": 33,
+   "maxLevel": 33,
+   "chance": 5,
+   "season": "autumn",
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 33,
+   "maxLevel": 33,
+   "chance": 5,
+   "season": "winter",
+   "area": {
+    "en": "Entrance"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 520,
+   "minLevel": 31,
+   "maxLevel": 32,
+   "chance": 30,
+   "season": "spring",
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 520,
+   "minLevel": 31,
+   "maxLevel": 32,
+   "chance": 30,
+   "season": "summer",
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 520,
+   "minLevel": 31,
+   "maxLevel": 32,
+   "chance": 30,
+   "season": "autumn",
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 582,
+   "minLevel": 31,
+   "maxLevel": 33,
+   "chance": 30,
+   "season": "winter",
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 585,
+   "minLevel": 30,
+   "maxLevel": 32,
+   "chance": 30,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 619,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 30,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 613,
+   "minLevel": 33,
+   "maxLevel": 33,
+   "chance": 10,
+   "season": "winter",
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 621,
+   "minLevel": 31,
+   "maxLevel": 33,
+   "chance": 10,
+   "season": "spring",
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 621,
+   "minLevel": 31,
+   "maxLevel": 33,
+   "chance": 10,
+   "season": "summer",
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 621,
+   "minLevel": 31,
+   "maxLevel": 33,
+   "chance": 10,
+   "season": "autumn",
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 520,
+   "minLevel": 35,
+   "maxLevel": 36,
+   "chance": 30,
+   "season": "spring",
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 520,
+   "minLevel": 35,
+   "maxLevel": 36,
+   "chance": 30,
+   "season": "summer",
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 520,
+   "minLevel": 35,
+   "maxLevel": 36,
+   "chance": 30,
+   "season": "autumn",
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 583,
+   "minLevel": 35,
+   "maxLevel": 37,
+   "chance": 30,
+   "season": "winter",
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 586,
+   "minLevel": 34,
+   "maxLevel": 36,
+   "chance": 30,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 619,
+   "minLevel": 34,
+   "maxLevel": 37,
+   "chance": 30,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 614,
+   "minLevel": 37,
+   "maxLevel": 37,
+   "chance": 10,
+   "season": "winter",
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 621,
+   "minLevel": 35,
+   "maxLevel": 37,
+   "chance": 10,
+   "season": "spring",
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 621,
+   "minLevel": 35,
+   "maxLevel": 37,
+   "chance": 10,
+   "season": "summer",
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 621,
+   "minLevel": 35,
+   "maxLevel": 37,
+   "chance": 10,
+   "season": "autumn",
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 85,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 587,
+   "minLevel": 31,
+   "maxLevel": 31,
+   "chance": 10,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 521,
+   "minLevel": 33,
+   "maxLevel": 33,
+   "chance": 5,
+   "season": "spring",
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 521,
+   "minLevel": 33,
+   "maxLevel": 33,
+   "chance": 5,
+   "season": "summer",
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 521,
+   "minLevel": 33,
+   "maxLevel": 33,
+   "chance": 5,
+   "season": "autumn",
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 33,
+   "maxLevel": 33,
+   "chance": 5,
+   "season": "winter",
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 550,
+   "minLevel": 15,
+   "maxLevel": 40,
+   "chance": 100,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 147,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 55,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 148,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 5,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 147,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 550,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 148,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 19,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 149,
+   "minLevel": 50,
+   "maxLevel": 70,
+   "chance": 1,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 622,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 50,
+   "area": {
+    "en": "1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 621,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 30,
+   "area": {
+    "en": "1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 619,
+   "minLevel": 33,
+   "maxLevel": 33,
+   "chance": 20,
+   "area": {
+    "en": "1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 622,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 100,
+   "area": {
+    "en": "2F"
+   }
+  },
+  {
+   "method": "static",
+   "pokemonId": 644,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "area": {
+    "en": "7F"
+   }
+  }
+ ],
+ "33": [
+  {
+   "method": "walk",
+   "pokemonId": 536,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 40,
+   "season": "spring"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 536,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 40,
+   "season": "summer"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 536,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 40,
+   "season": "autumn"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 616,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 40,
+   "season": "spring"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 616,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 40,
+   "season": "summer"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 616,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 40,
+   "season": "autumn"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 618,
+   "minLevel": 31,
+   "maxLevel": 32,
+   "chance": 20,
+   "season": "spring"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 618,
+   "minLevel": 31,
+   "maxLevel": 32,
+   "chance": 20,
+   "season": "summer"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 618,
+   "minLevel": 31,
+   "maxLevel": 32,
+   "chance": 20,
+   "season": "autumn"
+  },
+  {
+   "method": "surf",
+   "pokemonId": 618,
+   "minLevel": 15,
+   "maxLevel": 35,
+   "chance": 100
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 618,
+   "minLevel": 15,
+   "maxLevel": 40,
+   "chance": 95
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 537,
+   "minLevel": 15,
+   "maxLevel": 40,
+   "chance": 5
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 339,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 60
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 618,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 339,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 618,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 340,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 20
+  }
+ ],
+ "34": [
+  {
+   "method": "walk",
+   "pokemonId": 536,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 40,
+   "season": "spring"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 536,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 40,
+   "season": "summer"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 536,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 40,
+   "season": "autumn"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 616,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 40,
+   "season": "spring"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 616,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 40,
+   "season": "summer"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 616,
+   "minLevel": 30,
+   "maxLevel": 33,
+   "chance": 40,
+   "season": "autumn"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 618,
+   "minLevel": 31,
+   "maxLevel": 32,
+   "chance": 20,
+   "season": "spring"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 618,
+   "minLevel": 31,
+   "maxLevel": 32,
+   "chance": 20,
+   "season": "summer"
+  },
+  {
+   "method": "walk",
+   "pokemonId": 618,
+   "minLevel": 31,
+   "maxLevel": 32,
+   "chance": 20,
+   "season": "autumn"
+  },
+  {
+   "method": "surf",
+   "pokemonId": 618,
+   "minLevel": 15,
+   "maxLevel": 35,
+   "chance": 100
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 618,
+   "minLevel": 15,
+   "maxLevel": 40,
+   "chance": 95
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 537,
+   "minLevel": 15,
+   "maxLevel": 40,
+   "chance": 5
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 339,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 60
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 618,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 339,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 618,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 340,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 20
+  }
+ ],
+ "35": [
+  {
+   "method": "walk",
+   "pokemonId": 578,
+   "minLevel": 31,
+   "maxLevel": 34,
+   "chance": 30
+  },
+  {
+   "method": "walk",
+   "pokemonId": 569,
+   "minLevel": 31,
+   "maxLevel": 33,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 572,
+   "minLevel": 32,
+   "maxLevel": 32,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 624,
+   "minLevel": 31,
+   "maxLevel": 34,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 510,
+   "minLevel": 33,
+   "maxLevel": 33,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 578,
+   "minLevel": 36,
+   "maxLevel": 39,
+   "chance": 30
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 569,
+   "minLevel": 36,
+   "maxLevel": 38,
+   "chance": 20
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 572,
+   "minLevel": 37,
+   "maxLevel": 37,
+   "chance": 20
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 624,
+   "minLevel": 36,
+   "maxLevel": 39,
+   "chance": 20
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 510,
+   "minLevel": 38,
+   "maxLevel": 38,
+   "chance": 10
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 31,
+   "maxLevel": 34,
+   "chance": 80
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 587,
+   "minLevel": 32,
+   "maxLevel": 32,
+   "chance": 10
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 573,
+   "minLevel": 34,
+   "maxLevel": 34,
+   "chance": 5
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 579,
+   "minLevel": 34,
+   "maxLevel": 34,
+   "chance": 5
+  }
+ ],
+ "36": [
+  {
+   "method": "walk",
+   "pokemonId": 507,
+   "minLevel": 33,
+   "maxLevel": 34,
+   "chance": 30,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 627,
+   "minLevel": 34,
+   "maxLevel": 36,
+   "chance": 30,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 626,
+   "minLevel": 34,
+   "maxLevel": 35,
+   "chance": 20,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 538,
+   "minLevel": 33,
+   "maxLevel": 36,
+   "chance": 10,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 590,
+   "minLevel": 34,
+   "maxLevel": 35,
+   "chance": 10,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 507,
+   "minLevel": 38,
+   "maxLevel": 39,
+   "chance": 30,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 627,
+   "minLevel": 39,
+   "maxLevel": 41,
+   "chance": 30,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 626,
+   "minLevel": 39,
+   "maxLevel": 40,
+   "chance": 20,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 538,
+   "minLevel": 38,
+   "maxLevel": 41,
+   "chance": 10,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 591,
+   "minLevel": 39,
+   "maxLevel": 40,
+   "chance": 10,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 33,
+   "maxLevel": 36,
+   "chance": 80,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 587,
+   "minLevel": 34,
+   "maxLevel": 34,
+   "chance": 10,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 508,
+   "minLevel": 36,
+   "maxLevel": 36,
+   "chance": 5,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 539,
+   "minLevel": 36,
+   "maxLevel": 36,
+   "chance": 5,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "static",
+   "pokemonId": 590,
+   "minLevel": 30,
+   "maxLevel": 30,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "static",
+   "pokemonId": 591,
+   "minLevel": 40,
+   "maxLevel": 40,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 507,
+   "minLevel": 33,
+   "maxLevel": 34,
+   "chance": 30,
+   "area": {
+    "en": "Victory Road Gate"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 627,
+   "minLevel": 34,
+   "maxLevel": 36,
+   "chance": 30,
+   "area": {
+    "en": "Victory Road Gate"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 626,
+   "minLevel": 34,
+   "maxLevel": 35,
+   "chance": 20,
+   "area": {
+    "en": "Victory Road Gate"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 538,
+   "minLevel": 33,
+   "maxLevel": 36,
+   "chance": 10,
+   "area": {
+    "en": "Victory Road Gate"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 590,
+   "minLevel": 33,
+   "maxLevel": 35,
+   "chance": 10,
+   "area": {
+    "en": "Victory Road Gate"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 507,
+   "minLevel": 38,
+   "maxLevel": 39,
+   "chance": 30,
+   "area": {
+    "en": "Victory Road Gate"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 627,
+   "minLevel": 39,
+   "maxLevel": 41,
+   "chance": 30,
+   "area": {
+    "en": "Victory Road Gate"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 626,
+   "minLevel": 39,
+   "maxLevel": 40,
+   "chance": 20,
+   "area": {
+    "en": "Victory Road Gate"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 538,
+   "minLevel": 38,
+   "maxLevel": 41,
+   "chance": 10,
+   "area": {
+    "en": "Victory Road Gate"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 591,
+   "minLevel": 38,
+   "maxLevel": 40,
+   "chance": 10,
+   "area": {
+    "en": "Victory Road Gate"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 33,
+   "maxLevel": 36,
+   "chance": 80,
+   "area": {
+    "en": "Victory Road Gate"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 587,
+   "minLevel": 34,
+   "maxLevel": 34,
+   "chance": 10,
+   "area": {
+    "en": "Victory Road Gate"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 508,
+   "minLevel": 36,
+   "maxLevel": 36,
+   "chance": 5,
+   "area": {
+    "en": "Victory Road Gate"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 539,
+   "minLevel": 36,
+   "maxLevel": 36,
+   "chance": 5,
+   "area": {
+    "en": "Victory Road Gate"
+   }
+  }
+ ],
+ "37": [
+  {
+   "method": "walk",
+   "pokemonId": 631,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 45,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 627,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 35,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 619,
+   "minLevel": 38,
+   "maxLevel": 40,
+   "chance": 15,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 611,
+   "minLevel": 40,
+   "maxLevel": 40,
+   "chance": 5,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 632,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 40,
+   "area": {
+    "en": "Unknown Area 53"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 39,
+   "maxLevel": 39,
+   "chance": 20,
+   "area": {
+    "en": "Unknown Area 53"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 633,
+   "minLevel": 38,
+   "maxLevel": 40,
+   "chance": 20,
+   "area": {
+    "en": "Unknown Area 53"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 37,
+   "maxLevel": 37,
+   "chance": 10,
+   "area": {
+    "en": "Unknown Area 53"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 619,
+   "minLevel": 39,
+   "maxLevel": 39,
+   "chance": 10,
+   "area": {
+    "en": "Unknown Area 53"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 530,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 100,
+   "area": {
+    "en": "Unknown Area 53"
+   }
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 550,
+   "minLevel": 20,
+   "maxLevel": 50,
+   "chance": 100,
+   "area": {
+    "en": "Unknown Area 53"
+   }
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 60,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 45,
+   "area": {
+    "en": "Unknown Area 53"
+   }
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 61,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 15,
+   "area": {
+    "en": "Unknown Area 53"
+   }
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 61,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 55,
+   "area": {
+    "en": "Unknown Area 53"
+   }
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 550,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40,
+   "area": {
+    "en": "Unknown Area 53"
+   }
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 62,
+   "minLevel": 45,
+   "maxLevel": 70,
+   "chance": 5,
+   "area": {
+    "en": "Unknown Area 53"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 632,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 40,
+   "area": {
+    "en": "Unknown Area 54"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 37,
+   "maxLevel": 39,
+   "chance": 30,
+   "area": {
+    "en": "Unknown Area 54"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 20,
+   "area": {
+    "en": "Unknown Area 54"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 619,
+   "minLevel": 39,
+   "maxLevel": 39,
+   "chance": 10,
+   "area": {
+    "en": "Unknown Area 54"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 530,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 100,
+   "area": {
+    "en": "Unknown Area 54"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 632,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 40,
+   "area": {
+    "en": "Unknown Area 55"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 37,
+   "maxLevel": 39,
+   "chance": 30,
+   "area": {
+    "en": "Unknown Area 55"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 20,
+   "area": {
+    "en": "Unknown Area 55"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 619,
+   "minLevel": 39,
+   "maxLevel": 39,
+   "chance": 10,
+   "area": {
+    "en": "Unknown Area 55"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 530,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 100,
+   "area": {
+    "en": "Unknown Area 55"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 632,
+   "minLevel": 39,
+   "maxLevel": 42,
+   "chance": 40,
+   "area": {
+    "en": "4F Middle Room"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 39,
+   "maxLevel": 41,
+   "chance": 30,
+   "area": {
+    "en": "4F Middle Room"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 39,
+   "maxLevel": 42,
+   "chance": 20,
+   "area": {
+    "en": "4F Middle Room"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 619,
+   "minLevel": 41,
+   "maxLevel": 41,
+   "chance": 10,
+   "area": {
+    "en": "4F Middle Room"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 530,
+   "minLevel": 39,
+   "maxLevel": 42,
+   "chance": 100,
+   "area": {
+    "en": "4F Middle Room"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 632,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 40,
+   "area": {
+    "en": "Unknown Area 57"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 37,
+   "maxLevel": 39,
+   "chance": 30,
+   "area": {
+    "en": "Unknown Area 57"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 20,
+   "area": {
+    "en": "Unknown Area 57"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 619,
+   "minLevel": 39,
+   "maxLevel": 39,
+   "chance": 10,
+   "area": {
+    "en": "Unknown Area 57"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 530,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 100,
+   "area": {
+    "en": "Unknown Area 57"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 632,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 40,
+   "area": {
+    "en": "1F Unknown Room"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 39,
+   "maxLevel": 39,
+   "chance": 20,
+   "area": {
+    "en": "1F Unknown Room"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 633,
+   "minLevel": 38,
+   "maxLevel": 40,
+   "chance": 20,
+   "area": {
+    "en": "1F Unknown Room"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 37,
+   "maxLevel": 37,
+   "chance": 10,
+   "area": {
+    "en": "1F Unknown Room"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 619,
+   "minLevel": 39,
+   "maxLevel": 39,
+   "chance": 10,
+   "area": {
+    "en": "1F Unknown Room"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 530,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 100,
+   "area": {
+    "en": "1F Unknown Room"
+   }
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 550,
+   "minLevel": 20,
+   "maxLevel": 50,
+   "chance": 100,
+   "area": {
+    "en": "1F Unknown Room"
+   }
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 60,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 45,
+   "area": {
+    "en": "1F Unknown Room"
+   }
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 61,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 15,
+   "area": {
+    "en": "1F Unknown Room"
+   }
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 61,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 55,
+   "area": {
+    "en": "1F Unknown Room"
+   }
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 550,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40,
+   "area": {
+    "en": "1F Unknown Room"
+   }
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 62,
+   "minLevel": 45,
+   "maxLevel": 70,
+   "chance": 5,
+   "area": {
+    "en": "1F Unknown Room"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 632,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 40,
+   "area": {
+    "en": "Unknown Area 59"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 37,
+   "maxLevel": 39,
+   "chance": 30,
+   "area": {
+    "en": "Unknown Area 59"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 20,
+   "area": {
+    "en": "Unknown Area 59"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 619,
+   "minLevel": 39,
+   "maxLevel": 39,
+   "chance": 10,
+   "area": {
+    "en": "Unknown Area 59"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 530,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 100,
+   "area": {
+    "en": "Unknown Area 59"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 632,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 40,
+   "area": {
+    "en": "Unknown Area 60"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 37,
+   "maxLevel": 39,
+   "chance": 30,
+   "area": {
+    "en": "Unknown Area 60"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 20,
+   "area": {
+    "en": "Unknown Area 60"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 619,
+   "minLevel": 39,
+   "maxLevel": 39,
+   "chance": 10,
+   "area": {
+    "en": "Unknown Area 60"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 530,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 100,
+   "area": {
+    "en": "Unknown Area 60"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 632,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 40,
+   "area": {
+    "en": "Unknown Area 61"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 37,
+   "maxLevel": 39,
+   "chance": 30,
+   "area": {
+    "en": "Unknown Area 61"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 20,
+   "area": {
+    "en": "Unknown Area 61"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 619,
+   "minLevel": 39,
+   "maxLevel": 39,
+   "chance": 10,
+   "area": {
+    "en": "Unknown Area 61"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 530,
+   "minLevel": 37,
+   "maxLevel": 40,
+   "chance": 100,
+   "area": {
+    "en": "Unknown Area 61"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 632,
+   "minLevel": 39,
+   "maxLevel": 42,
+   "chance": 40,
+   "area": {
+    "en": "Unknown Area 62"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 39,
+   "maxLevel": 41,
+   "chance": 30,
+   "area": {
+    "en": "Unknown Area 62"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 39,
+   "maxLevel": 42,
+   "chance": 20,
+   "area": {
+    "en": "Unknown Area 62"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 619,
+   "minLevel": 41,
+   "maxLevel": 41,
+   "chance": 10,
+   "area": {
+    "en": "Unknown Area 62"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 530,
+   "minLevel": 39,
+   "maxLevel": 42,
+   "chance": 100,
+   "area": {
+    "en": "Unknown Area 62"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 632,
+   "minLevel": 39,
+   "maxLevel": 42,
+   "chance": 40,
+   "area": {
+    "en": "Unknown Area 63"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 39,
+   "maxLevel": 41,
+   "chance": 30,
+   "area": {
+    "en": "Unknown Area 63"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 39,
+   "maxLevel": 42,
+   "chance": 20,
+   "area": {
+    "en": "Unknown Area 63"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 619,
+   "minLevel": 41,
+   "maxLevel": 41,
+   "chance": 10,
+   "area": {
+    "en": "Unknown Area 63"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 530,
+   "minLevel": 39,
+   "maxLevel": 42,
+   "chance": 100,
+   "area": {
+    "en": "Unknown Area 63"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 632,
+   "minLevel": 39,
+   "maxLevel": 42,
+   "chance": 40,
+   "area": {
+    "en": "Unknown Area 64"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 39,
+   "maxLevel": 41,
+   "chance": 30,
+   "area": {
+    "en": "Unknown Area 64"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 39,
+   "maxLevel": 42,
+   "chance": 20,
+   "area": {
+    "en": "Unknown Area 64"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 619,
+   "minLevel": 41,
+   "maxLevel": 41,
+   "chance": 10,
+   "area": {
+    "en": "Unknown Area 64"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 530,
+   "minLevel": 39,
+   "maxLevel": 42,
+   "chance": 100,
+   "area": {
+    "en": "Unknown Area 64"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 632,
+   "minLevel": 39,
+   "maxLevel": 42,
+   "chance": 40,
+   "area": {
+    "en": "Unknown Area 65"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 39,
+   "maxLevel": 41,
+   "chance": 30,
+   "area": {
+    "en": "Unknown Area 65"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 39,
+   "maxLevel": 42,
+   "chance": 20,
+   "area": {
+    "en": "Unknown Area 65"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 619,
+   "minLevel": 41,
+   "maxLevel": 41,
+   "chance": 10,
+   "area": {
+    "en": "Unknown Area 65"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 530,
+   "minLevel": 39,
+   "maxLevel": 42,
+   "chance": 100,
+   "area": {
+    "en": "Unknown Area 65"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 632,
+   "minLevel": 39,
+   "maxLevel": 42,
+   "chance": 40,
+   "area": {
+    "en": "Unknown Area 66"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 39,
+   "maxLevel": 41,
+   "chance": 30,
+   "area": {
+    "en": "Unknown Area 66"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 39,
+   "maxLevel": 42,
+   "chance": 20,
+   "area": {
+    "en": "Unknown Area 66"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 619,
+   "minLevel": 41,
+   "maxLevel": 41,
+   "chance": 10,
+   "area": {
+    "en": "Unknown Area 66"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 530,
+   "minLevel": 39,
+   "maxLevel": 42,
+   "chance": 100,
+   "area": {
+    "en": "Unknown Area 66"
+   }
+  }
+ ],
+ "38": [
+  {
+   "method": "static",
+   "pokemonId": 639,
+   "minLevel": 42,
+   "maxLevel": 42,
+   "area": {
+    "en": "4F Middle Room"
+   }
+  }
+ ],
+ "41": [
+  {
+   "method": "walk",
+   "pokemonId": 627,
+   "minLevel": 48,
+   "maxLevel": 50,
+   "chance": 25
+  },
+  {
+   "method": "walk",
+   "pokemonId": 55,
+   "minLevel": 47,
+   "maxLevel": 47,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 207,
+   "minLevel": 47,
+   "maxLevel": 50,
+   "chance": 15
+  },
+  {
+   "method": "walk",
+   "pokemonId": 335,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 10
+  },
+  {
+   "method": "walk",
+   "pokemonId": 336,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 10
+  },
+  {
+   "method": "walk",
+   "pokemonId": 591,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 10
+  },
+  {
+   "method": "walk",
+   "pokemonId": 588,
+   "minLevel": 49,
+   "maxLevel": 49,
+   "chance": 5
+  },
+  {
+   "method": "walk",
+   "pokemonId": 624,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "chance": 5
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 628,
+   "minLevel": 58,
+   "maxLevel": 60,
+   "chance": 25
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 55,
+   "minLevel": 57,
+   "maxLevel": 57,
+   "chance": 20
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 207,
+   "minLevel": 57,
+   "maxLevel": 60,
+   "chance": 15
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 335,
+   "minLevel": 58,
+   "maxLevel": 58,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 336,
+   "minLevel": 58,
+   "maxLevel": 58,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 591,
+   "minLevel": 58,
+   "maxLevel": 58,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 588,
+   "minLevel": 59,
+   "maxLevel": 59,
+   "chance": 5
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 625,
+   "minLevel": 60,
+   "maxLevel": 60,
+   "chance": 5
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 47,
+   "maxLevel": 50,
+   "chance": 85
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 587,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 10
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 472,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "chance": 5
+  },
+  {
+   "method": "surf",
+   "pokemonId": 418,
+   "minLevel": 25,
+   "maxLevel": 55,
+   "chance": 30
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 418,
+   "minLevel": 25,
+   "maxLevel": 60,
+   "chance": 60
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 550,
+   "minLevel": 25,
+   "maxLevel": 60,
+   "chance": 30
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 419,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 10
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 118,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 60
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 118,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 550,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 119,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 20
+  }
+ ],
+ "42": [
+  {
+   "method": "walk",
+   "pokemonId": 55,
+   "minLevel": 47,
+   "maxLevel": 49,
+   "chance": 25
+  },
+  {
+   "method": "walk",
+   "pokemonId": 400,
+   "minLevel": 47,
+   "maxLevel": 49,
+   "chance": 25
+  },
+  {
+   "method": "walk",
+   "pokemonId": 627,
+   "minLevel": 48,
+   "maxLevel": 50,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 335,
+   "minLevel": 48,
+   "maxLevel": 50,
+   "chance": 15
+  },
+  {
+   "method": "walk",
+   "pokemonId": 336,
+   "minLevel": 48,
+   "maxLevel": 50,
+   "chance": 15
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 55,
+   "minLevel": 57,
+   "maxLevel": 59,
+   "chance": 25
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 400,
+   "minLevel": 57,
+   "maxLevel": 59,
+   "chance": 25
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 628,
+   "minLevel": 58,
+   "maxLevel": 60,
+   "chance": 20
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 335,
+   "minLevel": 58,
+   "maxLevel": 60,
+   "chance": 15
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 336,
+   "minLevel": 58,
+   "maxLevel": 60,
+   "chance": 15
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 47,
+   "maxLevel": 50,
+   "chance": 90
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 587,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 10
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 550,
+   "minLevel": 25,
+   "maxLevel": 70,
+   "chance": 95
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 131,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 5
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 318,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 60
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 318,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 550,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 319,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 20
+  }
+ ],
+ "43": [
+  {
+   "method": "walk",
+   "pokemonId": 191,
+   "minLevel": 47,
+   "maxLevel": 47,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 415,
+   "minLevel": 47,
+   "maxLevel": 47,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 520,
+   "minLevel": 48,
+   "maxLevel": 50,
+   "chance": 15
+  },
+  {
+   "method": "walk",
+   "pokemonId": 11,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 10
+  },
+  {
+   "method": "walk",
+   "pokemonId": 78,
+   "minLevel": 49,
+   "maxLevel": 49,
+   "chance": 10
+  },
+  {
+   "method": "walk",
+   "pokemonId": 421,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 10
+  },
+  {
+   "method": "walk",
+   "pokemonId": 127,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "chance": 5
+  },
+  {
+   "method": "walk",
+   "pokemonId": 206,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 5
+  },
+  {
+   "method": "walk",
+   "pokemonId": 214,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "chance": 5
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 191,
+   "minLevel": 57,
+   "maxLevel": 57,
+   "chance": 20
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 415,
+   "minLevel": 57,
+   "maxLevel": 57,
+   "chance": 20
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 520,
+   "minLevel": 58,
+   "maxLevel": 60,
+   "chance": 15
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 11,
+   "minLevel": 59,
+   "maxLevel": 59,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 78,
+   "minLevel": 59,
+   "maxLevel": 59,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 421,
+   "minLevel": 58,
+   "maxLevel": 58,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 127,
+   "minLevel": 60,
+   "maxLevel": 60,
+   "chance": 5
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 206,
+   "minLevel": 59,
+   "maxLevel": 59,
+   "chance": 5
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 214,
+   "minLevel": 60,
+   "maxLevel": 60,
+   "chance": 5
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 47,
+   "maxLevel": 50,
+   "chance": 70
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 587,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 10
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 12,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "chance": 5
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 192,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "chance": 5
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 416,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "chance": 5
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 521,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "chance": 5
+  }
+ ],
+ "44": [
+  {
+   "method": "surf",
+   "pokemonId": 278,
+   "minLevel": 25,
+   "maxLevel": 55,
+   "chance": 60
+  },
+  {
+   "method": "surf",
+   "pokemonId": 458,
+   "minLevel": 25,
+   "maxLevel": 55,
+   "chance": 30
+  },
+  {
+   "method": "surf",
+   "pokemonId": 279,
+   "minLevel": 25,
+   "maxLevel": 55,
+   "chance": 10
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 320,
+   "minLevel": 25,
+   "maxLevel": 60,
+   "chance": 60
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 222,
+   "minLevel": 25,
+   "maxLevel": 60,
+   "chance": 30
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 226,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 10
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 223,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 55
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 90,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 40
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 370,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 5
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 90,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 370,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 224,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 15
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 91,
+   "minLevel": 45,
+   "maxLevel": 70,
+   "chance": 5
+  },
+  {
+   "method": "trade",
+   "pokemonId": 446,
+   "minLevel": 60,
+   "maxLevel": 60,
+   "season": "summer"
+  }
+ ],
+ "45": [
+  {
+   "method": "surf",
+   "pokemonId": 278,
+   "minLevel": 25,
+   "maxLevel": 55,
+   "chance": 60
+  },
+  {
+   "method": "surf",
+   "pokemonId": 363,
+   "minLevel": 25,
+   "maxLevel": 55,
+   "chance": 30,
+   "season": "winter"
+  },
+  {
+   "method": "surf",
+   "pokemonId": 458,
+   "minLevel": 25,
+   "maxLevel": 55,
+   "chance": 30,
+   "season": "spring"
+  },
+  {
+   "method": "surf",
+   "pokemonId": 458,
+   "minLevel": 25,
+   "maxLevel": 55,
+   "chance": 30,
+   "season": "summer"
+  },
+  {
+   "method": "surf",
+   "pokemonId": 458,
+   "minLevel": 25,
+   "maxLevel": 55,
+   "chance": 30,
+   "season": "autumn"
+  },
+  {
+   "method": "surf",
+   "pokemonId": 279,
+   "minLevel": 25,
+   "maxLevel": 55,
+   "chance": 10
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 320,
+   "minLevel": 25,
+   "maxLevel": 60,
+   "chance": 60
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 320,
+   "minLevel": 25,
+   "maxLevel": 60,
+   "chance": 30,
+   "season": "spring"
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 320,
+   "minLevel": 25,
+   "maxLevel": 60,
+   "chance": 30,
+   "season": "summer"
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 320,
+   "minLevel": 25,
+   "maxLevel": 60,
+   "chance": 30,
+   "season": "autumn"
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 364,
+   "minLevel": 25,
+   "maxLevel": 60,
+   "chance": 30,
+   "season": "winter"
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 226,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 5,
+   "season": "spring"
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 226,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 5,
+   "season": "summer"
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 226,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 5,
+   "season": "autumn"
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 321,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 5,
+   "season": "winter"
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 321,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 5,
+   "season": "spring"
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 321,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 5,
+   "season": "summer"
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 321,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 5,
+   "season": "autumn"
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 365,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 5,
+   "season": "winter"
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 223,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 55
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 90,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 40
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 370,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 5
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 90,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 370,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 224,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 15
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 91,
+   "minLevel": 45,
+   "maxLevel": 70,
+   "chance": 5
+  }
+ ],
+ "46": [
+  {
+   "method": "walk",
+   "pokemonId": 114,
+   "minLevel": 47,
+   "maxLevel": 49,
+   "chance": 25
+  },
+  {
+   "method": "walk",
+   "pokemonId": 277,
+   "minLevel": 47,
+   "maxLevel": 47,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 42,
+   "minLevel": 48,
+   "maxLevel": 50,
+   "chance": 15
+  },
+  {
+   "method": "walk",
+   "pokemonId": 337,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 10
+  },
+  {
+   "method": "walk",
+   "pokemonId": 338,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 10
+  },
+  {
+   "method": "walk",
+   "pokemonId": 359,
+   "minLevel": 48,
+   "maxLevel": 50,
+   "chance": 10
+  },
+  {
+   "method": "walk",
+   "pokemonId": 426,
+   "minLevel": 49,
+   "maxLevel": 49,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 114,
+   "minLevel": 57,
+   "maxLevel": 59,
+   "chance": 25
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 277,
+   "minLevel": 57,
+   "maxLevel": 57,
+   "chance": 20
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 42,
+   "minLevel": 58,
+   "maxLevel": 60,
+   "chance": 15
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 337,
+   "minLevel": 58,
+   "maxLevel": 58,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 338,
+   "minLevel": 58,
+   "maxLevel": 58,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 359,
+   "minLevel": 58,
+   "maxLevel": 60,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 426,
+   "minLevel": 59,
+   "maxLevel": 59,
+   "chance": 10
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 47,
+   "maxLevel": 50,
+   "chance": 80
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 587,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 10
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 169,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "chance": 5
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 465,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "chance": 5
+  },
+  {
+   "method": "surf",
+   "pokemonId": 278,
+   "minLevel": 25,
+   "maxLevel": 55,
+   "chance": 60
+  },
+  {
+   "method": "surf",
+   "pokemonId": 120,
+   "minLevel": 25,
+   "maxLevel": 55,
+   "chance": 30
+  },
+  {
+   "method": "surf",
+   "pokemonId": 279,
+   "minLevel": 25,
+   "maxLevel": 55,
+   "chance": 10
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 120,
+   "minLevel": 25,
+   "maxLevel": 60,
+   "chance": 60
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 222,
+   "minLevel": 25,
+   "maxLevel": 60,
+   "chance": 30
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 121,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 10
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 98,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 55
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 90,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 40
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 370,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 5
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 90,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 370,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 99,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 15
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 91,
+   "minLevel": 45,
+   "maxLevel": 70,
+   "chance": 5
+  }
+ ],
+ "47": [
+  {
+   "method": "walk",
+   "pokemonId": 114,
+   "minLevel": 47,
+   "maxLevel": 49,
+   "chance": 25,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 277,
+   "minLevel": 47,
+   "maxLevel": 47,
+   "chance": 20,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 42,
+   "minLevel": 48,
+   "maxLevel": 50,
+   "chance": 15,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 337,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 10,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 338,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 10,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 359,
+   "minLevel": 48,
+   "maxLevel": 50,
+   "chance": 10,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 426,
+   "minLevel": 49,
+   "maxLevel": 49,
+   "chance": 10,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 114,
+   "minLevel": 57,
+   "maxLevel": 59,
+   "chance": 25,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 277,
+   "minLevel": 57,
+   "maxLevel": 57,
+   "chance": 20,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 42,
+   "minLevel": 58,
+   "maxLevel": 60,
+   "chance": 15,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 337,
+   "minLevel": 58,
+   "maxLevel": 58,
+   "chance": 10,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 338,
+   "minLevel": 58,
+   "maxLevel": 58,
+   "chance": 10,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 359,
+   "minLevel": 58,
+   "maxLevel": 60,
+   "chance": 10,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 426,
+   "minLevel": 59,
+   "maxLevel": 59,
+   "chance": 10,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 47,
+   "maxLevel": 50,
+   "chance": 80,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 587,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 10,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 169,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "chance": 5,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 465,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "chance": 5,
+   "area": {
+    "en": "Outside"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 221,
+   "minLevel": 47,
+   "maxLevel": 49,
+   "chance": 25,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 42,
+   "minLevel": 47,
+   "maxLevel": 47,
+   "chance": 20,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 124,
+   "minLevel": 48,
+   "maxLevel": 50,
+   "chance": 10,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 215,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 10,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 225,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 10,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 337,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "chance": 10,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 338,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "chance": 10,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 49,
+   "maxLevel": 49,
+   "chance": 5,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 530,
+   "minLevel": 47,
+   "maxLevel": 50,
+   "chance": 100,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "surf",
+   "pokemonId": 86,
+   "minLevel": 25,
+   "maxLevel": 55,
+   "chance": 30,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 86,
+   "minLevel": 25,
+   "maxLevel": 60,
+   "chance": 60,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 550,
+   "minLevel": 25,
+   "maxLevel": 60,
+   "chance": 30,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 87,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 10,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 60,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 45,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 61,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 15,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 61,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 55,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 550,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 62,
+   "minLevel": 45,
+   "maxLevel": 70,
+   "chance": 5,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 35,
+   "minLevel": 52,
+   "maxLevel": 54,
+   "chance": 30,
+   "area": {
+    "en": "Forest"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 221,
+   "minLevel": 52,
+   "maxLevel": 54,
+   "chance": 25,
+   "area": {
+    "en": "Forest"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 132,
+   "minLevel": 53,
+   "maxLevel": 55,
+   "chance": 15,
+   "area": {
+    "en": "Forest"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 337,
+   "minLevel": 55,
+   "maxLevel": 55,
+   "chance": 10,
+   "area": {
+    "en": "Forest"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 338,
+   "minLevel": 55,
+   "maxLevel": 55,
+   "chance": 10,
+   "area": {
+    "en": "Forest"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 375,
+   "minLevel": 53,
+   "maxLevel": 55,
+   "chance": 10,
+   "area": {
+    "en": "Forest"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 35,
+   "minLevel": 62,
+   "maxLevel": 64,
+   "chance": 30,
+   "area": {
+    "en": "Forest"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 221,
+   "minLevel": 62,
+   "maxLevel": 64,
+   "chance": 25,
+   "area": {
+    "en": "Forest"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 132,
+   "minLevel": 63,
+   "maxLevel": 65,
+   "chance": 15,
+   "area": {
+    "en": "Forest"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 337,
+   "minLevel": 65,
+   "maxLevel": 65,
+   "chance": 10,
+   "area": {
+    "en": "Forest"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 338,
+   "minLevel": 65,
+   "maxLevel": 65,
+   "chance": 10,
+   "area": {
+    "en": "Forest"
+   }
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 375,
+   "minLevel": 63,
+   "maxLevel": 65,
+   "chance": 10,
+   "area": {
+    "en": "Forest"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 52,
+   "maxLevel": 55,
+   "chance": 85,
+   "area": {
+    "en": "Forest"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 36,
+   "minLevel": 55,
+   "maxLevel": 55,
+   "chance": 5,
+   "area": {
+    "en": "Forest"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 376,
+   "minLevel": 55,
+   "maxLevel": 55,
+   "chance": 5,
+   "area": {
+    "en": "Forest"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 473,
+   "minLevel": 55,
+   "maxLevel": 55,
+   "chance": 5,
+   "area": {
+    "en": "Forest"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 221,
+   "minLevel": 57,
+   "maxLevel": 59,
+   "chance": 25,
+   "area": {
+    "en": "Forest Cave"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 42,
+   "minLevel": 57,
+   "maxLevel": 57,
+   "chance": 20,
+   "area": {
+    "en": "Forest Cave"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 124,
+   "minLevel": 58,
+   "maxLevel": 60,
+   "chance": 10,
+   "area": {
+    "en": "Forest Cave"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 215,
+   "minLevel": 58,
+   "maxLevel": 58,
+   "chance": 10,
+   "area": {
+    "en": "Forest Cave"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 225,
+   "minLevel": 58,
+   "maxLevel": 58,
+   "chance": 10,
+   "area": {
+    "en": "Forest Cave"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 337,
+   "minLevel": 60,
+   "maxLevel": 60,
+   "chance": 10,
+   "area": {
+    "en": "Forest Cave"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 338,
+   "minLevel": 60,
+   "maxLevel": 60,
+   "chance": 10,
+   "area": {
+    "en": "Forest Cave"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 59,
+   "maxLevel": 59,
+   "chance": 5,
+   "area": {
+    "en": "Forest Cave"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 530,
+   "minLevel": 57,
+   "maxLevel": 60,
+   "chance": 100,
+   "area": {
+    "en": "Forest Cave"
+   }
+  },
+  {
+   "method": "surf",
+   "pokemonId": 86,
+   "minLevel": 25,
+   "maxLevel": 55,
+   "chance": 30,
+   "area": {
+    "en": "Forest Cave"
+   }
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 86,
+   "minLevel": 25,
+   "maxLevel": 60,
+   "chance": 60,
+   "area": {
+    "en": "Forest Cave"
+   }
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 550,
+   "minLevel": 25,
+   "maxLevel": 60,
+   "chance": 30,
+   "area": {
+    "en": "Forest Cave"
+   }
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 87,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 10,
+   "area": {
+    "en": "Forest Cave"
+   }
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 60,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 45,
+   "area": {
+    "en": "Forest Cave"
+   }
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 61,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 15,
+   "area": {
+    "en": "Forest Cave"
+   }
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 61,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 55,
+   "area": {
+    "en": "Forest Cave"
+   }
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 550,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40,
+   "area": {
+    "en": "Forest Cave"
+   }
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 62,
+   "minLevel": 45,
+   "maxLevel": 70,
+   "chance": 5,
+   "area": {
+    "en": "Forest Cave"
+   }
+  }
+ ],
+ "48": [
+  {
+   "method": "static",
+   "pokemonId": 646,
+   "minLevel": 75,
+   "maxLevel": 75,
+   "area": {
+    "en": "Forest Cave"
+   }
+  }
+ ],
+ "49": [
+  {
+   "method": "walk",
+   "pokemonId": 39,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 55,
+   "minLevel": 47,
+   "maxLevel": 47,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 357,
+   "minLevel": 48,
+   "maxLevel": 50,
+   "chance": 15
+  },
+  {
+   "method": "walk",
+   "pokemonId": 334,
+   "minLevel": 49,
+   "maxLevel": 49,
+   "chance": 10
+  },
+  {
+   "method": "walk",
+   "pokemonId": 426,
+   "minLevel": 49,
+   "maxLevel": 49,
+   "chance": 10
+  },
+  {
+   "method": "walk",
+   "pokemonId": 606,
+   "minLevel": 48,
+   "maxLevel": 50,
+   "chance": 10
+  },
+  {
+   "method": "walk",
+   "pokemonId": 619,
+   "minLevel": 49,
+   "maxLevel": 49,
+   "chance": 10
+  },
+  {
+   "method": "walk",
+   "pokemonId": 213,
+   "minLevel": 49,
+   "maxLevel": 49,
+   "chance": 5
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 39,
+   "minLevel": 58,
+   "maxLevel": 58,
+   "chance": 20
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 55,
+   "minLevel": 57,
+   "maxLevel": 57,
+   "chance": 20
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 357,
+   "minLevel": 58,
+   "maxLevel": 60,
+   "chance": 15
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 334,
+   "minLevel": 59,
+   "maxLevel": 59,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 426,
+   "minLevel": 59,
+   "maxLevel": 59,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 606,
+   "minLevel": 58,
+   "maxLevel": 60,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 620,
+   "minLevel": 59,
+   "maxLevel": 59,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 213,
+   "minLevel": 59,
+   "maxLevel": 59,
+   "chance": 5
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 47,
+   "maxLevel": 50,
+   "chance": 85
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 587,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 10
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 40,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "chance": 5
+  },
+  {
+   "method": "surf",
+   "pokemonId": 418,
+   "minLevel": 25,
+   "maxLevel": 55,
+   "chance": 30
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 418,
+   "minLevel": 25,
+   "maxLevel": 60,
+   "chance": 60
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 550,
+   "minLevel": 25,
+   "maxLevel": 60,
+   "chance": 30
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 419,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 10
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 118,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 60
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 118,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 550,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 119,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 20
+  }
+ ],
+ "50": [
+  {
+   "method": "rustling",
+   "pokemonId": 581,
+   "minLevel": 47,
+   "maxLevel": 50,
+   "chance": 100
+  },
+  {
+   "method": "gift",
+   "pokemonId": 129,
+   "minLevel": 5,
+   "maxLevel": 5
+  }
+ ],
+ "51": [
+  {
+   "method": "walk",
+   "pokemonId": 22,
+   "minLevel": 48,
+   "maxLevel": 50,
+   "chance": 30
+  },
+  {
+   "method": "walk",
+   "pokemonId": 105,
+   "minLevel": 47,
+   "maxLevel": 47,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 207,
+   "minLevel": 47,
+   "maxLevel": 49,
+   "chance": 15
+  },
+  {
+   "method": "walk",
+   "pokemonId": 538,
+   "minLevel": 48,
+   "maxLevel": 49,
+   "chance": 15
+  },
+  {
+   "method": "walk",
+   "pokemonId": 115,
+   "minLevel": 49,
+   "maxLevel": 49,
+   "chance": 10
+  },
+  {
+   "method": "walk",
+   "pokemonId": 247,
+   "minLevel": 48,
+   "maxLevel": 50,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 22,
+   "minLevel": 58,
+   "maxLevel": 60,
+   "chance": 30
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 105,
+   "minLevel": 57,
+   "maxLevel": 57,
+   "chance": 20
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 538,
+   "minLevel": 58,
+   "maxLevel": 59,
+   "chance": 15
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 115,
+   "minLevel": 59,
+   "maxLevel": 59,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 207,
+   "minLevel": 57,
+   "maxLevel": 57,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 247,
+   "minLevel": 58,
+   "maxLevel": 59,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 505,
+   "minLevel": 60,
+   "maxLevel": 60,
+   "chance": 5
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 47,
+   "maxLevel": 50,
+   "chance": 75
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 587,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 10
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 248,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "chance": 5
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 472,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "chance": 5
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 539,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "chance": 5
+  },
+  {
+   "method": "trade",
+   "pokemonId": 479,
+   "minLevel": 60,
+   "maxLevel": 60
+  }
+ ],
+ "52": [
+  {
+   "method": "walk",
+   "pokemonId": 358,
+   "minLevel": 47,
+   "maxLevel": 49,
+   "chance": 30
+  },
+  {
+   "method": "walk",
+   "pokemonId": 37,
+   "minLevel": 47,
+   "maxLevel": 47,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 164,
+   "minLevel": 48,
+   "maxLevel": 50,
+   "chance": 15
+  },
+  {
+   "method": "walk",
+   "pokemonId": 234,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 10
+  },
+  {
+   "method": "walk",
+   "pokemonId": 437,
+   "minLevel": 48,
+   "maxLevel": 50,
+   "chance": 10
+  },
+  {
+   "method": "walk",
+   "pokemonId": 548,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 10
+  },
+  {
+   "method": "walk",
+   "pokemonId": 200,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 5
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 358,
+   "minLevel": 57,
+   "maxLevel": 59,
+   "chance": 30
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 37,
+   "minLevel": 57,
+   "maxLevel": 57,
+   "chance": 20
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 164,
+   "minLevel": 58,
+   "maxLevel": 60,
+   "chance": 15
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 234,
+   "minLevel": 58,
+   "maxLevel": 58,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 437,
+   "minLevel": 58,
+   "maxLevel": 60,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 548,
+   "minLevel": 58,
+   "maxLevel": 58,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 200,
+   "minLevel": 58,
+   "maxLevel": 58,
+   "chance": 5
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 47,
+   "maxLevel": 50,
+   "chance": 75
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 587,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 10
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 38,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "chance": 5
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 429,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "chance": 5
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 549,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "chance": 5
+  },
+  {
+   "method": "surf",
+   "pokemonId": 79,
+   "minLevel": 25,
+   "maxLevel": 55,
+   "chance": 30
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 79,
+   "minLevel": 25,
+   "maxLevel": 60,
+   "chance": 60
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 550,
+   "minLevel": 25,
+   "maxLevel": 60,
+   "chance": 30
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 80,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 5
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 199,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 5
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 118,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 60
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 118,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 550,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 119,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 20
+  }
+ ],
+ "53": [
+  {
+   "method": "static",
+   "pokemonId": 645,
+   "minLevel": 70,
+   "maxLevel": 70
+  }
+ ],
+ "54": [
+  {
+   "method": "walk",
+   "pokemonId": 559,
+   "minLevel": 28,
+   "maxLevel": 31,
+   "chance": 40
+  },
+  {
+   "method": "walk",
+   "pokemonId": 557,
+   "minLevel": 30,
+   "maxLevel": 31,
+   "chance": 30
+  },
+  {
+   "method": "walk",
+   "pokemonId": 505,
+   "minLevel": 28,
+   "maxLevel": 30,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 538,
+   "minLevel": 29,
+   "maxLevel": 31,
+   "chance": 10
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 559,
+   "minLevel": 32,
+   "maxLevel": 35,
+   "chance": 40
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 558,
+   "minLevel": 34,
+   "maxLevel": 35,
+   "chance": 30
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 505,
+   "minLevel": 32,
+   "maxLevel": 34,
+   "chance": 20
+  },
+  {
+   "method": "dark-grass",
+   "pokemonId": 538,
+   "minLevel": 33,
+   "maxLevel": 35,
+   "chance": 10
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 28,
+   "maxLevel": 31,
+   "chance": 95
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 539,
+   "minLevel": 31,
+   "maxLevel": 31,
+   "chance": 5
+  },
+  {
+   "method": "surf",
+   "pokemonId": 592,
+   "minLevel": 5,
+   "maxLevel": 15,
+   "chance": 100
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 594,
+   "minLevel": 5,
+   "maxLevel": 20,
+   "chance": 95
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 593,
+   "minLevel": 5,
+   "maxLevel": 20,
+   "chance": 5
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 116,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 55
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 456,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 44
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 170,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 1
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 117,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 211,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 457,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 15
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 230,
+   "minLevel": 45,
+   "maxLevel": 70,
+   "chance": 5
+  }
+ ],
+ "55": [
+  {
+   "method": "egg",
+   "pokemonId": 636,
+   "minLevel": 1,
+   "maxLevel": 1
+  }
+ ],
+ "56": [
+  {
+   "method": "walk",
+   "pokemonId": 505,
+   "minLevel": 28,
+   "maxLevel": 31,
+   "chance": 36
+  },
+  {
+   "method": "walk",
+   "pokemonId": 507,
+   "minLevel": 28,
+   "maxLevel": 31,
+   "chance": 36
+  },
+  {
+   "method": "walk",
+   "pokemonId": 559,
+   "minLevel": 29,
+   "maxLevel": 31,
+   "chance": 14
+  },
+  {
+   "method": "walk",
+   "pokemonId": 599,
+   "minLevel": 29,
+   "maxLevel": 31,
+   "chance": 14
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 531,
+   "minLevel": 28,
+   "maxLevel": 31,
+   "chance": 95
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 508,
+   "minLevel": 31,
+   "maxLevel": 31,
+   "chance": 5
+  },
+  {
+   "method": "surf",
+   "pokemonId": 592,
+   "minLevel": 5,
+   "maxLevel": 15,
+   "chance": 100
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 594,
+   "minLevel": 5,
+   "maxLevel": 20,
+   "chance": 95
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 593,
+   "minLevel": 5,
+   "maxLevel": 20,
+   "chance": 5
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 116,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 55
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 456,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 45
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 117,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 211,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 457,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 15
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 230,
+   "minLevel": 45,
+   "maxLevel": 70,
+   "chance": 5
+  }
+ ],
+ "57": [
+  {
+   "method": "surf",
+   "pokemonId": 592,
+   "minLevel": 5,
+   "maxLevel": 15,
+   "chance": 100
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 594,
+   "minLevel": 5,
+   "maxLevel": 20,
+   "chance": 95
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 593,
+   "minLevel": 5,
+   "maxLevel": 20,
+   "chance": 5
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 116,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 55
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 456,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 45
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 117,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 211,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 457,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 15
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 230,
+   "minLevel": 45,
+   "maxLevel": 70,
+   "chance": 5
+  }
+ ],
+ "58": [
+  {
+   "method": "walk",
+   "pokemonId": 75,
+   "minLevel": 47,
+   "maxLevel": 49,
+   "chance": 20,
+   "area": {
+    "en": "1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 108,
+   "minLevel": 49,
+   "maxLevel": 50,
+   "chance": 20,
+   "area": {
+    "en": "1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 20,
+   "area": {
+    "en": "1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 47,
+   "maxLevel": 47,
+   "chance": 20,
+   "area": {
+    "en": "1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 302,
+   "minLevel": 49,
+   "maxLevel": 49,
+   "chance": 10,
+   "area": {
+    "en": "1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 303,
+   "minLevel": 49,
+   "maxLevel": 49,
+   "chance": 10,
+   "area": {
+    "en": "1F"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 530,
+   "minLevel": 47,
+   "maxLevel": 50,
+   "chance": 100,
+   "area": {
+    "en": "1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 75,
+   "minLevel": 47,
+   "maxLevel": 49,
+   "chance": 20,
+   "area": {
+    "en": "B1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 20,
+   "area": {
+    "en": "B1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 47,
+   "maxLevel": 47,
+   "chance": 20,
+   "area": {
+    "en": "B1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 108,
+   "minLevel": 49,
+   "maxLevel": 50,
+   "chance": 15,
+   "area": {
+    "en": "B1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 302,
+   "minLevel": 49,
+   "maxLevel": 49,
+   "chance": 10,
+   "area": {
+    "en": "B1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 303,
+   "minLevel": 49,
+   "maxLevel": 49,
+   "chance": 10,
+   "area": {
+    "en": "B1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 447,
+   "minLevel": 49,
+   "maxLevel": 50,
+   "chance": 5,
+   "area": {
+    "en": "B1F"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 530,
+   "minLevel": 47,
+   "maxLevel": 50,
+   "chance": 100,
+   "area": {
+    "en": "B1F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 75,
+   "minLevel": 47,
+   "maxLevel": 49,
+   "chance": 20,
+   "area": {
+    "en": "B2F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 48,
+   "maxLevel": 48,
+   "chance": 20,
+   "area": {
+    "en": "B2F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 47,
+   "maxLevel": 47,
+   "chance": 20,
+   "area": {
+    "en": "B2F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 108,
+   "minLevel": 49,
+   "maxLevel": 49,
+   "chance": 10,
+   "area": {
+    "en": "B2F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 302,
+   "minLevel": 49,
+   "maxLevel": 49,
+   "chance": 10,
+   "area": {
+    "en": "B2F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 303,
+   "minLevel": 49,
+   "maxLevel": 49,
+   "chance": 10,
+   "area": {
+    "en": "B2F"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 447,
+   "minLevel": 49,
+   "maxLevel": 50,
+   "chance": 10,
+   "area": {
+    "en": "B2F"
+   }
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 530,
+   "minLevel": 47,
+   "maxLevel": 50,
+   "chance": 100,
+   "area": {
+    "en": "B2F"
+   }
+  },
+  {
+   "method": "rippling-surf",
+   "pokemonId": 550,
+   "minLevel": 25,
+   "maxLevel": 70,
+   "chance": 100,
+   "area": {
+    "en": "B2F"
+   }
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 60,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 45,
+   "area": {
+    "en": "B2F"
+   }
+  },
+  {
+   "method": "super-rod",
+   "pokemonId": 61,
+   "minLevel": 35,
+   "maxLevel": 55,
+   "chance": 15,
+   "area": {
+    "en": "B2F"
+   }
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 61,
+   "minLevel": 35,
+   "maxLevel": 70,
+   "chance": 55,
+   "area": {
+    "en": "B2F"
+   }
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 550,
+   "minLevel": 35,
+   "maxLevel": 60,
+   "chance": 40,
+   "area": {
+    "en": "B2F"
+   }
+  },
+  {
+   "method": "rippling-fish",
+   "pokemonId": 62,
+   "minLevel": 45,
+   "maxLevel": 70,
+   "chance": 5,
+   "area": {
+    "en": "B2F"
+   }
+  }
+ ],
+ "59": [
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 28,
+   "maxLevel": 31,
+   "chance": 50
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 28,
+   "maxLevel": 30,
+   "chance": 30
+  },
+  {
+   "method": "walk",
+   "pokemonId": 610,
+   "minLevel": 30,
+   "maxLevel": 31,
+   "chance": 20
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 529,
+   "minLevel": 28,
+   "maxLevel": 31,
+   "chance": 100
+  }
+ ],
+ "60": [
+  {
+   "method": "walk",
+   "pokemonId": 632,
+   "minLevel": 39,
+   "maxLevel": 42,
+   "chance": 40
+  },
+  {
+   "method": "walk",
+   "pokemonId": 525,
+   "minLevel": 39,
+   "maxLevel": 41,
+   "chance": 30
+  },
+  {
+   "method": "walk",
+   "pokemonId": 527,
+   "minLevel": 39,
+   "maxLevel": 42,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 619,
+   "minLevel": 41,
+   "maxLevel": 41,
+   "chance": 10
+  },
+  {
+   "method": "rustling",
+   "pokemonId": 530,
+   "minLevel": 39,
+   "maxLevel": 42,
+   "chance": 100
+  }
+ ],
+ "61": [
+  {
+   "method": "static",
+   "pokemonId": 637,
+   "minLevel": 70,
+   "maxLevel": 70,
+   "area": {
+    "en": "D"
+   }
+  }
+ ],
+ "64": [
+  {
+   "method": "static",
+   "pokemonId": 494,
+   "minLevel": 15,
+   "maxLevel": 15
+  }
+ ],
+ "66": [
+  {
+   "method": "static",
+   "pokemonId": 518,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "static",
+   "pokemonId": 518,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "area": {
+    "en": "B1F"
+   }
+  }
+ ]
+}

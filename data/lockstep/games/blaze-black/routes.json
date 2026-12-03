@@ -1,0 +1,671 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Starter",
+      "en": "Starter",
+      "fr": "Starter",
+      "es": "Starter",
+      "it": "Starter"
+    },
+    "type": "static"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Route 1",
+      "en": "Route 1",
+      "fr": "Route 1",
+      "es": "Route 1",
+      "it": "Route 1"
+    },
+    "type": "route"
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Route 2",
+      "en": "Route 2",
+      "fr": "Route 2",
+      "es": "Route 2",
+      "it": "Route 2"
+    },
+    "type": "route"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Dreamyard",
+      "en": "Dreamyard",
+      "fr": "Dreamyard",
+      "es": "Dreamyard",
+      "it": "Dreamyard"
+    },
+    "type": "route"
+  },
+  {
+    "id": 50,
+    "names": {
+      "de": "Monkey Gift, Dreamyard",
+      "en": "Monkey Gift, Dreamyard",
+      "fr": "Monkey Gift, Dreamyard",
+      "es": "Monkey Gift, Dreamyard",
+      "it": "Monkey Gift, Dreamyard"
+    },
+    "type": "static"
+  },
+  {
+    "id": 51,
+    "names": {
+      "de": "Musharna, Dreamyard",
+      "en": "Musharna, Dreamyard",
+      "fr": "Musharna, Dreamyard",
+      "es": "Musharna, Dreamyard",
+      "it": "Musharna, Dreamyard"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Route 3",
+      "en": "Route 3",
+      "fr": "Route 3",
+      "es": "Route 3",
+      "it": "Route 3"
+    },
+    "type": "route"
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Wellspring Cave",
+      "en": "Wellspring Cave",
+      "fr": "Wellspring Cave",
+      "es": "Wellspring Cave",
+      "it": "Wellspring Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Pinwheel Forest",
+      "en": "Pinwheel Forest",
+      "fr": "Pinwheel Forest",
+      "es": "Pinwheel Forest",
+      "it": "Pinwheel Forest"
+    },
+    "type": "route"
+  },
+  {
+    "id": 52,
+    "names": {
+      "de": "Virizion, Pinwheel Forest",
+      "en": "Virizion, Pinwheel Forest",
+      "fr": "Virizion, Pinwheel Forest",
+      "es": "Virizion, Pinwheel Forest",
+      "it": "Virizion, Pinwheel Forest"
+    },
+    "type": "static"
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Victini, Liberty Garden",
+      "en": "Victini, Liberty Garden",
+      "fr": "Victini, Liberty Garden",
+      "es": "Victini, Liberty Garden",
+      "it": "Victini, Liberty Garden"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Route 4",
+      "en": "Route 4",
+      "fr": "Route 4",
+      "es": "Route 4",
+      "it": "Route 4"
+    },
+    "type": "route"
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Desert Resort",
+      "en": "Desert Resort",
+      "fr": "Desert Resort",
+      "es": "Desert Resort",
+      "it": "Desert Resort"
+    },
+    "type": "route"
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Relic Castle",
+      "en": "Relic Castle",
+      "fr": "Relic Castle",
+      "es": "Relic Castle",
+      "it": "Relic Castle"
+    },
+    "type": "route"
+  },
+  {
+    "id": 53,
+    "names": {
+      "de": "Volcarona, Relic Castle",
+      "en": "Volcarona, Relic Castle",
+      "fr": "Volcarona, Relic Castle",
+      "es": "Volcarona, Relic Castle",
+      "it": "Volcarona, Relic Castle"
+    },
+    "type": "static"
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Route 16",
+      "en": "Route 16",
+      "fr": "Route 16",
+      "es": "Route 16",
+      "it": "Route 16"
+    },
+    "type": "route"
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Route 5",
+      "en": "Route 5",
+      "fr": "Route 5",
+      "es": "Route 5",
+      "it": "Route 5"
+    },
+    "type": "route"
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Lostlorn Forest",
+      "en": "Lostlorn Forest",
+      "fr": "Lostlorn Forest",
+      "es": "Lostlorn Forest",
+      "it": "Lostlorn Forest"
+    },
+    "type": "route"
+  },
+  {
+    "id": 54,
+    "names": {
+      "de": "Zoroark, Lostlorn Forest",
+      "en": "Zoroark, Lostlorn Forest",
+      "fr": "Zoroark, Lostlorn Forest",
+      "es": "Zoroark, Lostlorn Forest",
+      "it": "Zoroark, Lostlorn Forest"
+    },
+    "type": "static"
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Cold Storage",
+      "en": "Cold Storage",
+      "fr": "Cold Storage",
+      "es": "Cold Storage",
+      "it": "Cold Storage"
+    },
+    "type": "route"
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Driftveil Drawbridge",
+      "en": "Driftveil Drawbridge",
+      "fr": "Driftveil Drawbridge",
+      "es": "Driftveil Drawbridge",
+      "it": "Driftveil Drawbridge"
+    },
+    "type": "route"
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Route 6",
+      "en": "Route 6",
+      "fr": "Route 6",
+      "es": "Route 6",
+      "it": "Route 6"
+    },
+    "type": "route"
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Chargestone Cave",
+      "en": "Chargestone Cave",
+      "fr": "Chargestone Cave",
+      "es": "Chargestone Cave",
+      "it": "Chargestone Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Route 7",
+      "en": "Route 7",
+      "fr": "Route 7",
+      "es": "Route 7",
+      "it": "Route 7"
+    },
+    "type": "route"
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Celestial Tower",
+      "en": "Celestial Tower",
+      "fr": "Celestial Tower",
+      "es": "Celestial Tower",
+      "it": "Celestial Tower"
+    },
+    "type": "route"
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Route 17",
+      "en": "Route 17",
+      "fr": "Route 17",
+      "es": "Route 17",
+      "it": "Route 17"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Route 18",
+      "en": "Route 18",
+      "fr": "Route 18",
+      "es": "Route 18",
+      "it": "Route 18"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 61,
+    "names": {
+      "de": "Larvesta Egg, Route 18",
+      "en": "Larvesta Egg, Route 18",
+      "fr": "Larvesta Egg, Route 18",
+      "es": "Larvesta Egg, Route 18",
+      "it": "Larvesta Egg, Route 18"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "P2 Laboratory",
+      "en": "P2 Laboratory",
+      "fr": "P2 Laboratory",
+      "es": "P2 Laboratory",
+      "it": "P2 Laboratory"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 27,
+    "names": {
+      "de": "Mistralton Cave",
+      "en": "Mistralton Cave",
+      "fr": "Mistralton Cave",
+      "es": "Mistralton Cave",
+      "it": "Mistralton Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 55,
+    "names": {
+      "de": "Guidance Chamber",
+      "en": "Guidance Chamber",
+      "fr": "Guidance Chamber",
+      "es": "Guidance Chamber",
+      "it": "Guidance Chamber"
+    },
+    "type": "route"
+  },
+  {
+    "id": 56,
+    "names": {
+      "de": "Cobalion, Guidance Chamber",
+      "en": "Cobalion, Guidance Chamber",
+      "fr": "Cobalion, Guidance Chamber",
+      "es": "Cobalion, Guidance Chamber",
+      "it": "Cobalion, Guidance Chamber"
+    },
+    "type": "static"
+  },
+  {
+    "id": 28,
+    "names": {
+      "de": "Twist Mountain",
+      "en": "Twist Mountain",
+      "fr": "Twist Mountain",
+      "es": "Twist Mountain",
+      "it": "Twist Mountain"
+    },
+    "type": "route"
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Striaton City",
+      "en": "Striaton City",
+      "fr": "Striaton City",
+      "es": "Striaton City",
+      "it": "Striaton City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Driftveil City",
+      "en": "Driftveil City",
+      "fr": "Driftveil City",
+      "es": "Driftveil City",
+      "it": "Driftveil City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 29,
+    "names": {
+      "de": "Icirrus City",
+      "en": "Icirrus City",
+      "fr": "Icirrus City",
+      "es": "Icirrus City",
+      "it": "Icirrus City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 30,
+    "names": {
+      "de": "Route 8",
+      "en": "Route 8",
+      "fr": "Route 8",
+      "es": "Route 8",
+      "it": "Route 8"
+    },
+    "type": "route"
+  },
+  {
+    "id": 31,
+    "names": {
+      "de": "Moor of Icirrus",
+      "en": "Moor of Icirrus",
+      "fr": "Moor of Icirrus",
+      "es": "Moor of Icirrus",
+      "it": "Moor of Icirrus"
+    },
+    "type": "route"
+  },
+  {
+    "id": 32,
+    "names": {
+      "de": "Dragonspiral Tower",
+      "en": "Dragonspiral Tower",
+      "fr": "Dragonspiral Tower",
+      "es": "Dragonspiral Tower",
+      "it": "Dragonspiral Tower"
+    },
+    "type": "route"
+  },
+  {
+    "id": 33,
+    "names": {
+      "de": "Route 9",
+      "en": "Route 9",
+      "fr": "Route 9",
+      "es": "Route 9",
+      "it": "Route 9"
+    },
+    "type": "route"
+  },
+  {
+    "id": 34,
+    "names": {
+      "de": "Route 10",
+      "en": "Route 10",
+      "fr": "Route 10",
+      "es": "Route 10",
+      "it": "Route 10"
+    },
+    "type": "route"
+  },
+  {
+    "id": 35,
+    "names": {
+      "de": "Victory Road",
+      "en": "Victory Road",
+      "fr": "Victory Road",
+      "es": "Victory Road",
+      "it": "Victory Road"
+    },
+    "type": "route"
+  },
+  {
+    "id": 57,
+    "names": {
+      "de": "Trial Chamber",
+      "en": "Trial Chamber",
+      "fr": "Trial Chamber",
+      "es": "Trial Chamber",
+      "it": "Trial Chamber"
+    },
+    "type": "route"
+  },
+  {
+    "id": 58,
+    "names": {
+      "de": "Terrakion, Trial Chamber",
+      "en": "Terrakion, Trial Chamber",
+      "fr": "Terrakion, Trial Chamber",
+      "es": "Terrakion, Trial Chamber",
+      "it": "Terrakion, Trial Chamber"
+    },
+    "type": "static"
+  },
+  {
+    "id": 36,
+    "names": {
+      "de": "Reshiram, N's Castle",
+      "en": "Reshiram, N's Castle",
+      "fr": "Reshiram, N's Castle",
+      "es": "Reshiram, N's Castle",
+      "it": "Reshiram, N's Castle"
+    },
+    "type": "static"
+  },
+  {
+    "id": 37,
+    "names": {
+      "de": "Route 11",
+      "en": "Route 11",
+      "fr": "Route 11",
+      "es": "Route 11",
+      "it": "Route 11"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 38,
+    "names": {
+      "de": "Village Bridge",
+      "en": "Village Bridge",
+      "fr": "Village Bridge",
+      "es": "Village Bridge",
+      "it": "Village Bridge"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 39,
+    "names": {
+      "de": "Route 12",
+      "en": "Route 12",
+      "fr": "Route 12",
+      "es": "Route 12",
+      "it": "Route 12"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 40,
+    "names": {
+      "de": "Route 13",
+      "en": "Route 13",
+      "fr": "Route 13",
+      "es": "Route 13",
+      "it": "Route 13"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 41,
+    "names": {
+      "de": "Giant Chasm",
+      "en": "Giant Chasm",
+      "fr": "Giant Chasm",
+      "es": "Giant Chasm",
+      "it": "Giant Chasm"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 59,
+    "names": {
+      "de": "Kyurem, Giant Chasm",
+      "en": "Kyurem, Giant Chasm",
+      "fr": "Kyurem, Giant Chasm",
+      "es": "Kyurem, Giant Chasm",
+      "it": "Kyurem, Giant Chasm"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 42,
+    "names": {
+      "de": "Undella Town",
+      "en": "Undella Town",
+      "fr": "Undella Town",
+      "es": "Undella Town",
+      "it": "Undella Town"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 43,
+    "names": {
+      "de": "Undella Bay",
+      "en": "Undella Bay",
+      "fr": "Undella Bay",
+      "es": "Undella Bay",
+      "it": "Undella Bay"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 44,
+    "names": {
+      "de": "Route 14",
+      "en": "Route 14",
+      "fr": "Route 14",
+      "es": "Route 14",
+      "it": "Route 14"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 45,
+    "names": {
+      "de": "Abundant Shrine",
+      "en": "Abundant Shrine",
+      "fr": "Abundant Shrine",
+      "es": "Abundant Shrine",
+      "it": "Abundant Shrine"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 60,
+    "names": {
+      "de": "Landorus, Abundant Shrine",
+      "en": "Landorus, Abundant Shrine",
+      "fr": "Landorus, Abundant Shrine",
+      "es": "Landorus, Abundant Shrine",
+      "it": "Landorus, Abundant Shrine"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 47,
+    "names": {
+      "de": "Route 15",
+      "en": "Route 15",
+      "fr": "Route 15",
+      "es": "Route 15",
+      "it": "Route 15"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 48,
+    "names": {
+      "de": "Marvelous Bridge",
+      "en": "Marvelous Bridge",
+      "fr": "Marvelous Bridge",
+      "es": "Marvelous Bridge",
+      "it": "Marvelous Bridge"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 49,
+    "names": {
+      "de": "Challenger's Cave",
+      "en": "Challenger's Cave",
+      "fr": "Challenger's Cave",
+      "es": "Challenger's Cave",
+      "it": "Challenger's Cave"
+    },
+    "type": "route",
+    "postgame": true
+  }
+]

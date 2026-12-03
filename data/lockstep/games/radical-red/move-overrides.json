@@ -1,0 +1,560 @@
+{
+  "absorb": {
+    "power": 25
+  },
+  "aeroblast": {
+    "accuracy": 100
+  },
+  "air-cutter": {
+    "accuracy": 100
+  },
+  "air-slash": {
+    "accuracy": 100
+  },
+  "aqua-cutter": {
+    "pp": 10
+  },
+  "aqua-tail": {
+    "accuracy": 100
+  },
+  "arm-thrust": {
+    "power": 25
+  },
+  "attack-order": {
+    "power": 120
+  },
+  "baby-doll-eyes": {
+    "pp": 10
+  },
+  "baneful-bunker": {
+    "pp": 5
+  },
+  "barb-barrage": {
+    "pp": 15
+  },
+  "belch": {
+    "accuracy": 100
+  },
+  "bitter-malice": {
+    "power": 60,
+    "pp": 15
+  },
+  "blast-burn": {
+    "power": 160,
+    "accuracy": 100,
+    "pp": 4
+  },
+  "blaze-kick": {
+    "accuracy": 100
+  },
+  "bleakwind-storm": {
+    "accuracy": 90
+  },
+  "bone-rush": {
+    "accuracy": 100
+  },
+  "bonemerang": {
+    "accuracy": 100
+  },
+  "bouncy-bubble": {
+    "power": 90,
+    "pp": 5
+  },
+  "breaking-swipe": {
+    "pp": 10
+  },
+  "charge-beam": {
+    "accuracy": 100
+  },
+  "charm": {
+    "pp": 5
+  },
+  "chatter": {
+    "power": 80
+  },
+  "chloroblast": {
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "damageClass": "special"
+  },
+  "circle-throw": {
+    "accuracy": 100,
+    "pp": 5
+  },
+  "covet": {
+    "type": "fairy"
+  },
+  "crush-claw": {
+    "accuracy": 100
+  },
+  "cut": {
+    "power": 75,
+    "accuracy": 100,
+    "pp": 25,
+    "type": "steel"
+  },
+  "dark-void": {
+    "accuracy": 80
+  },
+  "diamond-storm": {
+    "accuracy": 100,
+    "damageClass": "special"
+  },
+  "double-hit": {
+    "accuracy": 100
+  },
+  "double-slap": {
+    "accuracy": 100
+  },
+  "draco-meteor": {
+    "accuracy": 100
+  },
+  "dragon-hammer": {
+    "power": 100
+  },
+  "dragon-tail": {
+    "accuracy": 100,
+    "pp": 8
+  },
+  "drill-run": {
+    "accuracy": 100
+  },
+  "dual-chop": {
+    "accuracy": 100
+  },
+  "dual-wingbeat": {
+    "accuracy": 100
+  },
+  "electroweb": {
+    "accuracy": 100
+  },
+  "expanding-force": {
+    "pp": 20
+  },
+  "explosion": {
+    "power": 150
+  },
+  "fake-out": {
+    "pp": 5
+  },
+  "feather-dance": {
+    "pp": 5
+  },
+  "fire-fang": {
+    "accuracy": 100
+  },
+  "fishious-rend": {
+    "pp": 5
+  },
+  "flash": {
+    "power": 60,
+    "pp": 10,
+    "type": "electric"
+  },
+  "fleur-cannon": {
+    "accuracy": 100
+  },
+  "fly": {
+    "accuracy": 100
+  },
+  "flying-press": {
+    "accuracy": 100
+  },
+  "freeze-shock": {
+    "accuracy": 100
+  },
+  "freezy-frost": {
+    "power": 95,
+    "accuracy": 100,
+    "pp": 5
+  },
+  "frenzy-plant": {
+    "power": 160,
+    "accuracy": 100,
+    "pp": 4
+  },
+  "frost-breath": {
+    "accuracy": 100
+  },
+  "fury-attack": {
+    "power": 20,
+    "accuracy": 100
+  },
+  "fury-swipes": {
+    "accuracy": 100
+  },
+  "gear-grind": {
+    "accuracy": 100
+  },
+  "giga-impact": {
+    "accuracy": 100
+  },
+  "glaciate": {
+    "accuracy": 100
+  },
+  "glaive-rush": {
+    "pp": 10
+  },
+  "grassy-glide": {
+    "power": 60
+  },
+  "growl": {
+    "pp": 15
+  },
+  "hammer-arm": {
+    "accuracy": 100
+  },
+  "haze": {
+    "pp": 5
+  },
+  "head-smash": {
+    "accuracy": 85
+  },
+  "heal-order": {
+    "pp": 5
+  },
+  "high-horsepower": {
+    "accuracy": 100
+  },
+  "hydro-cannon": {
+    "power": 160,
+    "accuracy": 100,
+    "pp": 4
+  },
+  "hyper-beam": {
+    "accuracy": 100
+  },
+  "hyper-drill": {
+    "pp": 10
+  },
+  "hyper-fang": {
+    "accuracy": 100
+  },
+  "ice-burn": {
+    "accuracy": 100
+  },
+  "ice-fang": {
+    "accuracy": 100
+  },
+  "ice-hammer": {
+    "accuracy": 100
+  },
+  "icicle-crash": {
+    "accuracy": 100
+  },
+  "icy-wind": {
+    "accuracy": 100
+  },
+  "inferno": {
+    "power": 120
+  },
+  "jaw-lock": {
+    "power": 90,
+    "type": "fighting"
+  },
+  "judgment": {
+    "pp": 5
+  },
+  "jungle-healing": {
+    "pp": 5
+  },
+  "kings-shield": {
+    "pp": 5
+  },
+  "leaf-storm": {
+    "accuracy": 100
+  },
+  "leaf-tornado": {
+    "accuracy": 100
+  },
+  "leech-life": {
+    "pp": 15
+  },
+  "light-of-ruin": {
+    "accuracy": 100
+  },
+  "lovely-kiss": {
+    "accuracy": 85
+  },
+  "low-sweep": {
+    "power": 60
+  },
+  "lunge": {
+    "pp": 10
+  },
+  "luster-purge": {
+    "power": 85,
+    "pp": 10
+  },
+  "mega-drain": {
+    "power": 60
+  },
+  "metal-claw": {
+    "accuracy": 100
+  },
+  "meteor-assault": {
+    "power": 160,
+    "pp": 4
+  },
+  "meteor-beam": {
+    "accuracy": 100
+  },
+  "metronome": {
+    "pp": 30
+  },
+  "mirror-shot": {
+    "accuracy": 100
+  },
+  "mist-ball": {
+    "power": 85,
+    "pp": 10
+  },
+  "mountain-gale": {
+    "power": 120,
+    "accuracy": 90,
+    "pp": 5
+  },
+  "mud-bomb": {
+    "accuracy": 100
+  },
+  "mud-shot": {
+    "accuracy": 100
+  },
+  "mud-slap": {
+    "power": 40
+  },
+  "muddy-water": {
+    "power": 95
+  },
+  "mystical-power": {
+    "accuracy": 100
+  },
+  "needle-arm": {
+    "power": 95
+  },
+  "night-daze": {
+    "power": 95,
+    "accuracy": 100
+  },
+  "obstruct": {
+    "pp": 5
+  },
+  "octazooka": {
+    "power": 80,
+    "accuracy": 100
+  },
+  "overheat": {
+    "accuracy": 100
+  },
+  "parabolic-charge": {
+    "power": 75
+  },
+  "pin-missile": {
+    "accuracy": 100
+  },
+  "play-nice": {
+    "pp": 10
+  },
+  "play-rough": {
+    "accuracy": 100
+  },
+  "poison-fang": {
+    "power": 75
+  },
+  "poison-tail": {
+    "power": 60
+  },
+  "pounce": {
+    "power": 60,
+    "pp": 10
+  },
+  "power-whip": {
+    "accuracy": 90
+  },
+  "psycho-boost": {
+    "accuracy": 100
+  },
+  "psyshield-bash": {
+    "accuracy": 100
+  },
+  "razor-leaf": {
+    "accuracy": 100
+  },
+  "razor-shell": {
+    "accuracy": 100
+  },
+  "revelation-dance": {
+    "power": 100
+  },
+  "roar": {
+    "pp": 5
+  },
+  "roar-of-time": {
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10
+  },
+  "rock-blast": {
+    "accuracy": 100
+  },
+  "rock-slide": {
+    "accuracy": 100
+  },
+  "rock-smash": {
+    "power": 60
+  },
+  "rock-throw": {
+    "accuracy": 100
+  },
+  "rock-tomb": {
+    "accuracy": 100
+  },
+  "rock-wrecker": {
+    "accuracy": 100
+  },
+  "sandsear-storm": {
+    "accuracy": 90
+  },
+  "sappy-seed": {
+    "power": 95,
+    "accuracy": 100,
+    "pp": 5
+  },
+  "scale-shot": {
+    "accuracy": 100,
+    "pp": 25
+  },
+  "self-destruct": {
+    "power": 100
+  },
+  "shadow-claw": {
+    "power": 80
+  },
+  "shadow-punch": {
+    "power": 80
+  },
+  "shell-side-arm": {
+    "power": 100
+  },
+  "silk-trap": {
+    "pp": 5
+  },
+  "sky-uppercut": {
+    "accuracy": 100
+  },
+  "slam": {
+    "accuracy": 100
+  },
+  "smelling-salts": {
+    "type": "fighting"
+  },
+  "smokescreen": {
+    "pp": 10
+  },
+  "snap-trap": {
+    "power": 100,
+    "accuracy": 85,
+    "pp": 5,
+    "type": "steel"
+  },
+  "snarl": {
+    "accuracy": 100
+  },
+  "snipe-shot": {
+    "power": 70
+  },
+  "spacial-rend": {
+    "accuracy": 100
+  },
+  "sparkly-swirl": {
+    "power": 95,
+    "accuracy": 100
+  },
+  "spiky-shield": {
+    "pp": 5
+  },
+  "spin-out": {
+    "power": 110
+  },
+  "springtide-storm": {
+    "accuracy": 90,
+    "pp": 10
+  },
+  "steam-eruption": {
+    "power": 120,
+    "accuracy": 100
+  },
+  "steel-beam": {
+    "accuracy": 100
+  },
+  "steel-wing": {
+    "accuracy": 100
+  },
+  "stone-edge": {
+    "accuracy": 90
+  },
+  "strange-steam": {
+    "accuracy": 100
+  },
+  "strength-sap": {
+    "pp": 5
+  },
+  "submission": {
+    "accuracy": 100
+  },
+  "swagger": {
+    "accuracy": 90
+  },
+  "tail-slap": {
+    "accuracy": 100
+  },
+  "take-down": {
+    "accuracy": 100
+  },
+  "take-heart": {
+    "type": "fairy",
+    "pp": 5
+  },
+  "thunder-fang": {
+    "accuracy": 100
+  },
+  "tri-attack": {
+    "power": 90
+  },
+  "triple-arrows": {
+    "pp": 15
+  },
+  "triple-dive": {
+    "power": 40,
+    "accuracy": 90
+  },
+  "triple-kick": {
+    "power": 20
+  },
+  "trop-kick": {
+    "pp": 10
+  },
+  "twin-beam": {
+    "power": 50
+  },
+  "victory-dance": {
+    "pp": 20
+  },
+  "wave-crash": {
+    "pp": 15
+  },
+  "whirlwind": {
+    "pp": 5
+  },
+  "wildbolt-storm": {
+    "accuracy": 90
+  },
+  "zen-headbutt": {
+    "accuracy": 100
+  },
+  "zippy-zap": {
+    "power": 50,
+    "pp": 5
+  }
+}

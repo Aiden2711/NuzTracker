@@ -1,0 +1,20 @@
+{
+  "id": "sun",
+  "sort": 20,
+  "kind": "official",
+  "generation": 7,
+  "dexLimit": 802,
+  "spriteSet": "modern",
+  "versionGroup": "sun-moon",
+  "speciesData": "sun-moon",
+  "trainerSet": "sun-moon",
+  "regionalForms": true,
+  "names": {
+    "de": "Sonne",
+    "en": "Sun",
+    "fr": "Soleil",
+    "es": "Sol",
+    "it": "Sole"
+  },
+  "source": "Bassel-T/nuzlocke.app@2b4f2ec (sun)"
+}

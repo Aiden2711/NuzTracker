@@ -1,0 +1,986 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Starter",
+      "en": "Starter",
+      "fr": "Starter",
+      "es": "Inicial",
+      "it": "Starter"
+    },
+    "type": "static"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Route 101",
+      "en": "Route 101",
+      "fr": "Route 101",
+      "es": "Ruta 101",
+      "it": "Percorso 101"
+    },
+    "type": "route"
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Route 102",
+      "en": "Route 102",
+      "fr": "Route 102",
+      "es": "Ruta 102",
+      "it": "Percorso 102"
+    },
+    "type": "route"
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Route 103",
+      "en": "Route 103",
+      "fr": "Route 103",
+      "es": "Ruta 103",
+      "it": "Percorso 103"
+    },
+    "type": "route"
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Route 104",
+      "en": "Route 104",
+      "fr": "Route 104",
+      "es": "Ruta 104",
+      "it": "Percorso 104"
+    },
+    "type": "route"
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Blütenburgwald",
+      "en": "Petalburg Woods",
+      "fr": "Bois Clémenti",
+      "es": "Bosque Petalia",
+      "it": "Bosco Petalo"
+    },
+    "type": "route"
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Route 105",
+      "en": "Route 105",
+      "fr": "Chenal 105",
+      "es": "Ruta 105",
+      "it": "Percorso 105"
+    },
+    "type": "route"
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Route 116",
+      "en": "Route 116",
+      "fr": "Route 116",
+      "es": "Ruta 116",
+      "it": "Percorso 116"
+    },
+    "type": "route"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Metaflurtunnel",
+      "en": "Rusturf Tunnel",
+      "fr": "Tunnel Mérazon",
+      "es": "Túnel Fervergal",
+      "it": "Tunnel Menferro"
+    },
+    "type": "route"
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Faustauhaven",
+      "en": "Dewford Town",
+      "fr": "Myokara",
+      "es": "Pueblo Azuliza",
+      "it": "Bluruvia"
+    },
+    "type": "route"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Blütenburg City",
+      "en": "Petalburg City",
+      "fr": "Clémenti-Ville",
+      "es": "Ciudad Petalia",
+      "it": "Petalipoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Route 106",
+      "en": "Route 106",
+      "fr": "Chenal 106",
+      "es": "Ruta 106",
+      "it": "Percorso 106"
+    },
+    "type": "route"
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Granithöhle",
+      "en": "Granite Cave",
+      "fr": "Grotte Granite",
+      "es": "Cueva Granito",
+      "it": "Grotta Pietrosa"
+    },
+    "type": "route"
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Route 107",
+      "en": "Route 107",
+      "fr": "Chenal 107",
+      "es": "Ruta 107",
+      "it": "Percorso 107"
+    },
+    "type": "route"
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Graphitport City",
+      "en": "Slateport City",
+      "fr": "Poivressel",
+      "es": "Ciudad Portual",
+      "it": "Porto Selcepoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Route 110",
+      "en": "Route 110",
+      "fr": "Route 110",
+      "es": "Ruta 110",
+      "it": "Percorso 110"
+    },
+    "type": "route"
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Neu Malvenfroh",
+      "en": "New Mauville",
+      "fr": "New Lavandia",
+      "es": "Malvalanova",
+      "it": "Ciclanova"
+    },
+    "type": "route"
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Route 117",
+      "en": "Route 117",
+      "fr": "Route 117",
+      "es": "Ruta 117",
+      "it": "Percorso 117"
+    },
+    "type": "route"
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Route 111",
+      "en": "Route 111",
+      "fr": "Route 111",
+      "es": "Ruta 111",
+      "it": "Percorso 111"
+    },
+    "type": "route"
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Fossil Metarost City",
+      "en": "Fossil Rustboro City",
+      "fr": "Fossile Mérouville",
+      "es": "Fósil Ciudad Férrica",
+      "it": "Fossile Ferrugipoli"
+    },
+    "type": "static"
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Route 112",
+      "en": "Route 112",
+      "fr": "Route 112",
+      "es": "Ruta 112",
+      "it": "Percorso 112"
+    },
+    "type": "route"
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Feuriger Pfad",
+      "en": "Fiery Path",
+      "fr": "Chemin Ardent",
+      "es": "Senda Ígnea",
+      "it": "Cammino Ardente"
+    },
+    "type": "route"
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Route 113",
+      "en": "Route 113",
+      "fr": "Route 113",
+      "es": "Ruta 113",
+      "it": "Percorso 113"
+    },
+    "type": "route"
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "Route 114",
+      "en": "Route 114",
+      "fr": "Route 114",
+      "es": "Ruta 114",
+      "it": "Percorso 114"
+    },
+    "type": "route"
+  },
+  {
+    "id": 27,
+    "names": {
+      "de": "Meteorfälle",
+      "en": "Meteor Falls",
+      "fr": "Site Météore",
+      "es": "Cascada Meteoro",
+      "it": "Cascate Meteora"
+    },
+    "type": "route"
+  },
+  {
+    "id": 28,
+    "names": {
+      "de": "Route 115",
+      "en": "Route 115",
+      "fr": "Route 115",
+      "es": "Ruta 115",
+      "it": "Percorso 115"
+    },
+    "type": "route"
+  },
+  {
+    "id": 29,
+    "names": {
+      "de": "Steilpass",
+      "en": "Jagged Pass",
+      "fr": "Sentier Sinuroc",
+      "es": "Desfiladero",
+      "it": "Passo Selvaggio"
+    },
+    "type": "route"
+  },
+  {
+    "id": 30,
+    "names": {
+      "de": "Isso-Ei Bad Lavastadt",
+      "en": "Wynaut Egg Lavaridge Town",
+      "fr": "Œuf Okéoké Vermilava",
+      "es": "Huevo de Wynaut Pueblo Lavacalda",
+      "it": "Uovo di Wynaut Cuordilava"
+    },
+    "type": "static"
+  },
+  {
+    "id": 31,
+    "names": {
+      "de": "Route 118",
+      "en": "Route 118",
+      "fr": "Route 118",
+      "es": "Ruta 118",
+      "it": "Percorso 118"
+    },
+    "type": "route"
+  },
+  {
+    "id": 32,
+    "names": {
+      "de": "Latias Insel im Süden",
+      "en": "Latias Southern Island",
+      "fr": "Latias Île du Sud",
+      "es": "Latias Isla del Sur",
+      "it": "Latias Isola Remota"
+    },
+    "type": "static"
+  },
+  {
+    "id": 33,
+    "names": {
+      "de": "Route 119",
+      "en": "Route 119",
+      "fr": "Route 119",
+      "es": "Ruta 119",
+      "it": "Percorso 119"
+    },
+    "type": "route"
+  },
+  {
+    "id": 86,
+    "names": {
+      "de": "Formeo Klima-Institut",
+      "en": "Castform Weather Institute",
+      "fr": "Morphéo Centre Météo",
+      "es": "Castform Instituto Meteorológico",
+      "it": "Castform Instituto Meteo"
+    },
+    "type": "static"
+  },
+  {
+    "id": 35,
+    "names": {
+      "de": "Route 120",
+      "en": "Route 120",
+      "fr": "Route 120",
+      "es": "Ruta 120",
+      "it": "Percorso 120"
+    },
+    "type": "route"
+  },
+  {
+    "id": 36,
+    "names": {
+      "de": "Sonnengrotte",
+      "en": "Scorched Slab",
+      "fr": "Grotte Zénith",
+      "es": "Gruta Solar",
+      "it": "Grottino Solare"
+    },
+    "type": "route"
+  },
+  {
+    "id": 37,
+    "names": {
+      "de": "Route 121",
+      "en": "Route 121",
+      "fr": "Route 121",
+      "es": "Ruta 121",
+      "it": "Percorso 121"
+    },
+    "type": "route"
+  },
+  {
+    "id": 38,
+    "names": {
+      "de": "Route 122",
+      "en": "Route 122",
+      "fr": "Chenal 122",
+      "es": "Ruta 122",
+      "it": "Percorso 122"
+    },
+    "type": "route"
+  },
+  {
+    "id": 39,
+    "names": {
+      "de": "Pyroberg",
+      "en": "Mt. Pyre",
+      "fr": "Mont Mémoria",
+      "es": "Monte Pírico",
+      "it": "Monte Pira"
+    },
+    "type": "route"
+  },
+  {
+    "id": 40,
+    "names": {
+      "de": "Route 123",
+      "en": "Route 123",
+      "fr": "Route 123",
+      "es": "Ruta 123",
+      "it": "Percorso 123"
+    },
+    "type": "route"
+  },
+  {
+    "id": 41,
+    "names": {
+      "de": "Safari-Zone",
+      "en": "Safari Zone",
+      "fr": "Parc Safari",
+      "es": "Zona Safari",
+      "it": "Zona Safari"
+    },
+    "type": "route"
+  },
+  {
+    "id": 42,
+    "names": {
+      "de": "Seegrasulb City",
+      "en": "Lilycove City",
+      "fr": "Nénucrique",
+      "es": "Ciudad Calagua",
+      "it": "Porto Alghepoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 43,
+    "names": {
+      "de": "Team Aquas Versteck",
+      "en": "Team Aqua Hideout",
+      "fr": "Planque Aqua",
+      "es": "Guarida Aqua",
+      "it": "Rifugio Idro"
+    },
+    "type": "route"
+  },
+  {
+    "id": 44,
+    "names": {
+      "de": "Route 124",
+      "en": "Route 124",
+      "fr": "Chenal 124",
+      "es": "Ruta 124",
+      "it": "Percorso 124"
+    },
+    "type": "route"
+  },
+  {
+    "id": 45,
+    "names": {
+      "de": "Moosbach City",
+      "en": "Mossdeep City",
+      "fr": "Algatia",
+      "es": "Ciudad Algaria",
+      "it": "Verdeazzupoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 46,
+    "names": {
+      "de": "Route 125",
+      "en": "Route 125",
+      "fr": "Chenal 125",
+      "es": "Ruta 125",
+      "it": "Percorso 125"
+    },
+    "type": "route"
+  },
+  {
+    "id": 47,
+    "names": {
+      "de": "Küstenhöhle",
+      "en": "Shoal Cave",
+      "fr": "Grotte Tréfonds",
+      "es": "Cueva Cardumen",
+      "it": "Grotta Ondosa"
+    },
+    "type": "route"
+  },
+  {
+    "id": 48,
+    "names": {
+      "de": "Route 127",
+      "en": "Route 127",
+      "fr": "Chenal 127",
+      "es": "Ruta 127",
+      "it": "Percorso 127"
+    },
+    "type": "route"
+  },
+  {
+    "id": 49,
+    "names": {
+      "de": "Route 128",
+      "en": "Route 128",
+      "fr": "Chenal 128",
+      "es": "Ruta 128",
+      "it": "Percorso 128"
+    },
+    "type": "route"
+  },
+  {
+    "id": 50,
+    "names": {
+      "de": "Tiefseehöhle",
+      "en": "Seafloor Cavern",
+      "fr": "Caverne Fondmer",
+      "es": "Caverna Abisal",
+      "it": "Antro Abissale"
+    },
+    "type": "route"
+  },
+  {
+    "id": 51,
+    "names": {
+      "de": "Route 126",
+      "en": "Route 126",
+      "fr": "Chenal 126",
+      "es": "Ruta 126",
+      "it": "Percorso 126"
+    },
+    "type": "route"
+  },
+  {
+    "id": 52,
+    "names": {
+      "de": "Xeneroville",
+      "en": "Sootopolis City",
+      "fr": "Atalanopolis",
+      "es": "Arrecípolis",
+      "it": "Ceneride"
+    },
+    "type": "route"
+  },
+  {
+    "id": 53,
+    "names": {
+      "de": "Urzeithöhle",
+      "en": "Cave of Origin",
+      "fr": "Grotte Origine",
+      "es": "Cueva Ancestral",
+      "it": "Grotta dei Tempi"
+    },
+    "type": "route"
+  },
+  {
+    "id": 87,
+    "names": {
+      "de": "Kyogre Urzeithöhle",
+      "en": "Kyogre Cave of Origin",
+      "fr": "Kyogre Grotte Origine",
+      "es": "Kyogre Cueva Ancestral",
+      "it": "Kyogre Grotta dei Tempi"
+    },
+    "type": "static"
+  },
+  {
+    "id": 88,
+    "names": {
+      "de": "Lugia Seewoge Malvenfroh",
+      "en": "Lugia Sea Mauville",
+      "fr": "Lugia Lavandia Sea",
+      "es": "Lugia Malvamar",
+      "it": "Lugia Ciclamare"
+    },
+    "type": "static"
+  },
+  {
+    "id": 89,
+    "names": {
+      "de": "Heatran Sonnengrotte",
+      "en": "Heatran Scorched Slab",
+      "fr": "Heatran Grotte Zénith",
+      "es": "Heatran Gruta Solar",
+      "it": "Heatran Grottino Solare"
+    },
+    "type": "static"
+  },
+  {
+    "id": 90,
+    "names": {
+      "de": "Togepi-Ei Bad Lavastadt",
+      "en": "Togepi Egg Lavaridge Town",
+      "fr": "Œuf Togepi Vermilava",
+      "es": "Huevo de Togepi Pueblo Lavacalda",
+      "it": "Uovo di Togepi Cuordilava"
+    },
+    "type": "static"
+  },
+  {
+    "id": 54,
+    "names": {
+      "de": "Flug",
+      "en": "Soaring",
+      "fr": "Vol",
+      "es": "Vuelo",
+      "it": "Volo"
+    },
+    "type": "route"
+  },
+  {
+    "id": 91,
+    "names": {
+      "de": "Legendäre im Flug",
+      "en": "Soaring Legendaries",
+      "fr": "Légendaires en vol",
+      "es": "Legendarios en vuelo",
+      "it": "Leggendari in volo"
+    },
+    "type": "static"
+  },
+  {
+    "id": 55,
+    "names": {
+      "de": "Route 129",
+      "en": "Route 129",
+      "fr": "Chenal 129",
+      "es": "Ruta 129",
+      "it": "Percorso 129"
+    },
+    "type": "route"
+  },
+  {
+    "id": 56,
+    "names": {
+      "de": "Route 130",
+      "en": "Route 130",
+      "fr": "Chenal 130",
+      "es": "Ruta 130",
+      "it": "Percorso 130"
+    },
+    "type": "route"
+  },
+  {
+    "id": 57,
+    "names": {
+      "de": "Route 131",
+      "en": "Route 131",
+      "fr": "Chenal 131",
+      "es": "Ruta 131",
+      "it": "Percorso 131"
+    },
+    "type": "route"
+  },
+  {
+    "id": 58,
+    "names": {
+      "de": "Himmelturm",
+      "en": "Sky Pillar",
+      "fr": "Pilier Céleste",
+      "es": "Pilar Celeste",
+      "it": "Torre dei Cieli"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 92,
+    "names": {
+      "de": "Rayquaza Himmelturm",
+      "en": "Rayquaza Sky Pillar",
+      "fr": "Rayquaza Pilier Céleste",
+      "es": "Rayquaza Pilar Celeste",
+      "it": "Rayquaza Torre dei Cieli"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 59,
+    "names": {
+      "de": "Deoxys Rand des Weltalls",
+      "en": "Deoxys Edge of Space",
+      "fr": "Deoxys Bord de l'espace",
+      "es": "Deoxys Borde del espacio",
+      "it": "Deoxys Margine dello spazio"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 60,
+    "names": {
+      "de": "Floßbrunn",
+      "en": "Pacifidlog Town",
+      "fr": "Pacifiville",
+      "es": "Pueblo Oromar",
+      "it": "Orocea"
+    },
+    "type": "route"
+  },
+  {
+    "id": 61,
+    "names": {
+      "de": "Wundereiland",
+      "en": "Mirage Island",
+      "fr": "Île Mirage",
+      "es": "Isla Espejismo",
+      "it": "Isola Miraggio"
+    },
+    "type": "route"
+  },
+  {
+    "id": 62,
+    "names": {
+      "de": "Route 108",
+      "en": "Route 108",
+      "fr": "Chenal 108",
+      "es": "Ruta 108",
+      "it": "Percorso 108"
+    },
+    "type": "route"
+  },
+  {
+    "id": 63,
+    "names": {
+      "de": "Seewoge Malvenfroh",
+      "en": "Sea Mauville",
+      "fr": "Lavandia Sea",
+      "es": "Malvamar",
+      "it": "Ciclamare"
+    },
+    "type": "route"
+  },
+  {
+    "id": 64,
+    "names": {
+      "de": "Route 109",
+      "en": "Route 109",
+      "fr": "Chenal 109",
+      "es": "Ruta 109",
+      "it": "Percorso 109"
+    },
+    "type": "route"
+  },
+  {
+    "id": 65,
+    "names": {
+      "de": "Route 132",
+      "en": "Route 132",
+      "fr": "Chenal 132",
+      "es": "Ruta 132",
+      "it": "Percorso 132"
+    },
+    "type": "route"
+  },
+  {
+    "id": 66,
+    "names": {
+      "de": "Route 133",
+      "en": "Route 133",
+      "fr": "Chenal 133",
+      "es": "Ruta 133",
+      "it": "Percorso 133"
+    },
+    "type": "route"
+  },
+  {
+    "id": 67,
+    "names": {
+      "de": "Route 134",
+      "en": "Route 134",
+      "fr": "Chenal 134",
+      "es": "Ruta 134",
+      "it": "Percorso 134"
+    },
+    "type": "route"
+  },
+  {
+    "id": 81,
+    "names": {
+      "de": "Siegelkammer",
+      "en": "Sealed Chamber",
+      "fr": "Sanctuaire",
+      "es": "Cámara Sellada",
+      "it": "Sala Incisa"
+    },
+    "type": "route"
+  },
+  {
+    "id": 82,
+    "names": {
+      "de": "Regirock Wüstenruine",
+      "en": "Regirock Desert Ruins",
+      "fr": "Regirock Ruines Désert",
+      "es": "Regirock Ruinas del Desierto",
+      "it": "Regirock Rovine Sabbiose"
+    },
+    "type": "static"
+  },
+  {
+    "id": 83,
+    "names": {
+      "de": "Regice Inselhöhle",
+      "en": "Regice Island Cave",
+      "fr": "Regice Grotte de l'Îlot",
+      "es": "Regice Cueva Insular",
+      "it": "Regice Grotta Insulare"
+    },
+    "type": "static"
+  },
+  {
+    "id": 84,
+    "names": {
+      "de": "Registeel Grabmal",
+      "en": "Registeel Ancient Tomb",
+      "fr": "Registeel Tombeau Antique",
+      "es": "Registeel Tumba Antigua",
+      "it": "Registeel Tomba Antica"
+    },
+    "type": "static"
+  },
+  {
+    "id": 85,
+    "names": {
+      "de": "Regigigas Inselhöhle",
+      "en": "Regigigas Island Cave",
+      "fr": "Regigigas Grotte de l'Îlot",
+      "es": "Regigigas Cueva Insular",
+      "it": "Regigigas Grotta Insulare"
+    },
+    "type": "static"
+  },
+  {
+    "id": 68,
+    "names": {
+      "de": "Prachtpolis City",
+      "en": "Ever Grande City",
+      "fr": "Eternara",
+      "es": "Ciudad Colosalia",
+      "it": "Iridopoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 69,
+    "names": {
+      "de": "Siegesstraße",
+      "en": "Victory Road",
+      "fr": "Route Victoire",
+      "es": "Calle Victoria",
+      "it": "Via Vittoria"
+    },
+    "type": "route"
+  },
+  {
+    "id": 71,
+    "names": {
+      "de": "Kobalium/Terrakium/Viridium Namenlose Ebene",
+      "en": "Cobalion/Terrakion/Virizion Pathless Plain",
+      "fr": "Cobaltium/Terrakium/Viridium Plaine Sans Nom",
+      "es": "Cobalion/Terrakion/Virizion Llanura Sinnombre",
+      "it": "Cobalion/Terrakion/Virizion Piana Senza Nome"
+    },
+    "type": "static"
+  },
+  {
+    "id": 72,
+    "names": {
+      "de": "Selfe/Vesprit/Tobutz Unerforschte Höhle",
+      "en": "Uxie/Mesprit/Azelf Nameless Cavern",
+      "fr": "Créhelf/Créfollet/Créfadet Grotte Oubliée",
+      "es": "Uxie/Mesprit/Azelf Cueva Ignota",
+      "it": "Uxie/Mesprit/Azelf Caverna Ignota"
+    },
+    "type": "static"
+  },
+  {
+    "id": 73,
+    "names": {
+      "de": "Zekrom Rätselhafte Höhle",
+      "en": "Zekrom Fabled Cave",
+      "fr": "Zekrom Grotte Évanescente",
+      "es": "Zekrom Cueva Incierta",
+      "it": "Zekrom Grotta Sfuggente"
+    },
+    "type": "static"
+  },
+  {
+    "id": 74,
+    "names": {
+      "de": "Kyurem Höhle der Spaltung",
+      "en": "Kyurem Gnarled Den",
+      "fr": "Kyurem Gouffre Informe",
+      "es": "Kyurem Boquete Irregular",
+      "it": "Kyurem Fossa Informe"
+    },
+    "type": "static"
+  },
+  {
+    "id": 75,
+    "names": {
+      "de": "Raikou/Entei/Suicune Wilder Wald",
+      "en": "Raikou/Entei/Suicune Trackless Forest",
+      "fr": "Raikou/Entei/Suicune Forêt Impénétrable",
+      "es": "Raikou/Entei/Suicune Bosque Virgen",
+      "it": "Raikou/Entei/Suicune Foresta Vergine"
+    },
+    "type": "static"
+  },
+  {
+    "id": 76,
+    "names": {
+      "de": "Cresselia Sichelinsel",
+      "en": "Cresselia Crescent Isle",
+      "fr": "Cresselia Île de l'Arc",
+      "es": "Cresselia Isla Creciente",
+      "it": "Cresselia Isola Arcodiluna"
+    },
+    "type": "static"
+  },
+  {
+    "id": 77,
+    "names": {
+      "de": "Kampfresort",
+      "en": "Battle Resort",
+      "fr": "Atoll de Combat",
+      "es": "Resort Batalla",
+      "it": "Resort Lotta"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 78,
+    "names": {
+      "de": "Wunderhöhle",
+      "en": "Mirage Cave",
+      "fr": "Grotte Mirage",
+      "es": "Cueva Espejismo",
+      "it": "Grotta Miraggio"
+    },
+    "type": "route"
+  },
+  {
+    "id": 79,
+    "names": {
+      "de": "Wunderwald",
+      "en": "Mirage Forest",
+      "fr": "Forêt Mirage",
+      "es": "Bosque Espejismo",
+      "it": "Selva Miraggio"
+    },
+    "type": "route"
+  },
+  {
+    "id": 80,
+    "names": {
+      "de": "Wunderberg",
+      "en": "Mirage Mountain",
+      "fr": "Mont Mirage",
+      "es": "Monte Espejismo",
+      "it": "Monte Miraggio"
+    },
+    "type": "route"
+  },
+  {
+    "id": 93,
+    "names": {
+      "de": "Tanhel Moosbach City",
+      "en": "Beldum Mossdeep City",
+      "fr": "Terhal Algatia",
+      "es": "Beldum Ciudad Algaria",
+      "it": "Beldum Verdeazzupoli"
+    },
+    "type": "static",
+    "postgame": true
+  }
+]

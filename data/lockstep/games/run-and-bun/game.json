@@ -1,0 +1,23 @@
+{
+  "id": "run-and-bun",
+  "sort": 36,
+  "kind": "romhack",
+  "generation": 3,
+  "dataGeneration": 8,
+  "dexLimit": 905,
+  "species": true,
+  "spriteSet": "emerald",
+  "versionGroup": "modern",
+  "speciesData": "run-and-bun",
+  "catchEngine": "expansion",
+  "trainerSet": "emerald",
+  "regionalForms": true,
+  "names": {
+    "de": "Run & Bun",
+    "en": "Run & Bun",
+    "fr": "Run & Bun",
+    "es": "Run & Bun",
+    "it": "Run & Bun"
+  },
+  "source": "Bassel-T/nuzlocke.app@2b4f2ec (emrunbun)"
+}

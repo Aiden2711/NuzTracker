@@ -1,0 +1,955 @@
+{
+  "absorb": {
+    "type": "dark",
+    "power": 60
+  },
+  "accelerock": {
+    "pp": 5
+  },
+  "acid-armor": {
+    "pp": 1
+  },
+  "aeroblast": {
+    "power": 120,
+    "accuracy": 100
+  },
+  "agility": {
+    "pp": 1
+  },
+  "air-cutter": {
+    "power": 60,
+    "accuracy": 100
+  },
+  "air-slash": {
+    "accuracy": 100
+  },
+  "amnesia": {
+    "pp": 3
+  },
+  "ancient-power": {
+    "power": 80,
+    "pp": 10
+  },
+  "aqua-cutter": {
+    "pp": 15
+  },
+  "aqua-jet": {
+    "pp": 5
+  },
+  "aqua-tail": {
+    "power": 120,
+    "accuracy": 85
+  },
+  "aromatherapy": {
+    "pp": 1
+  },
+  "assist": {
+    "pp": 35
+  },
+  "assurance": {
+    "power": 70
+  },
+  "astonish": {
+    "power": 40
+  },
+  "attack-order": {
+    "power": 120
+  },
+  "aura-sphere": {
+    "pp": 10
+  },
+  "aurora-beam": {
+    "power": 60,
+    "accuracy": null
+  },
+  "avalanche": {
+    "power": 100
+  },
+  "barrier": {
+    "pp": 5
+  },
+  "beat-up": {
+    "power": 30
+  },
+  "belly-drum": {
+    "pp": 1
+  },
+  "bide": {
+    "type": "dark"
+  },
+  "blast-burn": {
+    "accuracy": 95
+  },
+  "blaze-kick": {
+    "power": 100,
+    "accuracy": 100
+  },
+  "body-slam": {
+    "power": 90
+  },
+  "bone-club": {
+    "type": "rock",
+    "accuracy": 100
+  },
+  "bone-rush": {
+    "accuracy": 100
+  },
+  "bonemerang": {
+    "type": "rock",
+    "power": 60,
+    "accuracy": 100
+  },
+  "bounce": {
+    "accuracy": 100
+  },
+  "bubble": {
+    "power": 40
+  },
+  "bulk-up": {
+    "pp": 3
+  },
+  "bulldoze": {
+    "pp": 30
+  },
+  "bullet-punch": {
+    "pp": 10
+  },
+  "bullet-seed": {
+    "power": 25
+  },
+  "calm-mind": {
+    "pp": 3
+  },
+  "captivate": {
+    "pp": 3
+  },
+  "charge": {
+    "pp": 1
+  },
+  "charge-beam": {
+    "accuracy": 100
+  },
+  "charm": {
+    "pp": 3
+  },
+  "chatter": {
+    "power": 120,
+    "pp": 5
+  },
+  "clamp": {
+    "power": 120
+  },
+  "constrict": {
+    "type": "psychic",
+    "power": 255,
+    "pp": 15,
+    "damageClass": "special"
+  },
+  "cosmic-power": {
+    "pp": 6
+  },
+  "cotton-spore": {
+    "accuracy": 100
+  },
+  "crabhammer": {
+    "power": 120,
+    "accuracy": 100
+  },
+  "cross-chop": {
+    "accuracy": 85
+  },
+  "cross-poison": {
+    "power": 95
+  },
+  "crunch": {
+    "power": 95
+  },
+  "crush-claw": {
+    "power": 120
+  },
+  "crush-grip": {
+    "power": 150
+  },
+  "curse": {
+    "type": "mystery",
+    "pp": 3
+  },
+  "cut": {
+    "accuracy": 100
+  },
+  "dark-void": {
+    "accuracy": 90,
+    "pp": 5
+  },
+  "defog": {
+    "pp": 1
+  },
+  "detect": {
+    "pp": 10
+  },
+  "dig": {
+    "power": 60
+  },
+  "disable": {
+    "accuracy": 100
+  },
+  "dizzy-punch": {
+    "power": 100
+  },
+  "doom-desire": {
+    "power": 250,
+    "accuracy": 100
+  },
+  "double-edge": {
+    "power": 140,
+    "pp": 8
+  },
+  "double-hit": {
+    "power": 60,
+    "accuracy": 100
+  },
+  "double-slap": {
+    "power": 30,
+    "accuracy": 90
+  },
+  "double-team": {
+    "pp": 6
+  },
+  "draco-meteor": {
+    "accuracy": 100
+  },
+  "dragon-breath": {
+    "power": 70
+  },
+  "dragon-claw": {
+    "power": 90
+  },
+  "dragon-dance": {
+    "pp": 1
+  },
+  "dragon-pulse": {
+    "accuracy": null
+  },
+  "dragon-rush": {
+    "accuracy": 100
+  },
+  "drain-punch": {
+    "power": 75
+  },
+  "drill-run": {
+    "accuracy": 100
+  },
+  "dynamic-punch": {
+    "power": 120
+  },
+  "egg-bomb": {
+    "type": "grass",
+    "accuracy": 100
+  },
+  "encore": {
+    "pp": 3
+  },
+  "endeavor": {
+    "type": "mystery"
+  },
+  "extrasensory": {
+    "power": 90
+  },
+  "extreme-speed": {
+    "power": 100,
+    "pp": 8
+  },
+  "facade": {
+    "power": 80
+  },
+  "fake-out": {
+    "pp": 5
+  },
+  "fake-tears": {
+    "pp": 3
+  },
+  "feather-dance": {
+    "pp": 3
+  },
+  "feint": {
+    "power": 80
+  },
+  "fire-fang": {
+    "power": 90,
+    "accuracy": 100
+  },
+  "fire-punch": {
+    "power": 95
+  },
+  "fire-spin": {
+    "power": 90,
+    "accuracy": 100
+  },
+  "flame-wheel": {
+    "power": 70
+  },
+  "flare-blitz": {
+    "pp": 8
+  },
+  "flash": {
+    "pp": 5
+  },
+  "focus-blast": {
+    "accuracy": 85
+  },
+  "focus-energy": {
+    "pp": 5
+  },
+  "force-palm": {
+    "power": 85
+  },
+  "foresight": {
+    "pp": 5
+  },
+  "frenzy-plant": {
+    "accuracy": 95
+  },
+  "frustration": {
+    "power": 121
+  },
+  "fury-attack": {
+    "accuracy": 100
+  },
+  "fury-cutter": {
+    "power": 20
+  },
+  "fury-swipes": {
+    "power": 30,
+    "accuracy": 90
+  },
+  "future-sight": {
+    "power": 120,
+    "accuracy": 100
+  },
+  "giga-drain": {
+    "power": 75,
+    "pp": 15
+  },
+  "giga-impact": {
+    "power": 180,
+    "accuracy": 100
+  },
+  "glare": {
+    "type": "dark",
+    "accuracy": 100
+  },
+  "grass-whistle": {
+    "accuracy": 70
+  },
+  "growth": {
+    "pp": 5
+  },
+  "guard-swap": {
+    "pp": 3
+  },
+  "guillotine": {
+    "pp": 8
+  },
+  "gunk-shot": {
+    "accuracy": 100,
+    "pp": 8
+  },
+  "gyro-ball": {
+    "pp": 8
+  },
+  "hail": {
+    "pp": 1
+  },
+  "hammer-arm": {
+    "accuracy": 100
+  },
+  "harden": {
+    "pp": 5
+  },
+  "head-smash": {
+    "accuracy": 100
+  },
+  "heal-bell": {
+    "pp": 1
+  },
+  "heart-swap": {
+    "type": "water",
+    "power": 95,
+    "damageClass": "special"
+  },
+  "heat-wave": {
+    "accuracy": 100
+  },
+  "high-jump-kick": {
+    "power": 150
+  },
+  "howl": {
+    "pp": 3
+  },
+  "hurricane": {
+    "pp": 8
+  },
+  "hydro-cannon": {
+    "accuracy": 95
+  },
+  "hydro-pump": {
+    "accuracy": 85,
+    "pp": 8
+  },
+  "hyper-beam": {
+    "power": 180,
+    "accuracy": 100,
+    "pp": 8
+  },
+  "hyper-fang": {
+    "power": 95,
+    "accuracy": 100
+  },
+  "hyper-voice": {
+    "power": 110
+  },
+  "hypnosis": {
+    "accuracy": 70
+  },
+  "ice-ball": {
+    "power": 120,
+    "accuracy": 70,
+    "pp": 8
+  },
+  "ice-fang": {
+    "power": 90,
+    "accuracy": 100
+  },
+  "ice-punch": {
+    "power": 95
+  },
+  "ice-shard": {
+    "pp": 10
+  },
+  "icicle-spear": {
+    "power": 25
+  },
+  "ingrain": {
+    "pp": 1
+  },
+  "iron-defense": {
+    "pp": 3
+  },
+  "iron-tail": {
+    "power": 120,
+    "accuracy": 90
+  },
+  "judgment": {
+    "power": 120
+  },
+  "jump-kick": {
+    "power": 120,
+    "accuracy": 90
+  },
+  "kinesis": {
+    "accuracy": 100
+  },
+  "knock-off": {
+    "power": 80
+  },
+  "leaf-blade": {
+    "power": 95
+  },
+  "leaf-storm": {
+    "power": 120,
+    "accuracy": 85
+  },
+  "leech-life": {
+    "power": 80
+  },
+  "leech-seed": {
+    "accuracy": null
+  },
+  "lick": {
+    "power": 80,
+    "pp": 15
+  },
+  "light-screen": {
+    "pp": 2
+  },
+  "lovely-kiss": {
+    "accuracy": 90
+  },
+  "luster-purge": {
+    "power": 100
+  },
+  "mach-punch": {
+    "pp": 15
+  },
+  "magical-leaf": {
+    "pp": 15
+  },
+  "magma-storm": {
+    "accuracy": 100
+  },
+  "magnet-bomb": {
+    "power": 100,
+    "damageClass": "special"
+  },
+  "meditate": {
+    "pp": 1
+  },
+  "mega-kick": {
+    "power": 140,
+    "accuracy": 90,
+    "pp": 8
+  },
+  "memento": {
+    "power": 255,
+    "damageClass": "special"
+  },
+  "metal-claw": {
+    "accuracy": 100
+  },
+  "metal-sound": {
+    "accuracy": 100,
+    "pp": 3
+  },
+  "meteor-mash": {
+    "accuracy": 100
+  },
+  "metronome": {
+    "pp": 40
+  },
+  "minimize": {
+    "pp": 3
+  },
+  "mirror-shot": {
+    "power": 120,
+    "accuracy": 100
+  },
+  "mist": {
+    "pp": 3
+  },
+  "mist-ball": {
+    "power": 100
+  },
+  "mud-bomb": {
+    "accuracy": 100
+  },
+  "mud-shot": {
+    "accuracy": 100
+  },
+  "muddy-water": {
+    "accuracy": 100
+  },
+  "mystical-fire": {
+    "power": 75,
+    "accuracy": null,
+    "pp": 20
+  },
+  "nasty-plot": {
+    "type": "mystery",
+    "pp": 1
+  },
+  "natural-gift": {
+    "pp": 1
+  },
+  "needle-arm": {
+    "power": 80
+  },
+  "octazooka": {
+    "power": 95,
+    "accuracy": 100
+  },
+  "ominous-wind": {
+    "power": 80,
+    "accuracy": null
+  },
+  "outrage": {
+    "power": 140
+  },
+  "overheat": {
+    "power": 120,
+    "accuracy": 100
+  },
+  "payback": {
+    "power": 60
+  },
+  "peck": {
+    "power": 40
+  },
+  "petal-dance": {
+    "power": 100
+  },
+  "pin-missile": {
+    "power": 25,
+    "accuracy": 100,
+    "pp": 15
+  },
+  "pluck": {
+    "power": 50,
+    "pp": 5
+  },
+  "poison-fang": {
+    "power": 90
+  },
+  "poison-gas": {
+    "accuracy": 85
+  },
+  "poison-powder": {
+    "accuracy": 100
+  },
+  "poison-sting": {
+    "power": 40
+  },
+  "poison-tail": {
+    "power": 120,
+    "pp": 5
+  },
+  "power-gem": {
+    "power": 90
+  },
+  "power-swap": {
+    "pp": 3
+  },
+  "present": {
+    "accuracy": 100
+  },
+  "psycho-boost": {
+    "accuracy": 100
+  },
+  "psycho-cut": {
+    "power": 90
+  },
+  "psycho-shift": {
+    "accuracy": 100
+  },
+  "pursuit": {
+    "power": 70,
+    "pp": 15
+  },
+  "rage": {
+    "type": "fighting",
+    "power": 70
+  },
+  "rain-dance": {
+    "pp": 1
+  },
+  "razor-leaf": {
+    "power": 60,
+    "accuracy": 100
+  },
+  "recycle": {
+    "pp": 15
+  },
+  "reflect": {
+    "pp": 2
+  },
+  "refresh": {
+    "pp": 10
+  },
+  "rest": {
+    "pp": 3
+  },
+  "return": {
+    "power": 121
+  },
+  "roar-of-time": {
+    "accuracy": 100
+  },
+  "rock-blast": {
+    "accuracy": 100,
+    "pp": 8
+  },
+  "rock-climb": {
+    "type": "rock",
+    "accuracy": 100
+  },
+  "rock-polish": {
+    "pp": 1
+  },
+  "rock-slide": {
+    "accuracy": 100
+  },
+  "rock-throw": {
+    "accuracy": 100
+  },
+  "rock-tomb": {
+    "power": 70,
+    "accuracy": 100
+  },
+  "rock-wrecker": {
+    "power": 30,
+    "pp": 8
+  },
+  "rolling-kick": {
+    "accuracy": 100
+  },
+  "roost": {
+    "pp": 8
+  },
+  "sacred-fire": {
+    "power": 120,
+    "accuracy": 100
+  },
+  "safeguard": {
+    "pp": 5
+  },
+  "sand-attack": {
+    "pp": 5
+  },
+  "sand-tomb": {
+    "power": 90,
+    "accuracy": 100
+  },
+  "sandstorm": {
+    "pp": 1
+  },
+  "scary-face": {
+    "accuracy": 100
+  },
+  "screech": {
+    "accuracy": 100,
+    "pp": 5
+  },
+  "secret-power": {
+    "power": 85
+  },
+  "seed-flare": {
+    "accuracy": 100
+  },
+  "shadow-ball": {
+    "power": 90
+  },
+  "shadow-claw": {
+    "power": 25
+  },
+  "shadow-punch": {
+    "power": 95
+  },
+  "shadow-sneak": {
+    "pp": 10
+  },
+  "sharpen": {
+    "pp": 3
+  },
+  "sheer-cold": {
+    "power": 70,
+    "accuracy": 50
+  },
+  "shock-wave": {
+    "pp": 15
+  },
+  "signal-beam": {
+    "power": 95
+  },
+  "silver-wind": {
+    "power": 80,
+    "accuracy": null
+  },
+  "sing": {
+    "accuracy": 70,
+    "pp": 8
+  },
+  "skill-swap": {
+    "pp": 2
+  },
+  "sky-attack": {
+    "power": 120,
+    "accuracy": 100
+  },
+  "sky-uppercut": {
+    "power": 95,
+    "accuracy": 100
+  },
+  "slam": {
+    "power": 120,
+    "accuracy": 100,
+    "pp": 8
+  },
+  "sleep-talk": {
+    "pp": 20
+  },
+  "sludge": {
+    "power": 70
+  },
+  "sludge-bomb": {
+    "power": 95
+  },
+  "smelling-salts": {
+    "power": 90
+  },
+  "smog": {
+    "power": 60,
+    "accuracy": 100
+  },
+  "smokescreen": {
+    "pp": 5
+  },
+  "snore": {
+    "power": 80
+  },
+  "soft-boiled": {
+    "pp": 25
+  },
+  "solar-beam": {
+    "pp": 15
+  },
+  "sonic-boom": {
+    "accuracy": 100
+  },
+  "spacial-rend": {
+    "power": 120,
+    "accuracy": 100
+  },
+  "spite": {
+    "pp": 3
+  },
+  "steel-wing": {
+    "power": 80,
+    "accuracy": 100
+  },
+  "stockpile": {
+    "pp": 10
+  },
+  "stomp": {
+    "type": "ground",
+    "power": 90
+  },
+  "stone-edge": {
+    "power": 120
+  },
+  "string-shot": {
+    "accuracy": 100
+  },
+  "stun-spore": {
+    "accuracy": 90
+  },
+  "submission": {
+    "power": 90,
+    "accuracy": 100,
+    "pp": 8
+  },
+  "substitute": {
+    "pp": 3
+  },
+  "sunny-day": {
+    "pp": 1
+  },
+  "super-fang": {
+    "type": "dark",
+    "accuracy": 100
+  },
+  "superpower": {
+    "power": 140
+  },
+  "supersonic": {
+    "accuracy": 70
+  },
+  "swagger": {
+    "accuracy": 100
+  },
+  "swallow": {
+    "type": "poison",
+    "power": 90,
+    "accuracy": 100,
+    "damageClass": "physical"
+  },
+  "sweet-kiss": {
+    "accuracy": 100
+  },
+  "sweet-scent": {
+    "pp": 2
+  },
+  "swords-dance": {
+    "pp": 2
+  },
+  "tackle": {
+    "accuracy": 100
+  },
+  "tail-whip": {
+    "pp": 1
+  },
+  "take-down": {
+    "accuracy": 100
+  },
+  "thrash": {
+    "power": 120
+  },
+  "thunder-fang": {
+    "power": 90,
+    "accuracy": 100
+  },
+  "thunder-punch": {
+    "power": 95
+  },
+  "tickle": {
+    "pp": 6
+  },
+  "toxic": {
+    "accuracy": 100
+  },
+  "tri-attack": {
+    "power": 95
+  },
+  "trick-room": {
+    "pp": 1
+  },
+  "triple-axel": {
+    "accuracy": 95,
+    "pp": 15
+  },
+  "triple-kick": {
+    "power": 30,
+    "accuracy": 95
+  },
+  "trump-card": {
+    "pp": 1
+  },
+  "twineedle": {
+    "power": 50
+  },
+  "twister": {
+    "power": 90,
+    "pp": 15
+  },
+  "u-turn": {
+    "power": 80
+  },
+  "vice-grip": {
+    "type": "water",
+    "power": 90
+  },
+  "vital-throw": {
+    "power": 90
+  },
+  "volt-tackle": {
+    "power": 150,
+    "pp": 5
+  },
+  "water-pulse": {
+    "accuracy": null
+  },
+  "whirlpool": {
+    "power": 90,
+    "accuracy": 100
+  },
+  "wild-charge": {
+    "power": 120,
+    "pp": 20
+  },
+  "will-o-wisp": {
+    "accuracy": 85
+  },
+  "withdraw": {
+    "pp": 5
+  },
+  "wrap": {
+    "accuracy": 100
+  },
+  "wring-out": {
+    "power": 75
+  },
+  "yawn": {
+    "accuracy": 70
+  },
+  "zen-headbutt": {
+    "accuracy": 100
+  }
+}

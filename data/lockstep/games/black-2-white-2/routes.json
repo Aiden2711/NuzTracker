@@ -1,0 +1,990 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Starter",
+      "en": "Starter",
+      "fr": "Starter",
+      "es": "Inicial",
+      "it": "Starter"
+    },
+    "type": "static"
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Route 19",
+      "en": "Route 19",
+      "fr": "Route 19",
+      "es": "Ruta 19",
+      "it": "Percorso 19"
+    },
+    "type": "route"
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Kaumalat/Dratini, Dausing",
+      "en": "Gible/Dratini, Floccesy Town",
+      "fr": "Griknot/Minidraco, Amaillide",
+      "es": "Gible/Dratini, Pueblo Ocre",
+      "it": "Gible/Dratini, Venturia"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Route 20",
+      "en": "Route 20",
+      "fr": "Route 20",
+      "es": "Ruta 20",
+      "it": "Percorso 20"
+    },
+    "type": "route"
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Dausing-Hof",
+      "en": "Floccesy Ranch",
+      "fr": "Ranch d'Amaillide",
+      "es": "Rancho Ocre",
+      "it": "Fattoria di Venturia"
+    },
+    "type": "route"
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Vapydro-Werke",
+      "en": "Virbank Complex",
+      "fr": "Z.I. d'Ondes-sur-Mer",
+      "es": "Polígono Hormigón",
+      "it": "Cantiere Zondopoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Stratos City",
+      "en": "Castelia City",
+      "fr": "Volucité",
+      "es": "Ciudad Porcelana",
+      "it": "Austropoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 64,
+    "names": {
+      "de": "Evoli, Stratos City",
+      "en": "Eevee, Castelia City",
+      "fr": "Évoli, Volucité",
+      "es": "Eevee, Ciudad Porcelana",
+      "it": "Eevee, Austropoli"
+    },
+    "type": "static"
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Stratos-Kanalisation",
+      "en": "Castelia Sewers",
+      "fr": "Égouts de Volucité",
+      "es": "Cloacas Porcelana",
+      "it": "Fogne di Austropoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Alter Fluchtweg",
+      "en": "Relic Passage",
+      "fr": "Chemin Enfoui",
+      "es": "Pasadizo Ancestral",
+      "it": "Antico Sentiero"
+    },
+    "type": "route"
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Route 4",
+      "en": "Route 4",
+      "fr": "Route 4",
+      "es": "Ruta 4",
+      "it": "Percorso 4"
+    },
+    "type": "route"
+  },
+  {
+    "id": 65,
+    "names": {
+      "de": "Washakwil/Grypheldis, Route 4",
+      "en": "Braviary/Mandibuzz, Route 4",
+      "fr": "Gueriaigle/Vaututrice, Route 4",
+      "es": "Braviary/Mandibuzz, Ruta 4",
+      "it": "Braviary/Mandibuzz, Percorso 4"
+    },
+    "type": "static"
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Wüstenresort",
+      "en": "Desert Resort",
+      "fr": "Désert Délassant",
+      "es": "Zona Desierto",
+      "it": "Deserto della Quiete"
+    },
+    "type": "route"
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Alter Palast",
+      "en": "Relic Castle",
+      "fr": "Château Enfoui",
+      "es": "Castillo Ancestral",
+      "it": "Castello Sepolto"
+    },
+    "type": "route"
+  },
+  {
+    "id": 66,
+    "names": {
+      "de": "Ramoth, Alter Palast",
+      "en": "Volcarona, Relic Castle",
+      "fr": "Pyrax, Château Enfoui",
+      "es": "Volcarona, Castillo Ancestral",
+      "it": "Volcarona, Castello Sepolto"
+    },
+    "type": "static"
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Route 16",
+      "en": "Route 16",
+      "fr": "Route 16",
+      "es": "Ruta 16",
+      "it": "Percorso 16"
+    },
+    "type": "route"
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Hain der Täuschung",
+      "en": "Lostlorn Forest",
+      "fr": "Bois des Illusions",
+      "es": "Bosque de los Perdidos",
+      "it": "Bosco Smarrimento"
+    },
+    "type": "route"
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Route 5",
+      "en": "Route 5",
+      "fr": "Route 5",
+      "es": "Ruta 5",
+      "it": "Percorso 5"
+    },
+    "type": "route"
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Marea-Zugbrücke",
+      "en": "Driftveil Drawbridge",
+      "fr": "Pont Yoneuve",
+      "es": "Puente de Fayenza",
+      "it": "Ponte Libecciopoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Zorua, Marea City",
+      "en": "Zorua, Driftveil City",
+      "fr": "Zorua, Port Yoneuve",
+      "es": "Zorua, Ciudad Fayenza",
+      "it": "Zorua, Libecciopoli"
+    },
+    "type": "static"
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Route 6",
+      "en": "Route 6",
+      "fr": "Route 6",
+      "es": "Ruta 6",
+      "it": "Percorso 6"
+    },
+    "type": "route"
+  },
+  {
+    "id": 67,
+    "names": {
+      "de": "Sesokitz, Route 6",
+      "en": "Deerling, Route 6",
+      "fr": "Vivaldaim, Route 6",
+      "es": "Deerling, Ruta 6",
+      "it": "Deerling, Percorso 6"
+    },
+    "type": "static"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Eventura City",
+      "en": "Aspertia City",
+      "fr": "Pavonnay",
+      "es": "Ciudad Engobe",
+      "it": "Alisopoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Vapydro City",
+      "en": "Virbank City",
+      "fr": "Ondes-sur-Mer",
+      "es": "Ciudad Hormigón",
+      "it": "Zondopoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Panaero-Höhle",
+      "en": "Mistralton Cave",
+      "fr": "Grotte Parsemille",
+      "es": "Cueva Loza",
+      "it": "Cava Ponentopoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 68,
+    "names": {
+      "de": "Kammer der Weisung",
+      "en": "Guidance Chamber",
+      "fr": "Espace Guide",
+      "es": "Estancia Orientación",
+      "it": "Sala della Guida"
+    },
+    "type": "route"
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Elektrolithhöhle",
+      "en": "Chargestone Cave",
+      "fr": "Grotte Électrolithe",
+      "es": "Cueva Electrorroca",
+      "it": "Cava Pietrelettrica"
+    },
+    "type": "route"
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Route 7",
+      "en": "Route 7",
+      "fr": "Route 7",
+      "es": "Ruta 7",
+      "it": "Percorso 7"
+    },
+    "type": "route"
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Turm des Himmels",
+      "en": "Celestial Tower",
+      "fr": "Tour des Cieux",
+      "es": "Torre de los Cielos",
+      "it": "Torre Cielo"
+    },
+    "type": "route"
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Janusberg",
+      "en": "Reversal Mountain",
+      "fr": "Mont Renenvers",
+      "es": "Montaña Reversía",
+      "it": "Monte Antipodi"
+    },
+    "type": "route"
+  },
+  {
+    "id": 69,
+    "names": {
+      "de": "Heatran, Janusberg",
+      "en": "Heatran, Reversal Mountain",
+      "fr": "Heatran, Mont Renenvers",
+      "es": "Heatran, Montaña Reversía",
+      "it": "Heatran, Monte Antipodi"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "Bizarro-Haus",
+      "en": "Strange House",
+      "fr": "Manoir de l'Étrange",
+      "es": "Villa Horroris",
+      "it": "Casa Bizzarra"
+    },
+    "type": "route"
+  },
+  {
+    "id": 27,
+    "names": {
+      "de": "Ondula",
+      "en": "Undella Town",
+      "fr": "Vaguelone",
+      "es": "Pueblo Arenisca",
+      "it": "Spiraria"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 28,
+    "names": {
+      "de": "Bucht von Ondula",
+      "en": "Undella Bay",
+      "fr": "Baie Vaguelone",
+      "es": "Bahía Arenisca",
+      "it": "Baia Spiraria"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 70,
+    "names": {
+      "de": "Apoquallyp, Bucht von Ondula",
+      "en": "Jellicent, Undella Bay",
+      "fr": "Moyade, Baie Vaguelone",
+      "es": "Jellicent, Bahía Arenisca",
+      "it": "Jellicent, Baia Spiraria"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 29,
+    "names": {
+      "de": "Route 13",
+      "en": "Route 13",
+      "fr": "Route 13",
+      "es": "Ruta 13",
+      "it": "Percorso 13"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 71,
+    "names": {
+      "de": "Kobalium, Route 13",
+      "en": "Cobalion, Route 13",
+      "fr": "Cobaltium, Route 13",
+      "es": "Cobalion, Ruta 13",
+      "it": "Cobalion, Percorso 13"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 30,
+    "names": {
+      "de": "Route 12",
+      "en": "Route 12",
+      "fr": "Route 12",
+      "es": "Ruta 12",
+      "it": "Percorso 12"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 31,
+    "names": {
+      "de": "Dorfbrücke",
+      "en": "Village Bridge",
+      "fr": "Pont du Hameau",
+      "es": "Puente Villa",
+      "it": "Ponte Villaggio"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 32,
+    "names": {
+      "de": "Route 11",
+      "en": "Route 11",
+      "fr": "Route 11",
+      "es": "Ruta 11",
+      "it": "Percorso 11"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 72,
+    "names": {
+      "de": "Viridium, Route 11",
+      "en": "Virizion, Route 11",
+      "fr": "Viridium, Route 11",
+      "es": "Virizion, Ruta 11",
+      "it": "Virizion, Percorso 11"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 33,
+    "names": {
+      "de": "Route 9",
+      "en": "Route 9",
+      "fr": "Route 9",
+      "es": "Ruta 9",
+      "it": "Percorso 9"
+    },
+    "type": "route"
+  },
+  {
+    "id": 34,
+    "names": {
+      "de": "Strandgrotte",
+      "en": "Seaside Cave",
+      "fr": "Grotte Littorale",
+      "es": "Gruta Marina",
+      "it": "Grotta Costiera"
+    },
+    "type": "route"
+  },
+  {
+    "id": 73,
+    "names": {
+      "de": "Castellith, Strandgrotte",
+      "en": "Crustle, Seaside Cave",
+      "fr": "Crabaraque, Grotte Littorale",
+      "es": "Crustle, Gruta Marina",
+      "it": "Crustle, Grotta Costiera"
+    },
+    "type": "static"
+  },
+  {
+    "id": 35,
+    "names": {
+      "de": "Route 21",
+      "en": "Route 21",
+      "fr": "Chenal 21",
+      "es": "Ruta 21",
+      "it": "Percorso 21"
+    },
+    "type": "route"
+  },
+  {
+    "id": 36,
+    "names": {
+      "de": "Abidaya City",
+      "en": "Humilau City",
+      "fr": "Papeloa",
+      "es": "Ciudad Marga",
+      "it": "Grecalopoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 37,
+    "names": {
+      "de": "Route 22",
+      "en": "Route 22",
+      "fr": "Route 22",
+      "es": "Ruta 22",
+      "it": "Percorso 22"
+    },
+    "type": "route"
+  },
+  {
+    "id": 74,
+    "names": {
+      "de": "Terrakium, Route 22",
+      "en": "Terrakion, Route 22",
+      "fr": "Terrakium, Route 22",
+      "es": "Terrakion, Ruta 22",
+      "it": "Terrakion, Percorso 22"
+    },
+    "type": "static"
+  },
+  {
+    "id": 38,
+    "names": {
+      "de": "Riesengrotte",
+      "en": "Giant Chasm",
+      "fr": "Grotte Cyclopéenne",
+      "es": "Boquete Gigante",
+      "it": "Fossa Gigante"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 75,
+    "names": {
+      "de": "Kyurem, Riesengrotte",
+      "en": "Kyurem, Giant Chasm",
+      "fr": "Kyurem, Grotte Cyclopéenne",
+      "es": "Kyurem, Boquete Gigante",
+      "it": "Kyurem, Fossa Gigante"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 39,
+    "names": {
+      "de": "Route 23",
+      "en": "Route 23",
+      "fr": "Route 23",
+      "es": "Ruta 23",
+      "it": "Percorso 23"
+    },
+    "type": "route"
+  },
+  {
+    "id": 76,
+    "names": {
+      "de": "Selfe, Beschwörungshöhle",
+      "en": "Uxie, Cave of Being",
+      "fr": "Créhelf, Caverne des Esprits",
+      "es": "Uxie, Cueva Psique",
+      "it": "Uxie, Cava della Mente"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 77,
+    "names": {
+      "de": "Vesprit, Beschwörungshöhle",
+      "en": "Mesprit, Cave of Being",
+      "fr": "Créfollet, Caverne des Esprits",
+      "es": "Mesprit, Cueva Psique",
+      "it": "Mesprit, Cava della Mente"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 78,
+    "names": {
+      "de": "Tobutz, Beschwörungshöhle",
+      "en": "Azelf, Cave of Being",
+      "fr": "Créfadet, Caverne des Esprits",
+      "es": "Azelf, Cueva Psique",
+      "it": "Azelf, Cava della Mente"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 40,
+    "names": {
+      "de": "Siegesstraße",
+      "en": "Victory Road",
+      "fr": "Route Victoire",
+      "es": "Calle Victoria",
+      "it": "Via Vittoria"
+    },
+    "type": "route"
+  },
+  {
+    "id": 41,
+    "names": {
+      "de": "Wunderbrücke",
+      "en": "Marvelous Bridge",
+      "fr": "Pont de l'Inconnu",
+      "es": "Puente Progreso",
+      "it": "Ponte Meraviglie"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 79,
+    "names": {
+      "de": "Cresselia, Wunderbrücke",
+      "en": "Cresselia, Marvelous Bridge",
+      "fr": "Cresselia, Pont de l'Inconnu",
+      "es": "Cresselia, Puente Progreso",
+      "it": "Cresselia, Ponte Meraviglie"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 42,
+    "names": {
+      "de": "Route 15",
+      "en": "Route 15",
+      "fr": "Route 15",
+      "es": "Ruta 15",
+      "it": "Percorso 15"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 43,
+    "names": {
+      "de": "Route 14",
+      "en": "Route 14",
+      "fr": "Route 14",
+      "es": "Ruta 14",
+      "it": "Percorso 14"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 44,
+    "names": {
+      "de": "Schrein der Ernte",
+      "en": "Abundant Shrine",
+      "fr": "Autel Abondance",
+      "es": "Santuario Abundancia",
+      "it": "Tempio Abbondanza"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 45,
+    "names": {
+      "de": "Moor von Nevaio",
+      "en": "Moor of Icirrus",
+      "fr": "Tourbière Flocombe",
+      "es": "Pantano Teja",
+      "it": "Palude Mistralopoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 80,
+    "names": {
+      "de": "Route 8",
+      "en": "Route 8",
+      "fr": "Route 8",
+      "es": "Ruta 8",
+      "it": "Percorso 8"
+    },
+    "type": "route"
+  },
+  {
+    "id": 46,
+    "names": {
+      "de": "Nevaio City",
+      "en": "Icirrus City",
+      "fr": "Flocombe",
+      "es": "Ciudad Teja",
+      "it": "Mistralopoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 47,
+    "names": {
+      "de": "Drachenstiege",
+      "en": "Dragonspiral Tower",
+      "fr": "Tour Dragospire",
+      "es": "Torre Duodraco",
+      "it": "Torre Dragospira"
+    },
+    "type": "route"
+  },
+  {
+    "id": 81,
+    "names": {
+      "de": "Reshiram/Zekrom, Drachenstiege",
+      "en": "Reshiram/Zekrom, Dragonspiral Tower",
+      "fr": "Reshiram/Zekrom, Tour Dragospire",
+      "es": "Reshiram/Zekrom, Torre Duodraco",
+      "it": "Reshiram/Zekrom, Torre Dragospira"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 48,
+    "names": {
+      "de": "Wendelberg",
+      "en": "Twist Mountain",
+      "fr": "Mont Foré",
+      "es": "Monte Tuerca",
+      "it": "Monte Vite"
+    },
+    "type": "route"
+  },
+  {
+    "id": 82,
+    "names": {
+      "de": "Regigigas, Wendelberg",
+      "en": "Regigigas, Twist Mountain",
+      "fr": "Regigigas, Mont Foré",
+      "es": "Regigigas, Monte Tuerca",
+      "it": "Regigigas, Monte Vite"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 49,
+    "names": {
+      "de": "Turner-Pfad",
+      "en": "Clay Tunnel",
+      "fr": "Route Bardane",
+      "es": "Túnel Yakón",
+      "it": "Passo di Rafan"
+    },
+    "type": "route"
+  },
+  {
+    "id": 50,
+    "names": {
+      "de": "Unterirdische Ruine",
+      "en": "Underground Ruins",
+      "fr": "Ruines Enfouies",
+      "es": "Ruinas Subterráneas",
+      "it": "Rovine Sotterranee"
+    },
+    "type": "route"
+  },
+  {
+    "id": 83,
+    "names": {
+      "de": "Regirock, Unterirdische Ruine",
+      "en": "Regirock, Underground Ruins",
+      "fr": "Regirock, Ruines Enfouies",
+      "es": "Regirock, Ruinas Subterráneas",
+      "it": "Regirock, Rovine Sotterranee"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 84,
+    "names": {
+      "de": "Regice, Unterirdische Ruine",
+      "en": "Regice, Underground Ruins",
+      "fr": "Regice, Ruines Enfouies",
+      "es": "Regice, Ruinas Subterráneas",
+      "it": "Regice, Rovine Sotterranee"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 85,
+    "names": {
+      "de": "Registeel, Unterirdische Ruine",
+      "en": "Registeel, Underground Ruins",
+      "fr": "Registeel, Ruines Enfouies",
+      "es": "Registeel, Ruinas Subterráneas",
+      "it": "Registeel, Rovine Sotterranee"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 51,
+    "names": {
+      "de": "Ewigenwald",
+      "en": "Pinwheel Forest",
+      "fr": "Forêt d'Empoigne",
+      "es": "Bosque Azulejo",
+      "it": "Bosco Girandola"
+    },
+    "type": "route"
+  },
+  {
+    "id": 52,
+    "names": {
+      "de": "Fossil, Septerna City",
+      "en": "Fossil, Nacrene City",
+      "fr": "Fossile, Maillard",
+      "es": "Fósil, Ciudad Esmalte",
+      "it": "Fossile, Zefiropoli"
+    },
+    "type": "static"
+  },
+  {
+    "id": 86,
+    "names": {
+      "de": "Wonneira-Ei, Septerna City",
+      "en": "Happiny Egg, Nacrene City",
+      "fr": "Œuf Ptiravi, Maillard",
+      "es": "Huevo de Happiny, Ciudad Esmalte",
+      "it": "Uovo di Happiny, Zefiropoli"
+    },
+    "type": "static"
+  },
+  {
+    "id": 53,
+    "names": {
+      "de": "Route 3",
+      "en": "Route 3",
+      "fr": "Route 3",
+      "es": "Ruta 3",
+      "it": "Percorso 3"
+    },
+    "type": "route"
+  },
+  {
+    "id": 54,
+    "names": {
+      "de": "Grundwassersenke",
+      "en": "Wellspring Cave",
+      "fr": "Veine Souterraine",
+      "es": "Cueva Manantial",
+      "it": "Falda Sotterranea"
+    },
+    "type": "route"
+  },
+  {
+    "id": 55,
+    "names": {
+      "de": "Orion City",
+      "en": "Striaton City",
+      "fr": "Ogoesse",
+      "es": "Ciudad Gres",
+      "it": "Levantopoli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 56,
+    "names": {
+      "de": "Traumbrache",
+      "en": "Dreamyard",
+      "fr": "Vestiges du Rêve",
+      "es": "Solar de los Sueños",
+      "it": "Cantiere dei Sogni"
+    },
+    "type": "route"
+  },
+  {
+    "id": 87,
+    "names": {
+      "de": "Latias/Latios, Traumbrache",
+      "en": "Latias/Latios, Dreamyard",
+      "fr": "Latias/Latios, Vestiges du Rêve",
+      "es": "Latias/Latios, Solar de los Sueños",
+      "it": "Latias/Latios, Cantiere dei Sogni"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 57,
+    "names": {
+      "de": "Route 2",
+      "en": "Route 2",
+      "fr": "Route 2",
+      "es": "Ruta 2",
+      "it": "Percorso 2"
+    },
+    "type": "route"
+  },
+  {
+    "id": 59,
+    "names": {
+      "de": "Route 1",
+      "en": "Route 1",
+      "fr": "Route 1",
+      "es": "Ruta 1",
+      "it": "Percorso 1"
+    },
+    "type": "route"
+  },
+  {
+    "id": 60,
+    "names": {
+      "de": "Route 17",
+      "en": "Route 17",
+      "fr": "Chenal 17",
+      "es": "Ruta 17",
+      "it": "Percorso 17"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 61,
+    "names": {
+      "de": "Route 18",
+      "en": "Route 18",
+      "fr": "Route 18",
+      "es": "Ruta 18",
+      "it": "Percorso 18"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 62,
+    "names": {
+      "de": "P2-Labor",
+      "en": "P2 Laboratory",
+      "fr": "Labo P2",
+      "es": "Laboratorio P+P",
+      "it": "Laboratorio P&P"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 63,
+    "names": {
+      "de": "Naturschutzgebiet",
+      "en": "Nature Preserve",
+      "fr": "Réserve Naturelle",
+      "es": "Reserva Natural",
+      "it": "Riserva Naturale"
+    },
+    "type": "route"
+  },
+  {
+    "id": 88,
+    "names": {
+      "de": "Maxax, Naturschutzgebiet",
+      "en": "Haxorus, Nature Preserve",
+      "fr": "Tranchodon, Réserve Naturelle",
+      "es": "Haxorus, Reserva Natural",
+      "it": "Haxorus, Riserva Naturale"
+    },
+    "type": "static",
+    "postgame": true
+  }
+]

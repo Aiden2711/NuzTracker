@@ -1,0 +1,101 @@
+{
+  "aurora-beam": {
+    "power": 75,
+    "pp": 15
+  },
+  "blaze-kick": {
+    "power": 90,
+    "accuracy": 100
+  },
+  "bubble-beam": {
+    "power": 75,
+    "pp": 15
+  },
+  "chatter": {
+    "power": 90,
+    "pp": 15
+  },
+  "cross-poison": {
+    "power": 90,
+    "pp": 10
+  },
+  "cut": {
+    "power": 60,
+    "accuracy": 100,
+    "pp": 25,
+    "type": "grass"
+  },
+  "dark-void": {
+    "accuracy": 50
+  },
+  "disarming-voice": {
+    "power": 50
+  },
+  "draining-kiss": {
+    "power": 75
+  },
+  "feint": {
+    "power": 50
+  },
+  "flame-wheel": {
+    "power": 75,
+    "pp": 15
+  },
+  "fly": {
+    "power": 100,
+    "accuracy": 100
+  },
+  "leech-life": {
+    "power": 80,
+    "pp": 10
+  },
+  "needle-arm": {
+    "power": 90
+  },
+  "poison-fang": {
+    "power": 65,
+    "accuracy": 95
+  },
+  "poison-tail": {
+    "power": 90,
+    "pp": 15
+  },
+  "rock-climb": {
+    "power": 80,
+    "accuracy": 95,
+    "pp": 10,
+    "type": "rock"
+  },
+  "rock-smash": {
+    "power": 60
+  },
+  "shadow-claw": {
+    "power": 80
+  },
+  "shadow-punch": {
+    "power": 80,
+    "pp": 15
+  },
+  "sludge": {
+    "power": 75,
+    "pp": 15
+  },
+  "strength": {
+    "power": 100
+  },
+  "sucker-punch": {
+    "power": 70
+  },
+  "swagger": {
+    "accuracy": 85
+  },
+  "tackle": {
+    "power": 40
+  },
+  "thunder-wave": {
+    "accuracy": 90
+  },
+  "wild-charge": {
+    "power": 100
+  }
+}

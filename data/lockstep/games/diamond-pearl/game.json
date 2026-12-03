@@ -1,0 +1,18 @@
+{
+  "id": "diamond-pearl",
+  "sort": 10,
+  "kind": "official",
+  "generation": 4,
+  "dexLimit": 493,
+  "spriteSet": "platinum",
+  "versionGroup": "diamond-pearl",
+  "trainerSet": "platinum",
+  "names": {
+    "de": "Diamant / Perl",
+    "en": "Diamond / Pearl",
+    "fr": "Diamant / Perle",
+    "es": "Diamante / Perla",
+    "it": "Diamante / Perla"
+  },
+  "source": "Bassel-T/nuzlocke.app@2b4f2ec (d)"
+}

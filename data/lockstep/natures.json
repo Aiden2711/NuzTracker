@@ -1,0 +1,271 @@
+{
+ "source": "PokeAPI (github.com/PokeAPI/pokeapi, data/v2/csv)",
+ "generatedAt": "2026-11-28T16:27:21.393Z",
+ "natures": {
+  "adamant": {
+   "names": {
+    "de": "Hart",
+    "en": "Adamant",
+    "fr": "Rigide",
+    "es": "Firme",
+    "it": "Decisa"
+   },
+   "up": "Ang.",
+   "down": "Sp.-A."
+  },
+  "bashful": {
+   "names": {
+    "de": "Zaghaft",
+    "en": "Bashful",
+    "fr": "Pudique",
+    "es": "Tímida",
+    "it": "Ritrosa"
+   }
+  },
+  "bold": {
+   "names": {
+    "de": "Kühn",
+    "en": "Bold",
+    "fr": "Assuré",
+    "es": "Osada",
+    "it": "Sicura"
+   },
+   "up": "Vert.",
+   "down": "Ang."
+  },
+  "brave": {
+   "names": {
+    "de": "Mutig",
+    "en": "Brave",
+    "fr": "Brave",
+    "es": "Audaz",
+    "it": "Audace"
+   },
+   "up": "Ang.",
+   "down": "Init."
+  },
+  "calm": {
+   "names": {
+    "de": "Still",
+    "en": "Calm",
+    "fr": "Calme",
+    "es": "Serena",
+    "it": "Calma"
+   },
+   "up": "Sp.-V.",
+   "down": "Ang."
+  },
+  "careful": {
+   "names": {
+    "de": "Sacht",
+    "en": "Careful",
+    "fr": "Prudent",
+    "es": "Cauta",
+    "it": "Cauta"
+   },
+   "up": "Sp.-V.",
+   "down": "Sp.-A."
+  },
+  "docile": {
+   "names": {
+    "de": "Sanft",
+    "en": "Docile",
+    "fr": "Docile",
+    "es": "Dócil",
+    "it": "Docile"
+   }
+  },
+  "gentle": {
+   "names": {
+    "de": "Zart",
+    "en": "Gentle",
+    "fr": "Gentil",
+    "es": "Amable",
+    "it": "Gentile"
+   },
+   "up": "Sp.-V.",
+   "down": "Vert."
+  },
+  "hardy": {
+   "names": {
+    "de": "Robust",
+    "en": "Hardy",
+    "fr": "Hardi",
+    "es": "Fuerte",
+    "it": "Ardita"
+   }
+  },
+  "hasty": {
+   "names": {
+    "de": "Hastig",
+    "en": "Hasty",
+    "fr": "Pressé",
+    "es": "Activa",
+    "it": "Lesta"
+   },
+   "up": "Init.",
+   "down": "Vert."
+  },
+  "impish": {
+   "names": {
+    "de": "Pfiffig",
+    "en": "Impish",
+    "fr": "Malin",
+    "es": "Agitada",
+    "it": "Scaltra"
+   },
+   "up": "Vert.",
+   "down": "Sp.-A."
+  },
+  "jolly": {
+   "names": {
+    "de": "Froh",
+    "en": "Jolly",
+    "fr": "Jovial",
+    "es": "Alegre",
+    "it": "Allegra"
+   },
+   "up": "Init.",
+   "down": "Sp.-A."
+  },
+  "lax": {
+   "names": {
+    "de": "Lasch",
+    "en": "Lax",
+    "fr": "Lâche",
+    "es": "Floja",
+    "it": "Fiacca"
+   },
+   "up": "Vert.",
+   "down": "Sp.-V."
+  },
+  "lonely": {
+   "names": {
+    "de": "Solo",
+    "en": "Lonely",
+    "fr": "Solo",
+    "es": "Huraña",
+    "it": "Schiva"
+   },
+   "up": "Ang.",
+   "down": "Vert."
+  },
+  "mild": {
+   "names": {
+    "de": "Mild",
+    "en": "Mild",
+    "fr": "Doux",
+    "es": "Afable",
+    "it": "Mite"
+   },
+   "up": "Sp.-A.",
+   "down": "Vert."
+  },
+  "modest": {
+   "names": {
+    "de": "Mäßig",
+    "en": "Modest",
+    "fr": "Modeste",
+    "es": "Modesta",
+    "it": "Modesta"
+   },
+   "up": "Sp.-A.",
+   "down": "Ang."
+  },
+  "naive": {
+   "names": {
+    "de": "Naiv",
+    "en": "Naive",
+    "fr": "Naïf",
+    "es": "Ingenua",
+    "it": "Ingenua"
+   },
+   "up": "Init.",
+   "down": "Sp.-V."
+  },
+  "naughty": {
+   "names": {
+    "de": "Frech",
+    "en": "Naughty",
+    "fr": "Mauvais",
+    "es": "Pícara",
+    "it": "Birbona"
+   },
+   "up": "Ang.",
+   "down": "Sp.-V."
+  },
+  "quiet": {
+   "names": {
+    "de": "Ruhig",
+    "en": "Quiet",
+    "fr": "Discret",
+    "es": "Mansa",
+    "it": "Quieta"
+   },
+   "up": "Sp.-A.",
+   "down": "Init."
+  },
+  "quirky": {
+   "names": {
+    "de": "Kauzig",
+    "en": "Quirky",
+    "fr": "Bizarre",
+    "es": "Rara",
+    "it": "Furba"
+   }
+  },
+  "rash": {
+   "names": {
+    "de": "Hitzig",
+    "en": "Rash",
+    "fr": "Foufou",
+    "es": "Alocada",
+    "it": "Ardente"
+   },
+   "up": "Sp.-A.",
+   "down": "Sp.-V."
+  },
+  "relaxed": {
+   "names": {
+    "de": "Locker",
+    "en": "Relaxed",
+    "fr": "Relax",
+    "es": "Plácida",
+    "it": "Placida"
+   },
+   "up": "Vert.",
+   "down": "Init."
+  },
+  "sassy": {
+   "names": {
+    "de": "Forsch",
+    "en": "Sassy",
+    "fr": "Malpoli",
+    "es": "Grosera",
+    "it": "Vivace"
+   },
+   "up": "Sp.-V.",
+   "down": "Init."
+  },
+  "serious": {
+   "names": {
+    "de": "Ernst",
+    "en": "Serious",
+    "fr": "Sérieux",
+    "es": "Seria",
+    "it": "Seria"
+   }
+  },
+  "timid": {
+   "names": {
+    "de": "Scheu",
+    "en": "Timid",
+    "fr": "Timide",
+    "es": "Miedosa",
+    "it": "Timida"
+   },
+   "up": "Init.",
+   "down": "Ang."
+  }
+ }
+}

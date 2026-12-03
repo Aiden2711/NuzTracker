@@ -1,0 +1,662 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Barry",
+      "en": "Barry",
+      "fr": "Barry",
+      "es": "Barry",
+      "it": "Barry"
+    },
+    "location": {
+      "de": "Route 203",
+      "en": "Route 203",
+      "fr": "Route 203",
+      "es": "Route 203",
+      "it": "Route 203"
+    },
+    "badge": null,
+    "max_level": 10,
+    "sprite": "Rivale"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Roark",
+      "en": "Roark",
+      "fr": "Roark",
+      "es": "Roark",
+      "it": "Roark"
+    },
+    "location": {
+      "de": "Oreburgh City",
+      "en": "Oreburgh City",
+      "fr": "Oreburgh City",
+      "es": "Oreburgh City",
+      "it": "Oreburgh City"
+    },
+    "badge": {
+      "de": "Coal Badge",
+      "en": "Coal Badge",
+      "fr": "Coal Badge",
+      "es": "Coal Badge",
+      "it": "Coal Badge"
+    },
+    "max_level": 16,
+    "sprite": "Veit"
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Mars",
+      "en": "Mars",
+      "fr": "Mars",
+      "es": "Mars",
+      "it": "Mars"
+    },
+    "location": {
+      "de": "Valley Windworks",
+      "en": "Valley Windworks",
+      "fr": "Valley Windworks",
+      "es": "Valley Windworks",
+      "it": "Valley Windworks"
+    },
+    "badge": null,
+    "max_level": 22
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Gardenia",
+      "en": "Gardenia",
+      "fr": "Gardenia",
+      "es": "Gardenia",
+      "it": "Gardenia"
+    },
+    "location": {
+      "de": "Eterna City",
+      "en": "Eterna City",
+      "fr": "Eterna City",
+      "es": "Eterna City",
+      "it": "Eterna City"
+    },
+    "badge": {
+      "de": "Forest Badge",
+      "en": "Forest Badge",
+      "fr": "Forest Badge",
+      "es": "Forest Badge",
+      "it": "Forest Badge"
+    },
+    "max_level": 28,
+    "sprite": "Silvana"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Jupiter",
+      "en": "Jupiter",
+      "fr": "Jupiter",
+      "es": "Jupiter",
+      "it": "Jupiter"
+    },
+    "location": {
+      "de": "Eterna Building",
+      "en": "Eterna Building",
+      "fr": "Eterna Building",
+      "es": "Eterna Building",
+      "it": "Eterna Building"
+    },
+    "badge": null,
+    "max_level": 34
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Fantina?",
+      "en": "Fantina?",
+      "fr": "Fantina?",
+      "es": "Fantina?",
+      "it": "Fantina?"
+    },
+    "location": {
+      "de": "Hearthome City",
+      "en": "Hearthome City",
+      "fr": "Hearthome City",
+      "es": "Hearthome City",
+      "it": "Hearthome City"
+    },
+    "badge": null,
+    "max_level": 34,
+    "sprite": "Lamina"
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Fantina",
+      "en": "Fantina",
+      "fr": "Fantina",
+      "es": "Fantina",
+      "it": "Fantina"
+    },
+    "location": {
+      "de": "Hearthome City",
+      "en": "Hearthome City",
+      "fr": "Hearthome City",
+      "es": "Hearthome City",
+      "it": "Hearthome City"
+    },
+    "badge": {
+      "de": "Relic Badge",
+      "en": "Relic Badge",
+      "fr": "Relic Badge",
+      "es": "Relic Badge",
+      "it": "Relic Badge"
+    },
+    "max_level": 38,
+    "sprite": "Lamina"
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Barry",
+      "en": "Barry",
+      "fr": "Barry",
+      "es": "Barry",
+      "it": "Barry"
+    },
+    "location": {
+      "de": "Route 209",
+      "en": "Route 209",
+      "fr": "Route 209",
+      "es": "Route 209",
+      "it": "Route 209"
+    },
+    "badge": null,
+    "max_level": 40,
+    "sprite": "Rivale"
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Maylene",
+      "en": "Maylene",
+      "fr": "Maylene",
+      "es": "Maylene",
+      "it": "Maylene"
+    },
+    "location": {
+      "de": "Veilstone City",
+      "en": "Veilstone City",
+      "fr": "Veilstone City",
+      "es": "Veilstone City",
+      "it": "Veilstone City"
+    },
+    "badge": {
+      "de": "Cobble Badge",
+      "en": "Cobble Badge",
+      "fr": "Cobble Badge",
+      "es": "Cobble Badge",
+      "it": "Cobble Badge"
+    },
+    "max_level": 47,
+    "sprite": "Hilda"
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Barry",
+      "en": "Barry",
+      "fr": "Barry",
+      "es": "Barry",
+      "it": "Barry"
+    },
+    "location": {
+      "de": "Pastoria City",
+      "en": "Pastoria City",
+      "fr": "Pastoria City",
+      "es": "Pastoria City",
+      "it": "Pastoria City"
+    },
+    "badge": null,
+    "max_level": 50,
+    "sprite": "Rivale"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Crasher Wake",
+      "en": "Crasher Wake",
+      "fr": "Crasher Wake",
+      "es": "Crasher Wake",
+      "it": "Crasher Wake"
+    },
+    "location": {
+      "de": "Pastoria City",
+      "en": "Pastoria City",
+      "fr": "Pastoria City",
+      "es": "Pastoria City",
+      "it": "Pastoria City"
+    },
+    "badge": {
+      "de": "Fen Badge",
+      "en": "Fen Badge",
+      "fr": "Fen Badge",
+      "es": "Fen Badge",
+      "it": "Fen Badge"
+    },
+    "max_level": 54,
+    "sprite": "Marinus"
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Jupiter",
+      "en": "Jupiter",
+      "fr": "Jupiter",
+      "es": "Jupiter",
+      "it": "Jupiter"
+    },
+    "location": {
+      "de": "Route 210",
+      "en": "Route 210",
+      "fr": "Route 210",
+      "es": "Route 210",
+      "it": "Route 210"
+    },
+    "badge": null,
+    "max_level": 56
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Cyrus",
+      "en": "Cyrus",
+      "fr": "Cyrus",
+      "es": "Cyrus",
+      "it": "Cyrus"
+    },
+    "location": {
+      "de": "Celestic Town",
+      "en": "Celestic Town",
+      "fr": "Celestic Town",
+      "es": "Celestic Town",
+      "it": "Celestic Town"
+    },
+    "badge": null,
+    "max_level": 57,
+    "sprite": "Zyrus"
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Barry",
+      "en": "Barry",
+      "fr": "Barry",
+      "es": "Barry",
+      "it": "Barry"
+    },
+    "location": {
+      "de": "Canalave City",
+      "en": "Canalave City",
+      "fr": "Canalave City",
+      "es": "Canalave City",
+      "it": "Canalave City"
+    },
+    "badge": null,
+    "max_level": 57,
+    "sprite": "Rivale"
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Byron",
+      "en": "Byron",
+      "fr": "Byron",
+      "es": "Byron",
+      "it": "Byron"
+    },
+    "location": {
+      "de": "Canalave City",
+      "en": "Canalave City",
+      "fr": "Canalave City",
+      "es": "Canalave City",
+      "it": "Canalave City"
+    },
+    "badge": {
+      "de": "Mine Badge",
+      "en": "Mine Badge",
+      "fr": "Mine Badge",
+      "es": "Mine Badge",
+      "it": "Mine Badge"
+    },
+    "max_level": 65,
+    "sprite": "Adam"
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Saturn",
+      "en": "Saturn",
+      "fr": "Saturn",
+      "es": "Saturn",
+      "it": "Saturn"
+    },
+    "location": {
+      "de": "Lake Valor",
+      "en": "Lake Valor",
+      "fr": "Lake Valor",
+      "es": "Lake Valor",
+      "it": "Lake Valor"
+    },
+    "badge": null,
+    "max_level": 67
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Mars",
+      "en": "Mars",
+      "fr": "Mars",
+      "es": "Mars",
+      "it": "Mars"
+    },
+    "location": {
+      "de": "Lake Verity",
+      "en": "Lake Verity",
+      "fr": "Lake Verity",
+      "es": "Lake Verity",
+      "it": "Lake Verity"
+    },
+    "badge": null,
+    "max_level": 67
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Candice",
+      "en": "Candice",
+      "fr": "Candice",
+      "es": "Candice",
+      "it": "Candice"
+    },
+    "location": {
+      "de": "Snowpoint City",
+      "en": "Snowpoint City",
+      "fr": "Snowpoint City",
+      "es": "Snowpoint City",
+      "it": "Snowpoint City"
+    },
+    "badge": {
+      "de": "Icicle Badge",
+      "en": "Icicle Badge",
+      "fr": "Icicle Badge",
+      "es": "Icicle Badge",
+      "it": "Icicle Badge"
+    },
+    "max_level": 74,
+    "sprite": "Frida"
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Volkner",
+      "en": "Volkner",
+      "fr": "Volkner",
+      "es": "Volkner",
+      "it": "Volkner"
+    },
+    "location": {
+      "de": "Sunyshore City",
+      "en": "Sunyshore City",
+      "fr": "Sunyshore City",
+      "es": "Sunyshore City",
+      "it": "Sunyshore City"
+    },
+    "badge": {
+      "de": "Beacon Badge",
+      "en": "Beacon Badge",
+      "fr": "Beacon Badge",
+      "es": "Beacon Badge",
+      "it": "Beacon Badge"
+    },
+    "max_level": 84,
+    "sprite": "Volkner"
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Saturn",
+      "en": "Saturn",
+      "fr": "Saturn",
+      "es": "Saturn",
+      "it": "Saturn"
+    },
+    "location": {
+      "de": "Galactic HQ",
+      "en": "Galactic HQ",
+      "fr": "Galactic HQ",
+      "es": "Galactic HQ",
+      "it": "Galactic HQ"
+    },
+    "badge": null,
+    "max_level": 95
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Cyrus",
+      "en": "Cyrus",
+      "fr": "Cyrus",
+      "es": "Cyrus",
+      "it": "Cyrus"
+    },
+    "location": {
+      "de": "Galactic HQ",
+      "en": "Galactic HQ",
+      "fr": "Galactic HQ",
+      "es": "Galactic HQ",
+      "it": "Galactic HQ"
+    },
+    "badge": null,
+    "max_level": 96,
+    "sprite": "Zyrus"
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Mars & Jupiter",
+      "en": "Mars & Jupiter",
+      "fr": "Mars & Jupiter",
+      "es": "Mars & Jupiter",
+      "it": "Mars & Jupiter"
+    },
+    "location": {
+      "de": "Spear Pillar",
+      "en": "Spear Pillar",
+      "fr": "Spear Pillar",
+      "es": "Spear Pillar",
+      "it": "Spear Pillar"
+    },
+    "badge": null,
+    "max_level": 95
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Cyrus",
+      "en": "Cyrus",
+      "fr": "Cyrus",
+      "es": "Cyrus",
+      "it": "Cyrus"
+    },
+    "location": {
+      "de": "Distortion World",
+      "en": "Distortion World",
+      "fr": "Distortion World",
+      "es": "Distortion World",
+      "it": "Distortion World"
+    },
+    "badge": null,
+    "max_level": 98,
+    "sprite": "Zyrus"
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Cyrus",
+      "en": "Cyrus",
+      "fr": "Cyrus",
+      "es": "Cyrus",
+      "it": "Cyrus"
+    },
+    "location": {
+      "de": "Distortion World",
+      "en": "Distortion World",
+      "fr": "Distortion World",
+      "es": "Distortion World",
+      "it": "Distortion World"
+    },
+    "badge": null,
+    "max_level": 100,
+    "sprite": "Zyrus"
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Sinister Hooded Figure",
+      "en": "Sinister Hooded Figure",
+      "fr": "Sinister Hooded Figure",
+      "es": "Sinister Hooded Figure",
+      "it": "Sinister Hooded Figure"
+    },
+    "location": {
+      "de": "Pokémon League",
+      "en": "Pokémon League",
+      "fr": "Pokémon League",
+      "es": "Pokémon League",
+      "it": "Pokémon League"
+    },
+    "badge": null,
+    "max_level": 100
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "Barry",
+      "en": "Barry",
+      "fr": "Barry",
+      "es": "Barry",
+      "it": "Barry"
+    },
+    "location": {
+      "de": "Pokémon League",
+      "en": "Pokémon League",
+      "fr": "Pokémon League",
+      "es": "Pokémon League",
+      "it": "Pokémon League"
+    },
+    "badge": null,
+    "max_level": 100,
+    "sprite": "Rivale"
+  },
+  {
+    "id": 27,
+    "names": {
+      "de": "Aaron",
+      "en": "Aaron",
+      "fr": "Aaron",
+      "es": "Aaron",
+      "it": "Aaron"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 100,
+    "sprite": "Herbaro"
+  },
+  {
+    "id": 28,
+    "names": {
+      "de": "Bertha",
+      "en": "Bertha",
+      "fr": "Bertha",
+      "es": "Bertha",
+      "it": "Bertha"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 100,
+    "sprite": "Teresa"
+  },
+  {
+    "id": 29,
+    "names": {
+      "de": "Flint",
+      "en": "Flint",
+      "fr": "Flint",
+      "es": "Flint",
+      "it": "Flint"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 100,
+    "sprite": "Ignaz"
+  },
+  {
+    "id": 30,
+    "names": {
+      "de": "Lucian",
+      "en": "Lucian",
+      "fr": "Lucian",
+      "es": "Lucian",
+      "it": "Lucian"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 100,
+    "sprite": "Lucian"
+  },
+  {
+    "id": 31,
+    "names": {
+      "de": "Cynthia",
+      "en": "Cynthia",
+      "fr": "Cynthia",
+      "es": "Cynthia",
+      "it": "Cynthia"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 100,
+    "sprite": "Cynthia"
+  }
+]

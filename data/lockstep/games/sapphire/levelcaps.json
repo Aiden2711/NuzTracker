@@ -1,0 +1,529 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Rivale",
+      "en": "Rival",
+      "fr": "Rival",
+      "es": "Rival",
+      "it": "Rivale"
+    },
+    "location": {
+      "de": "Route 103",
+      "en": "Route 103",
+      "fr": "Route 103",
+      "es": "Ruta 103",
+      "it": "Percorso 103"
+    },
+    "badge": null,
+    "max_level": 5,
+    "sprite": "brix|maike"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Felizia",
+      "en": "Roxanne",
+      "fr": "Roxanne",
+      "es": "Petra",
+      "it": "Roxanne"
+    },
+    "location": {
+      "de": "Metarost City",
+      "en": "Rustboro City",
+      "fr": "Mérouville",
+      "es": "Ciudad Férrica",
+      "it": "Ferrugipoli"
+    },
+    "badge": {
+      "de": "Steinorden",
+      "en": "Stone Badge",
+      "fr": "Badge Roche",
+      "es": "Medalla Piedra",
+      "it": "Medaglia Pietra"
+    },
+    "max_level": 15
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Kamillo",
+      "en": "Brawly",
+      "fr": "Bastien",
+      "es": "Marcial",
+      "it": "Brawly"
+    },
+    "location": {
+      "de": "Faustauhaven",
+      "en": "Dewford Town",
+      "fr": "Village Myokara",
+      "es": "Pueblo Azuliza",
+      "it": "Bluruvia"
+    },
+    "badge": {
+      "de": "Knöchelorden",
+      "en": "Knuckle Badge",
+      "fr": "Badge Poing",
+      "es": "Medalla Puño",
+      "it": "Medaglia Pugno"
+    },
+    "max_level": 18
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Rivale",
+      "en": "Rival",
+      "fr": "Rival",
+      "es": "Rival",
+      "it": "Rivale"
+    },
+    "location": {
+      "de": "Route 110",
+      "en": "Route 110",
+      "fr": "Route 110",
+      "es": "Ruta 110",
+      "it": "Percorso 110"
+    },
+    "badge": null,
+    "max_level": 20,
+    "sprite": "brix|maike"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Heiko",
+      "en": "Wally",
+      "fr": "Timmy",
+      "es": "Blasco",
+      "it": "Wally"
+    },
+    "location": {
+      "de": "Malvenfroh City",
+      "en": "Mauville City",
+      "fr": "Lavandia",
+      "es": "Ciudad Malvalona",
+      "it": "Ciclamipoli"
+    },
+    "badge": null,
+    "max_level": 16
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Walter",
+      "en": "Wattson",
+      "fr": "Voltère",
+      "es": "Erico",
+      "it": "Wattson"
+    },
+    "location": {
+      "de": "Malvenfroh City",
+      "en": "Mauville City",
+      "fr": "Lavandia",
+      "es": "Ciudad Malvalona",
+      "it": "Ciclamipoli"
+    },
+    "badge": {
+      "de": "Dynamo-Orden",
+      "en": "Dynamo Badge",
+      "fr": "Badge Dynamo",
+      "es": "Medalla Dinamo",
+      "it": "Medaglia Dinamo"
+    },
+    "max_level": 23
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Wolfgang",
+      "en": "Matt",
+      "fr": "Matt",
+      "es": "Matt",
+      "it": "Matt"
+    },
+    "location": {
+      "de": "Schlotberg",
+      "en": "Mt. Chimney",
+      "fr": "Mont Chimnée",
+      "es": "Monte Cenizo",
+      "it": "Monte Camino"
+    },
+    "badge": null,
+    "max_level": 20
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Archie",
+      "en": "Archie",
+      "fr": "Arthur",
+      "es": "Aquiles",
+      "it": "Archie"
+    },
+    "location": {
+      "de": "Schlotberg",
+      "en": "Mt. Chimney",
+      "fr": "Mont Chimnée",
+      "es": "Monte Cenizo",
+      "it": "Monte Camino"
+    },
+    "badge": null,
+    "max_level": 25
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Flavia",
+      "en": "Flannery",
+      "fr": "Adriane",
+      "es": "Candela",
+      "it": "Flannery"
+    },
+    "location": {
+      "de": "Bad Lavastadt",
+      "en": "Lavaridge Town",
+      "fr": "Vermilava",
+      "es": "Pueblo Lavacalda",
+      "it": "Cuordilava"
+    },
+    "badge": {
+      "de": "Hitzeorden",
+      "en": "Heat Badge",
+      "fr": "Badge Chaleur",
+      "es": "Medalla Calor",
+      "it": "Medaglia Fiamma"
+    },
+    "max_level": 28
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Norman",
+      "en": "Norman",
+      "fr": "Norman",
+      "es": "Norman",
+      "it": "Norman"
+    },
+    "location": {
+      "de": "Blütenburg City",
+      "en": "Petalburg City",
+      "fr": "Clémenti-Ville",
+      "es": "Ciudad Petalia",
+      "it": "Petalipoli"
+    },
+    "badge": {
+      "de": "Balanceorden",
+      "en": "Balance Badge",
+      "fr": "Badge Balancier",
+      "es": "Medalla Equilibrio",
+      "it": "Medaglia Armonia"
+    },
+    "max_level": 31
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Kordula",
+      "en": "Shelly",
+      "fr": "Shelly",
+      "es": "Shelly",
+      "it": "Shelly"
+    },
+    "location": {
+      "de": "Klima-Institut",
+      "en": "Weather Institute",
+      "fr": "Centre Météo",
+      "es": "Instituto Meteorológico",
+      "it": "Instituto Meteo"
+    },
+    "badge": null,
+    "max_level": 28
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Rivale",
+      "en": "Rival",
+      "fr": "Rival",
+      "es": "Rival",
+      "it": "Rivale"
+    },
+    "location": {
+      "de": "Klima-Institut",
+      "en": "Weather Institute",
+      "fr": "Centre Météo",
+      "es": "Instituto Meteorológico",
+      "it": "Instituto Meteo"
+    },
+    "badge": null,
+    "max_level": 31,
+    "sprite": "brix|maike"
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Wibke",
+      "en": "Winona",
+      "fr": "Alizée",
+      "es": "Alana",
+      "it": "Winona"
+    },
+    "location": {
+      "de": "Baumhausen City",
+      "en": "Fortree City",
+      "fr": "Cimetronelle",
+      "es": "Ciudad Arborada",
+      "it": "Forestopoli"
+    },
+    "badge": {
+      "de": "Federorden",
+      "en": "Feather Badge",
+      "fr": "Badge Plume",
+      "es": "Medalla Pluma",
+      "it": "Medaglia Piuma"
+    },
+    "max_level": 33
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Rivale",
+      "en": "Rival",
+      "fr": "Rival",
+      "es": "Rival",
+      "it": "Rivale"
+    },
+    "location": {
+      "de": "Seegrasulb City",
+      "en": "Lilycove City",
+      "fr": "Nénucrique",
+      "es": "Ciudad Calagua",
+      "it": "Porto Alghepoli"
+    },
+    "badge": null,
+    "max_level": 34,
+    "sprite": "brix|maike"
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Wolfgang",
+      "en": "Matt",
+      "fr": "Matt",
+      "es": "Matt",
+      "it": "Matt"
+    },
+    "location": {
+      "de": "Team Magmas Versteck",
+      "en": "Team Magma Hideout",
+      "fr": "Planque Magma",
+      "es": "Guarida Magma",
+      "it": "Rifugio Magma"
+    },
+    "badge": null,
+    "max_level": 32
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Ben & Svenja",
+      "en": "Tate & Liza",
+      "fr": "Lévy & Tatia",
+      "es": "Vito & Leti",
+      "it": "Tate & Liza"
+    },
+    "location": {
+      "de": "Moosbach City",
+      "en": "Mossdeep City",
+      "fr": "Algatia",
+      "es": "Ciudad Algaria",
+      "it": "Verdeazzupoli"
+    },
+    "badge": {
+      "de": "Mentalorden",
+      "en": "Mind Badge",
+      "fr": "Badge Esprit",
+      "es": "Medalla Mente",
+      "it": "Medaglia Mente"
+    },
+    "max_level": 42
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Kordula",
+      "en": "Shelly",
+      "fr": "Shelly",
+      "es": "Shelly",
+      "it": "Shelly"
+    },
+    "location": {
+      "de": "Tiefseehöhle",
+      "en": "Seafloor Cavern",
+      "fr": "Caverne Fondmer",
+      "es": "Caverna Abisal",
+      "it": "Antro Abissale"
+    },
+    "badge": null,
+    "max_level": 38
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Archie",
+      "en": "Archie",
+      "fr": "Arthur",
+      "es": "Aquiles",
+      "it": "Archie"
+    },
+    "location": {
+      "de": "Tiefseehöhle",
+      "en": "Seafloor Cavern",
+      "fr": "Caverne Fondmer",
+      "es": "Caverna Abisal",
+      "it": "Antro Abissale"
+    },
+    "badge": null,
+    "max_level": 43
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Wassili",
+      "en": "Wallace",
+      "fr": "Marc",
+      "es": "Plubio",
+      "it": "Wallace"
+    },
+    "location": {
+      "de": "Xeneroville",
+      "en": "Sootopolis City",
+      "fr": "Atalanopolis",
+      "es": "Arrecípolis",
+      "it": "Ceneride"
+    },
+    "badge": {
+      "de": "Schauerorden",
+      "en": "Rain Badge",
+      "fr": "Badge Pluie",
+      "es": "Medalla Lluvia",
+      "it": "Medaglia Pioggia"
+    },
+    "max_level": 43
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Heiko",
+      "en": "Wally",
+      "fr": "Timmy",
+      "es": "Blasco",
+      "it": "Wally"
+    },
+    "location": {
+      "de": "Siegesstraße",
+      "en": "Victory Road",
+      "fr": "Route Victoire",
+      "es": "Calle Victoria",
+      "it": "Via Vittoria"
+    },
+    "badge": null,
+    "max_level": 45
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Ulrich",
+      "en": "Sidney",
+      "fr": "Damien",
+      "es": "Sixto",
+      "it": "Sidney"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Conseil 4",
+      "es": "Alto Mando",
+      "it": "Superquattro"
+    },
+    "badge": null,
+    "max_level": 49
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Antonia",
+      "en": "Phoebe",
+      "fr": "Spectra",
+      "es": "Fátima",
+      "it": "Phoebe"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Conseil 4",
+      "es": "Alto Mando",
+      "it": "Superquattro"
+    },
+    "badge": null,
+    "max_level": 51
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Frosina",
+      "en": "Glacia",
+      "fr": "Glacia",
+      "es": "Nívea",
+      "it": "Glacia"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Conseil 4",
+      "es": "Alto Mando",
+      "it": "Superquattro"
+    },
+    "badge": null,
+    "max_level": 53
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Dragan",
+      "en": "Drake",
+      "fr": "Aragon",
+      "es": "Dracón",
+      "it": "Drake"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Conseil 4",
+      "es": "Alto Mando",
+      "it": "Superquattro"
+    },
+    "badge": null,
+    "max_level": 55
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Troy Trumm",
+      "en": "Steven",
+      "fr": "Steven",
+      "es": "Steven",
+      "it": "Steven"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Conseil 4",
+      "es": "Alto Mando",
+      "it": "Superquattro"
+    },
+    "badge": null,
+    "max_level": 58
+  }
+]

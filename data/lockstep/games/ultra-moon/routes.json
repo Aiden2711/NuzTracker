@@ -1,0 +1,858 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Starter",
+      "en": "Starter",
+      "fr": "Starter",
+      "es": "Inicial",
+      "it": "Starter"
+    },
+    "type": "static"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Route 1",
+      "en": "Route 1",
+      "fr": "Route 1",
+      "es": "Ruta 1",
+      "it": "Percorso 1"
+    },
+    "type": "route"
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Hauholi-Stadtrand",
+      "en": "Hau'oli Outskirts",
+      "fr": "Abords d'Ekaeka",
+      "es": "Afueras de Hauoli",
+      "it": "Periferia di Hau'oli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Trainerschule",
+      "en": "Trainer's School",
+      "fr": "École de Dresseurs",
+      "es": "Escuela de entrenadores",
+      "it": "Scuola Allenatori"
+    },
+    "type": "route"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Hauholi City",
+      "en": "Hau’oli City",
+      "fr": "Ekaeka",
+      "es": "Ciudad Hauoli",
+      "it": "Hau'oli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Route 2",
+      "en": "Route 2",
+      "fr": "Route 2",
+      "es": "Ruta 2",
+      "it": "Percorso 2"
+    },
+    "type": "route"
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Hauholi-Friedhof",
+      "en": "Hau’oli Cemetery",
+      "fr": "Cimetière d’Ekaeka",
+      "es": "Cementerio de Hauoli",
+      "it": "Cimitero di Hau’oli"
+    },
+    "type": "route"
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Beerenfelder",
+      "en": "Berry Fields",
+      "fr": "Champ de Baies",
+      "es": "Huerto de Bayas",
+      "it": "Orto delle Bacche"
+    },
+    "type": "route"
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Vegetationshöhle",
+      "en": "Verdant Cavern",
+      "fr": "Grotte Verdoyante",
+      "es": "Cueva Sotobosque",
+      "it": "Grotta Sottobosco"
+    },
+    "type": "route"
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Route 3",
+      "en": "Route 3",
+      "fr": "Route 3",
+      "es": "Ruta 3",
+      "it": "Percorso 3"
+    },
+    "type": "route"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Mele-Mele-Blumenmeer",
+      "en": "Melemele Meadow",
+      "fr": "Jardin de Mele-Mele",
+      "es": "Jardines de Melemele",
+      "it": "Prato Mele Mele"
+    },
+    "type": "route"
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Meereshöhle",
+      "en": "Seaward Cave",
+      "fr": "Grotte Verlamer",
+      "es": "Gruta Unemar",
+      "it": "Grotta Pratomare"
+    },
+    "type": "route"
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Kala’e-Bucht",
+      "en": "Kala’e Bay",
+      "fr": "Baie de Kala’e",
+      "es": "Bahía Kalae",
+      "it": "Baia Kala’e"
+    },
+    "type": "route"
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Tenkarat-Hügel",
+      "en": "Ten Carat Hill",
+      "fr": "Colline Dicarat",
+      "es": "Colina Dequilate",
+      "it": "Collina Diecicarati"
+    },
+    "type": "route"
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Route 4",
+      "en": "Route 4",
+      "fr": "Route 4",
+      "es": "Ruta 4",
+      "it": "Percorso 4"
+    },
+    "type": "route"
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Ohana",
+      "en": "Paniola Town",
+      "fr": "Ohana",
+      "es": "Pueblo Ohana",
+      "it": "Ohana"
+    },
+    "type": "route"
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Ohana-Farm",
+      "en": "Paniola Ranch",
+      "fr": "Ranch Ohana",
+      "es": "Rancho Ohana",
+      "it": "Fattoria Ohana"
+    },
+    "type": "route"
+  },
+  {
+    "id": 74,
+    "names": {
+      "de": "Evoli-Ei Ohana-Farm",
+      "en": "Eevee Egg Paniola Ranch",
+      "fr": "Œuf Évoli Ranch Ohana",
+      "es": "Huevo de Eevee Rancho Ohana",
+      "it": "Uovo di Eevee Fattoria Ohana"
+    },
+    "type": "static"
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Route 5",
+      "en": "Route 5",
+      "fr": "Route 5",
+      "es": "Ruta 5",
+      "it": "Percorso 5"
+    },
+    "type": "route"
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Plätscherhügel",
+      "en": "Brooklet Hill",
+      "fr": "Colline Clapotis",
+      "es": "Colina Saltagua",
+      "it": "Collina Scrosciante"
+    },
+    "type": "route"
+  },
+  {
+    "id": 73,
+    "names": {
+      "de": "Strandhöhle",
+      "en": "Sandy Cave",
+      "fr": "Grotte de la Plage",
+      "es": "Cueva Costera",
+      "it": "Caverna Costiera"
+    },
+    "type": "route"
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Route 6",
+      "en": "Route 6",
+      "fr": "Route 6",
+      "es": "Ruta 6",
+      "it": "Percorso 6"
+    },
+    "type": "route"
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Route 7",
+      "en": "Route 7",
+      "fr": "Route 7",
+      "es": "Ruta 7",
+      "it": "Percorso 7"
+    },
+    "type": "route"
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Wela-Vulkanpark",
+      "en": "Wela Volcano Park",
+      "fr": "Parc Volcanique",
+      "es": "Área Volcánica del Wela",
+      "it": "Parco Vulcano Wela"
+    },
+    "type": "route"
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Meer von Mele-Mele",
+      "en": "Melemele Sea",
+      "fr": "Mer de Mele-Mele",
+      "es": "Mar de Melemele",
+      "it": "Mare di Mele Mele"
+    },
+    "type": "route"
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Spaltberg-Tunnel",
+      "en": "Dividing Peak Tunnel",
+      "fr": "Tunnel Perce-Mont",
+      "es": "Túnel del Volcán",
+      "it": "Tunnel del Vulcano"
+    },
+    "type": "route"
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "Route 8",
+      "en": "Route 8",
+      "fr": "Route 8",
+      "es": "Ruta 8",
+      "it": "Percorso 8"
+    },
+    "type": "route"
+  },
+  {
+    "id": 27,
+    "names": {
+      "de": "Fossilienlabor",
+      "en": "Fossil Restoration Center",
+      "fr": "Centre de restauration de fossiles",
+      "es": "Centro de restauración de fósiles",
+      "it": "Centro di ripristino dei fossili"
+    },
+    "type": "static"
+  },
+  {
+    "id": 28,
+    "names": {
+      "de": "Schattendschungel",
+      "en": "Lush Jungle",
+      "fr": "Jungle Sombrefeuille",
+      "es": "Jungla Umbría",
+      "it": "Giungla Ombrosa"
+    },
+    "type": "route"
+  },
+  {
+    "id": 29,
+    "names": {
+      "de": "Digda-Tunnel",
+      "en": "Diglett’s Tunnel",
+      "fr": "Tunnel Taupiqueur",
+      "es": "Túnel Diglett",
+      "it": "Tunnel Diglett"
+    },
+    "type": "route"
+  },
+  {
+    "id": 30,
+    "names": {
+      "de": "Route 9",
+      "en": "Route 9",
+      "fr": "Route 9",
+      "es": "Ruta 9",
+      "it": "Percorso 9"
+    },
+    "type": "route"
+  },
+  {
+    "id": 32,
+    "names": {
+      "de": "Hügel des Gedenkens",
+      "en": "Memorial Hill",
+      "fr": "Colline Memento",
+      "es": "Colina del Recuerdo",
+      "it": "Colle della Memoria"
+    },
+    "type": "route"
+  },
+  {
+    "id": 33,
+    "names": {
+      "de": "Akala-Küstenstreifen",
+      "en": "Akala Outskirts",
+      "fr": "Côte Reculée d’Akala",
+      "es": "Afueras de Akala",
+      "it": "Punta Akala"
+    },
+    "type": "route"
+  },
+  {
+    "id": 34,
+    "names": {
+      "de": "Hanohano-Strand",
+      "en": "Hano Beach",
+      "fr": "Plage Hano-Hano",
+      "es": "Playa de Hanohano",
+      "it": "Spiaggia Hanu Hanu"
+    },
+    "type": "route"
+  },
+  {
+    "id": 35,
+    "names": {
+      "de": "Route 11",
+      "en": "Route 11",
+      "fr": "Route 11",
+      "es": "Ruta 11",
+      "it": "Percorso 11"
+    },
+    "type": "route"
+  },
+  {
+    "id": 36,
+    "names": {
+      "de": "Malihe City",
+      "en": "Malie City",
+      "fr": "Malié",
+      "es": "Ciudad Malíe",
+      "it": "Malie"
+    },
+    "type": "route"
+  },
+  {
+    "id": 37,
+    "names": {
+      "de": "Malihe-Ziergarten",
+      "en": "Malie Garden",
+      "fr": "Parc de Malié",
+      "es": "Parque de Malíe",
+      "it": "Giardino di Malie"
+    },
+    "type": "route"
+  },
+  {
+    "id": 38,
+    "names": {
+      "de": "Route 10",
+      "en": "Route 10",
+      "fr": "Route 10",
+      "es": "Ruta 10",
+      "it": "Percorso 10"
+    },
+    "type": "route"
+  },
+  {
+    "id": 39,
+    "names": {
+      "de": "Hokulani-Berg",
+      "en": "Mount Hokulani",
+      "fr": "Mont Hokulani",
+      "es": "Pico Hokulani",
+      "it": "Picco Hokulani"
+    },
+    "type": "route"
+  },
+  {
+    "id": 40,
+    "names": {
+      "de": "Route 12",
+      "en": "Route 12",
+      "fr": "Route 12",
+      "es": "Ruta 12",
+      "it": "Percorso 12"
+    },
+    "type": "route"
+  },
+  {
+    "id": 41,
+    "names": {
+      "de": "Glühberg",
+      "en": "Blush Mountain",
+      "fr": "Mont Ardent",
+      "es": "Monte Rubor",
+      "it": "Monte Tepore"
+    },
+    "type": "route"
+  },
+  {
+    "id": 42,
+    "names": {
+      "de": "Strand von Ula-Ula",
+      "en": "Ula'ula Beach",
+      "fr": "Plage d’Ula-Ula",
+      "es": "Playa de Ula-Ula",
+      "it": "Spiaggia di Ula Ula"
+    },
+    "type": "route"
+  },
+  {
+    "id": 43,
+    "names": {
+      "de": "Route 13",
+      "en": "Route 13",
+      "fr": "Route 13",
+      "es": "Ruta 13",
+      "it": "Percorso 13"
+    },
+    "type": "route"
+  },
+  {
+    "id": 44,
+    "names": {
+      "de": "Dorf der Kapu",
+      "en": "Tapu Village",
+      "fr": "Village Toko",
+      "es": "Aldea Tapu",
+      "it": "Villaggio Tapu"
+    },
+    "type": "route"
+  },
+  {
+    "id": 45,
+    "names": {
+      "de": "Route 15",
+      "en": "Route 15",
+      "fr": "Route 15",
+      "es": "Ruta 15",
+      "it": "Percorso 15"
+    },
+    "type": "route"
+  },
+  {
+    "id": 46,
+    "names": {
+      "de": "Route 14",
+      "en": "Route 14",
+      "fr": "Route 14",
+      "es": "Ruta 14",
+      "it": "Percorso 14"
+    },
+    "type": "route"
+  },
+  {
+    "id": 47,
+    "names": {
+      "de": "Porygon Æther-Haus",
+      "en": "Porygon Aether House",
+      "fr": "Porygon Maison Æther",
+      "es": "Porygon Casa Æther",
+      "it": "Porygon Casa Æther"
+    },
+    "type": "static"
+  },
+  {
+    "id": 48,
+    "names": {
+      "de": "Schnäppchenparadies - Verlassener Laden",
+      "en": "Thrifty Megamart",
+      "fr": "Bradley Prix - Site désaffecté",
+      "es": "Supermercado Ultraganga - Supermercado abandonado",
+      "it": "Supermarket Affaroni - Edificio Abbandonato"
+    },
+    "type": "route"
+  },
+  {
+    "id": 49,
+    "names": {
+      "de": "Haina-Wüste",
+      "en": "Haina Desert",
+      "fr": "Désert Haina",
+      "es": "Desierto de Haina",
+      "it": "Deserto Haina"
+    },
+    "type": "route"
+  },
+  {
+    "id": 50,
+    "names": {
+      "de": "Route 16",
+      "en": "Route 16",
+      "fr": "Route 16",
+      "es": "Ruta 16",
+      "it": "Percorso 16"
+    },
+    "type": "route"
+  },
+  {
+    "id": 51,
+    "names": {
+      "de": "Ula-Ula-Blumenmeer",
+      "en": "Ula’ula Meadow",
+      "fr": "Jardin d’Ula-Ula",
+      "es": "Jardines de Ula-Ula",
+      "it": "Prato Ula Ula"
+    },
+    "type": "route"
+  },
+  {
+    "id": 53,
+    "names": {
+      "de": "Route 17",
+      "en": "Route 17",
+      "fr": "Route 17",
+      "es": "Ruta 17",
+      "it": "Percorso 17"
+    },
+    "type": "route"
+  },
+  {
+    "id": 54,
+    "names": {
+      "de": "Dorf des Seevolkes",
+      "en": "Seafolk Village",
+      "fr": "Village Flottant",
+      "es": "Aldea Marina",
+      "it": "Villaggio del Mare"
+    },
+    "type": "route"
+  },
+  {
+    "id": 75,
+    "names": {
+      "de": "Aerodactyl Dorf des Seevolkes",
+      "en": "Aerodactyl Seafolk Village",
+      "fr": "Ptéra Village Flottant",
+      "es": "Aerodactyl Aldea Marina",
+      "it": "Aerodactyl Villaggio del Mare"
+    },
+    "type": "static"
+  },
+  {
+    "id": 55,
+    "names": {
+      "de": "Wildnis von Poni",
+      "en": "Poni Wilds",
+      "fr": "Prairie de Poni",
+      "es": "Prado de Poni",
+      "it": "Piana di Poni"
+    },
+    "type": "route"
+  },
+  {
+    "id": 56,
+    "names": {
+      "de": "Alter Pfad von Poni",
+      "en": "Ancient Poni Path",
+      "fr": "Vieille Route",
+      "es": "Antiguo Paso de Poni",
+      "it": "Via Antica di Poni"
+    },
+    "type": "route"
+  },
+  {
+    "id": 57,
+    "names": {
+      "de": "Felsenküste von Poni",
+      "en": "Poni Breaker Coast",
+      "fr": "Récif de Poni",
+      "es": "Arrecife de Poni",
+      "it": "Scogliera di Poni"
+    },
+    "type": "route"
+  },
+  {
+    "id": 58,
+    "names": {
+      "de": "Canyon von Poni",
+      "en": "Vast Poni Canyon",
+      "fr": "Grand Canyon de Poni",
+      "es": "Cañón de Poni",
+      "it": "Canyon di Poni"
+    },
+    "type": "route"
+  },
+  {
+    "id": 59,
+    "names": {
+      "de": "Venicro Ultrametropolis",
+      "en": "Poipole Ultra Megalopolis",
+      "fr": "Vémini Ultra-Mégalopole",
+      "es": "Poipole Ultrópolis",
+      "it": "Poipole Ultramegalopoli"
+    },
+    "type": "static"
+  },
+  {
+    "id": 60,
+    "names": {
+      "de": "Kokowei-Eiland",
+      "en": "Exeggutor Island",
+      "fr": "Île Noadkoko",
+      "es": "Isla Exeggutor",
+      "it": "Isola Exeggutor"
+    },
+    "type": "route"
+  },
+  {
+    "id": 61,
+    "names": {
+      "de": "Mount Lanakila",
+      "en": "Mount Lanakila",
+      "fr": "Mont Lanakila",
+      "es": "Monte Lanakila",
+      "it": "Monte Lanakila"
+    },
+    "type": "route"
+  },
+  {
+    "id": 62,
+    "names": {
+      "de": "Lunala Mahalo-Bergpfad",
+      "en": "Lunala Mahalo Trail",
+      "fr": "Lunala Sentier de Mahalo",
+      "es": "Lunala Senda Mahalo",
+      "it": "Lunala Sentiero Mahalo"
+    },
+    "type": "static"
+  },
+  {
+    "id": 63,
+    "names": {
+      "de": "Wald von Poni",
+      "en": "Poni Grove",
+      "fr": "Forêt de Poni",
+      "es": "Bosque de Poni",
+      "it": "Foresta di Poni"
+    },
+    "type": "route"
+  },
+  {
+    "id": 64,
+    "names": {
+      "de": "Ebene von Poni",
+      "en": "Poni Plains",
+      "fr": "Plaine de Poni",
+      "es": "Llanura de Poni",
+      "it": "Prateria di Poni"
+    },
+    "type": "route"
+  },
+  {
+    "id": 65,
+    "names": {
+      "de": "Poni-Blumenmeer",
+      "en": "Poni Meadow",
+      "fr": "Jardin de Poni",
+      "es": "Jardines de Poni",
+      "it": "Prato Poni"
+    },
+    "type": "route"
+  },
+  {
+    "id": 66,
+    "names": {
+      "de": "Finalhöhle",
+      "en": "Resolution Cave",
+      "fr": "Caverne Coda",
+      "es": "Gruta Desenlace",
+      "it": "Caverna Climax"
+    },
+    "type": "route"
+  },
+  {
+    "id": 67,
+    "names": {
+      "de": "Küste von Poni",
+      "en": "Poni Coast",
+      "fr": "Côte de Poni",
+      "es": "Costa de Poni",
+      "it": "Costa di Poni"
+    },
+    "type": "route"
+  },
+  {
+    "id": 68,
+    "names": {
+      "de": "Beschwerlicher Pfad",
+      "en": "Poni Gauntlet",
+      "fr": "Chemin du Défi",
+      "es": "Pendiente de Poni",
+      "it": "Erta di Poni"
+    },
+    "type": "route"
+  },
+  {
+    "id": 69,
+    "names": {
+      "de": "Kapu-Riki Ruinen des Krieges",
+      "en": "Tapu Koko Ruins of Conflict",
+      "fr": "Tokorico Ruines du Conflit",
+      "es": "Tapu Koko Ruinas de la Guerra",
+      "it": "Tapu Koko Tempio del Conflitto"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 70,
+    "names": {
+      "de": "Kapu-Fala Ruinen des Lebens",
+      "en": "Tapu Lele Ruins of Life",
+      "fr": "Tokopiyon Ruines de l’Éveil",
+      "es": "Tapu Lele Ruinas de la Vida",
+      "it": "Tapu Lele Tempio della Vita"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 71,
+    "names": {
+      "de": "Kapu-Toro Ruinen des Gedeihens",
+      "en": "Tapu Bulu Ruins of Abundance",
+      "fr": "Tokotoro Ruines de l’Essor",
+      "es": "Tapu Bulu Ruinas de la Cosecha",
+      "it": "Tapu Bulu Tempio del Raccolto"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 72,
+    "names": {
+      "de": "Kapu-Kime Ruinen der Heimkehr",
+      "en": "Tapu Fini Ruins of Hope",
+      "fr": "Tokopisco Ruines de l’Au-Delà",
+      "es": "Tapu Fini Ruinas del Tránsito",
+      "it": "Tapu Fini Tempio del Passaggio"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 52,
+    "names": {
+      "de": "Cosmog Mondscheiben-See",
+      "en": "Cosmog Lake of the Moone",
+      "fr": "Cosmog Lac du Halo Lunaire",
+      "es": "Cosmog Lago Coroluna",
+      "it": "Cosmog Lago Lunare"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 76,
+    "names": {
+      "de": "Necrozma Mount Lanakila",
+      "en": "Necrozma Mount Lanakila",
+      "fr": "Necrozma Mont Lanakila",
+      "es": "Necrozma Monte Lanakila",
+      "it": "Necrozma Monte Lanakila"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 77,
+    "names": {
+      "de": "Zygarde Finalhöhle",
+      "en": "Zygarde Resolution Cave",
+      "fr": "Zygarde Caverne Coda",
+      "es": "Zygarde Gruta Desenlace",
+      "it": "Zygarde Caverna Climax"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 78,
+    "names": {
+      "de": "Typ:Null Alter Pfad von Poni",
+      "en": "Type: Null Ancient Poni Path",
+      "fr": "Type:0 Vieille Route",
+      "es": "Código Cero Antiguo Paso de Poni",
+      "it": "Tipo Zero Via Antica di Poni"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 79,
+    "names": {
+      "de": "Ultrapforte",
+      "en": "Ultra Wormhole",
+      "fr": "Ultra-Brèche",
+      "es": "Ultraumbral",
+      "it": "Ultravarco"
+    },
+    "type": "static",
+    "postgame": true
+  }
+]

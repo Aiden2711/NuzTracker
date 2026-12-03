@@ -1,0 +1,51 @@
+{
+  "arm-thrust": {
+    "power": 25
+  },
+  "comet-punch": {
+    "power": 25
+  },
+  "cut": {
+    "power": 60,
+    "accuracy": 100,
+    "pp": 20,
+    "type": "grass"
+  },
+  "fire-pledge": {
+    "power": 100
+  },
+  "grass-pledge": {
+    "power": 100
+  },
+  "incinerate": {
+    "power": 50
+  },
+  "needle-arm": {
+    "power": 100
+  },
+  "pin-missile": {
+    "power": 25
+  },
+  "power-gem": {
+    "power": 80
+  },
+  "shadow-claw": {
+    "power": 90
+  },
+  "spike-cannon": {
+    "power": 25
+  },
+  "steamroller": {
+    "power": 75
+  },
+  "strength": {
+    "power": 75,
+    "type": "rock"
+  },
+  "struggle-bug": {
+    "power": 50
+  },
+  "water-pledge": {
+    "power": 100
+  }
+}

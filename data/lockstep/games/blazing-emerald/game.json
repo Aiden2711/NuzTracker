@@ -1,0 +1,22 @@
+{
+  "id": "blazing-emerald",
+  "sort": 37,
+  "kind": "romhack",
+  "generation": 3,
+  "dataGeneration": 8,
+  "dexLimit": 905,
+  "species": true,
+  "spriteSet": "emerald",
+  "versionGroup": "modern",
+  "trainerSet": "emerald",
+  "speciesData": "blazing-emerald",
+  "regionalForms": true,
+  "names": {
+    "de": "Blazing Emerald v1.5.1",
+    "en": "Blazing Emerald v1.5.1",
+    "fr": "Blazing Emerald v1.5.1",
+    "es": "Blazing Emerald v1.5.1",
+    "it": "Blazing Emerald v1.5.1"
+  },
+  "source": "game data v1.5.1 (route list, species, moves, learnsets, level caps, evolutions)"
+}

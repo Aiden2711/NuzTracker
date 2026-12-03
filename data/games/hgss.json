@@ -1,0 +1,535 @@
+{
+  "key": "hgss",
+  "title": "Pokémon HeartGold / SoulSilver",
+  "generation": 4,
+  "versions": [
+    "HG",
+    "SS"
+  ],
+  "bosses": [
+    {
+      "id": "falkner",
+      "name": "Falkner",
+      "title": "Violet Gym Leader",
+      "badgeIndex": 1,
+      "levelCap": 13,
+      "team": [
+        {
+          "species": "Pidgey",
+          "level": 9,
+          "ability": "Keen Eye",
+          "item": null,
+          "moves": [
+            "Tackle",
+            "Sand-Attack"
+          ]
+        },
+        {
+          "species": "Pidgeotto",
+          "level": 13,
+          "ability": "Keen Eye",
+          "item": null,
+          "moves": [
+            "Tackle",
+            "Gust",
+            "Roost"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "bugsy",
+      "name": "Bugsy",
+      "title": "Azalea Gym Leader",
+      "badgeIndex": 2,
+      "levelCap": 17,
+      "team": [
+        {
+          "species": "Metapod",
+          "level": 15,
+          "ability": "Shed Skin",
+          "item": null,
+          "moves": [
+            "Tackle"
+          ]
+        },
+        {
+          "species": "Kakuna",
+          "level": 15,
+          "ability": "Shed Skin",
+          "item": null,
+          "moves": [
+            "Poison Sting"
+          ]
+        },
+        {
+          "species": "Scyther",
+          "level": 17,
+          "ability": "Technician",
+          "item": "Sitrus Berry",
+          "moves": [
+            "U-turn",
+            "Quick Attack",
+            "Leer",
+            "Focus Energy"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "whitney",
+      "name": "Whitney",
+      "title": "Goldenrod Gym Leader",
+      "badgeIndex": 3,
+      "levelCap": 19,
+      "team": [
+        {
+          "species": "Clefairy",
+          "level": 17,
+          "ability": "Cute Charm",
+          "item": null,
+          "moves": [
+            "DoubleSlap",
+            "Mimic",
+            "Encore",
+            "Metronome"
+          ]
+        },
+        {
+          "species": "Miltank",
+          "level": 19,
+          "ability": "Scrappy",
+          "item": "Lum Berry",
+          "moves": [
+            "Stomp",
+            "Milk Drink",
+            "Attract",
+            "Rollout"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "morty",
+      "name": "Morty",
+      "title": "Ecruteak Gym Leader",
+      "badgeIndex": 4,
+      "levelCap": 25,
+      "team": [
+        {
+          "species": "Gastly",
+          "level": 21,
+          "ability": "Levitate",
+          "item": null,
+          "moves": [
+            "Lick",
+            "Spite",
+            "Mean Look",
+            "Curse"
+          ]
+        },
+        {
+          "species": "Haunter",
+          "level": 21,
+          "ability": "Levitate",
+          "item": null,
+          "moves": [
+            "Hypnosis",
+            "Curse",
+            "Night Shade",
+            "Mean Look"
+          ]
+        },
+        {
+          "species": "Haunter",
+          "level": 23,
+          "ability": "Levitate",
+          "item": null,
+          "moves": [
+            "Hypnosis",
+            "Mimic",
+            "Sucker Punch",
+            "Shadow Ball"
+          ]
+        },
+        {
+          "species": "Gengar",
+          "level": 25,
+          "ability": "Levitate",
+          "item": "Sitrus Berry",
+          "moves": [
+            "Hypnosis",
+            "Shadow Ball",
+            "Mean Look",
+            "Sucker Punch"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "chuck",
+      "name": "Chuck",
+      "title": "Cianwood Gym Leader",
+      "badgeIndex": 5,
+      "levelCap": 31,
+      "team": [
+        {
+          "species": "Primeape",
+          "level": 29,
+          "ability": "Vital Spirit",
+          "item": null,
+          "moves": [
+            "Leer",
+            "Rock Slide",
+            "Double Team",
+            "Focus Punch"
+          ]
+        },
+        {
+          "species": "Poliwrath",
+          "level": 31,
+          "ability": "Water Absorb",
+          "item": "Sitrus Berry",
+          "moves": [
+            "Hypnosis",
+            "Focus Punch",
+            "Surf",
+            "Body Slam"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "jasmine",
+      "name": "Jasmine",
+      "title": "Olivine Gym Leader",
+      "badgeIndex": 6,
+      "levelCap": 35,
+      "team": [
+        {
+          "species": "Magnemite",
+          "level": 30,
+          "ability": "Sturdy",
+          "item": null,
+          "moves": [
+            "Thunderbolt",
+            "Supersonic",
+            "SonicBoom",
+            "Thunder Wave"
+          ]
+        },
+        {
+          "species": "Magnemite",
+          "level": 30,
+          "ability": "Sturdy",
+          "item": null,
+          "moves": [
+            "Thunderbolt",
+            "Supersonic",
+            "SonicBoom",
+            "Thunder Wave"
+          ]
+        },
+        {
+          "species": "Steelix",
+          "level": 35,
+          "ability": "Rock Head",
+          "item": "Sitrus Berry",
+          "moves": [
+            "Iron Tail",
+            "Screech",
+            "Sandstorm",
+            "Rock Throw"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "pryce",
+      "name": "Pryce",
+      "title": "Mahogany Gym Leader",
+      "badgeIndex": 7,
+      "levelCap": 34,
+      "team": [
+        {
+          "species": "Seel",
+          "level": 30,
+          "ability": "Thick Fat",
+          "item": null,
+          "moves": [
+            "Hail",
+            "Icy Wind",
+            "Ice Shard",
+            "Rest"
+          ]
+        },
+        {
+          "species": "Dewgong",
+          "level": 32,
+          "ability": "Thick Fat",
+          "item": null,
+          "moves": [
+            "Aurora Beam",
+            "Sleep Talk",
+            "Rest",
+            "Ice Shard"
+          ]
+        },
+        {
+          "species": "Piloswine",
+          "level": 34,
+          "ability": "Snow Cloak",
+          "item": "Sitrus Berry",
+          "moves": [
+            "Hail",
+            "Blizzard",
+            "Mud Bomb",
+            "Ice Fang"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "archer-radio",
+      "name": "Archer",
+      "title": "Goldenrod Radio Tower (Rocket Executive)",
+      "category": "Evil Team",
+      "badgeIndex": 7,
+      "levelCap": 38,
+      "team": [
+        {
+          "species": "Houndour",
+          "level": 35,
+          "ability": "Flash Fire",
+          "item": null,
+          "moves": [
+            "Bite",
+            "Faint Attack",
+            "Smog",
+            "Roar"
+          ]
+        },
+        {
+          "species": "Koffing",
+          "level": 35,
+          "ability": "Levitate",
+          "item": null,
+          "moves": [
+            "Smokescreen",
+            "Sludge",
+            "Selfdestruct"
+          ]
+        },
+        {
+          "species": "Houndoom",
+          "level": 38,
+          "ability": "Flash Fire",
+          "item": null,
+          "moves": [
+            "Crunch",
+            "Flamethrower",
+            "Bite",
+            "Roar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clair",
+      "name": "Clair",
+      "title": "Blackthorn Gym Leader",
+      "badgeIndex": 8,
+      "levelCap": 41,
+      "team": [
+        {
+          "species": "Gyarados",
+          "level": 38,
+          "ability": "Intimidate",
+          "item": null,
+          "moves": [
+            "Bite",
+            "Dragon Pulse",
+            "Twister",
+            "Dragon Rage"
+          ]
+        },
+        {
+          "species": "Dragonair",
+          "level": 38,
+          "ability": "Shed Skin",
+          "item": null,
+          "moves": [
+            "Thunder Wave",
+            "Aqua Tail",
+            "Dragon Pulse",
+            "Slam"
+          ]
+        },
+        {
+          "species": "Dragonair",
+          "level": 38,
+          "ability": "Shed Skin",
+          "item": null,
+          "moves": [
+            "Fire Blast",
+            "Slam",
+            "Dragon Pulse",
+            "Thunder Wave"
+          ]
+        },
+        {
+          "species": "Kingdra",
+          "level": 41,
+          "ability": "Sniper",
+          "item": "Sitrus Berry",
+          "moves": [
+            "Smokescreen",
+            "Hydro Pump",
+            "Hyper Beam",
+            "Dragon Pulse"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "lance-hgss",
+      "name": "Lance",
+      "title": "Pokémon League Champion",
+      "badgeIndex": 9,
+      "levelCap": 50,
+      "team": [
+        {
+          "species": "Gyarados",
+          "level": 46,
+          "ability": "Intimidate",
+          "item": null,
+          "moves": [
+            "Flail",
+            "Waterfall",
+            "Dragon Pulse",
+            "Ice Fang"
+          ]
+        },
+        {
+          "species": "Dragonite",
+          "level": 49,
+          "ability": "Inner Focus",
+          "item": null,
+          "moves": [
+            "Thunder",
+            "Thunder Wave",
+            "Hyper Beam",
+            "Dragon Rush"
+          ]
+        },
+        {
+          "species": "Dragonite",
+          "level": 49,
+          "ability": "Inner Focus",
+          "item": null,
+          "moves": [
+            "Blizzard",
+            "Thunder Wave",
+            "Hyper Beam",
+            "Dragon Rush"
+          ]
+        },
+        {
+          "species": "Aerodactyl",
+          "level": 48,
+          "ability": "Pressure",
+          "item": null,
+          "moves": [
+            "Rock Slide",
+            "Crunch",
+            "Aerial Ace",
+            "Giga Impact"
+          ]
+        },
+        {
+          "species": "Charizard",
+          "level": 48,
+          "ability": "Blaze",
+          "item": null,
+          "moves": [
+            "Air Slash",
+            "Shadow Claw",
+            "Dragon Claw",
+            "Flare Blitz"
+          ]
+        },
+        {
+          "species": "Dragonite",
+          "level": 50,
+          "ability": "Inner Focus",
+          "item": "Sitrus Berry",
+          "moves": [
+            "Outrage",
+            "Fire Blast",
+            "Safeguard",
+            "Hyper Beam"
+          ]
+        }
+      ],
+      "category": "Champion"
+    }
+  ],
+  "guides": [
+    {
+      "category": "HM / MO",
+      "name": "HM01 Cut",
+      "location": "Ilex Forest",
+      "notes": "Return the escaped Farfetch'd to the charcoal maker's apprentice."
+    },
+    {
+      "category": "HM / MO",
+      "name": "HM02 Fly",
+      "location": "Cianwood City",
+      "notes": "Given by Chuck's wife outside the Gym after defeating Chuck."
+    },
+    {
+      "category": "HM / MO",
+      "name": "HM03 Surf",
+      "location": "Ecruteak Dance Theater",
+      "notes": "Defeat the Team Rocket Grunt harassing the Kimono Girl."
+    },
+    {
+      "category": "HM / MO",
+      "name": "HM04 Strength",
+      "location": "Route 42",
+      "notes": "Given by the Hiker near the Mt. Mortar entrance."
+    },
+    {
+      "category": "HM / MO",
+      "name": "HM05 Whirlpool",
+      "location": "Team Rocket HQ (Mahogany)",
+      "notes": "Given by Lance after defeating Ariana."
+    },
+    {
+      "category": "HM / MO",
+      "name": "HM06 Rock Smash",
+      "location": "Route 36",
+      "notes": "Given by the man near Sudowoodo after clearing it with SquirtBottle."
+    },
+    {
+      "category": "HM / MO",
+      "name": "HM07 Waterfall",
+      "location": "Ice Path",
+      "notes": "Found on the top floor of Ice Path."
+    },
+    {
+      "category": "Held Item",
+      "name": "Exp. Share",
+      "location": "Route 30 (Mr. Pokémon)",
+      "notes": "Trade the Red Scale from Lake of Rage Gyarados to Mr. Pokémon."
+    }
+  ]
+}

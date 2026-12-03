@@ -1,0 +1,563 @@
+{
+  "key": "sv",
+  "title": "Pokémon Scarlet / Violet",
+  "generation": 9,
+  "versions": [
+    "SL",
+    "VL"
+  ],
+  "bosses": [
+    {
+      "id": "katy",
+      "name": "Katy",
+      "title": "Cortondo Gym Leader",
+      "badgeIndex": 1,
+      "levelCap": 15,
+      "team": [
+        {
+          "species": "Nymble",
+          "level": 14,
+          "ability": "Swarm",
+          "item": null,
+          "moves": [
+            "Struggle Bug",
+            "Double Kick"
+          ]
+        },
+        {
+          "species": "Tarountula",
+          "level": 14,
+          "ability": "Insomnia",
+          "item": null,
+          "moves": [
+            "Bug Bite",
+            "Assurance"
+          ]
+        },
+        {
+          "species": "Teddiursa",
+          "level": 15,
+          "ability": "Pickup",
+          "item": null,
+          "moves": [
+            "Fury Cutter",
+            "Fury Swipes"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "brassius",
+      "name": "Brassius",
+      "title": "Artazon Gym Leader",
+      "badgeIndex": 2,
+      "levelCap": 17,
+      "team": [
+        {
+          "species": "Petilil",
+          "level": 16,
+          "ability": "Chlorophyll",
+          "item": null,
+          "moves": [
+            "Mega Drain",
+            "Sleep Powder"
+          ]
+        },
+        {
+          "species": "Smoliv",
+          "level": 16,
+          "ability": "Early Bird",
+          "item": null,
+          "moves": [
+            "Razor Leaf",
+            "Tackle"
+          ]
+        },
+        {
+          "species": "Sudowoodo",
+          "level": 17,
+          "ability": "Sturdy",
+          "item": null,
+          "moves": [
+            "Trailblaze",
+            "Rock Throw"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "iono",
+      "name": "Iono",
+      "title": "Levincia Gym Leader",
+      "badgeIndex": 3,
+      "levelCap": 24,
+      "team": [
+        {
+          "species": "Wattrel",
+          "level": 23,
+          "ability": "Wind Power",
+          "item": null,
+          "moves": [
+            "Pluck",
+            "Spark",
+            "Quick Attack"
+          ]
+        },
+        {
+          "species": "Bellibolt",
+          "level": 23,
+          "ability": "Electromorphosis",
+          "item": null,
+          "moves": [
+            "Spark",
+            "Water Gun"
+          ]
+        },
+        {
+          "species": "Luxio",
+          "level": 23,
+          "ability": "Intimidate",
+          "item": null,
+          "moves": [
+            "Spark",
+            "Bite"
+          ]
+        },
+        {
+          "species": "Mismagius",
+          "level": 24,
+          "ability": "Levitate",
+          "item": null,
+          "moves": [
+            "Charge Beam",
+            "Hex",
+            "Confuse Ray"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "kofu",
+      "name": "Kofu",
+      "title": "Cascarrafa Gym Leader",
+      "badgeIndex": 4,
+      "levelCap": 30,
+      "team": [
+        {
+          "species": "Veluza",
+          "level": 29,
+          "ability": "Mold Breaker",
+          "item": null,
+          "moves": [
+            "Aqua Cutter",
+            "Pluck",
+            "Slash"
+          ]
+        },
+        {
+          "species": "Wugtrio",
+          "level": 29,
+          "ability": "Gooey",
+          "item": null,
+          "moves": [
+            "Headbutt",
+            "Water Pulse",
+            "Mud-Slap"
+          ]
+        },
+        {
+          "species": "Crabominable",
+          "level": 30,
+          "ability": "Hyper Cutter",
+          "item": null,
+          "moves": [
+            "Crabhammer",
+            "Rock Smash",
+            "Slam"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "larry",
+      "name": "Larry",
+      "title": "Medali Gym Leader",
+      "badgeIndex": 5,
+      "levelCap": 36,
+      "team": [
+        {
+          "species": "Komala",
+          "level": 35,
+          "ability": "Comatose",
+          "item": null,
+          "moves": [
+            "Yawn",
+            "Slam",
+            "Sucker Punch"
+          ]
+        },
+        {
+          "species": "Dudunsparce",
+          "level": 35,
+          "ability": "Serene Grace",
+          "item": null,
+          "moves": [
+            "Hyper Drill",
+            "Drill Run",
+            "Glare"
+          ]
+        },
+        {
+          "species": "Staraptor",
+          "level": 36,
+          "ability": "Intimidate",
+          "item": null,
+          "moves": [
+            "Facade",
+            "Aerial Ace"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "ryme",
+      "name": "Ryme",
+      "title": "Montenevera Gym Leader",
+      "badgeIndex": 6,
+      "levelCap": 42,
+      "team": [
+        {
+          "species": "Banette",
+          "level": 41,
+          "ability": "Insomnia",
+          "item": null,
+          "moves": [
+            "Shadow Sneak",
+            "Sucker Punch",
+            "Icy Wind"
+          ]
+        },
+        {
+          "species": "Mimikyu",
+          "level": 41,
+          "ability": "Disguise",
+          "item": null,
+          "moves": [
+            "Shadow Sneak",
+            "Light Screen",
+            "Slash"
+          ]
+        },
+        {
+          "species": "Houndstone",
+          "level": 41,
+          "ability": "Sand Rush",
+          "item": null,
+          "moves": [
+            "Phantom Force",
+            "Crunch",
+            "Play Rough"
+          ]
+        },
+        {
+          "species": "Toxtricity",
+          "level": 42,
+          "ability": "Punk Rock",
+          "item": null,
+          "moves": [
+            "Discharge",
+            "Hyper Voice",
+            "Hex"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "tulip",
+      "name": "Tulip",
+      "title": "Alfornada Gym Leader",
+      "badgeIndex": 7,
+      "levelCap": 45,
+      "team": [
+        {
+          "species": "Farigiraf",
+          "level": 44,
+          "ability": "Armor Tail",
+          "item": null,
+          "moves": [
+            "Crunch",
+            "Zen Headbutt",
+            "Reflect"
+          ]
+        },
+        {
+          "species": "Gardevoir",
+          "level": 44,
+          "ability": "Synchronize",
+          "item": null,
+          "moves": [
+            "Psychic",
+            "Dazzling Gleam",
+            "Energy Ball"
+          ]
+        },
+        {
+          "species": "Espathra",
+          "level": 44,
+          "ability": "Opportunist",
+          "item": null,
+          "moves": [
+            "Psychic",
+            "Quick Attack",
+            "Shadow Ball"
+          ]
+        },
+        {
+          "species": "Florges",
+          "level": 45,
+          "ability": "Flower Veil",
+          "item": null,
+          "moves": [
+            "Psychic",
+            "Moonblast",
+            "Petal Blizzard"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "grusha",
+      "name": "Grusha",
+      "title": "Glaseado Gym Leader",
+      "badgeIndex": 8,
+      "levelCap": 48,
+      "team": [
+        {
+          "species": "Frosmoth",
+          "level": 47,
+          "ability": "Shield Dust",
+          "item": null,
+          "moves": [
+            "Blizzard",
+            "Bug Buzz",
+            "Tailwind"
+          ]
+        },
+        {
+          "species": "Beartic",
+          "level": 47,
+          "ability": "Snow Cloak",
+          "item": null,
+          "moves": [
+            "Icicle Crash",
+            "Aqua Jet",
+            "Earthquake"
+          ]
+        },
+        {
+          "species": "Cetitan",
+          "level": 47,
+          "ability": "Thick Fat",
+          "item": null,
+          "moves": [
+            "Ice Spinner",
+            "Liquidation",
+            "Body Slam"
+          ]
+        },
+        {
+          "species": "Altaria",
+          "level": 48,
+          "ability": "Natural Cure",
+          "item": null,
+          "moves": [
+            "Ice Beam",
+            "Dragon Pulse",
+            "Moonblast",
+            "Hurricane"
+          ]
+        }
+      ],
+      "category": "Gym"
+    },
+    {
+      "id": "cassiopeia",
+      "name": "Penny",
+      "title": "Mesagoza Schoolyard (Team Star Boss)",
+      "category": "Evil Team",
+      "badgeIndex": 8,
+      "levelCap": 63,
+      "team": [
+        {
+          "species": "Umbreon",
+          "level": 62,
+          "ability": "Synchronize",
+          "item": null,
+          "moves": [
+            "Dark Pulse",
+            "Quick Attack",
+            "Baby-Doll Eyes"
+          ]
+        },
+        {
+          "species": "Vaporeon",
+          "level": 62,
+          "ability": "Water Absorb",
+          "item": null,
+          "moves": [
+            "Hydro Pump",
+            "Aurora Beam",
+            "Quick Attack"
+          ]
+        },
+        {
+          "species": "Jolteon",
+          "level": 62,
+          "ability": "Volt Absorb",
+          "item": null,
+          "moves": [
+            "Thunder",
+            "Pin Missile",
+            "Quick Attack"
+          ]
+        },
+        {
+          "species": "Flareon",
+          "level": 62,
+          "ability": "Flash Fire",
+          "item": null,
+          "moves": [
+            "Flare Blitz",
+            "Fire Spin",
+            "Quick Attack"
+          ]
+        },
+        {
+          "species": "Leafeon",
+          "level": 62,
+          "ability": "Leaf Guard",
+          "item": null,
+          "moves": [
+            "Leaf Blade",
+            "X-Scissor",
+            "Quick Attack"
+          ]
+        },
+        {
+          "species": "Sylveon",
+          "level": 63,
+          "ability": "Cute Charm",
+          "item": null,
+          "moves": [
+            "Moonblast",
+            "Shadow Ball",
+            "Quick Attack"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geeta",
+      "name": "Geeta",
+      "title": "Top Champion",
+      "badgeIndex": 9,
+      "levelCap": 62,
+      "team": [
+        {
+          "species": "Espathra",
+          "level": 61,
+          "ability": "Opportunist",
+          "item": null,
+          "moves": [
+            "Lumina Crash",
+            "Dazzling Gleam",
+            "Quick Attack",
+            "Reflect"
+          ]
+        },
+        {
+          "species": "Gogoat",
+          "level": 61,
+          "ability": "Sap Sipper",
+          "item": null,
+          "moves": [
+            "Horn Leech",
+            "Zen Headbutt",
+            "Play Rough",
+            "Bulk Up"
+          ]
+        },
+        {
+          "species": "Veluza",
+          "level": 61,
+          "ability": "Sharpness",
+          "item": null,
+          "moves": [
+            "Aqua Jet",
+            "Liquidation",
+            "Psycho Cut",
+            "Ice Fang"
+          ]
+        },
+        {
+          "species": "Avalugg",
+          "level": 61,
+          "ability": "Own Tempo",
+          "item": null,
+          "moves": [
+            "Avalanche",
+            "Crunch",
+            "Earthquake",
+            "Body Press"
+          ]
+        },
+        {
+          "species": "Kingambit",
+          "level": 61,
+          "ability": "Supreme Overlord",
+          "item": null,
+          "moves": [
+            "Iron Head",
+            "Kowtow Cleave",
+            "Zen Headbutt",
+            "Stone Edge"
+          ]
+        },
+        {
+          "species": "Glimmora",
+          "level": 62,
+          "ability": "Toxic Debris",
+          "item": null,
+          "moves": [
+            "Tera Blast",
+            "Sludge Wave",
+            "Earth Power",
+            "Dazzling Gleam"
+          ]
+        }
+      ],
+      "category": "Champion"
+    }
+  ],
+  "guides": [
+    {
+      "category": "Key Item",
+      "name": "Koraidon/Miraidon Surf & Glide",
+      "location": "Titan Path",
+      "notes": "Defeat Bombirdier (Surf), Orthworm (High Jump), Great Tusk/Iron Treads (Glide), Tatsugiri (Climb)."
+    },
+    {
+      "category": "Held Item",
+      "name": "Delibird Presents",
+      "location": "Mesagoza / Cascarrafa / Levincia",
+      "notes": "Sells Focus Sash, Choice items, Booster Energy, and Evolution Stones after 3–4 badges."
+    }
+  ]
+}

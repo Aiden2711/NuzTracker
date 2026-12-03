@@ -1,0 +1,23 @@
+{
+  "id": "blazing-emerald-v1-6",
+  "sort": 37,
+  "kind": "romhack",
+  "generation": 3,
+  "dataGeneration": 8,
+  "dexLimit": 905,
+  "species": true,
+  "spriteSet": "emerald",
+  "versionGroup": "modern",
+  "trainerSet": "emerald",
+  "speciesData": "blazing-emerald-v1-6",
+  "regionalForms": true,
+  "names": {
+    "de": "Blazing Emerald v1.6",
+    "en": "Blazing Emerald v1.6",
+    "fr": "Blazing Emerald v1.6",
+    "es": "Blazing Emerald v1.6",
+    "it": "Blazing Emerald v1.6"
+  },
+  "source": "game data v1.6 (species, moves, level-up moves, TMs and tutors, level caps, evolutions, statics); route list from v1.5.1's game data plus Fallarbor Mines",
+  "fakemonPack": "blazing-emerald"
+}

@@ -1,0 +1,12044 @@
+{
+ "5": [
+  {
+   "name": {
+    "de": "Rivale",
+    "en": "Rival",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
+   },
+   "levelCapId": 2,
+   "team": [
+    {
+     "pokemonId": 21,
+     "level": 9,
+     "moves": [
+      "growl",
+      "peck",
+      "leer"
+     ]
+    },
+    {
+     "pokemonId": 133,
+     "level": 8,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "sand-attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Rivale",
+    "en": "Rival",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
+   },
+   "levelCapId": 17,
+   "team": [
+    {
+     "pokemonId": 28,
+     "level": 47,
+     "moves": [
+      "slash",
+      "poison-sting",
+      "swift",
+      "fury-swipes"
+     ]
+    },
+    {
+     "pokemonId": 102,
+     "level": 45,
+     "moves": [
+      "leech-seed",
+      "stun-spore",
+      "poison-powder",
+      "solar-beam"
+     ]
+    },
+    {
+     "pokemonId": 38,
+     "level": 45,
+     "moves": [
+      "ember",
+      "quick-attack",
+      "roar",
+      "tail-whip"
+     ]
+    },
+    {
+     "pokemonId": 91,
+     "level": 47,
+     "moves": [
+      "aurora-beam",
+      "clamp",
+      "supersonic",
+      "withdraw"
+     ]
+    },
+    {
+     "pokemonId": 64,
+     "level": 50,
+     "moves": [
+      "psybeam",
+      "recover",
+      "psychic",
+      "reflect"
+     ]
+    },
+    {
+     "pokemonId": 135,
+     "level": 53,
+     "moves": [
+      "pin-missile",
+      "thunder-wave",
+      "agility",
+      "thunder"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Rivale",
+    "en": "Rival",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
+   },
+   "levelCapId": 17,
+   "team": [
+    {
+     "pokemonId": 28,
+     "level": 47,
+     "moves": [
+      "slash",
+      "poison-sting",
+      "swift",
+      "fury-swipes"
+     ]
+    },
+    {
+     "pokemonId": 102,
+     "level": 45,
+     "moves": [
+      "leech-seed",
+      "stun-spore",
+      "poison-powder",
+      "solar-beam"
+     ]
+    },
+    {
+     "pokemonId": 91,
+     "level": 45,
+     "moves": [
+      "aurora-beam",
+      "clamp",
+      "supersonic",
+      "withdraw"
+     ]
+    },
+    {
+     "pokemonId": 82,
+     "level": 47,
+     "moves": [
+      "thunder-shock",
+      "supersonic",
+      "thunder-wave",
+      "swift"
+     ]
+    },
+    {
+     "pokemonId": 64,
+     "level": 50,
+     "moves": [
+      "psybeam",
+      "recover",
+      "psychic",
+      "reflect"
+     ]
+    },
+    {
+     "pokemonId": 136,
+     "level": 53,
+     "moves": [
+      "fire-spin",
+      "smog",
+      "leer",
+      "flamethrower"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Rivale",
+    "en": "Rival",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
+   },
+   "levelCapId": 17,
+   "team": [
+    {
+     "pokemonId": 28,
+     "level": 47,
+     "moves": [
+      "slash",
+      "poison-sting",
+      "swift",
+      "fury-swipes"
+     ]
+    },
+    {
+     "pokemonId": 102,
+     "level": 45,
+     "moves": [
+      "leech-seed",
+      "stun-spore",
+      "poison-powder",
+      "solar-beam"
+     ]
+    },
+    {
+     "pokemonId": 82,
+     "level": 45,
+     "moves": [
+      "tackle",
+      "thunder-shock",
+      "supersonic",
+      "thunder-wave"
+     ]
+    },
+    {
+     "pokemonId": 38,
+     "level": 47,
+     "moves": [
+      "ember",
+      "quick-attack",
+      "roar",
+      "tail-whip"
+     ]
+    },
+    {
+     "pokemonId": 64,
+     "level": 50,
+     "moves": [
+      "psybeam",
+      "recover",
+      "psychic",
+      "reflect"
+     ]
+    },
+    {
+     "pokemonId": 134,
+     "level": 53,
+     "moves": [
+      "haze",
+      "mist",
+      "acid-armor",
+      "hydro-pump"
+     ]
+    }
+   ]
+  }
+ ],
+ "7": [
+  {
+   "name": {
+    "en": "Bug Catcher",
+    "de": "Käfersammler",
+    "fr": "Scout",
+    "es": "Cazabichos",
+    "it": "Pigliamosche"
+   },
+   "team": [
+    {
+     "pokemonId": 10,
+     "level": 7,
+     "moves": [
+      "string-shot",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 10,
+     "level": 7,
+     "moves": [
+      "string-shot",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bug Catcher",
+    "de": "Käfersammler",
+    "fr": "Scout",
+    "es": "Cazabichos",
+    "it": "Pigliamosche"
+   },
+   "team": [
+    {
+     "pokemonId": 11,
+     "level": 6,
+     "moves": [
+      "harden"
+     ]
+    },
+    {
+     "pokemonId": 10,
+     "level": 6,
+     "moves": [
+      "string-shot",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 11,
+     "level": 6,
+     "moves": [
+      "harden"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bug Catcher",
+    "de": "Käfersammler",
+    "fr": "Scout",
+    "es": "Cazabichos",
+    "it": "Pigliamosche"
+   },
+   "team": [
+    {
+     "pokemonId": 10,
+     "level": 10,
+     "moves": [
+      "string-shot",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bug Catcher",
+    "de": "Käfersammler",
+    "fr": "Scout",
+    "es": "Cazabichos",
+    "it": "Pigliamosche"
+   },
+   "team": [
+    {
+     "pokemonId": 10,
+     "level": 8,
+     "moves": [
+      "string-shot",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 11,
+     "level": 8,
+     "moves": [
+      "harden",
+      "tackle",
+      "string-shot"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "Teenager"
+   },
+   "team": [
+    {
+     "pokemonId": 29,
+     "level": 6,
+     "moves": [
+      "growl",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 32,
+     "level": 6,
+     "moves": [
+      "leer",
+      "tackle"
+     ]
+    }
+   ]
+  }
+ ],
+ "8": [
+  {
+   "name": {
+    "en": "Youngster",
+    "de": "Knirps",
+    "fr": "Gamin",
+    "es": "Joven",
+    "it": "Marmocchio"
+   },
+   "team": [
+    {
+     "pokemonId": 19,
+     "level": 11,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "quick-attack"
+     ]
+    },
+    {
+     "pokemonId": 23,
+     "level": 11,
+     "moves": [
+      "leer",
+      "wrap",
+      "poison-sting"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Youngster",
+    "de": "Knirps",
+    "fr": "Gamin",
+    "es": "Joven",
+    "it": "Marmocchio"
+   },
+   "team": [
+    {
+     "pokemonId": 21,
+     "level": 14,
+     "moves": [
+      "growl",
+      "peck",
+      "leer"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bug Catcher",
+    "de": "Käfersammler",
+    "fr": "Scout",
+    "es": "Cazabichos",
+    "it": "Pigliamosche"
+   },
+   "team": [
+    {
+     "pokemonId": 10,
+     "level": 10,
+     "moves": [
+      "string-shot",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 13,
+     "level": 10,
+     "moves": [
+      "poison-sting",
+      "string-shot"
+     ]
+    },
+    {
+     "pokemonId": 10,
+     "level": 10,
+     "moves": [
+      "string-shot",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bug Catcher",
+    "de": "Käfersammler",
+    "fr": "Scout",
+    "es": "Cazabichos",
+    "it": "Pigliamosche"
+   },
+   "team": [
+    {
+     "pokemonId": 13,
+     "level": 9,
+     "moves": [
+      "poison-sting",
+      "string-shot"
+     ]
+    },
+    {
+     "pokemonId": 14,
+     "level": 9,
+     "moves": [
+      "harden"
+     ]
+    },
+    {
+     "pokemonId": 10,
+     "level": 9,
+     "moves": [
+      "string-shot",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 11,
+     "level": 9,
+     "moves": [
+      "harden"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bug Catcher",
+    "de": "Käfersammler",
+    "fr": "Scout",
+    "es": "Cazabichos",
+    "it": "Pigliamosche"
+   },
+   "team": [
+    {
+     "pokemonId": 10,
+     "level": 11,
+     "moves": [
+      "string-shot",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 11,
+     "level": 11,
+     "moves": [
+      "harden"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "Teenager"
+   },
+   "team": [
+    {
+     "pokemonId": 16,
+     "level": 9,
+     "moves": [
+      "gust",
+      "sand-attack"
+     ]
+    },
+    {
+     "pokemonId": 16,
+     "level": 9,
+     "moves": [
+      "gust",
+      "sand-attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "Teenager"
+   },
+   "team": [
+    {
+     "pokemonId": 19,
+     "level": 10,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "quick-attack"
+     ]
+    },
+    {
+     "pokemonId": 32,
+     "level": 10,
+     "moves": [
+      "leer",
+      "tackle",
+      "horn-attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "Teenager"
+   },
+   "team": [
+    {
+     "pokemonId": 39,
+     "level": 14,
+     "moves": [
+      "sing",
+      "pound",
+      "disable"
+     ]
+    }
+   ]
+  }
+ ],
+ "9": [
+  {
+   "name": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "Teenager"
+   },
+   "team": [
+    {
+     "pokemonId": 46,
+     "level": 31,
+     "moves": [
+      "scratch",
+      "stun-spore",
+      "leech-life",
+      "spore"
+     ]
+    },
+    {
+     "pokemonId": 46,
+     "level": 31,
+     "moves": [
+      "scratch",
+      "stun-spore",
+      "leech-life",
+      "spore"
+     ]
+    },
+    {
+     "pokemonId": 47,
+     "level": 31,
+     "moves": [
+      "leech-life",
+      "scratch",
+      "stun-spore",
+      "spore"
+     ]
+    }
+   ]
+  }
+ ],
+ "11": [
+  {
+   "name": {
+    "en": "Youngster",
+    "de": "Knirps",
+    "fr": "Gamin",
+    "es": "Joven",
+    "it": "Marmocchio"
+   },
+   "team": [
+    {
+     "pokemonId": 19,
+     "level": 10,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "quick-attack"
+     ]
+    },
+    {
+     "pokemonId": 19,
+     "level": 10,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "quick-attack"
+     ]
+    },
+    {
+     "pokemonId": 41,
+     "level": 10,
+     "moves": [
+      "leech-life",
+      "supersonic"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bug Catcher",
+    "de": "Käfersammler",
+    "fr": "Scout",
+    "es": "Cazabichos",
+    "it": "Pigliamosche"
+   },
+   "team": [
+    {
+     "pokemonId": 13,
+     "level": 11,
+     "moves": [
+      "poison-sting",
+      "string-shot"
+     ]
+    },
+    {
+     "pokemonId": 14,
+     "level": 11,
+     "moves": [
+      "harden"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bug Catcher",
+    "de": "Käfersammler",
+    "fr": "Scout",
+    "es": "Cazabichos",
+    "it": "Pigliamosche"
+   },
+   "team": [
+    {
+     "pokemonId": 10,
+     "level": 10,
+     "moves": [
+      "string-shot",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 11,
+     "level": 10,
+     "moves": [
+      "harden"
+     ]
+    },
+    {
+     "pokemonId": 10,
+     "level": 10,
+     "moves": [
+      "string-shot",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "Teenager"
+   },
+   "team": [
+    {
+     "pokemonId": 43,
+     "level": 11,
+     "moves": [
+      "absorb"
+     ]
+    },
+    {
+     "pokemonId": 69,
+     "level": 11,
+     "moves": [
+      "growth",
+      "vine-whip"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "Teenager"
+   },
+   "team": [
+    {
+     "pokemonId": 35,
+     "level": 14,
+     "moves": [
+      "growl",
+      "pound",
+      "sing"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Super Nerd",
+    "de": "Tüftler",
+    "fr": "Intello",
+    "es": "Súper necio",
+    "it": "Cervellone"
+   },
+   "team": [
+    {
+     "pokemonId": 81,
+     "level": 11,
+     "moves": [
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 100,
+     "level": 11,
+     "moves": [
+      "screech",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Super Nerd",
+    "de": "Tüftler",
+    "fr": "Intello",
+    "es": "Súper necio",
+    "it": "Cervellone"
+   },
+   "team": [
+    {
+     "pokemonId": 88,
+     "level": 12,
+     "moves": [
+      "disable",
+      "pound"
+     ]
+    },
+    {
+     "pokemonId": 100,
+     "level": 12,
+     "moves": [
+      "screech",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 12,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Hiker",
+    "de": "Wanderer",
+    "fr": "Montagnard",
+    "es": "Montañero",
+    "it": "Montanaro"
+   },
+   "team": [
+    {
+     "pokemonId": 74,
+     "level": 10,
+     "moves": [
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 74,
+     "level": 10,
+     "moves": [
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 95,
+     "level": 10,
+     "moves": [
+      "screech",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 19,
+     "level": 13,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "quick-attack"
+     ]
+    },
+    {
+     "pokemonId": 41,
+     "level": 13,
+     "moves": [
+      "leech-life",
+      "supersonic"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 27,
+     "level": 11,
+     "moves": [
+      "scratch",
+      "sand-attack"
+     ]
+    },
+    {
+     "pokemonId": 19,
+     "level": 11,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "quick-attack"
+     ]
+    },
+    {
+     "pokemonId": 41,
+     "level": 11,
+     "moves": [
+      "leech-life",
+      "supersonic"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 41,
+     "level": 12,
+     "moves": [
+      "leech-life",
+      "supersonic"
+     ]
+    },
+    {
+     "pokemonId": 23,
+     "level": 12,
+     "moves": [
+      "leer",
+      "wrap",
+      "poison-sting"
+     ]
+    }
+   ]
+  }
+ ],
+ "14": [
+  {
+   "name": {
+    "en": "Youngster",
+    "de": "Knirps",
+    "fr": "Gamin",
+    "es": "Joven",
+    "it": "Marmocchio"
+   },
+   "team": [
+    {
+     "pokemonId": 19,
+     "level": 14,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "quick-attack",
+      "hyper-fang"
+     ]
+    },
+    {
+     "pokemonId": 23,
+     "level": 14,
+     "moves": [
+      "leer",
+      "wrap",
+      "poison-sting"
+     ]
+    },
+    {
+     "pokemonId": 41,
+     "level": 14,
+     "moves": [
+      "leech-life",
+      "supersonic"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bug Catcher",
+    "de": "Käfersammler",
+    "fr": "Scout",
+    "es": "Cazabichos",
+    "it": "Pigliamosche"
+   },
+   "team": [
+    {
+     "pokemonId": 10,
+     "level": 14,
+     "moves": [
+      "string-shot",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 13,
+     "level": 14,
+     "moves": [
+      "poison-sting",
+      "string-shot"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "Teenager"
+   },
+   "team": [
+    {
+     "pokemonId": 16,
+     "level": 16,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack"
+     ]
+    },
+    {
+     "pokemonId": 29,
+     "level": 16,
+     "moves": [
+      "growl",
+      "tackle",
+      "scratch",
+      "double-kick"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "Teenager"
+   },
+   "team": [
+    {
+     "pokemonId": 16,
+     "level": 14,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack"
+     ]
+    },
+    {
+     "pokemonId": 29,
+     "level": 14,
+     "moves": [
+      "growl",
+      "tackle",
+      "scratch",
+      "double-kick"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jr. Trainer♂",
+    "de": "Camper",
+    "fr": "Dresseur Jr♂",
+    "es": "Entrenador Jr. (Campista)",
+    "it": "Campeggiatore"
+   },
+   "team": [
+    {
+     "pokemonId": 19,
+     "level": 14,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "quick-attack",
+      "hyper-fang"
+     ]
+    },
+    {
+     "pokemonId": 23,
+     "level": 14,
+     "moves": [
+      "leer",
+      "wrap",
+      "poison-sting"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jr. Trainer♂",
+    "de": "Camper",
+    "fr": "Dresseur Jr♂",
+    "es": "Entrenador Jr. (Campista)",
+    "it": "Campeggiatore"
+   },
+   "team": [
+    {
+     "pokemonId": 56,
+     "level": 18,
+     "moves": [
+      "leer",
+      "scratch",
+      "low-kick",
+      "karate-chop"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 23,
+     "level": 15,
+     "moves": [
+      "leer",
+      "wrap",
+      "poison-sting"
+     ]
+    },
+    {
+     "pokemonId": 41,
+     "level": 15,
+     "moves": [
+      "leech-life",
+      "supersonic",
+      "bite"
+     ]
+    }
+   ]
+  }
+ ],
+ "15": [
+  {
+   "name": {
+    "en": "Youngster",
+    "de": "Knirps",
+    "fr": "Gamin",
+    "es": "Joven",
+    "it": "Marmocchio"
+   },
+   "team": [
+    {
+     "pokemonId": 19,
+     "level": 15,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "quick-attack",
+      "hyper-fang"
+     ]
+    },
+    {
+     "pokemonId": 21,
+     "level": 15,
+     "moves": [
+      "growl",
+      "peck",
+      "leer",
+      "fury-attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Youngster",
+    "de": "Knirps",
+    "fr": "Gamin",
+    "es": "Joven",
+    "it": "Marmocchio"
+   },
+   "team": [
+    {
+     "pokemonId": 79,
+     "level": 17,
+     "moves": [
+      "confusion"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Youngster",
+    "de": "Knirps",
+    "fr": "Gamin",
+    "es": "Joven",
+    "it": "Marmocchio"
+   },
+   "team": [
+    {
+     "pokemonId": 23,
+     "level": 14,
+     "moves": [
+      "leer",
+      "wrap",
+      "poison-sting"
+     ]
+    },
+    {
+     "pokemonId": 27,
+     "level": 14,
+     "moves": [
+      "scratch",
+      "sand-attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "Teenager"
+   },
+   "team": [
+    {
+     "pokemonId": 32,
+     "level": 15,
+     "moves": [
+      "leer",
+      "tackle",
+      "horn-attack",
+      "double-kick"
+     ]
+    },
+    {
+     "pokemonId": 29,
+     "level": 15,
+     "moves": [
+      "growl",
+      "tackle",
+      "scratch",
+      "double-kick"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "Teenager"
+   },
+   "team": [
+    {
+     "pokemonId": 43,
+     "level": 13,
+     "moves": [
+      "absorb"
+     ]
+    },
+    {
+     "pokemonId": 16,
+     "level": 13,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack"
+     ]
+    },
+    {
+     "pokemonId": 43,
+     "level": 13,
+     "moves": [
+      "absorb"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Hiker",
+    "de": "Wanderer",
+    "fr": "Montagnard",
+    "es": "Montañero",
+    "it": "Montanaro"
+   },
+   "team": [
+    {
+     "pokemonId": 66,
+     "level": 15,
+     "moves": [
+      "karate-chop"
+     ]
+    },
+    {
+     "pokemonId": 74,
+     "level": 15,
+     "moves": [
+      "tackle",
+      "defense-curl"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Hiker",
+    "de": "Wanderer",
+    "fr": "Montagnard",
+    "es": "Montañero",
+    "it": "Montanaro"
+   },
+   "team": [
+    {
+     "pokemonId": 74,
+     "level": 13,
+     "moves": [
+      "tackle",
+      "defense-curl"
+     ]
+    },
+    {
+     "pokemonId": 74,
+     "level": 13,
+     "moves": [
+      "tackle",
+      "defense-curl"
+     ]
+    },
+    {
+     "pokemonId": 66,
+     "level": 13,
+     "moves": [
+      "karate-chop"
+     ]
+    },
+    {
+     "pokemonId": 74,
+     "level": 13,
+     "moves": [
+      "tackle",
+      "defense-curl"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Hiker",
+    "de": "Wanderer",
+    "fr": "Montagnard",
+    "es": "Montañero",
+    "it": "Montanaro"
+   },
+   "team": [
+    {
+     "pokemonId": 95,
+     "level": 17,
+     "moves": [
+      "screech",
+      "tackle",
+      "bind"
+     ]
+    }
+   ]
+  }
+ ],
+ "17": [
+  {
+   "name": {
+    "en": "Bug Catcher",
+    "de": "Käfersammler",
+    "fr": "Scout",
+    "es": "Cazabichos",
+    "it": "Pigliamosche"
+   },
+   "team": [
+    {
+     "pokemonId": 13,
+     "level": 16,
+     "moves": [
+      "poison-sting",
+      "string-shot"
+     ]
+    },
+    {
+     "pokemonId": 10,
+     "level": 16,
+     "moves": [
+      "string-shot",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 13,
+     "level": 16,
+     "moves": [
+      "poison-sting",
+      "string-shot"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bug Catcher",
+    "de": "Käfersammler",
+    "fr": "Scout",
+    "es": "Cazabichos",
+    "it": "Pigliamosche"
+   },
+   "team": [
+    {
+     "pokemonId": 12,
+     "level": 20,
+     "moves": [
+      "poison-powder",
+      "stun-spore",
+      "sleep-powder",
+      "supersonic"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jr. Trainer♂",
+    "de": "Camper",
+    "fr": "Dresseur Jr♂",
+    "es": "Entrenador Jr. (Campista)",
+    "it": "Campeggiatore"
+   },
+   "team": [
+    {
+     "pokemonId": 21,
+     "level": 16,
+     "moves": [
+      "growl",
+      "peck",
+      "leer",
+      "fury-attack"
+     ]
+    },
+    {
+     "pokemonId": 20,
+     "level": 16,
+     "moves": [
+      "quick-attack",
+      "tackle",
+      "tail-whip",
+      "hyper-fang"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jr. Trainer♂",
+    "de": "Camper",
+    "fr": "Dresseur Jr♂",
+    "es": "Entrenador Jr. (Campista)",
+    "it": "Campeggiatore"
+   },
+   "team": [
+    {
+     "pokemonId": 70,
+     "level": 16,
+     "moves": [
+      "growth",
+      "vine-whip",
+      "wrap",
+      "poison-powder"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jr. Trainer♀",
+    "de": "Picknickerin",
+    "fr": "Dresseur Jr♀",
+    "es": "Entrenador Jr. (Dominguera)",
+    "it": "Picnic Girl"
+   },
+   "team": [
+    {
+     "pokemonId": 16,
+     "level": 16,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack"
+     ]
+    },
+    {
+     "pokemonId": 16,
+     "level": 16,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack"
+     ]
+    },
+    {
+     "pokemonId": 16,
+     "level": 16,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jr. Trainer♀",
+    "de": "Picknickerin",
+    "fr": "Dresseur Jr♀",
+    "es": "Entrenador Jr. (Dominguera)",
+    "it": "Picnic Girl"
+   },
+   "team": [
+    {
+     "pokemonId": 104,
+     "level": 20,
+     "moves": [
+      "growl",
+      "bone-club",
+      "tail-whip",
+      "headbutt"
+     ]
+    }
+   ]
+  }
+ ],
+ "18": [
+  {
+   "name": {
+    "en": "Youngster",
+    "de": "Knirps",
+    "fr": "Gamin",
+    "es": "Joven",
+    "it": "Marmocchio"
+   },
+   "team": [
+    {
+     "pokemonId": 32,
+     "level": 21,
+     "moves": [
+      "tackle",
+      "horn-attack",
+      "double-kick",
+      "poison-sting"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "Teenager"
+   },
+   "team": [
+    {
+     "pokemonId": 16,
+     "level": 18,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack"
+     ]
+    },
+    {
+     "pokemonId": 29,
+     "level": 18,
+     "moves": [
+      "tackle",
+      "scratch",
+      "double-kick",
+      "poison-sting"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "Teenager"
+   },
+   "team": [
+    {
+     "pokemonId": 39,
+     "level": 20,
+     "moves": [
+      "sing",
+      "pound",
+      "disable",
+      "defense-curl"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Sailor",
+    "de": "Matrose",
+    "fr": "Marin",
+    "es": "Marinero",
+    "it": "Marinaio"
+   },
+   "team": [
+    {
+     "pokemonId": 66,
+     "level": 18,
+     "moves": [
+      "karate-chop"
+     ]
+    },
+    {
+     "pokemonId": 90,
+     "level": 18,
+     "moves": [
+      "tackle",
+      "withdraw",
+      "supersonic"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Sailor",
+    "de": "Matrose",
+    "fr": "Marin",
+    "es": "Marinero",
+    "it": "Marinaio"
+   },
+   "team": [
+    {
+     "pokemonId": 66,
+     "level": 17,
+     "moves": [
+      "karate-chop"
+     ]
+    },
+    {
+     "pokemonId": 72,
+     "level": 17,
+     "moves": [
+      "acid",
+      "supersonic",
+      "wrap"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Sailor",
+    "de": "Matrose",
+    "fr": "Marin",
+    "es": "Marinero",
+    "it": "Marinaio"
+   },
+   "team": [
+    {
+     "pokemonId": 90,
+     "level": 21,
+     "moves": [
+      "tackle",
+      "withdraw",
+      "supersonic"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Sailor",
+    "de": "Matrose",
+    "fr": "Marin",
+    "es": "Marinero",
+    "it": "Marinaio"
+   },
+   "team": [
+    {
+     "pokemonId": 116,
+     "level": 17,
+     "moves": [
+      "bubble"
+     ]
+    },
+    {
+     "pokemonId": 90,
+     "level": 17,
+     "moves": [
+      "tackle",
+      "withdraw"
+     ]
+    },
+    {
+     "pokemonId": 72,
+     "level": 17,
+     "moves": [
+      "acid",
+      "supersonic",
+      "wrap"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Sailor",
+    "de": "Matrose",
+    "fr": "Marin",
+    "es": "Marinero",
+    "it": "Marinaio"
+   },
+   "team": [
+    {
+     "pokemonId": 72,
+     "level": 18,
+     "moves": [
+      "acid",
+      "supersonic",
+      "wrap",
+      "poison-sting"
+     ]
+    },
+    {
+     "pokemonId": 120,
+     "level": 18,
+     "moves": [
+      "tackle",
+      "water-gun"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Sailor",
+    "de": "Matrose",
+    "fr": "Marin",
+    "es": "Marinero",
+    "it": "Marinaio"
+   },
+   "team": [
+    {
+     "pokemonId": 116,
+     "level": 17,
+     "moves": [
+      "bubble"
+     ]
+    },
+    {
+     "pokemonId": 116,
+     "level": 17,
+     "moves": [
+      "bubble"
+     ]
+    },
+    {
+     "pokemonId": 116,
+     "level": 17,
+     "moves": [
+      "bubble"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Sailor",
+    "de": "Matrose",
+    "fr": "Marin",
+    "es": "Marinero",
+    "it": "Marinaio"
+   },
+   "team": [
+    {
+     "pokemonId": 66,
+     "level": 20,
+     "moves": [
+      "karate-chop",
+      "low-kick"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Sailor",
+    "de": "Matrose",
+    "fr": "Marin",
+    "es": "Marinero",
+    "it": "Marinaio"
+   },
+   "team": [
+    {
+     "pokemonId": 81,
+     "level": 24,
+     "moves": [
+      "tackle",
+      "sonic-boom"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Fisherman",
+    "de": "Angler",
+    "fr": "Pêcheur",
+    "es": "Pescador",
+    "it": "Pescatore"
+   },
+   "team": [
+    {
+     "pokemonId": 118,
+     "level": 17,
+     "moves": [
+      "peck",
+      "tail-whip"
+     ]
+    },
+    {
+     "pokemonId": 72,
+     "level": 17,
+     "moves": [
+      "acid",
+      "supersonic",
+      "wrap"
+     ]
+    },
+    {
+     "pokemonId": 118,
+     "level": 17,
+     "moves": [
+      "peck",
+      "tail-whip"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Fisherman",
+    "de": "Angler",
+    "fr": "Pêcheur",
+    "es": "Pescador",
+    "it": "Pescatore"
+   },
+   "team": [
+    {
+     "pokemonId": 72,
+     "level": 17,
+     "moves": [
+      "acid",
+      "supersonic",
+      "wrap"
+     ]
+    },
+    {
+     "pokemonId": 120,
+     "level": 17,
+     "moves": [
+      "tackle",
+      "water-gun"
+     ]
+    },
+    {
+     "pokemonId": 90,
+     "level": 17,
+     "moves": [
+      "tackle",
+      "withdraw"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocker",
+    "de": "Elektro-Musiker",
+    "fr": "Rocker",
+    "es": "Rockero",
+    "it": "Tecnico del suono"
+   },
+   "team": [
+    {
+     "pokemonId": 100,
+     "level": 20,
+     "moves": [
+      "screech",
+      "tackle",
+      "sonic-boom"
+     ]
+    },
+    {
+     "pokemonId": 100,
+     "level": 20,
+     "moves": [
+      "screech",
+      "tackle",
+      "sonic-boom"
+     ]
+    },
+    {
+     "pokemonId": 100,
+     "level": 20,
+     "moves": [
+      "screech",
+      "tackle",
+      "sonic-boom"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Major Bob",
+    "en": "Lt. Surge",
+    "fr": "Major Bob",
+    "es": "Teniente Surge",
+    "it": "Lt. Surge"
+   },
+   "levelCapId": 7,
+   "team": [
+    {
+     "pokemonId": 26,
+     "level": 28,
+     "moves": [
+      "thunderbolt",
+      "mega-punch",
+      "mega-kick",
+      "growl"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Gentleman",
+    "de": "Gentleman",
+    "fr": "Gentleman",
+    "es": "Caballero",
+    "it": "Gentiluomo"
+   },
+   "team": [
+    {
+     "pokemonId": 58,
+     "level": 18,
+     "moves": [
+      "bite",
+      "roar",
+      "ember"
+     ]
+    },
+    {
+     "pokemonId": 58,
+     "level": 18,
+     "moves": [
+      "bite",
+      "roar",
+      "ember"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Gentleman",
+    "de": "Gentleman",
+    "fr": "Gentleman",
+    "es": "Caballero",
+    "it": "Gentiluomo"
+   },
+   "team": [
+    {
+     "pokemonId": 32,
+     "level": 19,
+     "moves": [
+      "tackle",
+      "horn-attack",
+      "double-kick",
+      "poison-sting"
+     ]
+    },
+    {
+     "pokemonId": 29,
+     "level": 19,
+     "moves": [
+      "tackle",
+      "scratch",
+      "double-kick",
+      "poison-sting"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Gentleman",
+    "de": "Gentleman",
+    "fr": "Gentleman",
+    "es": "Caballero",
+    "it": "Gentiluomo"
+   },
+   "team": [
+    {
+     "pokemonId": 100,
+     "level": 22,
+     "moves": [
+      "screech",
+      "tackle",
+      "sonic-boom",
+      "self-destruct"
+     ]
+    },
+    {
+     "pokemonId": 81,
+     "level": 22,
+     "moves": [
+      "tackle",
+      "sonic-boom"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Gentleman",
+    "de": "Gentleman",
+    "fr": "Gentleman",
+    "es": "Caballero",
+    "it": "Gentiluomo"
+   },
+   "team": [
+    {
+     "pokemonId": 58,
+     "level": 17,
+     "moves": [
+      "bite",
+      "roar"
+     ]
+    },
+    {
+     "pokemonId": 77,
+     "level": 17,
+     "moves": [
+      "ember"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Rivale",
+    "en": "Rival",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
+   },
+   "levelCapId": 6,
+   "team": [
+    {
+     "pokemonId": 21,
+     "level": 19,
+     "moves": [
+      "growl",
+      "peck",
+      "leer",
+      "fury-attack"
+     ]
+    },
+    {
+     "pokemonId": 19,
+     "level": 16,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "quick-attack",
+      "hyper-fang"
+     ]
+    },
+    {
+     "pokemonId": 27,
+     "level": 18,
+     "moves": [
+      "scratch",
+      "sand-attack",
+      "slash"
+     ]
+    },
+    {
+     "pokemonId": 133,
+     "level": 20,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "sand-attack",
+      "growl"
+     ]
+    }
+   ]
+  }
+ ],
+ "2": [
+  {
+   "name": {
+    "de": "Rivale",
+    "en": "Rival",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
+   },
+   "levelCapId": 1,
+   "team": [
+    {
+     "pokemonId": 133,
+     "level": 5,
+     "moves": [
+      "tackle",
+      "tail-whip"
+     ]
+    }
+   ]
+  }
+ ],
+ "4": [
+  {
+   "name": {
+    "en": "Tamer",
+    "de": "Dompteur",
+    "fr": "Dompteur",
+    "es": "Domador",
+    "it": "Domatore"
+   },
+   "team": [
+    {
+     "pokemonId": 111,
+     "level": 43,
+     "moves": [
+      "horn-attack",
+      "stomp",
+      "tail-whip",
+      "fury-attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Tamer",
+    "de": "Dompteur",
+    "fr": "Dompteur",
+    "es": "Domador",
+    "it": "Domatore"
+   },
+   "team": [
+    {
+     "pokemonId": 24,
+     "level": 39,
+     "moves": [
+      "wrap",
+      "bite",
+      "glare",
+      "screech"
+     ]
+    },
+    {
+     "pokemonId": 128,
+     "level": 39,
+     "moves": [
+      "tackle",
+      "stomp",
+      "tail-whip",
+      "leer"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Blackbelt",
+    "de": "Schwarzgurt",
+    "fr": "Karatéka",
+    "es": "Karateka",
+    "it": "Cinturanera"
+   },
+   "team": [
+    {
+     "pokemonId": 66,
+     "level": 40,
+     "moves": [
+      "low-kick",
+      "leer",
+      "focus-energy",
+      "seismic-toss"
+     ]
+    },
+    {
+     "pokemonId": 67,
+     "level": 40,
+     "moves": [
+      "karate-chop",
+      "leer",
+      "low-kick",
+      "focus-energy"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Blackbelt",
+    "de": "Schwarzgurt",
+    "fr": "Karatéka",
+    "es": "Karateka",
+    "it": "Cinturanera"
+   },
+   "team": [
+    {
+     "pokemonId": 67,
+     "level": 43,
+     "moves": [
+      "karate-chop",
+      "leer",
+      "low-kick",
+      "focus-energy"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Blackbelt",
+    "de": "Schwarzgurt",
+    "fr": "Karatéka",
+    "es": "Karateka",
+    "it": "Cinturanera"
+   },
+   "team": [
+    {
+     "pokemonId": 67,
+     "level": 38,
+     "moves": [
+      "karate-chop",
+      "leer",
+      "low-kick",
+      "focus-energy"
+     ]
+    },
+    {
+     "pokemonId": 66,
+     "level": 38,
+     "moves": [
+      "karate-chop",
+      "low-kick",
+      "leer",
+      "focus-energy"
+     ]
+    },
+    {
+     "pokemonId": 67,
+     "level": 38,
+     "moves": [
+      "karate-chop",
+      "leer",
+      "low-kick",
+      "focus-energy"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Giovanni",
+    "en": "Giovanni",
+    "fr": "Giovanni",
+    "es": "Giovanni",
+    "it": "Giovanni"
+   },
+   "levelCapId": 16,
+   "team": [
+    {
+     "pokemonId": 51,
+     "level": 50,
+     "moves": [
+      "scratch",
+      "sand-attack",
+      "fissure",
+      "earthquake"
+     ]
+    },
+    {
+     "pokemonId": 53,
+     "level": 53,
+     "moves": [
+      "screech",
+      "double-team",
+      "fury-swipes",
+      "slash"
+     ]
+    },
+    {
+     "pokemonId": 31,
+     "level": 53,
+     "moves": [
+      "earthquake",
+      "tackle",
+      "thunder",
+      "double-kick"
+     ]
+    },
+    {
+     "pokemonId": 34,
+     "level": 55,
+     "moves": [
+      "earthquake",
+      "leer",
+      "thunder",
+      "double-kick"
+     ]
+    },
+    {
+     "pokemonId": 112,
+     "level": 55,
+     "moves": [
+      "rock-slide",
+      "tail-whip",
+      "horn-drill",
+      "earthquake"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Cooltrainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "Entrenador guay",
+    "it": "Fantallenatore"
+   },
+   "team": [
+    {
+     "pokemonId": 33,
+     "level": 39,
+     "moves": [
+      "double-kick",
+      "poison-sting",
+      "focus-energy",
+      "fury-attack"
+     ]
+    },
+    {
+     "pokemonId": 34,
+     "level": 39,
+     "moves": [
+      "poison-sting",
+      "tackle",
+      "thrash",
+      "double-kick"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Cooltrainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "Entrenador guay",
+    "it": "Fantallenatore"
+   },
+   "team": [
+    {
+     "pokemonId": 28,
+     "level": 39,
+     "moves": [
+      "scratch",
+      "slash",
+      "poison-sting",
+      "swift"
+     ]
+    },
+    {
+     "pokemonId": 51,
+     "level": 39,
+     "moves": [
+      "growl",
+      "scratch",
+      "sand-attack",
+      "slash"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Cooltrainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "Entrenador guay",
+    "it": "Fantallenatore"
+   },
+   "team": [
+    {
+     "pokemonId": 111,
+     "level": 43,
+     "moves": [
+      "horn-attack",
+      "stomp",
+      "tail-whip",
+      "fury-attack"
+     ]
+    }
+   ]
+  }
+ ],
+ "13": [
+  {
+   "name": {
+    "en": "Jr. Trainer♀",
+    "de": "Picknickerin",
+    "fr": "Dresseur Jr♀",
+    "es": "Entrenador Jr. (Dominguera)",
+    "it": "Picnic Girl"
+   },
+   "team": [
+    {
+     "pokemonId": 118,
+     "level": 19,
+     "moves": [
+      "peck",
+      "tail-whip",
+      "supersonic"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 116,
+     "level": 16,
+     "moves": [
+      "bubble"
+     ]
+    },
+    {
+     "pokemonId": 90,
+     "level": 16,
+     "moves": [
+      "tackle",
+      "withdraw"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Rivale",
+    "en": "Rival",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
+   },
+   "levelCapId": 4,
+   "team": [
+    {
+     "pokemonId": 21,
+     "level": 18,
+     "moves": [
+      "growl",
+      "peck",
+      "leer",
+      "fury-attack"
+     ]
+    },
+    {
+     "pokemonId": 27,
+     "level": 15,
+     "moves": [
+      "scratch",
+      "sand-attack"
+     ]
+    },
+    {
+     "pokemonId": 19,
+     "level": 15,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "quick-attack",
+      "hyper-fang"
+     ]
+    },
+    {
+     "pokemonId": 133,
+     "level": 17,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "sand-attack",
+      "growl"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 66,
+     "level": 17,
+     "moves": [
+      "karate-chop"
+     ]
+    },
+    {
+     "pokemonId": 96,
+     "level": 17,
+     "moves": [
+      "hypnosis",
+      "pound",
+      "disable",
+      "confusion"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Misty",
+    "en": "Misty",
+    "fr": "Ondine",
+    "es": "Misty",
+    "it": "Misty"
+   },
+   "levelCapId": 5,
+   "team": [
+    {
+     "pokemonId": 120,
+     "level": 18,
+     "moves": [
+      "tackle",
+      "water-gun"
+     ]
+    },
+    {
+     "pokemonId": 121,
+     "level": 21,
+     "moves": [
+      "harden",
+      "tackle",
+      "water-gun",
+      "bubble-beam"
+     ]
+    }
+   ]
+  }
+ ],
+ "19": [
+  {
+   "name": {
+    "en": "Youngster",
+    "de": "Knirps",
+    "fr": "Gamin",
+    "es": "Joven",
+    "it": "Marmocchio"
+   },
+   "team": [
+    {
+     "pokemonId": 23,
+     "level": 21,
+     "moves": [
+      "leer",
+      "wrap",
+      "poison-sting",
+      "bite"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Youngster",
+    "de": "Knirps",
+    "fr": "Gamin",
+    "es": "Joven",
+    "it": "Marmocchio"
+   },
+   "team": [
+    {
+     "pokemonId": 27,
+     "level": 19,
+     "moves": [
+      "scratch",
+      "sand-attack",
+      "slash"
+     ]
+    },
+    {
+     "pokemonId": 41,
+     "level": 19,
+     "moves": [
+      "leech-life",
+      "supersonic",
+      "bite"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Youngster",
+    "de": "Knirps",
+    "fr": "Gamin",
+    "es": "Joven",
+    "it": "Marmocchio"
+   },
+   "team": [
+    {
+     "pokemonId": 19,
+     "level": 17,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "quick-attack",
+      "hyper-fang"
+     ]
+    },
+    {
+     "pokemonId": 19,
+     "level": 17,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "quick-attack",
+      "hyper-fang"
+     ]
+    },
+    {
+     "pokemonId": 20,
+     "level": 17,
+     "moves": [
+      "quick-attack",
+      "tackle",
+      "tail-whip",
+      "hyper-fang"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Youngster",
+    "de": "Knirps",
+    "fr": "Gamin",
+    "es": "Joven",
+    "it": "Marmocchio"
+   },
+   "team": [
+    {
+     "pokemonId": 32,
+     "level": 18,
+     "moves": [
+      "tackle",
+      "horn-attack",
+      "double-kick",
+      "poison-sting"
+     ]
+    },
+    {
+     "pokemonId": 33,
+     "level": 18,
+     "moves": [
+      "horn-attack",
+      "leer",
+      "tackle",
+      "double-kick"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Engineer",
+    "de": "Elektriker",
+    "fr": "Mécano",
+    "es": "Mecánico",
+    "it": "Meccanico"
+   },
+   "team": [
+    {
+     "pokemonId": 81,
+     "level": 21,
+     "moves": [
+      "tackle",
+      "sonic-boom"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Engineer",
+    "de": "Elektriker",
+    "fr": "Mécano",
+    "es": "Mecánico",
+    "it": "Meccanico"
+   },
+   "team": [
+    {
+     "pokemonId": 81,
+     "level": 18,
+     "moves": [
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 81,
+     "level": 18,
+     "moves": [
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 82,
+     "level": 18,
+     "moves": [
+      "sonic-boom",
+      "tackle",
+      "thunder-shock"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Gambler",
+    "de": "Rollenspieler",
+    "fr": "Croupier",
+    "es": "Jugador",
+    "it": "Rischiatutto"
+   },
+   "team": [
+    {
+     "pokemonId": 60,
+     "level": 18,
+     "moves": [
+      "bubble",
+      "hypnosis"
+     ]
+    },
+    {
+     "pokemonId": 116,
+     "level": 18,
+     "moves": [
+      "bubble"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Gambler",
+    "de": "Rollenspieler",
+    "fr": "Croupier",
+    "es": "Jugador",
+    "it": "Rischiatutto"
+   },
+   "team": [
+    {
+     "pokemonId": 69,
+     "level": 18,
+     "moves": [
+      "vine-whip",
+      "wrap",
+      "poison-powder",
+      "sleep-powder"
+     ]
+    },
+    {
+     "pokemonId": 43,
+     "level": 18,
+     "moves": [
+      "absorb",
+      "poison-powder",
+      "stun-spore"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Gambler",
+    "de": "Rollenspieler",
+    "fr": "Croupier",
+    "es": "Jugador",
+    "it": "Rischiatutto"
+   },
+   "team": [
+    {
+     "pokemonId": 100,
+     "level": 18,
+     "moves": [
+      "screech",
+      "tackle",
+      "sonic-boom"
+     ]
+    },
+    {
+     "pokemonId": 81,
+     "level": 18,
+     "moves": [
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Gambler",
+    "de": "Rollenspieler",
+    "fr": "Croupier",
+    "es": "Jugador",
+    "it": "Rischiatutto"
+   },
+   "team": [
+    {
+     "pokemonId": 58,
+     "level": 18,
+     "moves": [
+      "bite",
+      "roar",
+      "ember"
+     ]
+    },
+    {
+     "pokemonId": 37,
+     "level": 18,
+     "moves": [
+      "ember",
+      "tail-whip",
+      "quick-attack"
+     ]
+    }
+   ]
+  }
+ ],
+ "21": [
+  {
+   "name": {
+    "en": "Youngster",
+    "de": "Knirps",
+    "fr": "Gamin",
+    "es": "Joven",
+    "it": "Marmocchio"
+   },
+   "team": [
+    {
+     "pokemonId": 27,
+     "level": 24,
+     "moves": [
+      "scratch",
+      "sand-attack",
+      "slash",
+      "fissure"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bug Catcher",
+    "de": "Käfersammler",
+    "fr": "Scout",
+    "es": "Cazabichos",
+    "it": "Pigliamosche"
+   },
+   "team": [
+    {
+     "pokemonId": 15,
+     "level": 19,
+     "moves": [
+      "fury-attack",
+      "focus-energy"
+     ]
+    },
+    {
+     "pokemonId": 15,
+     "level": 19,
+     "moves": [
+      "fury-attack",
+      "focus-energy"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bug Catcher",
+    "de": "Käfersammler",
+    "fr": "Scout",
+    "es": "Cazabichos",
+    "it": "Pigliamosche"
+   },
+   "team": [
+    {
+     "pokemonId": 10,
+     "level": 20,
+     "moves": [
+      "string-shot",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 13,
+     "level": 20,
+     "moves": [
+      "poison-sting",
+      "string-shot"
+     ]
+    },
+    {
+     "pokemonId": 48,
+     "level": 20,
+     "moves": [
+      "disable",
+      "tackle",
+      "supersonic",
+      "confusion"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jr. Trainer♂",
+    "de": "Camper",
+    "fr": "Dresseur Jr♂",
+    "es": "Entrenador Jr. (Campista)",
+    "it": "Campeggiatore"
+   },
+   "team": [
+    {
+     "pokemonId": 19,
+     "level": 19,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "quick-attack",
+      "hyper-fang"
+     ]
+    },
+    {
+     "pokemonId": 50,
+     "level": 19,
+     "moves": [
+      "scratch",
+      "growl",
+      "dig"
+     ]
+    },
+    {
+     "pokemonId": 23,
+     "level": 19,
+     "moves": [
+      "leer",
+      "wrap",
+      "poison-sting",
+      "bite"
+     ]
+    },
+    {
+     "pokemonId": 27,
+     "level": 19,
+     "moves": [
+      "scratch",
+      "sand-attack",
+      "slash"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jr. Trainer♀",
+    "de": "Picknickerin",
+    "fr": "Dresseur Jr♀",
+    "es": "Entrenador Jr. (Dominguera)",
+    "it": "Picnic Girl"
+   },
+   "team": [
+    {
+     "pokemonId": 43,
+     "level": 18,
+     "moves": [
+      "absorb",
+      "poison-powder",
+      "stun-spore"
+     ]
+    },
+    {
+     "pokemonId": 69,
+     "level": 18,
+     "moves": [
+      "vine-whip",
+      "wrap",
+      "poison-powder",
+      "sleep-powder"
+     ]
+    },
+    {
+     "pokemonId": 43,
+     "level": 18,
+     "moves": [
+      "absorb",
+      "poison-powder",
+      "stun-spore"
+     ]
+    },
+    {
+     "pokemonId": 69,
+     "level": 18,
+     "moves": [
+      "vine-whip",
+      "wrap",
+      "poison-powder",
+      "sleep-powder"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jr. Trainer♀",
+    "de": "Picknickerin",
+    "fr": "Dresseur Jr♀",
+    "es": "Entrenador Jr. (Dominguera)",
+    "it": "Picnic Girl"
+   },
+   "team": [
+    {
+     "pokemonId": 52,
+     "level": 23,
+     "moves": [
+      "growl",
+      "scratch",
+      "bite",
+      "pay-day"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Hiker",
+    "de": "Wanderer",
+    "fr": "Montagnard",
+    "es": "Montañero",
+    "it": "Montanaro"
+   },
+   "team": [
+    {
+     "pokemonId": 74,
+     "level": 21,
+     "moves": [
+      "tackle",
+      "defense-curl",
+      "rock-throw",
+      "self-destruct"
+     ]
+    },
+    {
+     "pokemonId": 95,
+     "level": 21,
+     "moves": [
+      "screech",
+      "tackle",
+      "bind",
+      "rock-throw"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Hiker",
+    "de": "Wanderer",
+    "fr": "Montagnard",
+    "es": "Montañero",
+    "it": "Montanaro"
+   },
+   "team": [
+    {
+     "pokemonId": 74,
+     "level": 20,
+     "moves": [
+      "tackle",
+      "defense-curl",
+      "rock-throw"
+     ]
+    },
+    {
+     "pokemonId": 66,
+     "level": 20,
+     "moves": [
+      "karate-chop",
+      "low-kick"
+     ]
+    },
+    {
+     "pokemonId": 74,
+     "level": 20,
+     "moves": [
+      "tackle",
+      "defense-curl",
+      "rock-throw"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Hiker",
+    "de": "Wanderer",
+    "fr": "Montagnard",
+    "es": "Montañero",
+    "it": "Montanaro"
+   },
+   "team": [
+    {
+     "pokemonId": 66,
+     "level": 20,
+     "moves": [
+      "karate-chop",
+      "low-kick"
+     ]
+    },
+    {
+     "pokemonId": 95,
+     "level": 20,
+     "moves": [
+      "screech",
+      "tackle",
+      "bind",
+      "rock-throw"
+     ]
+    }
+   ]
+  }
+ ],
+ "22": [
+  {
+   "name": {
+    "en": "Jr. Trainer♀",
+    "de": "Picknickerin",
+    "fr": "Dresseur Jr♀",
+    "es": "Entrenador Jr. (Dominguera)",
+    "it": "Picnic Girl"
+   },
+   "team": [
+    {
+     "pokemonId": 39,
+     "level": 20,
+     "moves": [
+      "sing",
+      "pound",
+      "disable",
+      "defense-curl"
+     ]
+    },
+    {
+     "pokemonId": 35,
+     "level": 20,
+     "moves": [
+      "growl",
+      "pound",
+      "sing",
+      "double-slap"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jr. Trainer♀",
+    "de": "Picknickerin",
+    "fr": "Dresseur Jr♀",
+    "es": "Entrenador Jr. (Dominguera)",
+    "it": "Picnic Girl"
+   },
+   "team": [
+    {
+     "pokemonId": 16,
+     "level": 21,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    },
+    {
+     "pokemonId": 17,
+     "level": 21,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "PokéManiac",
+    "de": "Pokémaniac",
+    "fr": "Pokémaniac",
+    "es": "Pokémaníaco",
+    "it": "Pokéfanatico"
+   },
+   "team": [
+    {
+     "pokemonId": 111,
+     "level": 30,
+     "moves": [
+      "horn-attack",
+      "stomp"
+     ]
+    },
+    {
+     "pokemonId": 108,
+     "level": 30,
+     "moves": [
+      "wrap",
+      "stomp",
+      "disable",
+      "defense-curl"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "PokéManiac",
+    "de": "Pokémaniac",
+    "fr": "Pokémaniac",
+    "es": "Pokémaníaco",
+    "it": "Pokéfanatico"
+   },
+   "team": [
+    {
+     "pokemonId": 104,
+     "level": 20,
+     "moves": [
+      "growl",
+      "bone-club",
+      "tail-whip",
+      "headbutt"
+     ]
+    },
+    {
+     "pokemonId": 79,
+     "level": 20,
+     "moves": [
+      "confusion",
+      "disable"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Hiker",
+    "de": "Wanderer",
+    "fr": "Montagnard",
+    "es": "Montañero",
+    "it": "Montanaro"
+   },
+   "team": [
+    {
+     "pokemonId": 74,
+     "level": 21,
+     "moves": [
+      "tackle",
+      "defense-curl",
+      "rock-throw",
+      "self-destruct"
+     ]
+    },
+    {
+     "pokemonId": 95,
+     "level": 21,
+     "moves": [
+      "screech",
+      "tackle",
+      "bind",
+      "rock-throw"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Hiker",
+    "de": "Wanderer",
+    "fr": "Montagnard",
+    "es": "Montañero",
+    "it": "Montanaro"
+   },
+   "team": [
+    {
+     "pokemonId": 95,
+     "level": 19,
+     "moves": [
+      "screech",
+      "tackle",
+      "bind",
+      "rock-throw"
+     ]
+    },
+    {
+     "pokemonId": 75,
+     "level": 19,
+     "moves": [
+      "defense-curl",
+      "tackle",
+      "rock-throw"
+     ]
+    }
+   ]
+  }
+ ],
+ "23": [
+  {
+   "name": {
+    "en": "Jr. Trainer♀",
+    "de": "Picknickerin",
+    "fr": "Dresseur Jr♀",
+    "es": "Entrenador Jr. (Dominguera)",
+    "it": "Picnic Girl"
+   },
+   "team": [
+    {
+     "pokemonId": 39,
+     "level": 21,
+     "moves": [
+      "sing",
+      "pound",
+      "disable",
+      "defense-curl"
+     ]
+    },
+    {
+     "pokemonId": 16,
+     "level": 21,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    },
+    {
+     "pokemonId": 52,
+     "level": 21,
+     "moves": [
+      "growl",
+      "scratch",
+      "bite",
+      "pay-day"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jr. Trainer♀",
+    "de": "Picknickerin",
+    "fr": "Dresseur Jr♀",
+    "es": "Entrenador Jr. (Dominguera)",
+    "it": "Picnic Girl"
+   },
+   "team": [
+    {
+     "pokemonId": 43,
+     "level": 22,
+     "moves": [
+      "absorb",
+      "poison-powder",
+      "stun-spore",
+      "sleep-powder"
+     ]
+    },
+    {
+     "pokemonId": 1,
+     "level": 22,
+     "moves": [
+      "tackle",
+      "leech-seed",
+      "vine-whip",
+      "poison-powder"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jr. Trainer♀",
+    "de": "Picknickerin",
+    "fr": "Dresseur Jr♀",
+    "es": "Entrenador Jr. (Dominguera)",
+    "it": "Picnic Girl"
+   },
+   "team": [
+    {
+     "pokemonId": 69,
+     "level": 22,
+     "moves": [
+      "wrap",
+      "poison-powder",
+      "sleep-powder",
+      "stun-spore"
+     ]
+    },
+    {
+     "pokemonId": 35,
+     "level": 22,
+     "moves": [
+      "growl",
+      "pound",
+      "sing",
+      "double-slap"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jr. Trainer♀",
+    "de": "Picknickerin",
+    "fr": "Dresseur Jr♀",
+    "es": "Entrenador Jr. (Dominguera)",
+    "it": "Picnic Girl"
+   },
+   "team": [
+    {
+     "pokemonId": 52,
+     "level": 20,
+     "moves": [
+      "growl",
+      "scratch",
+      "bite",
+      "pay-day"
+     ]
+    },
+    {
+     "pokemonId": 43,
+     "level": 20,
+     "moves": [
+      "absorb",
+      "poison-powder",
+      "stun-spore",
+      "sleep-powder"
+     ]
+    },
+    {
+     "pokemonId": 16,
+     "level": 20,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jr. Trainer♀",
+    "de": "Picknickerin",
+    "fr": "Dresseur Jr♀",
+    "es": "Entrenador Jr. (Dominguera)",
+    "it": "Picnic Girl"
+   },
+   "team": [
+    {
+     "pokemonId": 16,
+     "level": 19,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    },
+    {
+     "pokemonId": 19,
+     "level": 19,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "quick-attack",
+      "hyper-fang"
+     ]
+    },
+    {
+     "pokemonId": 19,
+     "level": 19,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "quick-attack",
+      "hyper-fang"
+     ]
+    },
+    {
+     "pokemonId": 69,
+     "level": 19,
+     "moves": [
+      "vine-whip",
+      "wrap",
+      "poison-powder",
+      "sleep-powder"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "PokéManiac",
+    "de": "Pokémaniac",
+    "fr": "Pokémaniac",
+    "es": "Pokémaníaco",
+    "it": "Pokéfanatico"
+   },
+   "team": [
+    {
+     "pokemonId": 79,
+     "level": 20,
+     "moves": [
+      "confusion",
+      "disable"
+     ]
+    },
+    {
+     "pokemonId": 79,
+     "level": 20,
+     "moves": [
+      "confusion",
+      "disable"
+     ]
+    },
+    {
+     "pokemonId": 79,
+     "level": 20,
+     "moves": [
+      "confusion",
+      "disable"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "PokéManiac",
+    "de": "Pokémaniac",
+    "fr": "Pokémaniac",
+    "es": "Pokémaníaco",
+    "it": "Pokéfanatico"
+   },
+   "team": [
+    {
+     "pokemonId": 4,
+     "level": 22,
+     "moves": [
+      "scratch",
+      "ember",
+      "leer",
+      "rage"
+     ]
+    },
+    {
+     "pokemonId": 104,
+     "level": 22,
+     "moves": [
+      "growl",
+      "bone-club",
+      "tail-whip",
+      "headbutt"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "PokéManiac",
+    "de": "Pokémaniac",
+    "fr": "Pokémaniac",
+    "es": "Pokémaníaco",
+    "it": "Pokéfanatico"
+   },
+   "team": [
+    {
+     "pokemonId": 79,
+     "level": 25,
+     "moves": [
+      "confusion",
+      "disable",
+      "headbutt"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "PokéManiac",
+    "de": "Pokémaniac",
+    "fr": "Pokémaniac",
+    "es": "Pokémaníaco",
+    "it": "Pokéfanatico"
+   },
+   "team": [
+    {
+     "pokemonId": 104,
+     "level": 23,
+     "moves": [
+      "growl",
+      "bone-club",
+      "tail-whip",
+      "headbutt"
+     ]
+    },
+    {
+     "pokemonId": 79,
+     "level": 23,
+     "moves": [
+      "confusion",
+      "disable",
+      "headbutt"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Hiker",
+    "de": "Wanderer",
+    "fr": "Montagnard",
+    "es": "Montañero",
+    "it": "Montanaro"
+   },
+   "team": [
+    {
+     "pokemonId": 74,
+     "level": 21,
+     "moves": [
+      "tackle",
+      "defense-curl",
+      "rock-throw",
+      "self-destruct"
+     ]
+    },
+    {
+     "pokemonId": 74,
+     "level": 21,
+     "moves": [
+      "tackle",
+      "defense-curl",
+      "rock-throw",
+      "self-destruct"
+     ]
+    },
+    {
+     "pokemonId": 75,
+     "level": 21,
+     "moves": [
+      "defense-curl",
+      "tackle",
+      "rock-throw",
+      "self-destruct"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Hiker",
+    "de": "Wanderer",
+    "fr": "Montagnard",
+    "es": "Montañero",
+    "it": "Montanaro"
+   },
+   "team": [
+    {
+     "pokemonId": 74,
+     "level": 25,
+     "moves": [
+      "tackle",
+      "defense-curl",
+      "rock-throw",
+      "self-destruct"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Hiker",
+    "de": "Wanderer",
+    "fr": "Montagnard",
+    "es": "Montañero",
+    "it": "Montanaro"
+   },
+   "team": [
+    {
+     "pokemonId": 74,
+     "level": 19,
+     "moves": [
+      "tackle",
+      "defense-curl",
+      "rock-throw"
+     ]
+    },
+    {
+     "pokemonId": 66,
+     "level": 19,
+     "moves": [
+      "karate-chop"
+     ]
+    },
+    {
+     "pokemonId": 74,
+     "level": 19,
+     "moves": [
+      "tackle",
+      "defense-curl",
+      "rock-throw"
+     ]
+    },
+    {
+     "pokemonId": 74,
+     "level": 19,
+     "moves": [
+      "tackle",
+      "defense-curl",
+      "rock-throw"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Hiker",
+    "de": "Wanderer",
+    "fr": "Montagnard",
+    "es": "Montañero",
+    "it": "Montanaro"
+   },
+   "team": [
+    {
+     "pokemonId": 95,
+     "level": 20,
+     "moves": [
+      "screech",
+      "tackle",
+      "bind",
+      "rock-throw"
+     ]
+    },
+    {
+     "pokemonId": 95,
+     "level": 20,
+     "moves": [
+      "screech",
+      "tackle",
+      "bind",
+      "rock-throw"
+     ]
+    },
+    {
+     "pokemonId": 74,
+     "level": 20,
+     "moves": [
+      "tackle",
+      "defense-curl",
+      "rock-throw"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Hiker",
+    "de": "Wanderer",
+    "fr": "Montagnard",
+    "es": "Montañero",
+    "it": "Montanaro"
+   },
+   "team": [
+    {
+     "pokemonId": 74,
+     "level": 21,
+     "moves": [
+      "tackle",
+      "defense-curl",
+      "rock-throw",
+      "self-destruct"
+     ]
+    },
+    {
+     "pokemonId": 75,
+     "level": 21,
+     "moves": [
+      "defense-curl",
+      "tackle",
+      "rock-throw",
+      "self-destruct"
+     ]
+    }
+   ]
+  }
+ ],
+ "24": [
+  {
+   "name": {
+    "de": "Rivale",
+    "en": "Rival",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
+   },
+   "levelCapId": 8,
+   "team": [
+    {
+     "pokemonId": 22,
+     "level": 25,
+     "moves": [
+      "leer",
+      "peck",
+      "fury-attack",
+      "mirror-move"
+     ]
+    },
+    {
+     "pokemonId": 90,
+     "level": 23,
+     "moves": [
+      "tackle",
+      "withdraw",
+      "supersonic",
+      "clamp"
+     ]
+    },
+    {
+     "pokemonId": 37,
+     "level": 22,
+     "moves": [
+      "ember",
+      "tail-whip",
+      "quick-attack",
+      "roar"
+     ]
+    },
+    {
+     "pokemonId": 27,
+     "level": 20,
+     "moves": [
+      "scratch",
+      "sand-attack",
+      "slash"
+     ]
+    },
+    {
+     "pokemonId": 133,
+     "level": 25,
+     "moves": [
+      "tail-whip",
+      "sand-attack",
+      "growl",
+      "quick-attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Rivale",
+    "en": "Rival",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
+   },
+   "levelCapId": 8,
+   "team": [
+    {
+     "pokemonId": 22,
+     "level": 25,
+     "moves": [
+      "leer",
+      "peck",
+      "fury-attack",
+      "mirror-move"
+     ]
+    },
+    {
+     "pokemonId": 81,
+     "level": 23,
+     "moves": [
+      "tackle",
+      "sonic-boom"
+     ]
+    },
+    {
+     "pokemonId": 90,
+     "level": 22,
+     "moves": [
+      "tackle",
+      "withdraw",
+      "supersonic"
+     ]
+    },
+    {
+     "pokemonId": 27,
+     "level": 20,
+     "moves": [
+      "scratch",
+      "sand-attack",
+      "slash"
+     ]
+    },
+    {
+     "pokemonId": 133,
+     "level": 25,
+     "moves": [
+      "tail-whip",
+      "sand-attack",
+      "growl",
+      "quick-attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Rivale",
+    "en": "Rival",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
+   },
+   "levelCapId": 8,
+   "team": [
+    {
+     "pokemonId": 22,
+     "level": 25,
+     "moves": [
+      "leer",
+      "peck",
+      "fury-attack",
+      "mirror-move"
+     ]
+    },
+    {
+     "pokemonId": 37,
+     "level": 23,
+     "moves": [
+      "ember",
+      "tail-whip",
+      "quick-attack",
+      "roar"
+     ]
+    },
+    {
+     "pokemonId": 81,
+     "level": 22,
+     "moves": [
+      "tackle",
+      "sonic-boom"
+     ]
+    },
+    {
+     "pokemonId": 27,
+     "level": 20,
+     "moves": [
+      "scratch",
+      "sand-attack",
+      "slash"
+     ]
+    },
+    {
+     "pokemonId": 133,
+     "level": 25,
+     "moves": [
+      "tail-whip",
+      "sand-attack",
+      "growl",
+      "quick-attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Channeler",
+    "de": "Exorzistin",
+    "fr": "Exorciste",
+    "es": "Exorcista",
+    "it": "Medium"
+   },
+   "team": [
+    {
+     "pokemonId": 92,
+     "level": 23,
+     "moves": [
+      "confuse-ray",
+      "lick",
+      "night-shade"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Channeler",
+    "de": "Exorzistin",
+    "fr": "Exorciste",
+    "es": "Exorcista",
+    "it": "Medium"
+   },
+   "team": [
+    {
+     "pokemonId": 92,
+     "level": 24,
+     "moves": [
+      "confuse-ray",
+      "lick",
+      "night-shade"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Channeler",
+    "de": "Exorzistin",
+    "fr": "Exorciste",
+    "es": "Exorcista",
+    "it": "Medium"
+   },
+   "team": [
+    {
+     "pokemonId": 92,
+     "level": 22,
+     "moves": [
+      "confuse-ray",
+      "lick",
+      "night-shade"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Channeler",
+    "de": "Exorzistin",
+    "fr": "Exorciste",
+    "es": "Exorcista",
+    "it": "Medium"
+   },
+   "team": [
+    {
+     "pokemonId": 92,
+     "level": 24,
+     "moves": [
+      "confuse-ray",
+      "lick",
+      "night-shade"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Channeler",
+    "de": "Exorzistin",
+    "fr": "Exorciste",
+    "es": "Exorcista",
+    "it": "Medium"
+   },
+   "team": [
+    {
+     "pokemonId": 92,
+     "level": 23,
+     "moves": [
+      "confuse-ray",
+      "lick",
+      "night-shade"
+     ]
+    },
+    {
+     "pokemonId": 92,
+     "level": 23,
+     "moves": [
+      "confuse-ray",
+      "lick",
+      "night-shade"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Channeler",
+    "de": "Exorzistin",
+    "fr": "Exorciste",
+    "es": "Exorcista",
+    "it": "Medium"
+   },
+   "team": [
+    {
+     "pokemonId": 92,
+     "level": 22,
+     "moves": [
+      "confuse-ray",
+      "lick",
+      "night-shade"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Channeler",
+    "de": "Exorzistin",
+    "fr": "Exorciste",
+    "es": "Exorcista",
+    "it": "Medium"
+   },
+   "team": [
+    {
+     "pokemonId": 93,
+     "level": 23,
+     "moves": [
+      "confuse-ray",
+      "lick",
+      "night-shade"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Channeler",
+    "de": "Exorzistin",
+    "fr": "Exorciste",
+    "es": "Exorcista",
+    "it": "Medium"
+   },
+   "team": [
+    {
+     "pokemonId": 92,
+     "level": 22,
+     "moves": [
+      "confuse-ray",
+      "lick",
+      "night-shade"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Channeler",
+    "de": "Exorzistin",
+    "fr": "Exorciste",
+    "es": "Exorcista",
+    "it": "Medium"
+   },
+   "team": [
+    {
+     "pokemonId": 92,
+     "level": 24,
+     "moves": [
+      "confuse-ray",
+      "lick",
+      "night-shade"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Channeler",
+    "de": "Exorzistin",
+    "fr": "Exorciste",
+    "es": "Exorcista",
+    "it": "Medium"
+   },
+   "team": [
+    {
+     "pokemonId": 93,
+     "level": 22,
+     "moves": [
+      "confuse-ray",
+      "lick",
+      "night-shade"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Channeler",
+    "de": "Exorzistin",
+    "fr": "Exorciste",
+    "es": "Exorcista",
+    "it": "Medium"
+   },
+   "team": [
+    {
+     "pokemonId": 92,
+     "level": 22,
+     "moves": [
+      "confuse-ray",
+      "lick",
+      "night-shade"
+     ]
+    },
+    {
+     "pokemonId": 92,
+     "level": 22,
+     "moves": [
+      "confuse-ray",
+      "lick",
+      "night-shade"
+     ]
+    },
+    {
+     "pokemonId": 92,
+     "level": 22,
+     "moves": [
+      "confuse-ray",
+      "lick",
+      "night-shade"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Channeler",
+    "de": "Exorzistin",
+    "fr": "Exorciste",
+    "es": "Exorcista",
+    "it": "Medium"
+   },
+   "team": [
+    {
+     "pokemonId": 92,
+     "level": 24,
+     "moves": [
+      "confuse-ray",
+      "lick",
+      "night-shade"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Channeler",
+    "de": "Exorzistin",
+    "fr": "Exorciste",
+    "es": "Exorcista",
+    "it": "Medium"
+   },
+   "team": [
+    {
+     "pokemonId": 92,
+     "level": 24,
+     "moves": [
+      "confuse-ray",
+      "lick",
+      "night-shade"
+     ]
+    }
+   ]
+  }
+ ],
+ "25": [
+  {
+   "name": {
+    "en": "Jr. Trainer♂",
+    "de": "Camper",
+    "fr": "Dresseur Jr♂",
+    "es": "Entrenador Jr. (Campista)",
+    "it": "Campeggiatore"
+   },
+   "team": [
+    {
+     "pokemonId": 32,
+     "level": 29,
+     "moves": [
+      "horn-attack",
+      "double-kick",
+      "poison-sting",
+      "focus-energy"
+     ]
+    },
+    {
+     "pokemonId": 33,
+     "level": 29,
+     "moves": [
+      "tackle",
+      "double-kick",
+      "poison-sting",
+      "focus-energy"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Fisherman",
+    "de": "Angler",
+    "fr": "Pêcheur",
+    "es": "Pescador",
+    "it": "Pescatore"
+   },
+   "team": [
+    {
+     "pokemonId": 118,
+     "level": 22,
+     "moves": [
+      "peck",
+      "tail-whip",
+      "supersonic"
+     ]
+    },
+    {
+     "pokemonId": 60,
+     "level": 22,
+     "moves": [
+      "bubble",
+      "hypnosis",
+      "water-gun"
+     ]
+    },
+    {
+     "pokemonId": 118,
+     "level": 22,
+     "moves": [
+      "peck",
+      "tail-whip",
+      "supersonic"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Fisherman",
+    "de": "Angler",
+    "fr": "Pêcheur",
+    "es": "Pescador",
+    "it": "Pescatore"
+   },
+   "team": [
+    {
+     "pokemonId": 72,
+     "level": 24,
+     "moves": [
+      "supersonic",
+      "wrap",
+      "poison-sting",
+      "water-gun"
+     ]
+    },
+    {
+     "pokemonId": 118,
+     "level": 24,
+     "moves": [
+      "peck",
+      "tail-whip",
+      "supersonic",
+      "horn-attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Fisherman",
+    "de": "Angler",
+    "fr": "Pêcheur",
+    "es": "Pescador",
+    "it": "Pescatore"
+   },
+   "team": [
+    {
+     "pokemonId": 118,
+     "level": 27,
+     "moves": [
+      "peck",
+      "tail-whip",
+      "supersonic",
+      "horn-attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Fisherman",
+    "de": "Angler",
+    "fr": "Pêcheur",
+    "es": "Pescador",
+    "it": "Pescatore"
+   },
+   "team": [
+    {
+     "pokemonId": 60,
+     "level": 21,
+     "moves": [
+      "bubble",
+      "hypnosis",
+      "water-gun"
+     ]
+    },
+    {
+     "pokemonId": 90,
+     "level": 21,
+     "moves": [
+      "tackle",
+      "withdraw",
+      "supersonic"
+     ]
+    },
+    {
+     "pokemonId": 118,
+     "level": 21,
+     "moves": [
+      "peck",
+      "tail-whip",
+      "supersonic"
+     ]
+    },
+    {
+     "pokemonId": 116,
+     "level": 21,
+     "moves": [
+      "bubble",
+      "smokescreen"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Fisherman",
+    "de": "Angler",
+    "fr": "Pêcheur",
+    "es": "Pescador",
+    "it": "Pescatore"
+   },
+   "team": [
+    {
+     "pokemonId": 129,
+     "level": 24,
+     "moves": [
+      "splash",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 129,
+     "level": 24,
+     "moves": [
+      "splash",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocker",
+    "de": "Elektro-Musiker",
+    "fr": "Rocker",
+    "es": "Rockero",
+    "it": "Tecnico del suono"
+   },
+   "team": [
+    {
+     "pokemonId": 100,
+     "level": 29,
+     "moves": [
+      "tackle",
+      "sonic-boom",
+      "self-destruct",
+      "light-screen"
+     ]
+    },
+    {
+     "pokemonId": 101,
+     "level": 29,
+     "moves": [
+      "sonic-boom",
+      "tackle",
+      "self-destruct",
+      "light-screen"
+     ]
+    }
+   ]
+  }
+ ],
+ "27": [
+  {
+   "name": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "Teenager"
+   },
+   "team": [
+    {
+     "pokemonId": 29,
+     "level": 23,
+     "moves": [
+      "scratch",
+      "double-kick",
+      "poison-sting",
+      "tail-whip"
+     ]
+    },
+    {
+     "pokemonId": 30,
+     "level": 23,
+     "moves": [
+      "scratch",
+      "tackle",
+      "double-kick",
+      "poison-sting"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "Teenager"
+   },
+   "team": [
+    {
+     "pokemonId": 52,
+     "level": 24,
+     "moves": [
+      "scratch",
+      "bite",
+      "pay-day",
+      "screech"
+     ]
+    },
+    {
+     "pokemonId": 52,
+     "level": 24,
+     "moves": [
+      "scratch",
+      "bite",
+      "pay-day",
+      "screech"
+     ]
+    },
+    {
+     "pokemonId": 52,
+     "level": 24,
+     "moves": [
+      "scratch",
+      "bite",
+      "pay-day",
+      "screech"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "Teenager"
+   },
+   "team": [
+    {
+     "pokemonId": 16,
+     "level": 19,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    },
+    {
+     "pokemonId": 19,
+     "level": 19,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "quick-attack",
+      "hyper-fang"
+     ]
+    },
+    {
+     "pokemonId": 29,
+     "level": 19,
+     "moves": [
+      "tackle",
+      "scratch",
+      "double-kick",
+      "poison-sting"
+     ]
+    },
+    {
+     "pokemonId": 52,
+     "level": 19,
+     "moves": [
+      "growl",
+      "scratch",
+      "bite",
+      "pay-day"
+     ]
+    },
+    {
+     "pokemonId": 32,
+     "level": 19,
+     "moves": [
+      "tackle",
+      "horn-attack",
+      "double-kick",
+      "poison-sting"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "Teenager"
+   },
+   "team": [
+    {
+     "pokemonId": 35,
+     "level": 22,
+     "moves": [
+      "growl",
+      "pound",
+      "sing",
+      "double-slap"
+     ]
+    },
+    {
+     "pokemonId": 35,
+     "level": 22,
+     "moves": [
+      "growl",
+      "pound",
+      "sing",
+      "double-slap"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Super Nerd",
+    "de": "Tüftler",
+    "fr": "Intello",
+    "es": "Súper necio",
+    "it": "Cervellone"
+   },
+   "team": [
+    {
+     "pokemonId": 100,
+     "level": 20,
+     "moves": [
+      "screech",
+      "tackle",
+      "sonic-boom"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 20,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 100,
+     "level": 20,
+     "moves": [
+      "screech",
+      "tackle",
+      "sonic-boom"
+     ]
+    },
+    {
+     "pokemonId": 81,
+     "level": 20,
+     "moves": [
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Super Nerd",
+    "de": "Tüftler",
+    "fr": "Intello",
+    "es": "Súper necio",
+    "it": "Cervellone"
+   },
+   "team": [
+    {
+     "pokemonId": 88,
+     "level": 22,
+     "moves": [
+      "disable",
+      "pound"
+     ]
+    },
+    {
+     "pokemonId": 89,
+     "level": 22,
+     "moves": [
+      "disable",
+      "poison-gas",
+      "pound"
+     ]
+    },
+    {
+     "pokemonId": 88,
+     "level": 22,
+     "moves": [
+      "disable",
+      "pound"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Super Nerd",
+    "de": "Tüftler",
+    "fr": "Intello",
+    "es": "Súper necio",
+    "it": "Cervellone"
+   },
+   "team": [
+    {
+     "pokemonId": 109,
+     "level": 26,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Gambler",
+    "de": "Rollenspieler",
+    "fr": "Croupier",
+    "es": "Jugador",
+    "it": "Rischiatutto"
+   },
+   "team": [
+    {
+     "pokemonId": 60,
+     "level": 22,
+     "moves": [
+      "bubble",
+      "hypnosis",
+      "water-gun"
+     ]
+    },
+    {
+     "pokemonId": 60,
+     "level": 22,
+     "moves": [
+      "bubble",
+      "hypnosis",
+      "water-gun"
+     ]
+    },
+    {
+     "pokemonId": 61,
+     "level": 22,
+     "moves": [
+      "bubble",
+      "hypnosis",
+      "water-gun"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Gambler",
+    "de": "Rollenspieler",
+    "fr": "Croupier",
+    "es": "Jugador",
+    "it": "Rischiatutto"
+   },
+   "team": [
+    {
+     "pokemonId": 58,
+     "level": 24,
+     "moves": [
+      "bite",
+      "roar",
+      "ember",
+      "leer"
+     ]
+    },
+    {
+     "pokemonId": 37,
+     "level": 24,
+     "moves": [
+      "ember",
+      "tail-whip",
+      "quick-attack",
+      "roar"
+     ]
+    }
+   ]
+  }
+ ],
+ "29": [
+  {
+   "name": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "Teenager"
+   },
+   "team": [
+    {
+     "pokemonId": 69,
+     "level": 23,
+     "moves": [
+      "wrap",
+      "poison-powder",
+      "sleep-powder",
+      "stun-spore"
+     ]
+    },
+    {
+     "pokemonId": 70,
+     "level": 23,
+     "moves": [
+      "wrap",
+      "poison-powder",
+      "sleep-powder",
+      "stun-spore"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lass",
+    "de": "Göre",
+    "fr": "Fillette",
+    "es": "Chica",
+    "it": "Teenager"
+   },
+   "team": [
+    {
+     "pokemonId": 43,
+     "level": 23,
+     "moves": [
+      "absorb",
+      "poison-powder",
+      "stun-spore",
+      "sleep-powder"
+     ]
+    },
+    {
+     "pokemonId": 44,
+     "level": 23,
+     "moves": [
+      "absorb",
+      "poison-powder",
+      "stun-spore",
+      "sleep-powder"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jr. Trainer♀",
+    "de": "Picknickerin",
+    "fr": "Dresseur Jr♀",
+    "es": "Entrenador Jr. (Dominguera)",
+    "it": "Picnic Girl"
+   },
+   "team": [
+    {
+     "pokemonId": 1,
+     "level": 24,
+     "moves": [
+      "tackle",
+      "leech-seed",
+      "vine-whip",
+      "poison-powder"
+     ]
+    },
+    {
+     "pokemonId": 2,
+     "level": 24,
+     "moves": [
+      "leech-seed",
+      "tackle",
+      "vine-whip",
+      "poison-powder"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Beauty",
+    "de": "Schönheit",
+    "fr": "Canon",
+    "es": "Bella",
+    "it": "Bellezza"
+   },
+   "team": [
+    {
+     "pokemonId": 43,
+     "level": 21,
+     "moves": [
+      "absorb",
+      "poison-powder",
+      "stun-spore",
+      "sleep-powder"
+     ]
+    },
+    {
+     "pokemonId": 69,
+     "level": 21,
+     "moves": [
+      "wrap",
+      "poison-powder",
+      "sleep-powder",
+      "stun-spore"
+     ]
+    },
+    {
+     "pokemonId": 43,
+     "level": 21,
+     "moves": [
+      "absorb",
+      "poison-powder",
+      "stun-spore",
+      "sleep-powder"
+     ]
+    },
+    {
+     "pokemonId": 69,
+     "level": 21,
+     "moves": [
+      "wrap",
+      "poison-powder",
+      "sleep-powder",
+      "stun-spore"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Beauty",
+    "de": "Schönheit",
+    "fr": "Canon",
+    "es": "Bella",
+    "it": "Bellezza"
+   },
+   "team": [
+    {
+     "pokemonId": 69,
+     "level": 24,
+     "moves": [
+      "wrap",
+      "poison-powder",
+      "sleep-powder",
+      "stun-spore"
+     ]
+    },
+    {
+     "pokemonId": 69,
+     "level": 24,
+     "moves": [
+      "wrap",
+      "poison-powder",
+      "sleep-powder",
+      "stun-spore"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Beauty",
+    "de": "Schönheit",
+    "fr": "Canon",
+    "es": "Bella",
+    "it": "Bellezza"
+   },
+   "team": [
+    {
+     "pokemonId": 102,
+     "level": 26,
+     "moves": [
+      "barrage",
+      "hypnosis",
+      "reflect"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Giovanni",
+    "en": "Giovanni",
+    "fr": "Giovanni",
+    "es": "Giovanni",
+    "it": "Giovanni"
+   },
+   "levelCapId": 10,
+   "team": [
+    {
+     "pokemonId": 95,
+     "level": 25,
+     "moves": [
+      "tackle",
+      "bind",
+      "rock-throw",
+      "rage"
+     ]
+    },
+    {
+     "pokemonId": 111,
+     "level": 24,
+     "moves": [
+      "horn-attack"
+     ]
+    },
+    {
+     "pokemonId": 53,
+     "level": 29,
+     "moves": [
+      "growl",
+      "scratch",
+      "screech",
+      "pay-day"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 20,
+     "level": 20,
+     "moves": [
+      "quick-attack",
+      "tackle",
+      "tail-whip",
+      "hyper-fang"
+     ]
+    },
+    {
+     "pokemonId": 41,
+     "level": 20,
+     "moves": [
+      "leech-life",
+      "supersonic",
+      "bite"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 96,
+     "level": 21,
+     "moves": [
+      "hypnosis",
+      "pound",
+      "disable",
+      "confusion"
+     ]
+    },
+    {
+     "pokemonId": 66,
+     "level": 21,
+     "moves": [
+      "karate-chop",
+      "low-kick"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 20,
+     "level": 21,
+     "moves": [
+      "quick-attack",
+      "tackle",
+      "tail-whip",
+      "hyper-fang"
+     ]
+    },
+    {
+     "pokemonId": 20,
+     "level": 21,
+     "moves": [
+      "quick-attack",
+      "tackle",
+      "tail-whip",
+      "hyper-fang"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 88,
+     "level": 20,
+     "moves": [
+      "disable",
+      "pound"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 20,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 20,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 19,
+     "level": 19,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "quick-attack",
+      "hyper-fang"
+     ]
+    },
+    {
+     "pokemonId": 20,
+     "level": 19,
+     "moves": [
+      "quick-attack",
+      "tackle",
+      "tail-whip",
+      "hyper-fang"
+     ]
+    },
+    {
+     "pokemonId": 20,
+     "level": 19,
+     "moves": [
+      "quick-attack",
+      "tackle",
+      "tail-whip",
+      "hyper-fang"
+     ]
+    },
+    {
+     "pokemonId": 19,
+     "level": 19,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "quick-attack",
+      "hyper-fang"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 88,
+     "level": 22,
+     "moves": [
+      "disable",
+      "pound"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 22,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 41,
+     "level": 17,
+     "moves": [
+      "leech-life",
+      "supersonic",
+      "bite"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 17,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 88,
+     "level": 17,
+     "moves": [
+      "disable",
+      "pound"
+     ]
+    },
+    {
+     "pokemonId": 41,
+     "level": 17,
+     "moves": [
+      "leech-life",
+      "supersonic",
+      "bite"
+     ]
+    },
+    {
+     "pokemonId": 20,
+     "level": 17,
+     "moves": [
+      "quick-attack",
+      "tackle",
+      "tail-whip",
+      "hyper-fang"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 19,
+     "level": 20,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "quick-attack",
+      "hyper-fang"
+     ]
+    },
+    {
+     "pokemonId": 20,
+     "level": 20,
+     "moves": [
+      "quick-attack",
+      "tackle",
+      "tail-whip",
+      "hyper-fang"
+     ]
+    },
+    {
+     "pokemonId": 96,
+     "level": 20,
+     "moves": [
+      "hypnosis",
+      "pound",
+      "disable",
+      "confusion"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 66,
+     "level": 21,
+     "moves": [
+      "karate-chop",
+      "low-kick"
+     ]
+    },
+    {
+     "pokemonId": 66,
+     "level": 21,
+     "moves": [
+      "karate-chop",
+      "low-kick"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 109,
+     "level": 21,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 41,
+     "level": 21,
+     "moves": [
+      "leech-life",
+      "supersonic",
+      "bite",
+      "confuse-ray"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Cooltrainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "Entrenadora guay",
+    "it": "Fantallenatrice"
+   },
+   "team": [
+    {
+     "pokemonId": 70,
+     "level": 24,
+     "moves": [
+      "wrap",
+      "poison-powder",
+      "sleep-powder",
+      "stun-spore"
+     ]
+    },
+    {
+     "pokemonId": 44,
+     "level": 24,
+     "moves": [
+      "absorb",
+      "poison-powder",
+      "stun-spore",
+      "sleep-powder"
+     ]
+    },
+    {
+     "pokemonId": 2,
+     "level": 24,
+     "moves": [
+      "leech-seed",
+      "tackle",
+      "vine-whip",
+      "poison-powder"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Erika",
+    "en": "Erika",
+    "fr": "Erika",
+    "es": "Erika",
+    "it": "Erika"
+   },
+   "levelCapId": 9,
+   "team": [
+    {
+     "pokemonId": 114,
+     "level": 30,
+     "moves": [
+      "constrict",
+      "bind",
+      "mega-drain",
+      "vine-whip"
+     ]
+    },
+    {
+     "pokemonId": 70,
+     "level": 32,
+     "moves": [
+      "razor-leaf",
+      "sleep-powder",
+      "stun-spore",
+      "acid"
+     ]
+    },
+    {
+     "pokemonId": 44,
+     "level": 32,
+     "moves": [
+      "petal-dance",
+      "stun-spore",
+      "sleep-powder",
+      "acid"
+     ]
+    }
+   ]
+  }
+ ],
+ "31": [
+  {
+   "name": {
+    "en": "Biker",
+    "de": "Rowdy",
+    "fr": "Motard",
+    "es": "Motorista",
+    "it": "Centauro"
+   },
+   "team": [
+    {
+     "pokemonId": 88,
+     "level": 29,
+     "moves": [
+      "disable",
+      "pound"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 29,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Biker",
+    "de": "Rowdy",
+    "fr": "Motard",
+    "es": "Motorista",
+    "it": "Centauro"
+   },
+   "team": [
+    {
+     "pokemonId": 110,
+     "level": 33,
+     "moves": [
+      "sludge",
+      "smog",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Biker",
+    "de": "Rowdy",
+    "fr": "Motard",
+    "es": "Motorista",
+    "it": "Centauro"
+   },
+   "team": [
+    {
+     "pokemonId": 88,
+     "level": 26,
+     "moves": [
+      "disable",
+      "pound"
+     ]
+    },
+    {
+     "pokemonId": 88,
+     "level": 26,
+     "moves": [
+      "disable",
+      "pound"
+     ]
+    },
+    {
+     "pokemonId": 88,
+     "level": 26,
+     "moves": [
+      "disable",
+      "pound"
+     ]
+    },
+    {
+     "pokemonId": 88,
+     "level": 26,
+     "moves": [
+      "disable",
+      "pound"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Cue Ball",
+    "de": "Raufbold",
+    "fr": "Loubard",
+    "es": "Calvo",
+    "it": "Zuccapelata"
+   },
+   "team": [
+    {
+     "pokemonId": 66,
+     "level": 28,
+     "moves": [
+      "karate-chop",
+      "low-kick",
+      "leer"
+     ]
+    },
+    {
+     "pokemonId": 56,
+     "level": 28,
+     "moves": [
+      "low-kick",
+      "karate-chop",
+      "fury-swipes",
+      "focus-energy"
+     ]
+    },
+    {
+     "pokemonId": 66,
+     "level": 28,
+     "moves": [
+      "karate-chop",
+      "low-kick",
+      "leer"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Cue Ball",
+    "de": "Raufbold",
+    "fr": "Loubard",
+    "es": "Calvo",
+    "it": "Zuccapelata"
+   },
+   "team": [
+    {
+     "pokemonId": 56,
+     "level": 29,
+     "moves": [
+      "low-kick",
+      "karate-chop",
+      "fury-swipes",
+      "focus-energy"
+     ]
+    },
+    {
+     "pokemonId": 66,
+     "level": 29,
+     "moves": [
+      "karate-chop",
+      "low-kick",
+      "leer"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Cue Ball",
+    "de": "Raufbold",
+    "fr": "Loubard",
+    "es": "Calvo",
+    "it": "Zuccapelata"
+   },
+   "team": [
+    {
+     "pokemonId": 66,
+     "level": 33,
+     "moves": [
+      "karate-chop",
+      "low-kick",
+      "leer",
+      "focus-energy"
+     ]
+    }
+   ]
+  }
+ ],
+ "33": [
+  {
+   "name": {
+    "en": "Biker",
+    "de": "Rowdy",
+    "fr": "Motard",
+    "es": "Motorista",
+    "it": "Centauro"
+   },
+   "team": [
+    {
+     "pokemonId": 110,
+     "level": 28,
+     "moves": [
+      "sludge",
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 28,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 110,
+     "level": 28,
+     "moves": [
+      "sludge",
+      "smog",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Biker",
+    "de": "Rowdy",
+    "fr": "Motard",
+    "es": "Motorista",
+    "it": "Centauro"
+   },
+   "team": [
+    {
+     "pokemonId": 89,
+     "level": 33,
+     "moves": [
+      "disable",
+      "poison-gas",
+      "pound",
+      "minimize"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Biker",
+    "de": "Rowdy",
+    "fr": "Motard",
+    "es": "Motorista",
+    "it": "Centauro"
+   },
+   "team": [
+    {
+     "pokemonId": 100,
+     "level": 29,
+     "moves": [
+      "tackle",
+      "sonic-boom",
+      "self-destruct",
+      "light-screen"
+     ]
+    },
+    {
+     "pokemonId": 100,
+     "level": 29,
+     "moves": [
+      "tackle",
+      "sonic-boom",
+      "self-destruct",
+      "light-screen"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Biker",
+    "de": "Rowdy",
+    "fr": "Motard",
+    "es": "Motorista",
+    "it": "Centauro"
+   },
+   "team": [
+    {
+     "pokemonId": 110,
+     "level": 29,
+     "moves": [
+      "sludge",
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 89,
+     "level": 29,
+     "moves": [
+      "disable",
+      "poison-gas",
+      "pound"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Biker",
+    "de": "Rowdy",
+    "fr": "Motard",
+    "es": "Motorista",
+    "it": "Centauro"
+   },
+   "team": [
+    {
+     "pokemonId": 109,
+     "level": 25,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 110,
+     "level": 25,
+     "moves": [
+      "sludge",
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 25,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 25,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 110,
+     "level": 25,
+     "moves": [
+      "sludge",
+      "smog",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Cue Ball",
+    "de": "Raufbold",
+    "fr": "Loubard",
+    "es": "Calvo",
+    "it": "Zuccapelata"
+   },
+   "team": [
+    {
+     "pokemonId": 56,
+     "level": 29,
+     "moves": [
+      "low-kick",
+      "karate-chop",
+      "fury-swipes",
+      "focus-energy"
+     ]
+    },
+    {
+     "pokemonId": 57,
+     "level": 29,
+     "moves": [
+      "scratch",
+      "fury-swipes",
+      "focus-energy",
+      "rage"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Cue Ball",
+    "de": "Raufbold",
+    "fr": "Loubard",
+    "es": "Calvo",
+    "it": "Zuccapelata"
+   },
+   "team": [
+    {
+     "pokemonId": 66,
+     "level": 29,
+     "moves": [
+      "karate-chop",
+      "low-kick",
+      "leer"
+     ]
+    },
+    {
+     "pokemonId": 67,
+     "level": 29,
+     "moves": [
+      "karate-chop",
+      "leer",
+      "low-kick"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Cue Ball",
+    "de": "Raufbold",
+    "fr": "Loubard",
+    "es": "Calvo",
+    "it": "Zuccapelata"
+   },
+   "team": [
+    {
+     "pokemonId": 67,
+     "level": 33,
+     "moves": [
+      "karate-chop",
+      "leer",
+      "low-kick"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Cue Ball",
+    "de": "Raufbold",
+    "fr": "Loubard",
+    "es": "Calvo",
+    "it": "Zuccapelata"
+   },
+   "team": [
+    {
+     "pokemonId": 56,
+     "level": 26,
+     "moves": [
+      "scratch",
+      "low-kick",
+      "karate-chop",
+      "fury-swipes"
+     ]
+    },
+    {
+     "pokemonId": 56,
+     "level": 26,
+     "moves": [
+      "scratch",
+      "low-kick",
+      "karate-chop",
+      "fury-swipes"
+     ]
+    },
+    {
+     "pokemonId": 67,
+     "level": 26,
+     "moves": [
+      "karate-chop",
+      "leer",
+      "low-kick"
+     ]
+    },
+    {
+     "pokemonId": 66,
+     "level": 26,
+     "moves": [
+      "karate-chop",
+      "low-kick",
+      "leer"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Cue Ball",
+    "de": "Raufbold",
+    "fr": "Loubard",
+    "es": "Calvo",
+    "it": "Zuccapelata"
+   },
+   "team": [
+    {
+     "pokemonId": 57,
+     "level": 29,
+     "moves": [
+      "scratch",
+      "fury-swipes",
+      "focus-energy",
+      "rage"
+     ]
+    },
+    {
+     "pokemonId": 67,
+     "level": 29,
+     "moves": [
+      "karate-chop",
+      "leer",
+      "low-kick"
+     ]
+    }
+   ]
+  }
+ ],
+ "34": [
+  {
+   "name": {
+    "en": "Bird Keeper",
+    "de": "Vogel-Profi",
+    "fr": "Ornithologue",
+    "es": "Ornitólogo",
+    "it": "Avicoltore"
+   },
+   "team": [
+    {
+     "pokemonId": 21,
+     "level": 29,
+     "moves": [
+      "leer",
+      "fury-attack",
+      "mirror-move",
+      "drill-peck"
+     ]
+    },
+    {
+     "pokemonId": 22,
+     "level": 29,
+     "moves": [
+      "leer",
+      "peck",
+      "fury-attack",
+      "mirror-move"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bird Keeper",
+    "de": "Vogel-Profi",
+    "fr": "Ornithologue",
+    "es": "Ornitólogo",
+    "it": "Avicoltore"
+   },
+   "team": [
+    {
+     "pokemonId": 85,
+     "level": 34,
+     "moves": [
+      "fury-attack",
+      "growl",
+      "peck",
+      "drill-peck"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bird Keeper",
+    "de": "Vogel-Profi",
+    "fr": "Ornithologue",
+    "es": "Ornitólogo",
+    "it": "Avicoltore"
+   },
+   "team": [
+    {
+     "pokemonId": 21,
+     "level": 26,
+     "moves": [
+      "peck",
+      "leer",
+      "fury-attack",
+      "mirror-move"
+     ]
+    },
+    {
+     "pokemonId": 21,
+     "level": 26,
+     "moves": [
+      "peck",
+      "leer",
+      "fury-attack",
+      "mirror-move"
+     ]
+    },
+    {
+     "pokemonId": 22,
+     "level": 26,
+     "moves": [
+      "leer",
+      "peck",
+      "fury-attack",
+      "mirror-move"
+     ]
+    },
+    {
+     "pokemonId": 21,
+     "level": 26,
+     "moves": [
+      "peck",
+      "leer",
+      "fury-attack",
+      "mirror-move"
+     ]
+    }
+   ]
+  }
+ ],
+ "35": [
+  {
+   "name": {
+    "en": "Juggler",
+    "de": "Jongleur",
+    "fr": "Jongleur",
+    "es": "Malabarista",
+    "it": "Giocoliere"
+   },
+   "team": [
+    {
+     "pokemonId": 96,
+     "level": 31,
+     "moves": [
+      "disable",
+      "confusion",
+      "headbutt",
+      "poison-gas"
+     ]
+    },
+    {
+     "pokemonId": 96,
+     "level": 31,
+     "moves": [
+      "disable",
+      "confusion",
+      "headbutt",
+      "poison-gas"
+     ]
+    },
+    {
+     "pokemonId": 64,
+     "level": 31,
+     "moves": [
+      "confusion",
+      "disable",
+      "psybeam",
+      "recover"
+     ]
+    },
+    {
+     "pokemonId": 96,
+     "level": 31,
+     "moves": [
+      "disable",
+      "confusion",
+      "headbutt",
+      "poison-gas"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Juggler",
+    "de": "Jongleur",
+    "fr": "Jongleur",
+    "es": "Malabarista",
+    "it": "Giocoliere"
+   },
+   "team": [
+    {
+     "pokemonId": 96,
+     "level": 34,
+     "moves": [
+      "confusion",
+      "headbutt",
+      "poison-gas",
+      "psychic"
+     ]
+    },
+    {
+     "pokemonId": 97,
+     "level": 34,
+     "moves": [
+      "hypnosis",
+      "pound",
+      "headbutt",
+      "poison-gas"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Juggler",
+    "de": "Jongleur",
+    "fr": "Jongleur",
+    "es": "Malabarista",
+    "it": "Giocoliere"
+   },
+   "team": [
+    {
+     "pokemonId": 97,
+     "level": 38,
+     "moves": [
+      "pound",
+      "headbutt",
+      "poison-gas",
+      "psychic"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Juggler",
+    "de": "Jongleur",
+    "fr": "Jongleur",
+    "es": "Malabarista",
+    "it": "Giocoliere"
+   },
+   "team": [
+    {
+     "pokemonId": 96,
+     "level": 34,
+     "moves": [
+      "confusion",
+      "headbutt",
+      "poison-gas",
+      "psychic"
+     ]
+    },
+    {
+     "pokemonId": 64,
+     "level": 34,
+     "moves": [
+      "confusion",
+      "disable",
+      "psybeam",
+      "recover"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Tamer",
+    "de": "Dompteur",
+    "fr": "Dompteur",
+    "es": "Domador",
+    "it": "Domatore"
+   },
+   "team": [
+    {
+     "pokemonId": 28,
+     "level": 34,
+     "moves": [
+      "sand-attack",
+      "scratch",
+      "slash",
+      "poison-sting"
+     ]
+    },
+    {
+     "pokemonId": 24,
+     "level": 34,
+     "moves": [
+      "poison-sting",
+      "wrap",
+      "bite",
+      "glare"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Tamer",
+    "de": "Dompteur",
+    "fr": "Dompteur",
+    "es": "Domador",
+    "it": "Domatore"
+   },
+   "team": [
+    {
+     "pokemonId": 24,
+     "level": 33,
+     "moves": [
+      "poison-sting",
+      "wrap",
+      "bite",
+      "glare"
+     ]
+    },
+    {
+     "pokemonId": 28,
+     "level": 33,
+     "moves": [
+      "sand-attack",
+      "scratch",
+      "slash",
+      "poison-sting"
+     ]
+    },
+    {
+     "pokemonId": 24,
+     "level": 33,
+     "moves": [
+      "poison-sting",
+      "wrap",
+      "bite",
+      "glare"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Koga",
+    "en": "Koga",
+    "fr": "Koga",
+    "es": "Koga",
+    "it": "Koga"
+   },
+   "levelCapId": 11,
+   "team": [
+    {
+     "pokemonId": 48,
+     "level": 44,
+     "moves": [
+      "toxic",
+      "tackle",
+      "sleep-powder",
+      "psychic"
+     ]
+    },
+    {
+     "pokemonId": 48,
+     "level": 46,
+     "moves": [
+      "toxic",
+      "psybeam",
+      "supersonic",
+      "psychic"
+     ]
+    },
+    {
+     "pokemonId": 48,
+     "level": 48,
+     "moves": [
+      "toxic",
+      "double-edge",
+      "sleep-powder",
+      "psychic"
+     ]
+    },
+    {
+     "pokemonId": 49,
+     "level": 50,
+     "moves": [
+      "leech-life",
+      "double-team",
+      "psychic",
+      "toxic"
+     ]
+    }
+   ]
+  }
+ ],
+ "37": [
+  {
+   "name": {
+    "en": "Jr. Trainer♀",
+    "de": "Picknickerin",
+    "fr": "Dresseur Jr♀",
+    "es": "Entrenador Jr. (Dominguera)",
+    "it": "Picnic Girl"
+   },
+   "team": [
+    {
+     "pokemonId": 44,
+     "level": 28,
+     "moves": [
+      "poison-powder",
+      "stun-spore",
+      "sleep-powder",
+      "acid"
+     ]
+    },
+    {
+     "pokemonId": 43,
+     "level": 28,
+     "moves": [
+      "poison-powder",
+      "stun-spore",
+      "sleep-powder",
+      "acid"
+     ]
+    },
+    {
+     "pokemonId": 43,
+     "level": 28,
+     "moves": [
+      "poison-powder",
+      "stun-spore",
+      "sleep-powder",
+      "acid"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jr. Trainer♀",
+    "de": "Picknickerin",
+    "fr": "Dresseur Jr♀",
+    "es": "Entrenador Jr. (Dominguera)",
+    "it": "Picnic Girl"
+   },
+   "team": [
+    {
+     "pokemonId": 16,
+     "level": 29,
+     "moves": [
+      "sand-attack",
+      "quick-attack",
+      "whirlwind",
+      "wing-attack"
+     ]
+    },
+    {
+     "pokemonId": 17,
+     "level": 29,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jr. Trainer♀",
+    "de": "Picknickerin",
+    "fr": "Dresseur Jr♀",
+    "es": "Entrenador Jr. (Dominguera)",
+    "it": "Picnic Girl"
+   },
+   "team": [
+    {
+     "pokemonId": 35,
+     "level": 33,
+     "moves": [
+      "sing",
+      "double-slap",
+      "minimize",
+      "metronome"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jr. Trainer♀",
+    "de": "Picknickerin",
+    "fr": "Dresseur Jr♀",
+    "es": "Entrenador Jr. (Dominguera)",
+    "it": "Picnic Girl"
+   },
+   "team": [
+    {
+     "pokemonId": 69,
+     "level": 29,
+     "moves": [
+      "poison-powder",
+      "sleep-powder",
+      "stun-spore",
+      "acid"
+     ]
+    },
+    {
+     "pokemonId": 43,
+     "level": 29,
+     "moves": [
+      "poison-powder",
+      "stun-spore",
+      "sleep-powder",
+      "acid"
+     ]
+    },
+    {
+     "pokemonId": 114,
+     "level": 29,
+     "moves": [
+      "constrict",
+      "bind",
+      "absorb",
+      "vine-whip"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Biker",
+    "de": "Rowdy",
+    "fr": "Motard",
+    "es": "Motorista",
+    "it": "Centauro"
+   },
+   "team": [
+    {
+     "pokemonId": 109,
+     "level": 25,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 25,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 110,
+     "level": 25,
+     "moves": [
+      "sludge",
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 25,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 88,
+     "level": 25,
+     "moves": [
+      "disable",
+      "pound"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Biker",
+    "de": "Rowdy",
+    "fr": "Motard",
+    "es": "Motorista",
+    "it": "Centauro"
+   },
+   "team": [
+    {
+     "pokemonId": 109,
+     "level": 28,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 88,
+     "level": 28,
+     "moves": [
+      "disable",
+      "pound"
+     ]
+    },
+    {
+     "pokemonId": 110,
+     "level": 28,
+     "moves": [
+      "sludge",
+      "smog",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Beauty",
+    "de": "Schönheit",
+    "fr": "Canon",
+    "es": "Bella",
+    "it": "Bellezza"
+   },
+   "team": [
+    {
+     "pokemonId": 17,
+     "level": 29,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    },
+    {
+     "pokemonId": 40,
+     "level": 29,
+     "moves": [
+      "defense-curl",
+      "disable",
+      "double-slap",
+      "sing"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Beauty",
+    "de": "Schönheit",
+    "fr": "Canon",
+    "es": "Bella",
+    "it": "Bellezza"
+   },
+   "team": [
+    {
+     "pokemonId": 1,
+     "level": 29,
+     "moves": [
+      "leech-seed",
+      "vine-whip",
+      "poison-powder",
+      "razor-leaf"
+     ]
+    },
+    {
+     "pokemonId": 2,
+     "level": 29,
+     "moves": [
+      "leech-seed",
+      "tackle",
+      "vine-whip",
+      "poison-powder"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bird Keeper",
+    "de": "Vogel-Profi",
+    "fr": "Ornithologue",
+    "es": "Ornitólogo",
+    "it": "Avicoltore"
+   },
+   "team": [
+    {
+     "pokemonId": 17,
+     "level": 26,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    },
+    {
+     "pokemonId": 83,
+     "level": 26,
+     "moves": [
+      "sand-attack",
+      "leer",
+      "fury-attack",
+      "swords-dance"
+     ]
+    },
+    {
+     "pokemonId": 84,
+     "level": 26,
+     "moves": [
+      "peck",
+      "growl",
+      "fury-attack"
+     ]
+    },
+    {
+     "pokemonId": 16,
+     "level": 26,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bird Keeper",
+    "de": "Vogel-Profi",
+    "fr": "Ornithologue",
+    "es": "Ornitólogo",
+    "it": "Avicoltore"
+   },
+   "team": [
+    {
+     "pokemonId": 85,
+     "level": 28,
+     "moves": [
+      "fury-attack",
+      "growl",
+      "peck"
+     ]
+    },
+    {
+     "pokemonId": 84,
+     "level": 28,
+     "moves": [
+      "peck",
+      "growl",
+      "fury-attack"
+     ]
+    },
+    {
+     "pokemonId": 84,
+     "level": 28,
+     "moves": [
+      "peck",
+      "growl",
+      "fury-attack"
+     ]
+    }
+   ]
+  }
+ ],
+ "38": [
+  {
+   "name": {
+    "en": "Biker",
+    "de": "Rowdy",
+    "fr": "Motard",
+    "es": "Motorista",
+    "it": "Centauro"
+   },
+   "team": [
+    {
+     "pokemonId": 109,
+     "level": 29,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 88,
+     "level": 29,
+     "moves": [
+      "disable",
+      "pound"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Biker",
+    "de": "Rowdy",
+    "fr": "Motard",
+    "es": "Motorista",
+    "it": "Centauro"
+   },
+   "team": [
+    {
+     "pokemonId": 109,
+     "level": 26,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 26,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 88,
+     "level": 26,
+     "moves": [
+      "disable",
+      "pound"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 26,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Biker",
+    "de": "Rowdy",
+    "fr": "Motard",
+    "es": "Motorista",
+    "it": "Centauro"
+   },
+   "team": [
+    {
+     "pokemonId": 88,
+     "level": 28,
+     "moves": [
+      "disable",
+      "pound"
+     ]
+    },
+    {
+     "pokemonId": 88,
+     "level": 28,
+     "moves": [
+      "disable",
+      "pound"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 28,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Biker",
+    "de": "Rowdy",
+    "fr": "Motard",
+    "es": "Motorista",
+    "it": "Centauro"
+   },
+   "team": [
+    {
+     "pokemonId": 109,
+     "level": 29,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 89,
+     "level": 29,
+     "moves": [
+      "disable",
+      "poison-gas",
+      "pound"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bird Keeper",
+    "de": "Vogel-Profi",
+    "fr": "Ornithologue",
+    "es": "Ornitólogo",
+    "it": "Avicoltore"
+   },
+   "team": [
+    {
+     "pokemonId": 83,
+     "level": 33,
+     "moves": [
+      "leer",
+      "fury-attack",
+      "swords-dance",
+      "agility"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bird Keeper",
+    "de": "Vogel-Profi",
+    "fr": "Ornithologue",
+    "es": "Ornitólogo",
+    "it": "Avicoltore"
+   },
+   "team": [
+    {
+     "pokemonId": 21,
+     "level": 29,
+     "moves": [
+      "leer",
+      "fury-attack",
+      "mirror-move",
+      "drill-peck"
+     ]
+    },
+    {
+     "pokemonId": 22,
+     "level": 29,
+     "moves": [
+      "leer",
+      "peck",
+      "fury-attack",
+      "mirror-move"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bird Keeper",
+    "de": "Vogel-Profi",
+    "fr": "Ornithologue",
+    "es": "Ornitólogo",
+    "it": "Avicoltore"
+   },
+   "team": [
+    {
+     "pokemonId": 16,
+     "level": 28,
+     "moves": [
+      "sand-attack",
+      "quick-attack",
+      "whirlwind",
+      "wing-attack"
+     ]
+    },
+    {
+     "pokemonId": 84,
+     "level": 28,
+     "moves": [
+      "peck",
+      "growl",
+      "fury-attack"
+     ]
+    },
+    {
+     "pokemonId": 17,
+     "level": 28,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bird Keeper",
+    "de": "Vogel-Profi",
+    "fr": "Ornithologue",
+    "es": "Ornitólogo",
+    "it": "Avicoltore"
+   },
+   "team": [
+    {
+     "pokemonId": 16,
+     "level": 26,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    },
+    {
+     "pokemonId": 21,
+     "level": 26,
+     "moves": [
+      "peck",
+      "leer",
+      "fury-attack",
+      "mirror-move"
+     ]
+    },
+    {
+     "pokemonId": 16,
+     "level": 26,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    },
+    {
+     "pokemonId": 22,
+     "level": 26,
+     "moves": [
+      "leer",
+      "peck",
+      "fury-attack",
+      "mirror-move"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bird Keeper",
+    "de": "Vogel-Profi",
+    "fr": "Ornithologue",
+    "es": "Ornitólogo",
+    "it": "Avicoltore"
+   },
+   "team": [
+    {
+     "pokemonId": 17,
+     "level": 29,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    },
+    {
+     "pokemonId": 22,
+     "level": 29,
+     "moves": [
+      "leer",
+      "peck",
+      "fury-attack",
+      "mirror-move"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bird Keeper",
+    "de": "Vogel-Profi",
+    "fr": "Ornithologue",
+    "es": "Ornitólogo",
+    "it": "Avicoltore"
+   },
+   "team": [
+    {
+     "pokemonId": 21,
+     "level": 28,
+     "moves": [
+      "peck",
+      "leer",
+      "fury-attack",
+      "mirror-move"
+     ]
+    },
+    {
+     "pokemonId": 84,
+     "level": 28,
+     "moves": [
+      "peck",
+      "growl",
+      "fury-attack"
+     ]
+    },
+    {
+     "pokemonId": 22,
+     "level": 28,
+     "moves": [
+      "leer",
+      "peck",
+      "fury-attack",
+      "mirror-move"
+     ]
+    }
+   ]
+  }
+ ],
+ "39": [
+  {
+   "name": {
+    "en": "Jr. Trainer♀",
+    "de": "Picknickerin",
+    "fr": "Dresseur Jr♀",
+    "es": "Entrenador Jr. (Dominguera)",
+    "it": "Picnic Girl"
+   },
+   "team": [
+    {
+     "pokemonId": 16,
+     "level": 24,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    },
+    {
+     "pokemonId": 52,
+     "level": 24,
+     "moves": [
+      "scratch",
+      "bite",
+      "pay-day",
+      "screech"
+     ]
+    },
+    {
+     "pokemonId": 19,
+     "level": 24,
+     "moves": [
+      "tail-whip",
+      "quick-attack",
+      "hyper-fang",
+      "focus-energy"
+     ]
+    },
+    {
+     "pokemonId": 16,
+     "level": 24,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    },
+    {
+     "pokemonId": 52,
+     "level": 24,
+     "moves": [
+      "scratch",
+      "bite",
+      "pay-day",
+      "screech"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jr. Trainer♀",
+    "de": "Picknickerin",
+    "fr": "Dresseur Jr♀",
+    "es": "Entrenador Jr. (Dominguera)",
+    "it": "Picnic Girl"
+   },
+   "team": [
+    {
+     "pokemonId": 60,
+     "level": 30,
+     "moves": [
+      "bubble",
+      "hypnosis",
+      "water-gun",
+      "double-slap"
+     ]
+    },
+    {
+     "pokemonId": 60,
+     "level": 30,
+     "moves": [
+      "bubble",
+      "hypnosis",
+      "water-gun",
+      "double-slap"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jr. Trainer♀",
+    "de": "Picknickerin",
+    "fr": "Dresseur Jr♀",
+    "es": "Entrenador Jr. (Dominguera)",
+    "it": "Picnic Girl"
+   },
+   "team": [
+    {
+     "pokemonId": 16,
+     "level": 27,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    },
+    {
+     "pokemonId": 52,
+     "level": 27,
+     "moves": [
+      "scratch",
+      "bite",
+      "pay-day",
+      "screech"
+     ]
+    },
+    {
+     "pokemonId": 16,
+     "level": 27,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    },
+    {
+     "pokemonId": 17,
+     "level": 27,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jr. Trainer♀",
+    "de": "Picknickerin",
+    "fr": "Dresseur Jr♀",
+    "es": "Entrenador Jr. (Dominguera)",
+    "it": "Picnic Girl"
+   },
+   "team": [
+    {
+     "pokemonId": 118,
+     "level": 28,
+     "moves": [
+      "peck",
+      "tail-whip",
+      "supersonic",
+      "horn-attack"
+     ]
+    },
+    {
+     "pokemonId": 60,
+     "level": 28,
+     "moves": [
+      "bubble",
+      "hypnosis",
+      "water-gun",
+      "double-slap"
+     ]
+    },
+    {
+     "pokemonId": 116,
+     "level": 28,
+     "moves": [
+      "bubble",
+      "smokescreen",
+      "leer"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Biker",
+    "de": "Rowdy",
+    "fr": "Motard",
+    "es": "Motorista",
+    "it": "Centauro"
+   },
+   "team": [
+    {
+     "pokemonId": 109,
+     "level": 28,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 28,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 28,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Beauty",
+    "de": "Schönheit",
+    "fr": "Canon",
+    "es": "Bella",
+    "it": "Bellezza"
+   },
+   "team": [
+    {
+     "pokemonId": 19,
+     "level": 27,
+     "moves": [
+      "tail-whip",
+      "quick-attack",
+      "hyper-fang",
+      "focus-energy"
+     ]
+    },
+    {
+     "pokemonId": 37,
+     "level": 27,
+     "moves": [
+      "ember",
+      "tail-whip",
+      "quick-attack",
+      "roar"
+     ]
+    },
+    {
+     "pokemonId": 19,
+     "level": 27,
+     "moves": [
+      "tail-whip",
+      "quick-attack",
+      "hyper-fang",
+      "focus-energy"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Beauty",
+    "de": "Schönheit",
+    "fr": "Canon",
+    "es": "Bella",
+    "it": "Bellezza"
+   },
+   "team": [
+    {
+     "pokemonId": 35,
+     "level": 29,
+     "moves": [
+      "pound",
+      "sing",
+      "double-slap",
+      "minimize"
+     ]
+    },
+    {
+     "pokemonId": 52,
+     "level": 29,
+     "moves": [
+      "scratch",
+      "bite",
+      "pay-day",
+      "screech"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bird Keeper",
+    "de": "Vogel-Profi",
+    "fr": "Ornithologue",
+    "es": "Ornitólogo",
+    "it": "Avicoltore"
+   },
+   "team": [
+    {
+     "pokemonId": 16,
+     "level": 29,
+     "moves": [
+      "sand-attack",
+      "quick-attack",
+      "whirlwind",
+      "wing-attack"
+     ]
+    },
+    {
+     "pokemonId": 17,
+     "level": 29,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bird Keeper",
+    "de": "Vogel-Profi",
+    "fr": "Ornithologue",
+    "es": "Ornitólogo",
+    "it": "Avicoltore"
+   },
+   "team": [
+    {
+     "pokemonId": 21,
+     "level": 25,
+     "moves": [
+      "peck",
+      "leer",
+      "fury-attack",
+      "mirror-move"
+     ]
+    },
+    {
+     "pokemonId": 16,
+     "level": 25,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    },
+    {
+     "pokemonId": 16,
+     "level": 25,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    },
+    {
+     "pokemonId": 21,
+     "level": 25,
+     "moves": [
+      "peck",
+      "leer",
+      "fury-attack",
+      "mirror-move"
+     ]
+    },
+    {
+     "pokemonId": 21,
+     "level": 25,
+     "moves": [
+      "peck",
+      "leer",
+      "fury-attack",
+      "mirror-move"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bird Keeper",
+    "de": "Vogel-Profi",
+    "fr": "Ornithologue",
+    "es": "Ornitólogo",
+    "it": "Avicoltore"
+   },
+   "team": [
+    {
+     "pokemonId": 16,
+     "level": 26,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    },
+    {
+     "pokemonId": 17,
+     "level": 26,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    },
+    {
+     "pokemonId": 21,
+     "level": 26,
+     "moves": [
+      "peck",
+      "leer",
+      "fury-attack",
+      "mirror-move"
+     ]
+    },
+    {
+     "pokemonId": 22,
+     "level": 26,
+     "moves": [
+      "leer",
+      "peck",
+      "fury-attack",
+      "mirror-move"
+     ]
+    }
+   ]
+  }
+ ],
+ "41": [
+  {
+   "name": {
+    "en": "Psychic",
+    "de": "Seher",
+    "fr": "Kinésiste",
+    "es": "Médium",
+    "it": "Sensitivo"
+   },
+   "team": [
+    {
+     "pokemonId": 64,
+     "level": 31,
+     "moves": [
+      "confusion",
+      "disable",
+      "psybeam",
+      "recover"
+     ]
+    },
+    {
+     "pokemonId": 79,
+     "level": 31,
+     "moves": [
+      "confusion",
+      "disable",
+      "headbutt",
+      "growl"
+     ]
+    },
+    {
+     "pokemonId": 122,
+     "level": 31,
+     "moves": [
+      "barrier",
+      "confusion",
+      "light-screen",
+      "double-slap"
+     ]
+    },
+    {
+     "pokemonId": 64,
+     "level": 31,
+     "moves": [
+      "confusion",
+      "disable",
+      "psybeam",
+      "recover"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Psychic",
+    "de": "Seher",
+    "fr": "Kinésiste",
+    "es": "Médium",
+    "it": "Sensitivo"
+   },
+   "team": [
+    {
+     "pokemonId": 122,
+     "level": 34,
+     "moves": [
+      "barrier",
+      "confusion",
+      "light-screen",
+      "double-slap"
+     ]
+    },
+    {
+     "pokemonId": 64,
+     "level": 34,
+     "moves": [
+      "confusion",
+      "disable",
+      "psybeam",
+      "recover"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Psychic",
+    "de": "Seher",
+    "fr": "Kinésiste",
+    "es": "Médium",
+    "it": "Sensitivo"
+   },
+   "team": [
+    {
+     "pokemonId": 79,
+     "level": 33,
+     "moves": [
+      "disable",
+      "headbutt",
+      "growl",
+      "water-gun"
+     ]
+    },
+    {
+     "pokemonId": 79,
+     "level": 33,
+     "moves": [
+      "disable",
+      "headbutt",
+      "growl",
+      "water-gun"
+     ]
+    },
+    {
+     "pokemonId": 80,
+     "level": 33,
+     "moves": [
+      "disable",
+      "headbutt",
+      "growl",
+      "water-gun"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Psychic",
+    "de": "Seher",
+    "fr": "Kinésiste",
+    "es": "Médium",
+    "it": "Sensitivo"
+   },
+   "team": [
+    {
+     "pokemonId": 80,
+     "level": 38,
+     "moves": [
+      "headbutt",
+      "growl",
+      "water-gun",
+      "withdraw"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Blackbelt",
+    "de": "Schwarzgurt",
+    "fr": "Karatéka",
+    "es": "Karateka",
+    "it": "Cinturanera"
+   },
+   "team": [
+    {
+     "pokemonId": 106,
+     "level": 37,
+     "moves": [
+      "double-kick",
+      "meditate",
+      "rolling-kick"
+     ]
+    },
+    {
+     "pokemonId": 107,
+     "level": 37,
+     "moves": [
+      "agility",
+      "comet-punch",
+      "fire-punch"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Blackbelt",
+    "de": "Schwarzgurt",
+    "fr": "Karatéka",
+    "es": "Karateka",
+    "it": "Cinturanera"
+   },
+   "team": [
+    {
+     "pokemonId": 56,
+     "level": 31,
+     "moves": [
+      "low-kick",
+      "karate-chop",
+      "fury-swipes",
+      "focus-energy"
+     ]
+    },
+    {
+     "pokemonId": 56,
+     "level": 31,
+     "moves": [
+      "low-kick",
+      "karate-chop",
+      "fury-swipes",
+      "focus-energy"
+     ]
+    },
+    {
+     "pokemonId": 57,
+     "level": 31,
+     "moves": [
+      "scratch",
+      "fury-swipes",
+      "focus-energy",
+      "rage"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Blackbelt",
+    "de": "Schwarzgurt",
+    "fr": "Karatéka",
+    "es": "Karateka",
+    "it": "Cinturanera"
+   },
+   "team": [
+    {
+     "pokemonId": 66,
+     "level": 32,
+     "moves": [
+      "karate-chop",
+      "low-kick",
+      "leer",
+      "focus-energy"
+     ]
+    },
+    {
+     "pokemonId": 67,
+     "level": 32,
+     "moves": [
+      "karate-chop",
+      "leer",
+      "low-kick"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Blackbelt",
+    "de": "Schwarzgurt",
+    "fr": "Karatéka",
+    "es": "Karateka",
+    "it": "Cinturanera"
+   },
+   "team": [
+    {
+     "pokemonId": 57,
+     "level": 36,
+     "moves": [
+      "scratch",
+      "fury-swipes",
+      "focus-energy",
+      "rage"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Blackbelt",
+    "de": "Schwarzgurt",
+    "fr": "Karatéka",
+    "es": "Karateka",
+    "it": "Cinturanera"
+   },
+   "team": [
+    {
+     "pokemonId": 66,
+     "level": 31,
+     "moves": [
+      "karate-chop",
+      "low-kick",
+      "leer"
+     ]
+    },
+    {
+     "pokemonId": 56,
+     "level": 31,
+     "moves": [
+      "low-kick",
+      "karate-chop",
+      "fury-swipes",
+      "focus-energy"
+     ]
+    },
+    {
+     "pokemonId": 57,
+     "level": 31,
+     "moves": [
+      "scratch",
+      "fury-swipes",
+      "focus-energy",
+      "rage"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Channeler",
+    "de": "Exorzistin",
+    "fr": "Exorciste",
+    "es": "Exorcista",
+    "it": "Medium"
+   },
+   "team": [
+    {
+     "pokemonId": 92,
+     "level": 34,
+     "moves": [
+      "confuse-ray",
+      "lick",
+      "night-shade",
+      "hypnosis"
+     ]
+    },
+    {
+     "pokemonId": 93,
+     "level": 34,
+     "moves": [
+      "confuse-ray",
+      "lick",
+      "night-shade",
+      "hypnosis"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Channeler",
+    "de": "Exorzistin",
+    "fr": "Exorciste",
+    "es": "Exorcista",
+    "it": "Medium"
+   },
+   "team": [
+    {
+     "pokemonId": 93,
+     "level": 38,
+     "moves": [
+      "lick",
+      "night-shade",
+      "hypnosis",
+      "dream-eater"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Channeler",
+    "de": "Exorzistin",
+    "fr": "Exorciste",
+    "es": "Exorcista",
+    "it": "Medium"
+   },
+   "team": [
+    {
+     "pokemonId": 92,
+     "level": 33,
+     "moves": [
+      "confuse-ray",
+      "lick",
+      "night-shade",
+      "hypnosis"
+     ]
+    },
+    {
+     "pokemonId": 92,
+     "level": 33,
+     "moves": [
+      "confuse-ray",
+      "lick",
+      "night-shade",
+      "hypnosis"
+     ]
+    },
+    {
+     "pokemonId": 93,
+     "level": 33,
+     "moves": [
+      "confuse-ray",
+      "lick",
+      "night-shade",
+      "hypnosis"
+     ]
+    }
+   ]
+  }
+ ],
+ "42": [
+  {
+   "name": {
+    "en": "Juggler",
+    "de": "Jongleur",
+    "fr": "Jongleur",
+    "es": "Malabarista",
+    "it": "Giocoliere"
+   },
+   "team": [
+    {
+     "pokemonId": 64,
+     "level": 29,
+     "moves": [
+      "teleport",
+      "confusion",
+      "disable",
+      "psybeam"
+     ]
+    },
+    {
+     "pokemonId": 122,
+     "level": 29,
+     "moves": [
+      "barrier",
+      "confusion",
+      "light-screen"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Scientist",
+    "de": "Forscher",
+    "fr": "Scientifique",
+    "es": "Científico",
+    "it": "Scienziato"
+   },
+   "team": [
+    {
+     "pokemonId": 88,
+     "level": 26,
+     "moves": [
+      "disable",
+      "pound"
+     ]
+    },
+    {
+     "pokemonId": 110,
+     "level": 26,
+     "moves": [
+      "sludge",
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 26,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 110,
+     "level": 26,
+     "moves": [
+      "sludge",
+      "smog",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Scientist",
+    "de": "Forscher",
+    "fr": "Scientifique",
+    "es": "Científico",
+    "it": "Scienziato"
+   },
+   "team": [
+    {
+     "pokemonId": 81,
+     "level": 28,
+     "moves": [
+      "tackle",
+      "sonic-boom",
+      "thunder-shock"
+     ]
+    },
+    {
+     "pokemonId": 100,
+     "level": 28,
+     "moves": [
+      "screech",
+      "tackle",
+      "sonic-boom",
+      "self-destruct"
+     ]
+    },
+    {
+     "pokemonId": 82,
+     "level": 28,
+     "moves": [
+      "sonic-boom",
+      "tackle",
+      "thunder-shock"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Scientist",
+    "de": "Forscher",
+    "fr": "Scientifique",
+    "es": "Científico",
+    "it": "Scienziato"
+   },
+   "team": [
+    {
+     "pokemonId": 101,
+     "level": 29,
+     "moves": [
+      "sonic-boom",
+      "tackle",
+      "self-destruct",
+      "light-screen"
+     ]
+    },
+    {
+     "pokemonId": 110,
+     "level": 29,
+     "moves": [
+      "sludge",
+      "smog",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Scientist",
+    "de": "Forscher",
+    "fr": "Scientifique",
+    "es": "Científico",
+    "it": "Scienziato"
+   },
+   "team": [
+    {
+     "pokemonId": 101,
+     "level": 33,
+     "moves": [
+      "sonic-boom",
+      "tackle",
+      "self-destruct",
+      "light-screen"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Scientist",
+    "de": "Forscher",
+    "fr": "Scientifique",
+    "es": "Científico",
+    "it": "Scienziato"
+   },
+   "team": [
+    {
+     "pokemonId": 82,
+     "level": 26,
+     "moves": [
+      "sonic-boom",
+      "tackle",
+      "thunder-shock"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 26,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 110,
+     "level": 26,
+     "moves": [
+      "sludge",
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 81,
+     "level": 26,
+     "moves": [
+      "tackle",
+      "sonic-boom",
+      "thunder-shock"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Scientist",
+    "de": "Forscher",
+    "fr": "Scientifique",
+    "es": "Científico",
+    "it": "Scienziato"
+   },
+   "team": [
+    {
+     "pokemonId": 100,
+     "level": 25,
+     "moves": [
+      "screech",
+      "tackle",
+      "sonic-boom",
+      "self-destruct"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 25,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 82,
+     "level": 25,
+     "moves": [
+      "sonic-boom",
+      "tackle",
+      "thunder-shock"
+     ]
+    },
+    {
+     "pokemonId": 81,
+     "level": 25,
+     "moves": [
+      "tackle",
+      "sonic-boom",
+      "thunder-shock"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 25,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Scientist",
+    "de": "Forscher",
+    "fr": "Scientifique",
+    "es": "Científico",
+    "it": "Scienziato"
+   },
+   "team": [
+    {
+     "pokemonId": 101,
+     "level": 29,
+     "moves": [
+      "sonic-boom",
+      "tackle",
+      "self-destruct",
+      "light-screen"
+     ]
+    },
+    {
+     "pokemonId": 89,
+     "level": 29,
+     "moves": [
+      "disable",
+      "poison-gas",
+      "pound"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Scientist",
+    "de": "Forscher",
+    "fr": "Scientifique",
+    "es": "Científico",
+    "it": "Scienziato"
+   },
+   "team": [
+    {
+     "pokemonId": 88,
+     "level": 29,
+     "moves": [
+      "disable",
+      "pound"
+     ]
+    },
+    {
+     "pokemonId": 101,
+     "level": 29,
+     "moves": [
+      "sonic-boom",
+      "tackle",
+      "self-destruct",
+      "light-screen"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Scientist",
+    "de": "Forscher",
+    "fr": "Scientifique",
+    "es": "Científico",
+    "it": "Scienziato"
+   },
+   "team": [
+    {
+     "pokemonId": 100,
+     "level": 28,
+     "moves": [
+      "screech",
+      "tackle",
+      "sonic-boom",
+      "self-destruct"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 28,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 82,
+     "level": 28,
+     "moves": [
+      "sonic-boom",
+      "tackle",
+      "thunder-shock"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Scientist",
+    "de": "Forscher",
+    "fr": "Scientifique",
+    "es": "Científico",
+    "it": "Scienziato"
+   },
+   "team": [
+    {
+     "pokemonId": 81,
+     "level": 29,
+     "moves": [
+      "tackle",
+      "sonic-boom",
+      "thunder-shock",
+      "supersonic"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 29,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Giovanni",
+    "en": "Giovanni",
+    "fr": "Giovanni",
+    "es": "Giovanni",
+    "it": "Giovanni"
+   },
+   "levelCapId": 13,
+   "team": [
+    {
+     "pokemonId": 33,
+     "level": 37,
+     "moves": [
+      "double-kick",
+      "poison-sting",
+      "focus-energy",
+      "fury-attack"
+     ]
+    },
+    {
+     "pokemonId": 53,
+     "level": 35,
+     "moves": [
+      "growl",
+      "scratch",
+      "screech",
+      "pay-day"
+     ]
+    },
+    {
+     "pokemonId": 111,
+     "level": 37,
+     "moves": [
+      "horn-attack",
+      "stomp",
+      "tail-whip"
+     ]
+    },
+    {
+     "pokemonId": 31,
+     "level": 41,
+     "moves": [
+      "scratch",
+      "tackle",
+      "tail-whip",
+      "double-kick"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 104,
+     "level": 29,
+     "moves": [
+      "bone-club",
+      "tail-whip",
+      "headbutt",
+      "leer"
+     ]
+    },
+    {
+     "pokemonId": 41,
+     "level": 29,
+     "moves": [
+      "supersonic",
+      "bite",
+      "confuse-ray",
+      "wing-attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 42,
+     "level": 25,
+     "moves": [
+      "leech-life",
+      "screech",
+      "supersonic",
+      "confuse-ray"
+     ]
+    },
+    {
+     "pokemonId": 41,
+     "level": 25,
+     "moves": [
+      "leech-life",
+      "supersonic",
+      "bite",
+      "confuse-ray"
+     ]
+    },
+    {
+     "pokemonId": 41,
+     "level": 25,
+     "moves": [
+      "leech-life",
+      "supersonic",
+      "bite",
+      "confuse-ray"
+     ]
+    },
+    {
+     "pokemonId": 20,
+     "level": 25,
+     "moves": [
+      "quick-attack",
+      "tackle",
+      "tail-whip",
+      "hyper-fang"
+     ]
+    },
+    {
+     "pokemonId": 41,
+     "level": 25,
+     "moves": [
+      "leech-life",
+      "supersonic",
+      "bite",
+      "confuse-ray"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 20,
+     "level": 28,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "hyper-fang",
+      "focus-energy"
+     ]
+    },
+    {
+     "pokemonId": 97,
+     "level": 28,
+     "moves": [
+      "disable",
+      "hypnosis",
+      "pound",
+      "headbutt"
+     ]
+    },
+    {
+     "pokemonId": 20,
+     "level": 28,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "hyper-fang",
+      "focus-energy"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 66,
+     "level": 29,
+     "moves": [
+      "karate-chop",
+      "low-kick",
+      "leer"
+     ]
+    },
+    {
+     "pokemonId": 96,
+     "level": 29,
+     "moves": [
+      "disable",
+      "confusion",
+      "headbutt",
+      "poison-gas"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 23,
+     "level": 28,
+     "moves": [
+      "wrap",
+      "poison-sting",
+      "bite",
+      "glare"
+     ]
+    },
+    {
+     "pokemonId": 41,
+     "level": 28,
+     "moves": [
+      "supersonic",
+      "bite",
+      "confuse-ray",
+      "wing-attack"
+     ]
+    },
+    {
+     "pokemonId": 104,
+     "level": 28,
+     "moves": [
+      "bone-club",
+      "tail-whip",
+      "headbutt",
+      "leer"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 24,
+     "level": 33,
+     "moves": [
+      "poison-sting",
+      "wrap",
+      "bite",
+      "glare"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 97,
+     "level": 33,
+     "moves": [
+      "hypnosis",
+      "pound",
+      "headbutt",
+      "poison-gas"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 66,
+     "level": 29,
+     "moves": [
+      "karate-chop",
+      "low-kick",
+      "leer"
+     ]
+    },
+    {
+     "pokemonId": 67,
+     "level": 29,
+     "moves": [
+      "karate-chop",
+      "leer",
+      "low-kick"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 41,
+     "level": 28,
+     "moves": [
+      "supersonic",
+      "bite",
+      "confuse-ray",
+      "wing-attack"
+     ]
+    },
+    {
+     "pokemonId": 41,
+     "level": 28,
+     "moves": [
+      "supersonic",
+      "bite",
+      "confuse-ray",
+      "wing-attack"
+     ]
+    },
+    {
+     "pokemonId": 42,
+     "level": 28,
+     "moves": [
+      "leech-life",
+      "screech",
+      "supersonic",
+      "confuse-ray"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 20,
+     "level": 26,
+     "moves": [
+      "quick-attack",
+      "tackle",
+      "tail-whip",
+      "hyper-fang"
+     ]
+    },
+    {
+     "pokemonId": 24,
+     "level": 26,
+     "moves": [
+      "leer",
+      "poison-sting",
+      "wrap",
+      "bite"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 26,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 42,
+     "level": 26,
+     "moves": [
+      "leech-life",
+      "screech",
+      "supersonic",
+      "confuse-ray"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 104,
+     "level": 29,
+     "moves": [
+      "bone-club",
+      "tail-whip",
+      "headbutt",
+      "leer"
+     ]
+    },
+    {
+     "pokemonId": 104,
+     "level": 29,
+     "moves": [
+      "bone-club",
+      "tail-whip",
+      "headbutt",
+      "leer"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 27,
+     "level": 29,
+     "moves": [
+      "scratch",
+      "sand-attack",
+      "slash",
+      "poison-sting"
+     ]
+    },
+    {
+     "pokemonId": 28,
+     "level": 29,
+     "moves": [
+      "sand-attack",
+      "scratch",
+      "slash",
+      "poison-sting"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 20,
+     "level": 26,
+     "moves": [
+      "quick-attack",
+      "tackle",
+      "tail-whip",
+      "hyper-fang"
+     ]
+    },
+    {
+     "pokemonId": 41,
+     "level": 26,
+     "moves": [
+      "leech-life",
+      "supersonic",
+      "bite",
+      "confuse-ray"
+     ]
+    },
+    {
+     "pokemonId": 42,
+     "level": 26,
+     "moves": [
+      "leech-life",
+      "screech",
+      "supersonic",
+      "confuse-ray"
+     ]
+    },
+    {
+     "pokemonId": 19,
+     "level": 26,
+     "moves": [
+      "tail-whip",
+      "quick-attack",
+      "hyper-fang",
+      "focus-energy"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 110,
+     "level": 28,
+     "moves": [
+      "sludge",
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 42,
+     "level": 28,
+     "moves": [
+      "leech-life",
+      "screech",
+      "supersonic",
+      "confuse-ray"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 28,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 96,
+     "level": 28,
+     "moves": [
+      "pound",
+      "disable",
+      "confusion",
+      "headbutt"
+     ]
+    },
+    {
+     "pokemonId": 88,
+     "level": 28,
+     "moves": [
+      "disable",
+      "pound"
+     ]
+    },
+    {
+     "pokemonId": 66,
+     "level": 28,
+     "moves": [
+      "karate-chop",
+      "low-kick",
+      "leer"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 42,
+     "level": 28,
+     "moves": [
+      "leech-life",
+      "screech",
+      "supersonic",
+      "confuse-ray"
+     ]
+    },
+    {
+     "pokemonId": 96,
+     "level": 28,
+     "moves": [
+      "pound",
+      "disable",
+      "confusion",
+      "headbutt"
+     ]
+    },
+    {
+     "pokemonId": 97,
+     "level": 28,
+     "moves": [
+      "disable",
+      "hypnosis",
+      "pound",
+      "headbutt"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 67,
+     "level": 33,
+     "moves": [
+      "karate-chop",
+      "leer",
+      "low-kick"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 19,
+     "level": 25,
+     "moves": [
+      "tail-whip",
+      "quick-attack",
+      "hyper-fang",
+      "focus-energy"
+     ]
+    },
+    {
+     "pokemonId": 19,
+     "level": 25,
+     "moves": [
+      "tail-whip",
+      "quick-attack",
+      "hyper-fang",
+      "focus-energy"
+     ]
+    },
+    {
+     "pokemonId": 41,
+     "level": 25,
+     "moves": [
+      "leech-life",
+      "supersonic",
+      "bite",
+      "confuse-ray"
+     ]
+    },
+    {
+     "pokemonId": 19,
+     "level": 25,
+     "moves": [
+      "tail-whip",
+      "quick-attack",
+      "hyper-fang",
+      "focus-energy"
+     ]
+    },
+    {
+     "pokemonId": 23,
+     "level": 25,
+     "moves": [
+      "wrap",
+      "poison-sting",
+      "bite",
+      "glare"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 23,
+     "level": 14,
+     "moves": [
+      "leer",
+      "wrap",
+      "poison-sting"
+     ]
+    },
+    {
+     "pokemonId": 52,
+     "level": 14,
+     "moves": [
+      "growl",
+      "scratch",
+      "bite"
+     ]
+    },
+    {
+     "pokemonId": 109,
+     "level": 14,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 109,
+     "level": 25,
+     "moves": [
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 52,
+     "level": 25,
+     "moves": [
+      "scratch",
+      "bite",
+      "pay-day",
+      "screech"
+     ]
+    },
+    {
+     "pokemonId": 23,
+     "level": 25,
+     "moves": [
+      "wrap",
+      "poison-sting",
+      "bite",
+      "glare"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 52,
+     "level": 27,
+     "moves": [
+      "scratch",
+      "bite",
+      "pay-day",
+      "screech"
+     ]
+    },
+    {
+     "pokemonId": 24,
+     "level": 27,
+     "moves": [
+      "poison-sting",
+      "wrap",
+      "bite",
+      "glare"
+     ]
+    },
+    {
+     "pokemonId": 110,
+     "level": 27,
+     "moves": [
+      "sludge",
+      "smog",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rocket",
+    "de": "Rüpel von Team Rocket",
+    "fr": "Rocket",
+    "es": "Recluta del Team Rocket",
+    "it": "Recluta Team Rocket"
+   },
+   "team": [
+    {
+     "pokemonId": 110,
+     "level": 31,
+     "moves": [
+      "sludge",
+      "smog",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 24,
+     "level": 31,
+     "moves": [
+      "poison-sting",
+      "wrap",
+      "bite",
+      "glare"
+     ]
+    },
+    {
+     "pokemonId": 52,
+     "level": 31,
+     "moves": [
+      "scratch",
+      "bite",
+      "pay-day",
+      "screech"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Rivale",
+    "en": "Rival",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
+   },
+   "levelCapId": 12,
+   "team": [
+    {
+     "pokemonId": 28,
+     "level": 38,
+     "moves": [
+      "scratch",
+      "slash",
+      "poison-sting",
+      "swift"
+     ]
+    },
+    {
+     "pokemonId": 38,
+     "level": 35,
+     "moves": [
+      "ember",
+      "quick-attack",
+      "roar",
+      "tail-whip"
+     ]
+    },
+    {
+     "pokemonId": 91,
+     "level": 37,
+     "moves": [
+      "aurora-beam",
+      "clamp",
+      "supersonic",
+      "withdraw"
+     ]
+    },
+    {
+     "pokemonId": 64,
+     "level": 35,
+     "moves": [
+      "confusion",
+      "disable",
+      "psybeam",
+      "recover"
+     ]
+    },
+    {
+     "pokemonId": 135,
+     "level": 40,
+     "moves": [
+      "thunder-shock",
+      "sand-attack",
+      "double-kick",
+      "pin-missile"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Rivale",
+    "en": "Rival",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
+   },
+   "levelCapId": 12,
+   "team": [
+    {
+     "pokemonId": 28,
+     "level": 38,
+     "moves": [
+      "scratch",
+      "slash",
+      "poison-sting",
+      "swift"
+     ]
+    },
+    {
+     "pokemonId": 91,
+     "level": 35,
+     "moves": [
+      "aurora-beam",
+      "clamp",
+      "supersonic",
+      "withdraw"
+     ]
+    },
+    {
+     "pokemonId": 82,
+     "level": 37,
+     "moves": [
+      "sonic-boom",
+      "tackle",
+      "thunder-shock",
+      "supersonic"
+     ]
+    },
+    {
+     "pokemonId": 64,
+     "level": 35,
+     "moves": [
+      "confusion",
+      "disable",
+      "psybeam",
+      "recover"
+     ]
+    },
+    {
+     "pokemonId": 136,
+     "level": 40,
+     "moves": [
+      "tail-whip",
+      "sand-attack",
+      "bite",
+      "fire-spin"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Rivale",
+    "en": "Rival",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
+   },
+   "levelCapId": 12,
+   "team": [
+    {
+     "pokemonId": 28,
+     "level": 38,
+     "moves": [
+      "scratch",
+      "slash",
+      "poison-sting",
+      "swift"
+     ]
+    },
+    {
+     "pokemonId": 82,
+     "level": 35,
+     "moves": [
+      "sonic-boom",
+      "tackle",
+      "thunder-shock",
+      "supersonic"
+     ]
+    },
+    {
+     "pokemonId": 38,
+     "level": 37,
+     "moves": [
+      "ember",
+      "quick-attack",
+      "roar",
+      "tail-whip"
+     ]
+    },
+    {
+     "pokemonId": 64,
+     "level": 35,
+     "moves": [
+      "confusion",
+      "disable",
+      "psybeam",
+      "recover"
+     ]
+    },
+    {
+     "pokemonId": 134,
+     "level": 40,
+     "moves": [
+      "water-gun",
+      "sand-attack",
+      "bite",
+      "aurora-beam"
+     ]
+    }
+   ]
+  }
+ ],
+ "45": [
+  {
+   "name": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 72,
+     "level": 30,
+     "moves": [
+      "wrap",
+      "poison-sting",
+      "water-gun",
+      "constrict"
+     ]
+    },
+    {
+     "pokemonId": 90,
+     "level": 30,
+     "moves": [
+      "withdraw",
+      "supersonic",
+      "clamp",
+      "aurora-beam"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 118,
+     "level": 29,
+     "moves": [
+      "peck",
+      "tail-whip",
+      "supersonic",
+      "horn-attack"
+     ]
+    },
+    {
+     "pokemonId": 116,
+     "level": 29,
+     "moves": [
+      "bubble",
+      "smokescreen",
+      "leer"
+     ]
+    },
+    {
+     "pokemonId": 120,
+     "level": 29,
+     "moves": [
+      "tackle",
+      "water-gun",
+      "harden",
+      "recover"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 60,
+     "level": 30,
+     "moves": [
+      "bubble",
+      "hypnosis",
+      "water-gun",
+      "double-slap"
+     ]
+    },
+    {
+     "pokemonId": 61,
+     "level": 30,
+     "moves": [
+      "bubble",
+      "hypnosis",
+      "water-gun",
+      "double-slap"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 116,
+     "level": 27,
+     "moves": [
+      "bubble",
+      "smokescreen",
+      "leer"
+     ]
+    },
+    {
+     "pokemonId": 72,
+     "level": 27,
+     "moves": [
+      "wrap",
+      "poison-sting",
+      "water-gun",
+      "constrict"
+     ]
+    },
+    {
+     "pokemonId": 72,
+     "level": 27,
+     "moves": [
+      "wrap",
+      "poison-sting",
+      "water-gun",
+      "constrict"
+     ]
+    },
+    {
+     "pokemonId": 118,
+     "level": 27,
+     "moves": [
+      "peck",
+      "tail-whip",
+      "supersonic",
+      "horn-attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 118,
+     "level": 29,
+     "moves": [
+      "peck",
+      "tail-whip",
+      "supersonic",
+      "horn-attack"
+     ]
+    },
+    {
+     "pokemonId": 90,
+     "level": 29,
+     "moves": [
+      "tackle",
+      "withdraw",
+      "supersonic",
+      "clamp"
+     ]
+    },
+    {
+     "pokemonId": 119,
+     "level": 29,
+     "moves": [
+      "peck",
+      "supersonic",
+      "tail-whip",
+      "horn-attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 116,
+     "level": 30,
+     "moves": [
+      "bubble",
+      "smokescreen",
+      "leer",
+      "water-gun"
+     ]
+    },
+    {
+     "pokemonId": 116,
+     "level": 30,
+     "moves": [
+      "bubble",
+      "smokescreen",
+      "leer",
+      "water-gun"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 72,
+     "level": 27,
+     "moves": [
+      "wrap",
+      "poison-sting",
+      "water-gun",
+      "constrict"
+     ]
+    },
+    {
+     "pokemonId": 72,
+     "level": 27,
+     "moves": [
+      "wrap",
+      "poison-sting",
+      "water-gun",
+      "constrict"
+     ]
+    },
+    {
+     "pokemonId": 120,
+     "level": 27,
+     "moves": [
+      "tackle",
+      "water-gun",
+      "harden",
+      "recover"
+     ]
+    },
+    {
+     "pokemonId": 116,
+     "level": 27,
+     "moves": [
+      "bubble",
+      "smokescreen",
+      "leer"
+     ]
+    },
+    {
+     "pokemonId": 73,
+     "level": 27,
+     "moves": [
+      "wrap",
+      "poison-sting",
+      "water-gun",
+      "constrict"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Beauty",
+    "de": "Schönheit",
+    "fr": "Canon",
+    "es": "Bella",
+    "it": "Bellezza"
+   },
+   "team": [
+    {
+     "pokemonId": 60,
+     "level": 27,
+     "moves": [
+      "bubble",
+      "hypnosis",
+      "water-gun",
+      "double-slap"
+     ]
+    },
+    {
+     "pokemonId": 118,
+     "level": 27,
+     "moves": [
+      "peck",
+      "tail-whip",
+      "supersonic",
+      "horn-attack"
+     ]
+    },
+    {
+     "pokemonId": 119,
+     "level": 27,
+     "moves": [
+      "peck",
+      "supersonic",
+      "tail-whip",
+      "horn-attack"
+     ]
+    },
+    {
+     "pokemonId": 118,
+     "level": 27,
+     "moves": [
+      "peck",
+      "tail-whip",
+      "supersonic",
+      "horn-attack"
+     ]
+    },
+    {
+     "pokemonId": 60,
+     "level": 27,
+     "moves": [
+      "bubble",
+      "hypnosis",
+      "water-gun",
+      "double-slap"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Beauty",
+    "de": "Schönheit",
+    "fr": "Canon",
+    "es": "Bella",
+    "it": "Bellezza"
+   },
+   "team": [
+    {
+     "pokemonId": 118,
+     "level": 30,
+     "moves": [
+      "tail-whip",
+      "supersonic",
+      "horn-attack",
+      "fury-attack"
+     ]
+    },
+    {
+     "pokemonId": 119,
+     "level": 30,
+     "moves": [
+      "supersonic",
+      "tail-whip",
+      "horn-attack",
+      "fury-attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Beauty",
+    "de": "Schönheit",
+    "fr": "Canon",
+    "es": "Bella",
+    "it": "Bellezza"
+   },
+   "team": [
+    {
+     "pokemonId": 120,
+     "level": 29,
+     "moves": [
+      "tackle",
+      "water-gun",
+      "harden",
+      "recover"
+     ]
+    },
+    {
+     "pokemonId": 120,
+     "level": 29,
+     "moves": [
+      "tackle",
+      "water-gun",
+      "harden",
+      "recover"
+     ]
+    },
+    {
+     "pokemonId": 120,
+     "level": 29,
+     "moves": [
+      "tackle",
+      "water-gun",
+      "harden",
+      "recover"
+     ]
+    }
+   ]
+  }
+ ],
+ "46": [
+  {
+   "name": {
+    "en": "Jr. Trainer♀",
+    "de": "Picknickerin",
+    "fr": "Dresseur Jr♀",
+    "es": "Entrenador Jr. (Dominguera)",
+    "it": "Picnic Girl"
+   },
+   "team": [
+    {
+     "pokemonId": 118,
+     "level": 31,
+     "moves": [
+      "tail-whip",
+      "supersonic",
+      "horn-attack",
+      "fury-attack"
+     ]
+    },
+    {
+     "pokemonId": 119,
+     "level": 31,
+     "moves": [
+      "supersonic",
+      "tail-whip",
+      "horn-attack",
+      "fury-attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Jr. Trainer♀",
+    "de": "Picknickerin",
+    "fr": "Dresseur Jr♀",
+    "es": "Entrenador Jr. (Dominguera)",
+    "it": "Picnic Girl"
+   },
+   "team": [
+    {
+     "pokemonId": 72,
+     "level": 30,
+     "moves": [
+      "wrap",
+      "poison-sting",
+      "water-gun",
+      "constrict"
+     ]
+    },
+    {
+     "pokemonId": 116,
+     "level": 30,
+     "moves": [
+      "bubble",
+      "smokescreen",
+      "leer",
+      "water-gun"
+     ]
+    },
+    {
+     "pokemonId": 86,
+     "level": 30,
+     "moves": [
+      "headbutt",
+      "growl"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 90,
+     "level": 31,
+     "moves": [
+      "withdraw",
+      "supersonic",
+      "clamp",
+      "aurora-beam"
+     ]
+    },
+    {
+     "pokemonId": 91,
+     "level": 31,
+     "moves": [
+      "aurora-beam",
+      "clamp",
+      "supersonic",
+      "withdraw"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 120,
+     "level": 35,
+     "moves": [
+      "water-gun",
+      "harden",
+      "recover",
+      "swift"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 116,
+     "level": 28,
+     "moves": [
+      "bubble",
+      "smokescreen",
+      "leer"
+     ]
+    },
+    {
+     "pokemonId": 116,
+     "level": 28,
+     "moves": [
+      "bubble",
+      "smokescreen",
+      "leer"
+     ]
+    },
+    {
+     "pokemonId": 117,
+     "level": 28,
+     "moves": [
+      "bubble",
+      "smokescreen",
+      "leer"
+     ]
+    },
+    {
+     "pokemonId": 116,
+     "level": 28,
+     "moves": [
+      "bubble",
+      "smokescreen",
+      "leer"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Beauty",
+    "de": "Schönheit",
+    "fr": "Canon",
+    "es": "Bella",
+    "it": "Bellezza"
+   },
+   "team": [
+    {
+     "pokemonId": 119,
+     "level": 35,
+     "moves": [
+      "supersonic",
+      "tail-whip",
+      "horn-attack",
+      "fury-attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Beauty",
+    "de": "Schönheit",
+    "fr": "Canon",
+    "es": "Bella",
+    "it": "Bellezza"
+   },
+   "team": [
+    {
+     "pokemonId": 90,
+     "level": 30,
+     "moves": [
+      "withdraw",
+      "supersonic",
+      "clamp",
+      "aurora-beam"
+     ]
+    },
+    {
+     "pokemonId": 90,
+     "level": 30,
+     "moves": [
+      "withdraw",
+      "supersonic",
+      "clamp",
+      "aurora-beam"
+     ]
+    },
+    {
+     "pokemonId": 91,
+     "level": 30,
+     "moves": [
+      "aurora-beam",
+      "clamp",
+      "supersonic",
+      "withdraw"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Beauty",
+    "de": "Schönheit",
+    "fr": "Canon",
+    "es": "Bella",
+    "it": "Bellezza"
+   },
+   "team": [
+    {
+     "pokemonId": 60,
+     "level": 31,
+     "moves": [
+      "hypnosis",
+      "water-gun",
+      "double-slap",
+      "body-slam"
+     ]
+    },
+    {
+     "pokemonId": 119,
+     "level": 31,
+     "moves": [
+      "supersonic",
+      "tail-whip",
+      "horn-attack",
+      "fury-attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Beauty",
+    "de": "Schönheit",
+    "fr": "Canon",
+    "es": "Bella",
+    "it": "Bellezza"
+   },
+   "team": [
+    {
+     "pokemonId": 117,
+     "level": 30,
+     "moves": [
+      "bubble",
+      "smokescreen",
+      "leer",
+      "water-gun"
+     ]
+    },
+    {
+     "pokemonId": 116,
+     "level": 30,
+     "moves": [
+      "bubble",
+      "smokescreen",
+      "leer",
+      "water-gun"
+     ]
+    },
+    {
+     "pokemonId": 117,
+     "level": 30,
+     "moves": [
+      "bubble",
+      "smokescreen",
+      "leer",
+      "water-gun"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bird Keeper",
+    "de": "Vogel-Profi",
+    "fr": "Ornithologue",
+    "es": "Ornitólogo",
+    "it": "Avicoltore"
+   },
+   "team": [
+    {
+     "pokemonId": 22,
+     "level": 30,
+     "moves": [
+      "leer",
+      "peck",
+      "fury-attack",
+      "mirror-move"
+     ]
+    },
+    {
+     "pokemonId": 22,
+     "level": 30,
+     "moves": [
+      "leer",
+      "peck",
+      "fury-attack",
+      "mirror-move"
+     ]
+    },
+    {
+     "pokemonId": 17,
+     "level": 30,
+     "moves": [
+      "gust",
+      "sand-attack",
+      "quick-attack",
+      "whirlwind"
+     ]
+    }
+   ]
+  }
+ ],
+ "49": [
+  {
+   "name": {
+    "en": "Super Nerd",
+    "de": "Tüftler",
+    "fr": "Intello",
+    "es": "Súper necio",
+    "it": "Cervellone"
+   },
+   "team": [
+    {
+     "pokemonId": 37,
+     "level": 36,
+     "moves": [
+      "quick-attack",
+      "roar",
+      "confuse-ray",
+      "flamethrower"
+     ]
+    },
+    {
+     "pokemonId": 37,
+     "level": 36,
+     "moves": [
+      "quick-attack",
+      "roar",
+      "confuse-ray",
+      "flamethrower"
+     ]
+    },
+    {
+     "pokemonId": 38,
+     "level": 36,
+     "moves": [
+      "ember",
+      "quick-attack",
+      "roar",
+      "tail-whip"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Super Nerd",
+    "de": "Tüftler",
+    "fr": "Intello",
+    "es": "Súper necio",
+    "it": "Cervellone"
+   },
+   "team": [
+    {
+     "pokemonId": 77,
+     "level": 34,
+     "moves": [
+      "ember",
+      "tail-whip",
+      "stomp"
+     ]
+    },
+    {
+     "pokemonId": 4,
+     "level": 34,
+     "moves": [
+      "ember",
+      "leer",
+      "rage",
+      "slash"
+     ]
+    },
+    {
+     "pokemonId": 37,
+     "level": 34,
+     "moves": [
+      "tail-whip",
+      "quick-attack",
+      "roar",
+      "confuse-ray"
+     ]
+    },
+    {
+     "pokemonId": 58,
+     "level": 34,
+     "moves": [
+      "roar",
+      "ember",
+      "leer",
+      "take-down"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Super Nerd",
+    "de": "Tüftler",
+    "fr": "Intello",
+    "es": "Súper necio",
+    "it": "Cervellone"
+   },
+   "team": [
+    {
+     "pokemonId": 78,
+     "level": 41,
+     "moves": [
+      "growl",
+      "stomp",
+      "tail-whip",
+      "fire-spin"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Super Nerd",
+    "de": "Tüftler",
+    "fr": "Intello",
+    "es": "Súper necio",
+    "it": "Cervellone"
+   },
+   "team": [
+    {
+     "pokemonId": 58,
+     "level": 37,
+     "moves": [
+      "roar",
+      "ember",
+      "leer",
+      "take-down"
+     ]
+    },
+    {
+     "pokemonId": 37,
+     "level": 37,
+     "moves": [
+      "quick-attack",
+      "roar",
+      "confuse-ray",
+      "flamethrower"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Burglar",
+    "de": "Dieb",
+    "fr": "Pillard",
+    "es": "Ladrón",
+    "it": "Scassinatore"
+   },
+   "team": [
+    {
+     "pokemonId": 58,
+     "level": 36,
+     "moves": [
+      "roar",
+      "ember",
+      "leer",
+      "take-down"
+     ]
+    },
+    {
+     "pokemonId": 37,
+     "level": 36,
+     "moves": [
+      "quick-attack",
+      "roar",
+      "confuse-ray",
+      "flamethrower"
+     ]
+    },
+    {
+     "pokemonId": 38,
+     "level": 36,
+     "moves": [
+      "ember",
+      "quick-attack",
+      "roar",
+      "tail-whip"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Burglar",
+    "de": "Dieb",
+    "fr": "Pillard",
+    "es": "Ladrón",
+    "it": "Scassinatore"
+   },
+   "team": [
+    {
+     "pokemonId": 77,
+     "level": 41,
+     "moves": [
+      "tail-whip",
+      "stomp",
+      "growl",
+      "fire-spin"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Burglar",
+    "de": "Dieb",
+    "fr": "Pillard",
+    "es": "Ladrón",
+    "it": "Scassinatore"
+   },
+   "team": [
+    {
+     "pokemonId": 37,
+     "level": 37,
+     "moves": [
+      "quick-attack",
+      "roar",
+      "confuse-ray",
+      "flamethrower"
+     ]
+    },
+    {
+     "pokemonId": 58,
+     "level": 37,
+     "moves": [
+      "roar",
+      "ember",
+      "leer",
+      "take-down"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Pyro",
+    "en": "Blaine",
+    "fr": "Auguste",
+    "es": "Blaine",
+    "it": "Blaine"
+   },
+   "levelCapId": 15,
+   "team": [
+    {
+     "pokemonId": 38,
+     "level": 48,
+     "moves": [
+      "flamethrower",
+      "quick-attack",
+      "roar",
+      "confuse-ray"
+     ]
+    },
+    {
+     "pokemonId": 78,
+     "level": 50,
+     "moves": [
+      "stomp",
+      "tail-whip",
+      "fire-spin",
+      "take-down"
+     ]
+    },
+    {
+     "pokemonId": 59,
+     "level": 54,
+     "moves": [
+      "flamethrower",
+      "fire-blast",
+      "reflect",
+      "take-down"
+     ]
+    }
+   ]
+  }
+ ],
+ "50": [
+  {
+   "name": {
+    "en": "Jr. Trainer♂",
+    "de": "Camper",
+    "fr": "Dresseur Jr♂",
+    "es": "Entrenador Jr. (Campista)",
+    "it": "Campeggiatore"
+   },
+   "team": [
+    {
+     "pokemonId": 50,
+     "level": 9,
+     "moves": [
+      "scratch"
+     ]
+    },
+    {
+     "pokemonId": 27,
+     "level": 9,
+     "moves": [
+      "scratch"
+     ]
+    }
+   ]
+  }
+ ],
+ "51": [
+  {
+   "name": {
+    "en": "Burglar",
+    "de": "Dieb",
+    "fr": "Pillard",
+    "es": "Ladrón",
+    "it": "Scassinatore"
+   },
+   "team": [
+    {
+     "pokemonId": 4,
+     "level": 34,
+     "moves": [
+      "ember",
+      "leer",
+      "rage",
+      "slash"
+     ]
+    },
+    {
+     "pokemonId": 5,
+     "level": 34,
+     "moves": [
+      "scratch",
+      "leer",
+      "rage",
+      "slash"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Burglar",
+    "de": "Dieb",
+    "fr": "Pillard",
+    "es": "Ladrón",
+    "it": "Scassinatore"
+   },
+   "team": [
+    {
+     "pokemonId": 38,
+     "level": 38,
+     "moves": [
+      "ember",
+      "quick-attack",
+      "roar",
+      "tail-whip"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Burglar",
+    "de": "Dieb",
+    "fr": "Pillard",
+    "es": "Ladrón",
+    "it": "Scassinatore"
+   },
+   "team": [
+    {
+     "pokemonId": 58,
+     "level": 34,
+     "moves": [
+      "roar",
+      "ember",
+      "leer",
+      "take-down"
+     ]
+    },
+    {
+     "pokemonId": 77,
+     "level": 34,
+     "moves": [
+      "ember",
+      "tail-whip",
+      "stomp"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Scientist",
+    "de": "Forscher",
+    "fr": "Scientifique",
+    "es": "Científico",
+    "it": "Scienziato"
+   },
+   "team": [
+    {
+     "pokemonId": 81,
+     "level": 33,
+     "moves": [
+      "tackle",
+      "sonic-boom",
+      "thunder-shock",
+      "supersonic"
+     ]
+    },
+    {
+     "pokemonId": 82,
+     "level": 33,
+     "moves": [
+      "sonic-boom",
+      "tackle",
+      "thunder-shock",
+      "supersonic"
+     ]
+    },
+    {
+     "pokemonId": 100,
+     "level": 33,
+     "moves": [
+      "tackle",
+      "sonic-boom",
+      "self-destruct",
+      "light-screen"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Scientist",
+    "de": "Forscher",
+    "fr": "Scientifique",
+    "es": "Científico",
+    "it": "Scienziato"
+   },
+   "team": [
+    {
+     "pokemonId": 81,
+     "level": 34,
+     "moves": [
+      "tackle",
+      "sonic-boom",
+      "thunder-shock",
+      "supersonic"
+     ]
+    },
+    {
+     "pokemonId": 101,
+     "level": 34,
+     "moves": [
+      "sonic-boom",
+      "tackle",
+      "self-destruct",
+      "light-screen"
+     ]
+    }
+   ]
+  }
+ ],
+ "52": [
+  {
+   "name": {
+    "en": "Fisherman",
+    "de": "Angler",
+    "fr": "Pêcheur",
+    "es": "Pescador",
+    "it": "Pescatore"
+   },
+   "team": [
+    {
+     "pokemonId": 119,
+     "level": 28,
+     "moves": [
+      "peck",
+      "supersonic",
+      "tail-whip",
+      "horn-attack"
+     ]
+    },
+    {
+     "pokemonId": 118,
+     "level": 28,
+     "moves": [
+      "peck",
+      "tail-whip",
+      "supersonic",
+      "horn-attack"
+     ]
+    },
+    {
+     "pokemonId": 119,
+     "level": 28,
+     "moves": [
+      "peck",
+      "supersonic",
+      "tail-whip",
+      "horn-attack"
+     ]
+    },
+    {
+     "pokemonId": 119,
+     "level": 28,
+     "moves": [
+      "peck",
+      "supersonic",
+      "tail-whip",
+      "horn-attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Fisherman",
+    "de": "Angler",
+    "fr": "Pêcheur",
+    "es": "Pescador",
+    "it": "Pescatore"
+   },
+   "team": [
+    {
+     "pokemonId": 90,
+     "level": 31,
+     "moves": [
+      "withdraw",
+      "supersonic",
+      "clamp",
+      "aurora-beam"
+     ]
+    },
+    {
+     "pokemonId": 91,
+     "level": 31,
+     "moves": [
+      "aurora-beam",
+      "clamp",
+      "supersonic",
+      "withdraw"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Fisherman",
+    "de": "Angler",
+    "fr": "Pêcheur",
+    "es": "Pescador",
+    "it": "Pescatore"
+   },
+   "team": [
+    {
+     "pokemonId": 129,
+     "level": 27,
+     "moves": [
+      "splash",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 129,
+     "level": 27,
+     "moves": [
+      "splash",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 129,
+     "level": 27,
+     "moves": [
+      "splash",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 129,
+     "level": 27,
+     "moves": [
+      "splash",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 129,
+     "level": 27,
+     "moves": [
+      "splash",
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 129,
+     "level": 27,
+     "moves": [
+      "splash",
+      "tackle"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Fisherman",
+    "de": "Angler",
+    "fr": "Pêcheur",
+    "es": "Pescador",
+    "it": "Pescatore"
+   },
+   "team": [
+    {
+     "pokemonId": 119,
+     "level": 33,
+     "moves": [
+      "supersonic",
+      "tail-whip",
+      "horn-attack",
+      "fury-attack"
+     ]
+    },
+    {
+     "pokemonId": 118,
+     "level": 33,
+     "moves": [
+      "tail-whip",
+      "supersonic",
+      "horn-attack",
+      "fury-attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 117,
+     "level": 33,
+     "moves": [
+      "bubble",
+      "smokescreen",
+      "leer",
+      "water-gun"
+     ]
+    },
+    {
+     "pokemonId": 73,
+     "level": 33,
+     "moves": [
+      "wrap",
+      "poison-sting",
+      "water-gun",
+      "constrict"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 121,
+     "level": 37,
+     "moves": [
+      "harden",
+      "tackle",
+      "water-gun"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 120,
+     "level": 33,
+     "moves": [
+      "water-gun",
+      "harden",
+      "recover",
+      "swift"
+     ]
+    },
+    {
+     "pokemonId": 8,
+     "level": 33,
+     "moves": [
+      "tail-whip",
+      "water-gun",
+      "bite",
+      "withdraw"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Swimmer",
+    "de": "Schwimmer",
+    "fr": "Nageur",
+    "es": "Nadador",
+    "it": "Nuotatore"
+   },
+   "team": [
+    {
+     "pokemonId": 61,
+     "level": 32,
+     "moves": [
+      "bubble",
+      "hypnosis",
+      "water-gun",
+      "double-slap"
+     ]
+    },
+    {
+     "pokemonId": 72,
+     "level": 32,
+     "moves": [
+      "wrap",
+      "poison-sting",
+      "water-gun",
+      "constrict"
+     ]
+    },
+    {
+     "pokemonId": 117,
+     "level": 32,
+     "moves": [
+      "bubble",
+      "smokescreen",
+      "leer",
+      "water-gun"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Cue Ball",
+    "de": "Raufbold",
+    "fr": "Loubard",
+    "es": "Calvo",
+    "it": "Zuccapelata"
+   },
+   "team": [
+    {
+     "pokemonId": 72,
+     "level": 31,
+     "moves": [
+      "wrap",
+      "poison-sting",
+      "water-gun",
+      "constrict"
+     ]
+    },
+    {
+     "pokemonId": 72,
+     "level": 31,
+     "moves": [
+      "wrap",
+      "poison-sting",
+      "water-gun",
+      "constrict"
+     ]
+    },
+    {
+     "pokemonId": 73,
+     "level": 31,
+     "moves": [
+      "wrap",
+      "poison-sting",
+      "water-gun",
+      "constrict"
+     ]
+    }
+   ]
+  }
+ ],
+ "54": [
+  {
+   "name": {
+    "en": "PokéManiac",
+    "de": "Pokémaniac",
+    "fr": "Pokémaniac",
+    "es": "Pokémaníaco",
+    "it": "Pokéfanatico"
+   },
+   "team": [
+    {
+     "pokemonId": 5,
+     "level": 40,
+     "moves": [
+      "scratch",
+      "leer",
+      "rage",
+      "slash"
+     ]
+    },
+    {
+     "pokemonId": 131,
+     "level": 40,
+     "moves": [
+      "mist",
+      "body-slam",
+      "confuse-ray",
+      "ice-beam"
+     ]
+    },
+    {
+     "pokemonId": 108,
+     "level": 40,
+     "moves": [
+      "disable",
+      "defense-curl",
+      "slam",
+      "screech"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Juggler",
+    "de": "Jongleur",
+    "fr": "Jongleur",
+    "es": "Malabarista",
+    "it": "Giocoliere"
+   },
+   "team": [
+    {
+     "pokemonId": 96,
+     "level": 41,
+     "moves": [
+      "headbutt",
+      "poison-gas",
+      "psychic",
+      "meditate"
+     ]
+    },
+    {
+     "pokemonId": 97,
+     "level": 41,
+     "moves": [
+      "pound",
+      "headbutt",
+      "poison-gas",
+      "psychic"
+     ]
+    },
+    {
+     "pokemonId": 64,
+     "level": 41,
+     "moves": [
+      "disable",
+      "psybeam",
+      "recover",
+      "psychic"
+     ]
+    },
+    {
+     "pokemonId": 64,
+     "level": 41,
+     "moves": [
+      "disable",
+      "psybeam",
+      "recover",
+      "psychic"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Juggler",
+    "de": "Jongleur",
+    "fr": "Jongleur",
+    "es": "Malabarista",
+    "it": "Giocoliere"
+   },
+   "team": [
+    {
+     "pokemonId": 122,
+     "level": 48,
+     "moves": [
+      "light-screen",
+      "double-slap",
+      "meditate",
+      "substitute"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Tamer",
+    "de": "Dompteur",
+    "fr": "Dompteur",
+    "es": "Domador",
+    "it": "Domatore"
+   },
+   "team": [
+    {
+     "pokemonId": 53,
+     "level": 44,
+     "moves": [
+      "scratch",
+      "screech",
+      "pay-day",
+      "fury-swipes"
+     ]
+    },
+    {
+     "pokemonId": 55,
+     "level": 44,
+     "moves": [
+      "disable",
+      "scratch",
+      "tail-whip",
+      "confusion"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Blackbelt",
+    "de": "Schwarzgurt",
+    "fr": "Karatéka",
+    "es": "Karateka",
+    "it": "Cinturanera"
+   },
+   "team": [
+    {
+     "pokemonId": 67,
+     "level": 43,
+     "moves": [
+      "karate-chop",
+      "leer",
+      "low-kick",
+      "focus-energy"
+     ]
+    },
+    {
+     "pokemonId": 66,
+     "level": 43,
+     "moves": [
+      "low-kick",
+      "leer",
+      "focus-energy",
+      "seismic-toss"
+     ]
+    },
+    {
+     "pokemonId": 67,
+     "level": 43,
+     "moves": [
+      "karate-chop",
+      "leer",
+      "low-kick",
+      "focus-energy"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Cooltrainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "Entrenador guay",
+    "it": "Fantallenatore"
+   },
+   "team": [
+    {
+     "pokemonId": 103,
+     "level": 43,
+     "moves": [
+      "barrage",
+      "hypnosis",
+      "stomp"
+     ]
+    },
+    {
+     "pokemonId": 91,
+     "level": 43,
+     "moves": [
+      "aurora-beam",
+      "clamp",
+      "supersonic",
+      "withdraw"
+     ]
+    },
+    {
+     "pokemonId": 59,
+     "level": 43,
+     "moves": [
+      "ember",
+      "leer",
+      "roar",
+      "take-down"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Cooltrainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "Entrenador guay",
+    "it": "Fantallenatore"
+   },
+   "team": [
+    {
+     "pokemonId": 99,
+     "level": 43,
+     "moves": [
+      "vice-grip",
+      "guillotine",
+      "stomp",
+      "crabhammer"
+     ]
+    },
+    {
+     "pokemonId": 73,
+     "level": 43,
+     "moves": [
+      "water-gun",
+      "constrict",
+      "barrier",
+      "screech"
+     ]
+    },
+    {
+     "pokemonId": 9,
+     "level": 43,
+     "moves": [
+      "water-gun",
+      "bite",
+      "withdraw",
+      "skull-bash"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Cooltrainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "Entrenador guay",
+    "it": "Fantallenatore"
+   },
+   "team": [
+    {
+     "pokemonId": 2,
+     "level": 42,
+     "moves": [
+      "vine-whip",
+      "poison-powder",
+      "razor-leaf",
+      "growth"
+     ]
+    },
+    {
+     "pokemonId": 8,
+     "level": 42,
+     "moves": [
+      "water-gun",
+      "bite",
+      "withdraw",
+      "skull-bash"
+     ]
+    },
+    {
+     "pokemonId": 5,
+     "level": 42,
+     "moves": [
+      "leer",
+      "rage",
+      "slash",
+      "flamethrower"
+     ]
+    },
+    {
+     "pokemonId": 6,
+     "level": 42,
+     "moves": [
+      "leer",
+      "scratch",
+      "rage",
+      "slash"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Cooltrainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "Entrenadora guay",
+    "it": "Fantallenatrice"
+   },
+   "team": [
+    {
+     "pokemonId": 69,
+     "level": 43,
+     "moves": [
+      "stun-spore",
+      "acid",
+      "razor-leaf",
+      "slam"
+     ]
+    },
+    {
+     "pokemonId": 70,
+     "level": 43,
+     "moves": [
+      "sleep-powder",
+      "stun-spore",
+      "acid",
+      "razor-leaf"
+     ]
+    },
+    {
+     "pokemonId": 71,
+     "level": 43,
+     "moves": [
+      "sleep-powder",
+      "stun-spore",
+      "wrap",
+      "poison-powder"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Cooltrainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "Entrenadora guay",
+    "it": "Fantallenatrice"
+   },
+   "team": [
+    {
+     "pokemonId": 47,
+     "level": 43,
+     "moves": [
+      "scratch",
+      "stun-spore",
+      "spore",
+      "slash"
+     ]
+    },
+    {
+     "pokemonId": 87,
+     "level": 43,
+     "moves": [
+      "aurora-beam",
+      "growl",
+      "headbutt"
+     ]
+    },
+    {
+     "pokemonId": 113,
+     "level": 43,
+     "moves": [
+      "double-slap",
+      "sing",
+      "growl",
+      "minimize"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Cooltrainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "Entrenadora guay",
+    "it": "Fantallenatrice"
+   },
+   "team": [
+    {
+     "pokemonId": 53,
+     "level": 44,
+     "moves": [
+      "scratch",
+      "screech",
+      "pay-day",
+      "fury-swipes"
+     ]
+    },
+    {
+     "pokemonId": 38,
+     "level": 44,
+     "moves": [
+      "ember",
+      "quick-attack",
+      "roar",
+      "tail-whip"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Bruno",
+    "en": "Bruno",
+    "fr": "Aldo",
+    "es": "Bruno",
+    "it": "Bruno"
+   },
+   "levelCapId": 19,
+   "team": [
+    {
+     "pokemonId": 95,
+     "level": 53,
+     "moves": [
+      "rock-slide",
+      "screech",
+      "slam",
+      "dig"
+     ]
+    },
+    {
+     "pokemonId": 107,
+     "level": 55,
+     "moves": [
+      "ice-punch",
+      "thunder-punch",
+      "fire-punch",
+      "double-team"
+     ]
+    },
+    {
+     "pokemonId": 106,
+     "level": 55,
+     "moves": [
+      "double-kick",
+      "mega-kick",
+      "high-jump-kick",
+      "double-team"
+     ]
+    },
+    {
+     "pokemonId": 95,
+     "level": 56,
+     "moves": [
+      "rock-slide",
+      "screech",
+      "slam",
+      "earthquake"
+     ]
+    },
+    {
+     "pokemonId": 68,
+     "level": 58,
+     "moves": [
+      "low-kick",
+      "karate-chop",
+      "strength",
+      "submission"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Rocko",
+    "en": "Brock",
+    "fr": "Pierre",
+    "es": "Brock",
+    "it": "Brock"
+   },
+   "levelCapId": 3,
+   "team": [
+    {
+     "pokemonId": 74,
+     "level": 10,
+     "moves": [
+      "tackle"
+     ]
+    },
+    {
+     "pokemonId": 95,
+     "level": 12,
+     "moves": [
+      "screech",
+      "tackle",
+      "bind",
+      "bide"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Sabrina",
+    "en": "Sabrina",
+    "fr": "Morgane",
+    "es": "Sabrina",
+    "it": "Sabrina"
+   },
+   "levelCapId": 14,
+   "team": [
+    {
+     "pokemonId": 63,
+     "level": 50,
+     "moves": [
+      "flash"
+     ]
+    },
+    {
+     "pokemonId": 64,
+     "level": 50,
+     "moves": [
+      "kinesis",
+      "recover",
+      "psychic",
+      "psywave"
+     ]
+    },
+    {
+     "pokemonId": 65,
+     "level": 50,
+     "moves": [
+      "psywave",
+      "recover",
+      "psychic",
+      "reflect"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Rivale",
+    "en": "Rival",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
+   },
+   "levelCapId": 22,
+   "team": [
+    {
+     "pokemonId": 28,
+     "level": 61,
+     "moves": [
+      "slash",
+      "poison-sting",
+      "earthquake",
+      "fury-swipes"
+     ]
+    },
+    {
+     "pokemonId": 65,
+     "level": 59,
+     "moves": [
+      "psybeam",
+      "recover",
+      "psychic",
+      "kinesis"
+     ]
+    },
+    {
+     "pokemonId": 103,
+     "level": 61,
+     "moves": [
+      "barrage",
+      "hypnosis",
+      "stomp",
+      "leech-seed"
+     ]
+    },
+    {
+     "pokemonId": 91,
+     "level": 61,
+     "moves": [
+      "ice-beam",
+      "supersonic",
+      "withdraw",
+      "spike-cannon"
+     ]
+    },
+    {
+     "pokemonId": 38,
+     "level": 63,
+     "moves": [
+      "confuse-ray",
+      "quick-attack",
+      "roar",
+      "fire-spin"
+     ]
+    },
+    {
+     "pokemonId": 135,
+     "level": 65,
+     "moves": [
+      "pin-missile",
+      "thunder-wave",
+      "quick-attack",
+      "thunder"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Rivale",
+    "en": "Rival",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
+   },
+   "levelCapId": 22,
+   "team": [
+    {
+     "pokemonId": 28,
+     "level": 61,
+     "moves": [
+      "slash",
+      "poison-sting",
+      "earthquake",
+      "fury-swipes"
+     ]
+    },
+    {
+     "pokemonId": 65,
+     "level": 59,
+     "moves": [
+      "psybeam",
+      "recover",
+      "psychic",
+      "kinesis"
+     ]
+    },
+    {
+     "pokemonId": 103,
+     "level": 61,
+     "moves": [
+      "barrage",
+      "hypnosis",
+      "stomp",
+      "leech-seed"
+     ]
+    },
+    {
+     "pokemonId": 82,
+     "level": 61,
+     "moves": [
+      "thunderbolt",
+      "thunder-wave",
+      "swift",
+      "screech"
+     ]
+    },
+    {
+     "pokemonId": 91,
+     "level": 63,
+     "moves": [
+      "ice-beam",
+      "supersonic",
+      "withdraw",
+      "spike-cannon"
+     ]
+    },
+    {
+     "pokemonId": 136,
+     "level": 65,
+     "moves": [
+      "fire-spin",
+      "reflect",
+      "quick-attack",
+      "flamethrower"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Rivale",
+    "en": "Rival",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
+   },
+   "levelCapId": 22,
+   "team": [
+    {
+     "pokemonId": 28,
+     "level": 61,
+     "moves": [
+      "slash",
+      "poison-sting",
+      "earthquake",
+      "fury-swipes"
+     ]
+    },
+    {
+     "pokemonId": 65,
+     "level": 59,
+     "moves": [
+      "psybeam",
+      "recover",
+      "psychic",
+      "kinesis"
+     ]
+    },
+    {
+     "pokemonId": 103,
+     "level": 61,
+     "moves": [
+      "barrage",
+      "hypnosis",
+      "stomp",
+      "leech-seed"
+     ]
+    },
+    {
+     "pokemonId": 38,
+     "level": 61,
+     "moves": [
+      "confuse-ray",
+      "quick-attack",
+      "roar",
+      "fire-spin"
+     ]
+    },
+    {
+     "pokemonId": 82,
+     "level": 63,
+     "moves": [
+      "thunderbolt",
+      "thunder-wave",
+      "swift",
+      "screech"
+     ]
+    },
+    {
+     "pokemonId": 134,
+     "level": 65,
+     "moves": [
+      "aurora-beam",
+      "mist",
+      "quick-attack",
+      "hydro-pump"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Lorelei",
+    "en": "Lorelei",
+    "fr": "Olga",
+    "es": "Lorelei",
+    "it": "Lorelei"
+   },
+   "levelCapId": 18,
+   "team": [
+    {
+     "pokemonId": 87,
+     "level": 54,
+     "moves": [
+      "bubble-beam",
+      "headbutt",
+      "rest",
+      "take-down"
+     ]
+    },
+    {
+     "pokemonId": 91,
+     "level": 53,
+     "moves": [
+      "clamp",
+      "supersonic",
+      "ice-beam",
+      "spike-cannon"
+     ]
+    },
+    {
+     "pokemonId": 80,
+     "level": 54,
+     "moves": [
+      "psychic",
+      "surf",
+      "withdraw",
+      "amnesia"
+     ]
+    },
+    {
+     "pokemonId": 124,
+     "level": 56,
+     "moves": [
+      "double-slap",
+      "ice-punch",
+      "lovely-kiss",
+      "thrash"
+     ]
+    },
+    {
+     "pokemonId": 131,
+     "level": 56,
+     "moves": [
+      "body-slam",
+      "confuse-ray",
+      "blizzard",
+      "hydro-pump"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Agathe",
+    "en": "Agatha",
+    "fr": "Agatha",
+    "es": "Agatha",
+    "it": "Agatha"
+   },
+   "levelCapId": 20,
+   "team": [
+    {
+     "pokemonId": 94,
+     "level": 56,
+     "moves": [
+      "lick",
+      "substitute",
+      "lick",
+      "mega-drain"
+     ]
+    },
+    {
+     "pokemonId": 42,
+     "level": 56,
+     "moves": [
+      "supersonic",
+      "toxic",
+      "wing-attack",
+      "leech-life"
+     ]
+    },
+    {
+     "pokemonId": 93,
+     "level": 55,
+     "moves": [
+      "lick",
+      "lick",
+      "hypnosis",
+      "dream-eater"
+     ]
+    },
+    {
+     "pokemonId": 24,
+     "level": 58,
+     "moves": [
+      "wrap",
+      "glare",
+      "screech",
+      "acid"
+     ]
+    },
+    {
+     "pokemonId": 94,
+     "level": 60,
+     "moves": [
+      "lick",
+      "psychic",
+      "hypnosis",
+      "dream-eater"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Siegfried",
+    "en": "Lance",
+    "fr": "Peter",
+    "es": "Lance",
+    "it": "Lance"
+   },
+   "levelCapId": 21,
+   "team": [
+    {
+     "pokemonId": 130,
+     "level": 58,
+     "moves": [
+      "dragon-rage",
+      "leer",
+      "hydro-pump",
+      "hyper-beam"
+     ]
+    },
+    {
+     "pokemonId": 148,
+     "level": 56,
+     "moves": [
+      "thunder-wave",
+      "slam",
+      "thunderbolt",
+      "hyper-beam"
+     ]
+    },
+    {
+     "pokemonId": 148,
+     "level": 56,
+     "moves": [
+      "bubble-beam",
+      "wrap",
+      "ice-beam",
+      "hyper-beam"
+     ]
+    },
+    {
+     "pokemonId": 142,
+     "level": 60,
+     "moves": [
+      "wing-attack",
+      "swift",
+      "fly",
+      "hyper-beam"
+     ]
+    },
+    {
+     "pokemonId": 149,
+     "level": 62,
+     "moves": [
+      "blizzard",
+      "fire-blast",
+      "thunder",
+      "hyper-beam"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,578 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Rival",
+      "en": "Rival",
+      "fr": "Rival",
+      "es": "Rival",
+      "it": "Rival"
+    },
+    "location": {
+      "de": "Route 103",
+      "en": "Route 103",
+      "fr": "Route 103",
+      "es": "Route 103",
+      "it": "Route 103"
+    },
+    "badge": null,
+    "max_level": 5,
+    "sprite": "brix|maike"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Roxanne",
+      "en": "Roxanne",
+      "fr": "Roxanne",
+      "es": "Roxanne",
+      "it": "Roxanne"
+    },
+    "location": {
+      "de": "Rustboro City",
+      "en": "Rustboro City",
+      "fr": "Rustboro City",
+      "es": "Rustboro City",
+      "it": "Rustboro City"
+    },
+    "badge": {
+      "de": "Stone Badge",
+      "en": "Stone Badge",
+      "fr": "Stone Badge",
+      "es": "Stone Badge",
+      "it": "Stone Badge"
+    },
+    "max_level": 16,
+    "sprite": "Felizia"
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Brawly",
+      "en": "Brawly",
+      "fr": "Brawly",
+      "es": "Brawly",
+      "it": "Brawly"
+    },
+    "location": {
+      "de": "Dewford Town",
+      "en": "Dewford Town",
+      "fr": "Dewford Town",
+      "es": "Dewford Town",
+      "it": "Dewford Town"
+    },
+    "badge": {
+      "de": "Knuckle Badge",
+      "en": "Knuckle Badge",
+      "fr": "Knuckle Badge",
+      "es": "Knuckle Badge",
+      "it": "Knuckle Badge"
+    },
+    "max_level": 19,
+    "sprite": "Kamillo"
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Rival",
+      "en": "Rival",
+      "fr": "Rival",
+      "es": "Rival",
+      "it": "Rival"
+    },
+    "location": {
+      "de": "Route 110",
+      "en": "Route 110",
+      "fr": "Route 110",
+      "es": "Route 110",
+      "it": "Route 110"
+    },
+    "badge": null,
+    "max_level": 24,
+    "sprite": "brix|maike"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Wally",
+      "en": "Wally",
+      "fr": "Wally",
+      "es": "Wally",
+      "it": "Wally"
+    },
+    "location": {
+      "de": "Mauville City",
+      "en": "Mauville City",
+      "fr": "Mauville City",
+      "es": "Mauville City",
+      "it": "Mauville City"
+    },
+    "badge": null,
+    "max_level": 25,
+    "sprite": "Heiko"
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Wattson",
+      "en": "Wattson",
+      "fr": "Wattson",
+      "es": "Wattson",
+      "it": "Wattson"
+    },
+    "location": {
+      "de": "Mauville City",
+      "en": "Mauville City",
+      "fr": "Mauville City",
+      "es": "Mauville City",
+      "it": "Mauville City"
+    },
+    "badge": {
+      "de": "Dynamo Badge",
+      "en": "Dynamo Badge",
+      "fr": "Dynamo Badge",
+      "es": "Dynamo Badge",
+      "it": "Dynamo Badge"
+    },
+    "max_level": 28,
+    "sprite": "Walter"
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Tabitha & Grunt",
+      "en": "Tabitha & Grunt",
+      "fr": "Tabitha & Grunt",
+      "es": "Tabitha & Grunt",
+      "it": "Tabitha & Grunt"
+    },
+    "location": {
+      "de": "Meteor Falls",
+      "en": "Meteor Falls",
+      "fr": "Meteor Falls",
+      "es": "Meteor Falls",
+      "it": "Meteor Falls"
+    },
+    "badge": null,
+    "max_level": 35
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Tabitha",
+      "en": "Tabitha",
+      "fr": "Tabitha",
+      "es": "Tabitha",
+      "it": "Tabitha"
+    },
+    "location": {
+      "de": "Mt. Chimney",
+      "en": "Mt. Chimney",
+      "fr": "Mt. Chimney",
+      "es": "Mt. Chimney",
+      "it": "Mt. Chimney"
+    },
+    "badge": null,
+    "max_level": 35,
+    "sprite": "Kalle"
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Maxie",
+      "en": "Maxie",
+      "fr": "Maxie",
+      "es": "Maxie",
+      "it": "Maxie"
+    },
+    "location": {
+      "de": "Mt. Chimney",
+      "en": "Mt. Chimney",
+      "fr": "Mt. Chimney",
+      "es": "Mt. Chimney",
+      "it": "Mt. Chimney"
+    },
+    "badge": null,
+    "max_level": 36
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Flannery",
+      "en": "Flannery",
+      "fr": "Flannery",
+      "es": "Flannery",
+      "it": "Flannery"
+    },
+    "location": {
+      "de": "Lavaridge Town",
+      "en": "Lavaridge Town",
+      "fr": "Lavaridge Town",
+      "es": "Lavaridge Town",
+      "it": "Lavaridge Town"
+    },
+    "badge": {
+      "de": "Heat Badge",
+      "en": "Heat Badge",
+      "fr": "Heat Badge",
+      "es": "Heat Badge",
+      "it": "Heat Badge"
+    },
+    "max_level": 38,
+    "sprite": "Flavia"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Norman",
+      "en": "Norman",
+      "fr": "Norman",
+      "es": "Norman",
+      "it": "Norman"
+    },
+    "location": {
+      "de": "Petalburg City",
+      "en": "Petalburg City",
+      "fr": "Petalburg City",
+      "es": "Petalburg City",
+      "it": "Petalburg City"
+    },
+    "badge": {
+      "de": "Balance Badge",
+      "en": "Balance Badge",
+      "fr": "Balance Badge",
+      "es": "Balance Badge",
+      "it": "Balance Badge"
+    },
+    "max_level": 42
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Courtney & Grunt",
+      "en": "Courtney & Grunt",
+      "fr": "Courtney & Grunt",
+      "es": "Courtney & Grunt",
+      "it": "Courtney & Grunt"
+    },
+    "location": {
+      "de": "Southern Island",
+      "en": "Southern Island",
+      "fr": "Southern Island",
+      "es": "Southern Island",
+      "it": "Southern Island"
+    },
+    "badge": null,
+    "max_level": 44
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Tabitha",
+      "en": "Tabitha",
+      "fr": "Tabitha",
+      "es": "Tabitha",
+      "it": "Tabitha"
+    },
+    "location": {
+      "de": "Weather Institute",
+      "en": "Weather Institute",
+      "fr": "Weather Institute",
+      "es": "Weather Institute",
+      "it": "Weather Institute"
+    },
+    "badge": null,
+    "max_level": 48,
+    "sprite": "Kalle"
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Rival",
+      "en": "Rival",
+      "fr": "Rival",
+      "es": "Rival",
+      "it": "Rival"
+    },
+    "location": {
+      "de": "Route 119",
+      "en": "Route 119",
+      "fr": "Route 119",
+      "es": "Route 119",
+      "it": "Route 119"
+    },
+    "badge": null,
+    "max_level": 49,
+    "sprite": "brix|maike"
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Winona",
+      "en": "Winona",
+      "fr": "Winona",
+      "es": "Winona",
+      "it": "Winona"
+    },
+    "location": {
+      "de": "Fortree City",
+      "en": "Fortree City",
+      "fr": "Fortree City",
+      "es": "Fortree City",
+      "it": "Fortree City"
+    },
+    "badge": {
+      "de": "Feather Badge",
+      "en": "Feather Badge",
+      "fr": "Feather Badge",
+      "es": "Feather Badge",
+      "it": "Feather Badge"
+    },
+    "max_level": 50,
+    "sprite": "Wibke"
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Courtney",
+      "en": "Courtney",
+      "fr": "Courtney",
+      "es": "Courtney",
+      "it": "Courtney"
+    },
+    "location": {
+      "de": "Mt. Pyre Summit",
+      "en": "Mt. Pyre Summit",
+      "fr": "Mt. Pyre Summit",
+      "es": "Mt. Pyre Summit",
+      "it": "Mt. Pyre Summit"
+    },
+    "badge": null,
+    "max_level": 55
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Rival",
+      "en": "Rival",
+      "fr": "Rival",
+      "es": "Rival",
+      "it": "Rival"
+    },
+    "location": {
+      "de": "Lilycove City",
+      "en": "Lilycove City",
+      "fr": "Lilycove City",
+      "es": "Lilycove City",
+      "it": "Lilycove City"
+    },
+    "badge": null,
+    "max_level": 55,
+    "sprite": "brix|maike"
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Courtney",
+      "en": "Courtney",
+      "fr": "Courtney",
+      "es": "Courtney",
+      "it": "Courtney"
+    },
+    "location": {
+      "de": "Magma Hideout B1F",
+      "en": "Magma Hideout B1F",
+      "fr": "Magma Hideout B1F",
+      "es": "Magma Hideout B1F",
+      "it": "Magma Hideout B1F"
+    },
+    "badge": null,
+    "max_level": 57
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Tate & Liza",
+      "en": "Tate & Liza",
+      "fr": "Tate & Liza",
+      "es": "Tate & Liza",
+      "it": "Tate & Liza"
+    },
+    "location": {
+      "de": "Mossdeep City",
+      "en": "Mossdeep City",
+      "fr": "Mossdeep City",
+      "es": "Mossdeep City",
+      "it": "Mossdeep City"
+    },
+    "badge": {
+      "de": "Mind Badge",
+      "en": "Mind Badge",
+      "fr": "Mind Badge",
+      "es": "Mind Badge",
+      "it": "Mind Badge"
+    },
+    "max_level": 62,
+    "sprite": "Ben & Svenja"
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Maxie",
+      "en": "Maxie",
+      "fr": "Maxie",
+      "es": "Maxie",
+      "it": "Maxie"
+    },
+    "location": {
+      "de": "Seafloor Cavern",
+      "en": "Seafloor Cavern",
+      "fr": "Seafloor Cavern",
+      "es": "Seafloor Cavern",
+      "it": "Seafloor Cavern"
+    },
+    "badge": null,
+    "max_level": 65
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Wallace",
+      "en": "Wallace",
+      "fr": "Wallace",
+      "es": "Wallace",
+      "it": "Wallace"
+    },
+    "location": {
+      "de": "Sootopolis Gym",
+      "en": "Sootopolis Gym",
+      "fr": "Sootopolis Gym",
+      "es": "Sootopolis Gym",
+      "it": "Sootopolis Gym"
+    },
+    "badge": null,
+    "max_level": 67,
+    "sprite": "Wassili",
+    "kind": "gym"
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Wally",
+      "en": "Wally",
+      "fr": "Wally",
+      "es": "Wally",
+      "it": "Wally"
+    },
+    "location": {
+      "de": "Victory Road",
+      "en": "Victory Road",
+      "fr": "Victory Road",
+      "es": "Victory Road",
+      "it": "Victory Road"
+    },
+    "badge": null,
+    "max_level": 72,
+    "sprite": "Heiko"
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Sidney",
+      "en": "Sidney",
+      "fr": "Sidney",
+      "es": "Sidney",
+      "it": "Sidney"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 72,
+    "sprite": "Ulrich"
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Phoebe",
+      "en": "Phoebe",
+      "fr": "Phoebe",
+      "es": "Phoebe",
+      "it": "Phoebe"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 73,
+    "sprite": "Antonia"
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Glacia",
+      "en": "Glacia",
+      "fr": "Glacia",
+      "es": "Glacia",
+      "it": "Glacia"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 74,
+    "sprite": "Frosina"
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "Drake",
+      "en": "Drake",
+      "fr": "Drake",
+      "es": "Drake",
+      "it": "Drake"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 75,
+    "sprite": "Dragan"
+  },
+  {
+    "id": 27,
+    "names": {
+      "de": "Steven",
+      "en": "Steven",
+      "fr": "Steven",
+      "es": "Steven",
+      "it": "Steven"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 79,
+    "sprite": "Troy Trumm"
+  }
+]

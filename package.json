@@ -1,0 +1,12 @@
+{
+  "name": "nuztracker",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n api,web -c cyan,magenta \"dotnet run --project backend/NuzTracker.Api\" \"npm --prefix frontend run dev\"",
+    "build": "dotnet build NuzTracker.sln && npm --prefix frontend run build",
+    "test": "dotnet test NuzTracker.sln && npm --prefix frontend run test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

@@ -1,0 +1,794 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Starter",
+      "en": "Starter",
+      "fr": "Starter",
+      "es": "Inicial",
+      "it": "Starter"
+    },
+    "type": "static"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Schlummerwald",
+      "en": "Slumbering Weald",
+      "fr": "Forêt de Sleepwood",
+      "es": "Bosque Oniria",
+      "it": "Bosco Assopito"
+    },
+    "type": "route"
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Route 1",
+      "en": "Route 1",
+      "fr": "Route 1",
+      "es": "Ruta 1",
+      "it": "Percorso 1"
+    },
+    "type": "route"
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Brassbury",
+      "en": "Wedgehurst",
+      "fr": "Brasswick",
+      "es": "Pueblo Par",
+      "it": "Brassbury"
+    },
+    "type": "route"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Route 2",
+      "en": "Route 2",
+      "fr": "Route 2",
+      "es": "Ruta 2",
+      "it": "Percorso 2"
+    },
+    "type": "route"
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Wonnewiesen",
+      "en": "Rolling Fields",
+      "fr": "Plaine Verdoyante",
+      "es": "Pradera Radiante",
+      "it": "Pianura Serena"
+    },
+    "type": "route"
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Wipfelscheinwald",
+      "en": "Dappled Grove",
+      "fr": "Bois de Clairjour",
+      "es": "Arboleda Claroscuro",
+      "it": "Boschetto Ombraluce"
+    },
+    "type": "route"
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Milza-See (Westen)",
+      "en": "West Lake Axewell",
+      "fr": "Lac Coupenotte Ouest",
+      "es": "Lago Axew (oeste)",
+      "it": "Lago Axew (ovest)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Wachturmruine",
+      "en": "Watchtower Ruins",
+      "fr": "Tour en ruines",
+      "es": "Antigua Atalaya",
+      "it": "Torre Diroccata"
+    },
+    "type": "route"
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Milza-See (Osten)",
+      "en": "East Lake Axewell",
+      "fr": "Lac Coupenotte Est",
+      "es": "Lago Axew (este)",
+      "it": "Lago Axew (est)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Milotic-See (Süden)",
+      "en": "South Lake Miloch",
+      "fr": "Lac Milobellus Sud",
+      "es": "Lago Milotic (sur)",
+      "it": "Lago Milotic (sud)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Sitz des Giganten",
+      "en": "Giant's Seat",
+      "fr": "Siège du Géant",
+      "es": "Silla del Gigante",
+      "it": "Sedia del Gigante"
+    },
+    "type": "route"
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Milotic-See (Norden)",
+      "en": "North Lake Miloch",
+      "fr": "Lac Milobellus Nord",
+      "es": "Lago Milotic (norte)",
+      "it": "Lago Milotic (nord)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Engine City",
+      "en": "Motostoke",
+      "fr": "Motorby",
+      "es": "Ciudad Pistón",
+      "it": "Steamington"
+    },
+    "type": "route"
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Route 3",
+      "en": "Route 3",
+      "fr": "Route 3",
+      "es": "Ruta 3",
+      "it": "Percorso 3"
+    },
+    "type": "route"
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Galar-Mine 1",
+      "en": "Galar Mine",
+      "fr": "Mine de Galar",
+      "es": "Mina de Galar",
+      "it": "Miniera di Galar"
+    },
+    "type": "route"
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Route 4",
+      "en": "Route 4",
+      "fr": "Route 4",
+      "es": "Ruta 4",
+      "it": "Percorso 4"
+    },
+    "type": "route"
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Route 5",
+      "en": "Route 5",
+      "fr": "Route 5",
+      "es": "Ruta 5",
+      "it": "Percorso 5"
+    },
+    "type": "route"
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Keelton",
+      "en": "Hulbury",
+      "fr": "Skifford",
+      "es": "Pueblo Amura",
+      "it": "Keelford"
+    },
+    "type": "route"
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Galar-Mine 2",
+      "en": "Galar Mine No. 2",
+      "fr": "Mine de Galar n° 2",
+      "es": "Mina de Galar n.° 2",
+      "it": "Miniera 2"
+    },
+    "type": "route"
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Engine-Ortsrand",
+      "en": "Motostoke Outskirts",
+      "fr": "Abords de Motorby",
+      "es": "Afueras de Pistón",
+      "it": "Perif. Steamington"
+    },
+    "type": "route"
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Engine-Stadion",
+      "en": "Motostoke Stadium",
+      "fr": "Stade de Motorby",
+      "es": "Estadio de Pistón",
+      "it": "Stadio di Steamington"
+    },
+    "type": "route"
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Engine-Flussufer",
+      "en": "Motostoke Riverbank",
+      "fr": "Berges de Motorby",
+      "es": "Ribera de Pistón",
+      "it": "Fiume di Steamington"
+    },
+    "type": "route"
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Brückental",
+      "en": "Bridge Field",
+      "fr": "Prairie Entre-Ponts",
+      "es": "Valle Entrepuentes",
+      "it": "Piana dei Ponti"
+    },
+    "type": "route"
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Megalithen-Ebene",
+      "en": "Stony Wilderness",
+      "fr": "Plaine Rocheuse",
+      "es": "Llanura Pétrea",
+      "it": "Landa delle Pietre"
+    },
+    "type": "route"
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "Spiegel des Giganten",
+      "en": "Giant's Mirror",
+      "fr": "Miroir du Géant",
+      "es": "Espejo del Gigante",
+      "it": "Specchio del Gigante"
+    },
+    "type": "route"
+  },
+  {
+    "id": 27,
+    "names": {
+      "de": "Sandsturmkessel",
+      "en": "Dusty Bowl",
+      "fr": "Fosse des Sables",
+      "es": "Cuenca Polvorienta",
+      "it": "Conca delle Sabbie"
+    },
+    "type": "route"
+  },
+  {
+    "id": 28,
+    "names": {
+      "de": "Hut des Giganten",
+      "en": "Giant's Cap",
+      "fr": "Coiffe du Géant",
+      "es": "Gorro del Gigante",
+      "it": "Berretto del Gigante"
+    },
+    "type": "route"
+  },
+  {
+    "id": 29,
+    "names": {
+      "de": "Claw-Plateau",
+      "en": "Hammerlocke Hills",
+      "fr": "Plateau de Kickenham",
+      "es": "Cornisa de Artejo",
+      "it": "Colle Knuckleburgh"
+    },
+    "type": "route"
+  },
+  {
+    "id": 30,
+    "names": {
+      "de": "Wutanfall-See",
+      "en": "Lake of Outrage",
+      "fr": "Lac Ouragan",
+      "es": "Lago del Enfado",
+      "it": "Lago Dragofuria"
+    },
+    "type": "route"
+  },
+  {
+    "id": 31,
+    "names": {
+      "de": "Route 6",
+      "en": "Route 6",
+      "fr": "Route 6",
+      "es": "Ruta 6",
+      "it": "Percorso 6"
+    },
+    "type": "route"
+  },
+  {
+    "id": 32,
+    "names": {
+      "de": "Wirrschein-Wald",
+      "en": "Glimwood Tangle",
+      "fr": "Forêt de Lumirinth",
+      "es": "Bosque Lumirinto",
+      "it": "Bosco Brillabirinto"
+    },
+    "type": "route"
+  },
+  {
+    "id": 33,
+    "names": {
+      "de": "Route 7",
+      "en": "Route 7",
+      "fr": "Route 7",
+      "es": "Ruta 7",
+      "it": "Percorso 7"
+    },
+    "type": "route"
+  },
+  {
+    "id": 34,
+    "names": {
+      "de": "Route 8",
+      "en": "Route 8",
+      "fr": "Route 8",
+      "es": "Ruta 8",
+      "it": "Percorso 8"
+    },
+    "type": "route"
+  },
+  {
+    "id": 35,
+    "names": {
+      "de": "Route 9",
+      "en": "Route 9",
+      "fr": "Route 9",
+      "es": "Ruta 9",
+      "it": "Percorso 9"
+    },
+    "type": "route"
+  },
+  {
+    "id": 36,
+    "names": {
+      "de": "Route 10",
+      "en": "Route 10",
+      "fr": "Route 10",
+      "es": "Ruta 10",
+      "it": "Percorso 10"
+    },
+    "type": "route"
+  },
+  {
+    "id": 37,
+    "names": {
+      "de": "Milza-See (Auge)",
+      "en": "Axew's Eye",
+      "fr": "Œil du Lac",
+      "es": "Ojo de Axew",
+      "it": "Occhio del Lago Axew"
+    },
+    "type": "route"
+  },
+  {
+    "id": 38,
+    "names": {
+      "de": "Grußgefilde",
+      "en": "Fields of Honor",
+      "fr": "Plaine Salutation",
+      "es": "Prado Reverencia",
+      "it": "Pianura Inchino"
+    },
+    "type": "route"
+  },
+  {
+    "id": 39,
+    "names": {
+      "de": "Balsamsumpf",
+      "en": "Soothing Wetlands",
+      "fr": "Lande Boldair",
+      "es": "Humedal Frescor",
+      "it": "Acquitrino Fresco"
+    },
+    "type": "route"
+  },
+  {
+    "id": 40,
+    "names": {
+      "de": "Fokusforst",
+      "en": "Forest of Focus",
+      "fr": "Forêt Flexion",
+      "es": "Bosque Concentración",
+      "it": "Bosco Concentrazione"
+    },
+    "type": "route"
+  },
+  {
+    "id": 41,
+    "names": {
+      "de": "Strand der Prüfung",
+      "en": "Challenge Beach",
+      "fr": "Plage de l’Épreuve",
+      "es": "Playa Desafío",
+      "it": "Spiaggia Sfida"
+    },
+    "type": "route"
+  },
+  {
+    "id": 42,
+    "names": {
+      "de": "Kämpfergrotte",
+      "en": "Brawlers' Cave",
+      "fr": "Grotte du Pugilat",
+      "es": "Cueva Contienda",
+      "it": "Antro Scontro"
+    },
+    "type": "route"
+  },
+  {
+    "id": 43,
+    "names": {
+      "de": "Pfad der Prüfung",
+      "en": "Challenge Road",
+      "fr": "Route de l’Épreuve",
+      "es": "Ruta Desafío",
+      "it": "Cammino Sfida"
+    },
+    "type": "route"
+  },
+  {
+    "id": 44,
+    "names": {
+      "de": "Tapferkeitshöhle",
+      "en": "Courageous Cavern",
+      "fr": "Caverne Pugnacité",
+      "es": "Cueva Tenacidad",
+      "it": "Grotta Grinta"
+    },
+    "type": "route"
+  },
+  {
+    "id": 45,
+    "names": {
+      "de": "Ringbucht",
+      "en": "Loop Lagoon",
+      "fr": "Lagune Circulaire",
+      "es": "Bahía Circular",
+      "it": "Baia Circolare"
+    },
+    "type": "route"
+  },
+  {
+    "id": 46,
+    "names": {
+      "de": "Fleißebene",
+      "en": "Training Lowlands",
+      "fr": "Plaine des Efforts",
+      "es": "Llano Entrenamiento",
+      "it": "Piana Addestramento"
+    },
+    "type": "route"
+  },
+  {
+    "id": 47,
+    "names": {
+      "de": "Aufwärmtunnel",
+      "en": "Warm-Up Tunnel",
+      "fr": "Voie des Étirements",
+      "es": "Gruta Calentamiento",
+      "it": "Tunnel Riscaldamento"
+    },
+    "type": "route"
+  },
+  {
+    "id": 48,
+    "names": {
+      "de": "Wüstensenke",
+      "en": "Potbottom Desert",
+      "fr": "Sables de Kudsac",
+      "es": "Cuenca Arenosa",
+      "it": "Deserto Paiolo"
+    },
+    "type": "route"
+  },
+  {
+    "id": 49,
+    "names": {
+      "de": "Fitnessmeer",
+      "en": "Workout Sea",
+      "fr": "Mer Eau-Hisse",
+      "es": "Mar Gimnástico",
+      "it": "Mar Ginnico"
+    },
+    "type": "route"
+  },
+  {
+    "id": 50,
+    "names": {
+      "de": "Inselkettenmeer",
+      "en": "Stepping-Stone Sea",
+      "fr": "Mer Align’Îlots",
+      "es": "Mar Andana",
+      "it": "Mar Lineapelago"
+    },
+    "type": "route"
+  },
+  {
+    "id": 51,
+    "names": {
+      "de": "Fernarchipel",
+      "en": "Insular Sea",
+      "fr": "Mer Isol’Îlots",
+      "es": "Mar Islejos",
+      "it": "Mar Sperdipelago"
+    },
+    "type": "route"
+  },
+  {
+    "id": 52,
+    "names": {
+      "de": "Wabenmeer",
+      "en": "Honeycalm Sea",
+      "fr": "Mer Calméole",
+      "es": "Mar Meloso",
+      "it": "Mar Quietarnia"
+    },
+    "type": "route"
+  },
+  {
+    "id": 53,
+    "names": {
+      "de": "Wabeninsel",
+      "en": "Honeycalm Island",
+      "fr": "Îlot Calméole",
+      "es": "Isla Melosa",
+      "it": "Isola Quietarnia"
+    },
+    "type": "route"
+  },
+  {
+    "id": 54,
+    "names": {
+      "de": "Schlitterfeld",
+      "en": "Slippery Slope",
+      "fr": "Plateau Beau-Gant",
+      "es": "Campo Deslizante",
+      "it": "Nevi Primoscivolo"
+    },
+    "type": "route"
+  },
+  {
+    "id": 55,
+    "names": {
+      "de": "Freezedale",
+      "en": "Freezington",
+      "fr": "Hameau Gelé",
+      "es": "Villa Helada",
+      "it": "Freezedale"
+    },
+    "type": "route"
+  },
+  {
+    "id": 56,
+    "names": {
+      "de": "Frostfeld",
+      "en": "Frostpoint Field",
+      "fr": "Plaine Granfroy",
+      "es": "Campo Bajocero",
+      "it": "Piana Sottozero"
+    },
+    "type": "route"
+  },
+  {
+    "id": 57,
+    "names": {
+      "de": "Bett des Giganten",
+      "en": "Giant's Bed",
+      "fr": "Repos du Géant",
+      "es": "Lecho del Gigante",
+      "it": "Letto del Gigante"
+    },
+    "type": "route"
+  },
+  {
+    "id": 58,
+    "names": {
+      "de": "Uralter Friedhof",
+      "en": "Old Cemetery",
+      "fr": "Cimetière Ancien",
+      "es": "Viejo Cementerio",
+      "it": "Cimitero Antico"
+    },
+    "type": "route"
+  },
+  {
+    "id": 59,
+    "names": {
+      "de": "Schneeschlucht",
+      "en": "Snowslide Slope",
+      "fr": "Pente Enneigée",
+      "es": "Desfiladero Nevado",
+      "it": "Valle Innevata"
+    },
+    "type": "route"
+  },
+  {
+    "id": 60,
+    "names": {
+      "de": "Aufstiegstunnel",
+      "en": "Tunnel to the Top",
+      "fr": "Galeries Monte-Pic",
+      "es": "Túnel Ascensión",
+      "it": "Tunnel Scalata"
+    },
+    "type": "route"
+  },
+  {
+    "id": 61,
+    "names": {
+      "de": "Schneegipfelpfad",
+      "en": "Path to the Peak",
+      "fr": "Sentier Blanche-Cime",
+      "es": "Senda Blancacima",
+      "it": "Sentiero Biancacima"
+    },
+    "type": "route"
+  },
+  {
+    "id": 62,
+    "names": {
+      "de": "Kronentempel",
+      "en": "Crown Shrine",
+      "fr": "Temple Couronne",
+      "es": "Templo Corona",
+      "it": "Tempio Corona"
+    },
+    "type": "route"
+  },
+  {
+    "id": 63,
+    "names": {
+      "de": "Sohle des Giganten",
+      "en": "Giant's Foot",
+      "fr": "Empreinte du Géant",
+      "es": "Suela del Gigante",
+      "it": "Suola del Gigante"
+    },
+    "type": "route"
+  },
+  {
+    "id": 64,
+    "names": {
+      "de": "Rauschende Höhlen",
+      "en": "Roaring-Sea Caves",
+      "fr": "Cavernes Gronde-Mer",
+      "es": "Grutas Sonamar",
+      "it": "Grotte Fragormare"
+    },
+    "type": "route"
+  },
+  {
+    "id": 65,
+    "names": {
+      "de": "Schollenmeer",
+      "en": "Frigrid Sea",
+      "fr": "Mer Banquise",
+      "es": "Mar Gélido",
+      "it": "Mar Gelido"
+    },
+    "type": "route"
+  },
+  {
+    "id": 66,
+    "names": {
+      "de": "Dreiwegpass",
+      "en": "Three-Point Pass",
+      "fr": "Croisée Trois-Voies",
+      "es": "Encrucijada Tresvías",
+      "it": "Campo Trivio"
+    },
+    "type": "route"
+  },
+  {
+    "id": 67,
+    "names": {
+      "de": "Ballsee-Ufer",
+      "en": "Ballimere Lake",
+      "fr": "Lac Poké Ball",
+      "es": "Lago Bolaguna",
+      "it": "Riva del Lago Ball"
+    },
+    "type": "route"
+  },
+  {
+    "id": 68,
+    "names": {
+      "de": "Ballsee-Höhle",
+      "en": "Lakeside Cave",
+      "fr": "Grotte du Lac",
+      "es": "Gruta del Lago",
+      "it": "Grotta Rivalago"
+    },
+    "type": "route"
+  },
+  {
+    "id": 69,
+    "names": {
+      "de": "Gipfelruinen",
+      "en": "Rock Peak Ruins",
+      "fr": "Ruines Pic Roche",
+      "es": "Ruinas Pico Roca",
+      "it": "Rovine Picco"
+    },
+    "type": "route"
+  },
+  {
+    "id": 70,
+    "names": {
+      "de": "Eisberg-Ruinen",
+      "en": "Iceberg Ruins",
+      "fr": "Ruines Iceberg",
+      "es": "Ruinas Iceberg",
+      "it": "Rovine Iceberg"
+    },
+    "type": "route"
+  },
+  {
+    "id": 71,
+    "names": {
+      "de": "Eisen-Ruinen",
+      "en": "Iron Ruins",
+      "fr": "Ruines de Fer",
+      "es": "Ruinas Hierro",
+      "it": "Rovine Ferro"
+    },
+    "type": "route"
+  },
+  {
+    "id": 72,
+    "names": {
+      "de": "Zwiespaltruinen",
+      "en": "Split-Decision Ruins",
+      "fr": "Ruines du Choix",
+      "es": "Ruinas del Dilema",
+      "it": "Rovine della Scelta"
+    },
+    "type": "route"
+  }
+]

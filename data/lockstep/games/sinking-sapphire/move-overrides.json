@@ -1,0 +1,74 @@
+{
+  "ancient-power": {
+    "power": 80,
+    "pp": 10
+  },
+  "chatter": {
+    "power": 90
+  },
+  "cut": {
+    "type": "grass",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15
+  },
+  "disarming-voice": {
+    "power": 60,
+    "pp": 20
+  },
+  "draining-kiss": {
+    "power": 75
+  },
+  "fairy-wind": {
+    "power": 50,
+    "pp": 25
+  },
+  "fire-pledge": {
+    "power": 85
+  },
+  "fly": {
+    "power": 100,
+    "accuracy": 100,
+    "pp": 10
+  },
+  "grass-pledge": {
+    "power": 85
+  },
+  "mystical-fire": {
+    "power": 80
+  },
+  "needle-arm": {
+    "power": 80
+  },
+  "night-daze": {
+    "power": 90,
+    "accuracy": 100
+  },
+  "pound": {
+    "power": 50
+  },
+  "power-gem": {
+    "power": 90,
+    "pp": 10
+  },
+  "relic-song": {
+    "power": 90
+  },
+  "rock-smash": {
+    "power": 65
+  },
+  "scratch": {
+    "power": 50
+  },
+  "steamroller": {
+    "power": 80,
+    "pp": 10
+  },
+  "strength": {
+    "power": 100,
+    "pp": 10
+  },
+  "water-pledge": {
+    "power": 85
+  }
+}

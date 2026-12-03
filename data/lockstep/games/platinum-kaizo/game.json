@@ -1,0 +1,19 @@
+{
+  "id": "platinum-kaizo",
+  "sort": 40,
+  "kind": "romhack",
+  "generation": 4,
+  "dexLimit": 493,
+  "spriteSet": "platinum",
+  "versionGroup": "platinum",
+  "trainerSet": "platinum",
+  "speciesData": "platinum-kaizo",
+  "names": {
+    "de": "Platinum Kaizo",
+    "en": "Platinum Kaizo",
+    "fr": "Platinum Kaizo",
+    "es": "Platinum Kaizo",
+    "it": "Platinum Kaizo"
+  },
+  "source": "game data: Platinum Kaizo (Nightmare update) (species, moves, level-up moves, TMs and tutors, level caps, evolutions); place list from the hack authors' Encounter Document"
+}

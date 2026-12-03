@@ -1,0 +1,54 @@
+{
+  "confuse-ray": {
+    "type": "normal"
+  },
+  "dark-void": {
+    "accuracy": 80
+  },
+  "fell-stinger": {
+    "power": 30
+  },
+  "flying-press": {
+    "power": 80
+  },
+  "leech-life": {
+    "power": 20,
+    "pp": 15
+  },
+  "moonlight": {
+    "type": "normal"
+  },
+  "mystical-fire": {
+    "power": 65
+  },
+  "parabolic-charge": {
+    "power": 50
+  },
+  "rapid-spin": {
+    "power": 20
+  },
+  "sacred-fire": {
+    "damageClass": "special"
+  },
+  "submission": {
+    "pp": 25
+  },
+  "sucker-punch": {
+    "power": 80
+  },
+  "swagger": {
+    "accuracy": 90
+  },
+  "synchronoise": {
+    "pp": 15
+  },
+  "tackle": {
+    "power": 50
+  },
+  "thunder-wave": {
+    "accuracy": 100
+  },
+  "water-shuriken": {
+    "damageClass": "physical"
+  }
+}

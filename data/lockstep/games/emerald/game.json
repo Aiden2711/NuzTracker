@@ -1,0 +1,16 @@
+{
+  "id": "emerald",
+  "sort": 9,
+  "kind": "official",
+  "generation": 3,
+  "dexLimit": 386,
+  "spriteSet": "emerald",
+  "versionGroup": "emerald",
+  "names": {
+    "de": "Smaragd",
+    "en": "Emerald",
+    "fr": "Émeraude",
+    "es": "Esmeralda",
+    "it": "Smeraldo"
+  }
+}

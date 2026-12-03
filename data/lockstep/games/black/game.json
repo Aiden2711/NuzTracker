@@ -1,0 +1,17 @@
+{
+  "id": "black",
+  "sort": 14,
+  "kind": "official",
+  "generation": 5,
+  "dexLimit": 649,
+  "spriteSet": "black-white",
+  "versionGroup": "black-white",
+  "trainerSet": "black-white",
+  "names": {
+    "de": "Schwarz",
+    "en": "Black",
+    "fr": "Noire",
+    "es": "Negra",
+    "it": "Nera"
+  }
+}
